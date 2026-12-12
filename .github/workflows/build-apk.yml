@@ -47,6 +47,9 @@ jobs:
           fi
           bunx cap sync android
 
+      - name: Configure native Android landscape orientation
+        run: bun scripts/configure-android-landscape.mjs
+
       - name: Build APK
         working-directory: android
         run: |
