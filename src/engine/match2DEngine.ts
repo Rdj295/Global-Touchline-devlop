@@ -1210,8 +1210,14 @@ export class Match2DEngine {
   private hasBigMatchHomeAtmosphere = false;
   private isContinentalAwayTravel = false;
 
-  // Legacy-compatible reference kept passive (kinematics unified directly on SimPlayer)
-  public motionEngine: MatchMotionEngine = new MatchMotionEngine('CLASSIC');
+  // Legacy-compatible reference instantiated lazily only if explicitly requested
+  private _motionEngine: MatchMotionEngine | null = null;
+  public get motionEngine(): MatchMotionEngine {
+    if (!this._motionEngine) {
+      this._motionEngine = new MatchMotionEngine('CLASSIC');
+    }
+    return this._motionEngine;
+  }
   public oppositionInstructions: Record<string, OppositionInstruction> = {};
 
   // Transient in-match tactical synergy profiles & 10-man counter resilience (never persisted)
@@ -4015,6 +4021,21 @@ export class Match2DEngine {
             if (Math.abs(threat.x - ownGoalX) < 12) cost += 8;
           }
 
+          // Stage 5: Attribute & stamina-aware marking suitability (positioning, anticipation, stamina, runner pace match)
+          const defReadQuality = clamp(
+            (def.positioning * 0.42 + def.anticipation * 0.34 + def.decisions * 0.24) / 20,
+            0.25,
+            1.0,
+          );
+          cost -= (defReadQuality - 0.55) * 3.2;
+          if (def.stamina < 48) {
+            cost += (48 - def.stamina) * 0.12;
+          }
+          if (threat.intent === 'RUN_IN_BEHIND' || threat.intent === 'BOX_CRASH') {
+            const paceDiff = threat.pace - def.pace;
+            if (paceDiff > 2) cost += Math.min(4.0, (paceDiff - 2) * 0.55);
+          }
+
           // Hysteresis lock bonus: stick with current mark unless a dramatically better match emerges
           if (prevMap[def.id]?.targetId === threat.id) {
             cost -= 3.6;
@@ -5658,6 +5679,10 @@ export class Match2DEngine {
       home: this.computeSynchronizedDefLine('home', this.homeTacticalPhase),
       away: this.computeSynchronizedDefLine('away', this.awayTacticalPhase),
     };
+    const secondLastDefLines = {
+      home: this.computeSecondLastDefenderX('home'),
+      away: this.computeSecondLastDefenderX('away'),
+    };
 
     // Update all 22 players with deep phase & role-aware steering
     for (const p of this.simPlayers) {
@@ -5669,6 +5694,7 @@ export class Match2DEngine {
       const teamPhase = p.side === 'home' ? this.homeTacticalPhase : this.awayTacticalPhase;
       const inPossession = possessingSide === p.side;
       const oppDefLineX = p.side === 'home' ? defLines.away : defLines.home;
+      const oppSecondLastDefX = p.side === 'home' ? secondLastDefLines.away : secondLastDefLines.home;
       const ownDefLineX = defLines[p.side];
 
       const plan = this.computePlayerTacticalPlan(
@@ -5683,6 +5709,7 @@ export class Match2DEngine {
         triangleSupportIds.has(p.id),
         ownDefLineX,
         oppDefLineX,
+        oppSecondLastDefX,
       );
 
       p.intent = plan.intent;
@@ -5811,12 +5838,30 @@ export class Match2DEngine {
         dvy += sepY;
       }
 
-      // Snap cleanly to target and zero velocity when within 1.2 units (and no neighbor crowding)
+      // Smooth dt-based arrival deceleration & settle (replaces hard 1.2m snap to eliminate micro-teleport & jitter)
       if (d <= arrivalRadius && !hasCloseNeighbor && !isOwner) {
-        p.x = clamp(plan.x, 1.4, PITCH_W - 1.4);
-        p.y = clamp(plan.y, 1.4, PITCH_H - 1.4);
-        p.vx = 0;
-        p.vy = 0;
+        const currSpeed = Math.hypot(p.vx, p.vy);
+        if (d <= 0.06 && currSpeed < 0.28) {
+          p.x = clamp(plan.x, 1.4, PITCH_W - 1.4);
+          p.y = clamp(plan.y, 1.4, PITCH_H - 1.4);
+          p.vx = 0;
+          p.vy = 0;
+        } else {
+          const brakeBlend = Math.min(1, 10.5 * dt);
+          p.vx -= p.vx * brakeBlend;
+          p.vy -= p.vy * brakeBlend;
+          const settleBlend = Math.min(1, 12.0 * dt);
+          const nextX = p.x + p.vx * dt + (plan.x - p.x) * settleBlend;
+          const nextY = p.y + p.vy * dt + (plan.y - p.y) * settleBlend;
+          p.x = clamp(nextX, 1.4, PITCH_W - 1.4);
+          p.y = clamp(nextY, 1.4, PITCH_H - 1.4);
+          if (Math.hypot(plan.x - p.x, plan.y - p.y) <= 0.06 && Math.hypot(p.vx, p.vy) < 0.28) {
+            p.x = clamp(plan.x, 1.4, PITCH_W - 1.4);
+            p.y = clamp(plan.y, 1.4, PITCH_H - 1.4);
+            p.vx = 0;
+            p.vy = 0;
+          }
+        }
       } else {
         // True Agility-Scaled Turn-Braking & Realistic Momentum
         const currSpeed = Math.hypot(p.vx, p.vy);
@@ -6003,6 +6048,7 @@ export class Match2DEngine {
     isTriangleSupport: boolean,
     ownDefLineX: number,
     oppDefLineX: number,
+    oppSecondLastDefX?: number,
   ): { x: number; y: number; intent: PlayerIntent } {
     const dir = p.side === 'home' ? 1 : -1;
     const attackGoalX = p.side === 'home' ? PITCH_W : 0;
@@ -6253,12 +6299,17 @@ export class Match2DEngine {
           ? 15.5
           : 11.5) + philProf.pressRadiusMod;
       // Specialist role press radius: Destroyer/Stopper close down aggressively; Anchor/Cover protect depth
+      // Stage 5: Stamina & Work Rate smoothly modulate pressing radius so tired defenders protect shape
+      const defStaminaFactor = clamp((p.stamina - 30) / 55, 0.55, 1.0);
+      const defWorkRateFactor = clamp(0.88 + (p.workRate - 10) * 0.015, 0.80, 1.08);
       const rawPressRadius = clamp(
-        pressRadiusBase +
+        (pressRadiusBase +
           (p.instructions.pressMore ? 5 : 0) +
           rb.pressBonus * 7 +
-          defRoleSpatial.pressRadiusMod,
-        8,
+          defRoleSpatial.pressRadiusMod) *
+          defStaminaFactor *
+          defWorkRateFactor,
+        7.5,
         33,
       );
       const isStopperCb = defRoleSpatial.archetype === 'DEFENSIVE_STRUCTURE' && defRoleSpatial.shoulderDuelAggression >= 0.14;
@@ -6347,7 +6398,8 @@ export class Match2DEngine {
       ) {
         const defSummary = p.side === 'home' ? this.homeLinkSummary : this.awayLinkSummary;
         const linkCoverBoost = clamp(defSummary.defensiveCoverBonusPct / 18, 0, 0.35);
-        const posCoverAdjust = clamp((p.positioning - 11) * 0.16, -1.25, 1.15);
+        const defReadIq = p.positioning * 0.5 + p.anticipation * 0.3 + p.decisions * 0.2;
+        const posCoverAdjust = clamp((defReadIq - 11) * 0.16, -1.25, 1.25);
         const famCompact = clamp((tactics.familiarity - 55) / 45 + linkCoverBoost, 0, 1.25);
         const coverDepth = 7.2 - famCompact * 1.4 - posCoverAdjust * 0.55;
         const coverX = this.ball.x - dir * coverDepth;
@@ -6415,10 +6467,12 @@ export class Match2DEngine {
               targetDistOurGoal < 20 || p.instructions.markTighter || this.oppositionInstructions[markTarget.id]?.tightMarking
                 ? 1.15
                 : 1.95;
-            const posGapPenalty = clamp((12 - p.positioning) * 0.14, -0.35, 1.35);
-            const tightMargin = clamp(baseTightMargin + posGapPenalty, 0.9, 3.2);
-            const leadX = markTarget.vx * 0.18;
-            const leadY = markTarget.vy * 0.18;
+            const defTrackIq = p.positioning * 0.52 + p.anticipation * 0.30 + p.decisions * 0.18;
+            const posGapPenalty = clamp((12 - defTrackIq) * 0.14, -0.4, 1.35);
+            const tightMargin = clamp(baseTightMargin + posGapPenalty, 0.85, 3.2);
+            const leadTime = clamp(0.11 + (p.anticipation / 20) * 0.15, 0.11, 0.26);
+            const leadX = markTarget.vx * leadTime;
+            const leadY = markTarget.vy * leadTime;
             const rawMarkX = markTarget.x + leadX - dir * tightMargin;
             // False Nine Pull: when a CB tracks a False Nine dropping between lines, CB gets pulled 3.5-5.5m out of line!
             const pulledByFalseNine =
@@ -6600,15 +6654,21 @@ export class Match2DEngine {
 
     // Helper: Smart FIFA Onside Shoulder X (attackers bend runs just onside unless pass is already flying,
     // with occasional realistic mistimed runs based on offTheBall vs opponent's Offside Trap!)
-    const realOppSecondDefX = this.computeSecondLastDefenderX(oppSide);
+    const realOppSecondDefX = oppSecondLastDefX ?? this.computeSecondLastDefenderX(oppSide);
     const oppTactics = oppSide === 'home' ? this.homeTactics : this.awayTactics;
     const passInFlightToMe = !this.ball.ownerId && this.ball.passTargetId === p.id;
+    // Stage 4: Attribute-driven run timing (Off the Ball, Anticipation, Decisions, Pace/Accel, Stamina)
+    const runTimingQuality = clamp(
+      (p.offTheBall * 0.42 + p.anticipation * 0.28 + p.decisions * 0.20 + (p.pace + p.accel) * 0.05) / 20,
+      0.25,
+      1.0,
+    );
+    const staminaFreshness = clamp((p.stamina - 35) / 50, 0.35, 1.0);
+    const mistimeThreshold =
+      (oppTactics.teamInstructions.offsideTrap ? 0.72 : 0.84) + (runTimingQuality - 0.55) * 0.22;
     const timingWave = Math.sin(this.matchSeconds * 0.12 + p.slotIndex * 1.9);
     const mistimeMargin =
-      timingWave > (oppTactics.teamInstructions.offsideTrap ? 0.72 : 0.86) &&
-      (20 - p.offTheBall) * 0.08 > 0.35
-        ? 1.15
-        : -0.95;
+      timingWave > mistimeThreshold && runTimingQuality < 0.78 ? 1.1 : -0.95;
     const safeShoulderOffset = passInFlightToMe ? 3.8 : mistimeMargin;
     const shoulderX =
       p.side === 'home'
@@ -6630,6 +6690,12 @@ export class Match2DEngine {
     // COUNTER-ATTACK PHASE: Explosive vertical sprints timing the offside shoulder!
     if (phase === 'COUNTER_ATTACK') {
       if (p.position === 'ST' || p.position === 'LW' || p.position === 'RW' || p.role === 'Shadow Striker') {
+        // Fresh, high-anticipation attackers burst directly onto the shoulder; fatigued/lower-IQ runners stagger slightly deeper
+        const staggerBack = (1 - staminaFreshness) * 4.5 + (1 - runTimingQuality) * 2.5;
+        const counterX =
+          p.side === 'home'
+            ? clamp(shoulderX - staggerBack, 36, PITCH_W - 7)
+            : clamp(shoulderX + staggerBack, 7, PITCH_W - 36);
         const laneY =
           p.position === 'ST'
             ? PITCH_H / 2 + (p.slotIndex % 2 === 0 ? -6 : 6)
@@ -6638,7 +6704,7 @@ export class Match2DEngine {
             : isRightFlank
             ? PITCH_H - 15
             : PITCH_H / 2;
-        return { x: shoulderX, y: laneY, intent: 'RUN_IN_BEHIND' };
+        return { x: counterX, y: laneY, intent: 'RUN_IN_BEHIND' };
       }
     }
 
@@ -6795,11 +6861,36 @@ export class Match2DEngine {
       ballProg > 0.42
     ) {
       const cwbCut = p.role === 'Complete Wing-Back' && phase === 'FINAL_THIRD' && !isBallOnMyFlank;
-      const finalX = p.side === 'home' ? clamp(this.ball.x + 15, 45, PITCH_W - 7) : clamp(this.ball.x - 15, 7, PITCH_W - 45);
+      // Winger & stamina-aware overlap/underlap coordination:
+      // If same-flank winger holds the touchline and team allows underlap (or FB lacks overlap mandate), slip inside to half-space!
+      const sameFlankWinger = this.simPlayers.find(
+        (tm) =>
+          tm.side === p.side &&
+          !tm.redCard &&
+          tm.id !== p.id &&
+          (isLeftFlank
+            ? tm.position === 'LW' && tm.y < PITCH_H * 0.48
+            : tm.position === 'RW' && tm.y > PITCH_H * 0.52),
+      );
+      const wingerHoldingTouchline =
+        Boolean(sameFlankWinger) &&
+        (isLeftFlank ? (sameFlankWinger?.y ?? 34) < 13 : (sameFlankWinger?.y ?? 34) > PITCH_H - 13);
+      const smartUnderlap =
+        !cwbCut &&
+        wingerHoldingTouchline &&
+        !ti.overlapFlanks &&
+        (ti.underlapFlanks || (p.decisions >= 12 && p.offTheBall >= 11));
+      const fbStaminaFreshness = clamp((p.stamina - 35) / 20, 0, 1);
+      const pushDist = ti.overlapFlanks ? 15 : 7 + 8 * fbStaminaFreshness;
+      const fatiguedFb = !ti.overlapFlanks && p.stamina < 44;
+      const finalX =
+        p.side === 'home'
+          ? clamp(this.ball.x + pushDist, 45, PITCH_W - 7)
+          : clamp(this.ball.x - pushDist, 7, PITCH_W - 45);
       return {
         x: finalX,
-        y: cwbCut ? (isLeftFlank ? PITCH_H * 0.3 : PITCH_H * 0.7) : isLeftFlank ? 5.5 : PITCH_H - 5.5,
-        intent: cwbCut ? 'BOX_CRASH' : 'OVERLAP',
+        y: cwbCut || smartUnderlap ? (isLeftFlank ? PITCH_H * 0.3 : PITCH_H * 0.7) : isLeftFlank ? 5.5 : PITCH_H - 5.5,
+        intent: fatiguedFb ? 'SUPPORT_TRIANGLE' : cwbCut ? 'BOX_CRASH' : smartUnderlap ? 'CUT_INSIDE' : 'OVERLAP',
       };
     }
 
@@ -6813,7 +6904,13 @@ export class Match2DEngine {
       const wpY = isLeftFlank ? PITCH_H * 0.28 : PITCH_H * 0.72;
       return { x: wpX, y: wpY, intent: isBallOnMyFlank ? 'SUPPORT_TRIANGLE' : 'CUT_INSIDE' };
     }
-    const teamHasFalseNine = this.simPlayers.some((tm) => tm.side === p.side && !tm.redCard && tm.role === 'False Nine');
+    const needFalseNineCheck =
+      p.role === 'Inside Forward' ||
+      p.role === 'Inverted Winger' ||
+      ((p.position === 'LW' || p.position === 'RW') && p.instructions.cutInside);
+    const teamHasFalseNine = needFalseNineCheck
+      ? this.simPlayers.some((tm) => tm.side === p.side && !tm.redCard && tm.role === 'False Nine')
+      : false;
     // Blind-spot pocket finder for Raumdeuter & Ghost Poacher: steers away from defender collision radii!
     const findBlindSpotPocket = (baseTargetX: number, preferredYs: number[]): { x: number; y: number } => {
       const oppDefs = this.simPlayers.filter((o) => o.side === oppSide && !o.redCard && o.position !== 'GK');
@@ -7086,9 +7183,42 @@ export class Match2DEngine {
         const perpY = ldx / len;
         const cross = (laneBlocked.x - carrier.x) * ldy - (laneBlocked.y - carrier.y) * ldx;
         const escapeSign = cross >= 0 ? 1 : -1;
-        const escapeShift = 3.8 + (p.offTheBall / 20) * 1.4;
+        const escapeShift = 3.8 + ((p.offTheBall * 0.65 + p.vision * 0.35) / 20) * 1.6;
         triX = clamp(triX + perpX * escapeSign * escapeShift, 6, PITCH_W - 6);
         triY = clamp(triY + perpY * escapeSign * escapeShift, 5.5, PITCH_H - 5.5);
+      }
+
+      // Multi-player weighted anti-clustering (zero array allocation, divide-by-zero safe, max 4.2m shift)
+      let repX = 0;
+      let repY = 0;
+      for (const other of this.simPlayers) {
+        if (other.redCard || other.id === p.id || other.id === carrier.id) continue;
+        const dxO = triX - other.x;
+        const dyO = triY - other.y;
+        const dO = Math.hypot(dxO, dyO);
+        if (other.side === p.side && dO < 7.5) {
+          const w = 1 - dO / 7.5;
+          if (dO < 0.001) {
+            const fallbackAng = p.slotIndex * 2.3;
+            repX += Math.cos(fallbackAng) * w;
+            repY += Math.sin(fallbackAng) * w;
+          } else {
+            repX += (dxO / dO) * w;
+            repY += (dyO / dO) * w;
+          }
+        } else if (other.side === oppSide && dO < 4.5) {
+          const wOpp = (1 - dO / 4.5) * 0.45;
+          if (dO >= 0.001) {
+            repX += (dxO / dO) * wOpp;
+            repY += (dyO / dO) * wOpp;
+          }
+        }
+      }
+      const repMag = Math.hypot(repX, repY);
+      if (repMag > 0.001) {
+        const shift = Math.min(4.2, repMag * 4.2);
+        triX = clamp(triX + (repX / repMag) * shift, 6, PITCH_W - 6);
+        triY = clamp(triY + (repY / repMag) * shift, 5.5, PITCH_H - 5.5);
       }
 
       return { x: triX, y: triY, intent: 'SUPPORT_TRIANGLE' };
@@ -7125,12 +7255,11 @@ export class Match2DEngine {
     const targetY = PITCH_H / 2 + (widthOffset / 100) * PITCH_H + (this.ball.y - PITCH_H / 2) * 0.24 + roamY;
     let finalX = clamp(targetX + roamX, 5, PITCH_W - 5);
 
-    // Keep off-the-ball attackers naturally aware of the opponent's 2nd-last defender offside line!
-    const oppLine = this.computeSecondLastDefenderX(oppSide);
+    // Keep off-the-ball attackers naturally aware of the opponent's 2nd-last defender offside line (reuse hoisted value)
     if (p.side === 'home' && finalX > PITCH_W * 0.505) {
-      finalX = Math.min(finalX, Math.max(PITCH_W * 0.5, oppLine - 0.85));
+      finalX = Math.min(finalX, Math.max(PITCH_W * 0.5, realOppSecondDefX - 0.85));
     } else if (p.side === 'away' && finalX < PITCH_W * 0.495) {
-      finalX = Math.max(finalX, Math.min(PITCH_W * 0.5, oppLine + 0.85));
+      finalX = Math.max(finalX, Math.min(PITCH_W * 0.5, realOppSecondDefX + 0.85));
     }
 
     return {
@@ -7447,20 +7576,31 @@ export class Match2DEngine {
       this.ball.curveY = 0;
       if (this.ball.trail.length > 0) this.ball.trail.length = 0;
     } else {
-      // Organic rhythmic dribble touch: Playmakers (Regista, Enganche, Wide Playmaker, BPD) use tighter micro-touches while scanning open lanes!
+      // Organic rhythmic dribble touch: scale tightness by role + real Dribbling/First Touch/Composure attributes
       const carrierSpeed = Math.hypot(carrier.vx, carrier.vy);
       const isMicroTouch = carrierRoleSpatial.microTouchDribble;
+      const controlSkill = clamp(
+        (carrier.dribbling * 0.55 + carrier.firstTouch * 0.25 + carrier.composure * 0.2) / 20,
+        0.25,
+        1.0,
+      );
+      const looseTouchFactor = 1.18 - controlSkill * 0.34; // elite: ~0.84x tighter, weak: ~1.10x looser
+      const speedRamp = clamp((carrierSpeed - 1.2) / 1.0, 0, 1);
+      const activeLooseFactor = 1.0 + (looseTouchFactor - 1.0) * speedRamp;
       this.ball.dribblePhase += dt * ((isMicroTouch ? 5.6 : 4.2) + carrierSpeed * (isMicroTouch ? 0.72 : 0.95));
       const touchWave = Math.abs(Math.sin(this.ball.dribblePhase));
-      const dribbleReach = isMicroTouch
-        ? carrierSpeed > 1.2
-          ? 0.88 + touchWave * 0.34
-          : 0.86
-        : carrierSpeed > 1.2
-        ? 1.05 + touchWave * 0.65
-        : 1.05;
+      const dribbleReach =
+        (isMicroTouch
+          ? carrierSpeed > 1.2
+            ? 0.88 + touchWave * 0.34
+            : 0.86
+          : carrierSpeed > 1.2
+          ? 1.05 + touchWave * 0.65
+          : 1.05) * activeLooseFactor;
       const lateralSway =
-        carrierSpeed > 1.8 ? Math.cos(this.ball.dribblePhase) * (isMicroTouch ? 0.14 : 0.22) : 0;
+        speedRamp > 0
+          ? Math.cos(this.ball.dribblePhase) * (isMicroTouch ? 0.14 : 0.22) * looseTouchFactor * speedRamp
+          : 0;
       const perpX = -Math.sin(carrier.facing);
       const perpY = Math.cos(carrier.facing);
 
@@ -8073,6 +8213,26 @@ export class Match2DEngine {
       (o) => o.side === oppSide && !o.redCard && dist(carrier.x, carrier.y, o.x, o.y) < 15,
     ).length;
 
+    const visionNorm = clamp((carrier.vision - 10) / 10, -0.6, 1.0);
+    const decisionsNorm = clamp((carrier.decisions - 10) / 10, -0.6, 1.0);
+    const composureNorm = clamp((carrier.composure - 10) / 10, -0.6, 1.0);
+    // Controlled evaluation variance inversely proportional to Decisions + Composure (non-robotic, still skill-faithful)
+    const evalNoiseSpread = clamp(
+      (1.85 - (decisionsNorm * 0.55 + composureNorm * 0.45) * 1.15) * (underPressure ? 1.25 : 1.0),
+      0.35,
+      3.1,
+    );
+    // Role-aware tendency & defensive line hoisted once per pass evaluation
+    const inOwnHalf = carrier.side === 'home' ? carrier.x < PITCH_W * 0.5 : carrier.x > PITCH_W * 0.5;
+    const securityBias =
+      (carrier.position === 'CB' || carrier.position === 'DM' || inOwnHalf ? 0.28 : 0) +
+      decisionsNorm * 0.35 -
+      (underPressure && composureNorm < 0 ? 0.25 : 0);
+    const progressiveWeight =
+      (directness === 'More Direct' || carrier.role === 'No-Nonsense Centre-Back' ? 0.72 : 0.42) +
+      visionNorm * 0.14;
+    const oppLineForPass = this.computeSecondLastDefenderX(oppSide);
+
     let bestTarget: SimPlayer | null = null;
     let bestPassType: 'SHORT' | 'THROUGH' | 'SWITCH' | 'CROSS' = 'SHORT';
     let bestScore = -999;
@@ -8101,11 +8261,14 @@ export class Match2DEngine {
       const laneRisk = this.computePassingLaneRisk(carrier.x, carrier.y, tm.x, tm.y, oppSide);
       const riskTolerance = (carrier.instructions.takeMoreRisks ? 0.45 : 0) + (ti.beMoreExpressive ? 0.25 : 0);
 
+      const passEvalVariance = (Math.random() - 0.5) * 2 * evalNoiseSpread;
+
       let passType: 'SHORT' | 'THROUGH' | 'SWITCH' | 'CROSS' = 'SHORT';
       let score =
-        targetSpace * 1.45 -
-        laneRisk * Math.max(0.45, 1 - riskTolerance * 0.5) +
-        forwardGain * (directness === 'More Direct' || carrier.role === 'No-Nonsense Centre-Back' ? 0.72 : 0.42);
+        targetSpace * (1.42 + visionNorm * 0.16) -
+        laneRisk * Math.max(0.42, 1.0 + securityBias - riskTolerance * 0.5) +
+        forwardGain * progressiveWeight +
+        passEvalVariance;
 
       // Phase 2: Adaptive Goalkeeper Distribution Reasoning (never pass short into pressing strikers!)
       if (carrier.position === 'GK') {
@@ -8240,7 +8403,11 @@ export class Match2DEngine {
         const lastShoulderLowBlockPenalty =
           tm.role === 'Last Shoulder' && (passSynergy?.lastShoulderSpaceModifier ?? 0) < 0 ? -7.0 : 0;
         passType = 'THROUGH';
-        score +=
+        const laneVisionGrace =
+          Math.max(0, carrier.vision - 10) * 0.6 +
+          (carrier.traits.includes('KillerThroughBalls') ? 3 : 0);
+        const throughLaneFactor = clamp(1 - Math.max(0, laneRisk - laneVisionGrace) / 22, 0.18, 1.0);
+        const rawThroughBonus =
           17 +
           (carrier.vision - 10) * 0.9 +
           rb.passRiskBonus * 11 +
@@ -8252,6 +8419,7 @@ export class Match2DEngine {
           counterSpineScore +
           lastShoulderLowBlockPenalty +
           (philId === 'vertical_counter' || philId === 'box_transition_3421' || philId === 'garuda_counter' || philId === 'positional_play' ? 6 : 0);
+        score += rawThroughBonus * throughLaneFactor;
       }
       // Switch of Play to open weak-side winger/wing-back when pressed!
       else if (nearbyOpps >= 2 && lateralSpan > 26 && targetSpace > 8.5 && carrier.passing >= 10) {
@@ -8290,7 +8458,6 @@ export class Match2DEngine {
       }
 
       // Realistic offside-line awareness: passers strongly avoid teammates standing clearly offside
-      const oppLineForPass = this.computeSecondLastDefenderX(oppSide);
       const tmInAttHalf = carrier.side === 'home' ? tm.x > PITCH_W * 0.505 : tm.x < PITCH_W * 0.495;
       const tmAheadOfBall = (tm.x - carrier.x) * dir > 0.25;
       const tmOffMargin = carrier.side === 'home' ? tm.x - oppLineForPass : oppLineForPass - tm.x;
@@ -8302,9 +8469,7 @@ export class Match2DEngine {
       if (tm.position === 'GK') {
         score -= this.backpassHysteresisTimer > 0 && !underPressure ? 48 : 24;
       }
-      // Decisions attribute directly sharpens pass target selection (high decisions = minimal erratic noise)
-      const decisionNoise = clamp(6.6 - carrier.decisions * 0.25, 1.4, 5.4);
-      score += (Math.random() - 0.5) * decisionNoise;
+      // Single passing evaluation noise source (passEvalVariance) already applied above.
 
       if (score > bestScore) {
         bestScore = score;
@@ -10253,19 +10418,60 @@ export class Match2DEngine {
           p.actionCooldown = 0.72;
           this.notifyGkHandsCatch(p.side);
         } else {
-          // Real First Touch control + Target Forward / False 9 one-touch flick-on & wall-pass readiness!
+          // Stage 3 Ball Control Intelligence: evaluate incoming velocity, height, pressure, speed & attributes
           const oppSideForTouch: 'home' | 'away' = p.side === 'home' ? 'away' : 'home';
           const presserOnTouch = this.findNearestOutfield(oppSideForTouch, p.x, p.y);
-          const underTightPress = presserOnTouch ? dist(p.x, p.y, presserOnTouch.x, presserOnTouch.y) < 4.4 : false;
+          const presserDist = presserOnTouch ? dist(p.x, p.y, presserOnTouch.x, presserOnTouch.y) : 12;
+          const underTightPress = presserDist < 4.4;
           const isOneTouchLinkRole = p.role === 'Target Forward' || p.role === 'False Nine';
+
+          const incomingSpeed = Math.hypot(this.ball.vx, this.ball.vy);
+          const receiverSpeed = Math.hypot(p.vx, p.vy);
+          const incomingHeight = this.ball.z;
+          const difficulty =
+            clamp(incomingSpeed / 26, 0, 1.0) * 0.42 +
+            clamp(incomingHeight / 2.6, 0, 1.0) * 0.28 +
+            clamp(receiverSpeed / 8.5, 0, 1.0) * 0.16 +
+            (underTightPress ? 0.26 : presserDist < 7.0 ? 0.1 : 0);
+          const touchSkill = clamp(
+            (p.firstTouch * 0.52 + p.composure * 0.24 + p.balance * 0.24) / 20,
+            0.2,
+            1.0,
+          );
+          const controlScore = clamp(touchSkill - difficulty * 0.48, 0.05, 1.0);
+
+          // Heavy touch pop when difficulty overwhelms skill (never unfair ping-pong)
+          const miscontrolChance =
+            !wasTeammateFootBackpass && difficulty > 0.35
+              ? clamp((0.62 - controlScore) * 0.28, 0, 0.16)
+              : 0;
+          if (Math.random() < miscontrolChance) {
+            const dirAngle =
+              receiverSpeed > 1.2
+                ? Math.atan2(p.vy, p.vx)
+                : Math.atan2(this.ball.vy || Math.sin(p.facing), this.ball.vx || Math.cos(p.facing));
+            const popDist = clamp((1.0 - controlScore) * 1.45, 0.55, 1.45);
+            this.ball.x = clamp(p.x + Math.cos(dirAngle) * popDist, 1.0, PITCH_W - 1.0);
+            this.ball.y = clamp(p.y + Math.sin(dirAngle) * popDist, 1.0, PITCH_H - 1.0);
+            // If extreme heavy touch under tight press, release briefly as a contestable loose ball
+            if (underTightPress && controlScore < 0.34 && Math.random() < 0.32) {
+              this.ball.ownerId = null;
+              this.ball.vx = Math.cos(dirAngle) * clamp(3.6 + (1 - controlScore) * 3.0, 3.6, 6.2);
+              this.ball.vy = Math.sin(dirAngle) * clamp(3.6 + (1 - controlScore) * 3.0, 3.6, 6.2);
+              this.ball.z = Math.min(0.45, incomingHeight * 0.35);
+              this.ball.vz = incomingHeight > 0.6 ? 1.8 : 0.6;
+              this.ball.turnoverProtectionTimer = Math.max(this.ball.turnoverProtectionTimer ?? 0, 0.22);
+            }
+          }
+
           const touchDelay = clamp(
-            0.28 - (p.firstTouch - 6) * 0.015 + (underTightPress && p.firstTouch < 12 ? 0.14 : 0),
+            0.30 - (touchSkill - 0.5) * 0.26 + difficulty * 0.18,
             0.07,
-            0.44,
+            0.48,
           );
           p.actionCooldown = wasTeammateFootBackpass
             ? 0.08
-            : isOneTouchLinkRole && underTightPress
+            : isOneTouchLinkRole && underTightPress && controlScore >= 0.42
             ? Math.min(0.09, touchDelay)
             : touchDelay;
         }
