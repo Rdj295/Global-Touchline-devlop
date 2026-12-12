@@ -230,8 +230,12 @@ export function getActiveClubSquad(career: CareerState, clubId: string): Player[
   );
 }
 
-export function buildSquadIntelligence(career: CareerState, clubId: string): SquadIntelligenceSummary {
-  const squad = getActiveClubSquad(career, clubId);
+export function buildSquadIntelligence(
+  career: CareerState,
+  clubId: string,
+  precomputedSquad?: Player[],
+): SquadIntelligenceSummary {
+  const squad = precomputedSquad ?? getActiveClubSquad(career, clubId);
   const reg = getSquadRegistrationStatus(career, clubId);
 
   const injured = squad.filter(isPlayerInjured);
@@ -316,6 +320,7 @@ export function buildPlayerPerformanceIntelligence(squad: Player[]): PlayerPerfo
 export function buildRecentFormIntelligence(
   career: CareerState,
   userClub: Club,
+  precomputedStandings?: ReturnType<typeof getSortedStandings>,
 ): RecentFormIntelligence {
   const playedFixtures = career.fixtures
     .filter(
@@ -371,7 +376,7 @@ export function buildRecentFormIntelligence(
       };
     });
 
-  const standings = getSortedStandings(career, userClub.tier, userClub.group);
+  const standings = precomputedStandings ?? getSortedStandings(career, userClub.tier, userClub.group);
   const idx = standings.findIndex((s) => s.clubId === userClub.id);
   const entry = idx >= 0 ? standings[idx] : null;
   const leaderPts = standings[0]?.points ?? 0;
@@ -396,6 +401,7 @@ export function buildMatchPreparationIntelligence(
   career: CareerState,
   userClub: Club,
   squadIntel: SquadIntelligenceSummary,
+  precomputedUserStandings?: ReturnType<typeof getSortedStandings>,
 ): MatchPreparationIntelligence | null {
   const fixture = getUserNextFixture(career);
   if (!fixture) return null;
@@ -407,7 +413,12 @@ export function buildMatchPreparationIntelligence(
   const opponent = isHome ? awayClub : homeClub;
   const daysUntil = Math.max(0, diffDaysISO(career.currentDate, fixture.date));
 
-  const oppStandings = getSortedStandings(career, opponent.tier, opponent.group);
+  const oppStandings =
+    precomputedUserStandings &&
+    opponent.tier === userClub.tier &&
+    opponent.group === userClub.group
+      ? precomputedUserStandings
+      : getSortedStandings(career, opponent.tier, opponent.group);
   const oppIdx = oppStandings.findIndex((s) => s.clubId === opponent.id);
   const oppEntry = oppIdx >= 0 ? oppStandings[oppIdx] : null;
 

@@ -68,7 +68,7 @@ const STORAGE_KEY = 'gt_display_preferences_v1';
 
 const DEFAULT_PREFERENCES: DisplayPreferences = {
   enabled: true,
-  orientationPreference: 'auto',
+  orientationPreference: 'landscape',
   density: 'balanced',
 };
 

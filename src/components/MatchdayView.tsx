@@ -395,6 +395,13 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
     const loop = (now: number) => {
       if (runTokenRef.current !== myToken) return;
 
+      // Save CPU/battery when Android app/tab is backgrounded and prevent dt spikes on resume
+      if (typeof document !== 'undefined' && document.hidden) {
+        lastTimeRef.current = now;
+        rafRef.current = requestAnimationFrame(loop);
+        return;
+      }
+
       try {
         const rawDt = Math.min(0.05, Math.max(0.001, (now - lastTimeRef.current) / 1000));
         lastTimeRef.current = now;

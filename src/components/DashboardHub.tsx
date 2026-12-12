@@ -111,27 +111,31 @@ export const DashboardHub: React.FC<DashboardHubProps> = ({
   }, [focusTarget]);
 
   const userClub = career.clubs[career.userClubId];
-  const seasonOver = isSeasonComplete(career);
+  const seasonOver = useMemo(() => isSeasonComplete(career), [career]);
+  const table = useMemo(
+    () => getSortedStandings(career, userClub.tier, userClub.group),
+    [career, userClub.tier, userClub.group],
+  );
 
   const squad = useMemo(
     () => getActiveClubSquad(career, userClub.id),
     [career, userClub.id],
   );
   const squadIntel = useMemo(
-    () => buildSquadIntelligence(career, userClub.id),
-    [career, userClub.id],
+    () => buildSquadIntelligence(career, userClub.id, squad),
+    [career, userClub.id, squad],
   );
   const playerPerf = useMemo(
     () => buildPlayerPerformanceIntelligence(squad),
     [squad],
   );
   const recentForm = useMemo(
-    () => buildRecentFormIntelligence(career, userClub),
-    [career, userClub],
+    () => buildRecentFormIntelligence(career, userClub, table),
+    [career, userClub, table],
   );
   const matchPrep = useMemo(
-    () => buildMatchPreparationIntelligence(career, userClub, squadIntel),
-    [career, userClub, squadIntel],
+    () => buildMatchPreparationIntelligence(career, userClub, squadIntel, table),
+    [career, userClub, squadIntel, table],
   );
   const tacticalIntel = useMemo(
     () => buildTacticalIntelligence(userClub, squad, squadIntel, recentForm),
@@ -152,11 +156,6 @@ export const DashboardHub: React.FC<DashboardHubProps> = ({
   const coachInsight = useMemo(
     () => buildAssistantCoachInsight(career, userClub, squadIntel, recentForm, finIntel, lang),
     [career, userClub, squadIntel, recentForm, finIntel, lang],
-  );
-
-  const table = useMemo(
-    () => getSortedStandings(career, userClub.tier, userClub.group),
-    [career, userClub.tier, userClub.group],
   );
   const userRank = table.findIndex((t) => t.clubId === userClub.id) + 1;
 

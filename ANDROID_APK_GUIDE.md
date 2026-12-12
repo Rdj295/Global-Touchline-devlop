@@ -20,9 +20,11 @@ Prasyarat: **Node.js >= 24**, Java 21, dan Android Studio.
 npm install
 npm run build
 npx cap add android   # hanya pertama kali jika folder android/ belum ada
-npx cap sync android
+npm run apk:sync      # menjalankan build, cap sync, dan mengunci native landscape
 npx cap open android
 ```
+
+Script `scripts/configure-android-landscape.mjs` otomatis menerapkan `android:screenOrientation="landscape"`, `android:configChanges`, dan `SCREEN_ORIENTATION_LANDSCAPE` di `MainActivity` baik untuk build lokal maupun GitHub Actions.
 
 Di Android Studio:
 1. Tunggu Gradle sync selesai.

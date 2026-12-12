@@ -21,7 +21,7 @@ export default defineConfig(() => {
           theme_color: '#070D1A',
           background_color: '#070D1A',
           display: 'standalone',
-          orientation: 'any',
+          orientation: 'landscape',
           start_url: '/',
           scope: '/',
           icons: [
@@ -117,6 +117,37 @@ export default defineConfig(() => {
       hmr: process.env.DISABLE_HMR !== 'true',
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
+    },
+    build: {
+      chunkSizeWarningLimit: 1200,
+      rolldownOptions: {
+        output: {
+          codeSplitting: {
+            groups: [
+              {
+                name: 'vendor-react',
+                test: /node_modules[\\/](react|react-dom|scheduler)[\\/]/,
+                priority: 30,
+              },
+              {
+                name: 'vendor-firebase',
+                test: /node_modules[\\/](firebase|@firebase)[\\/]/,
+                priority: 25,
+              },
+              {
+                name: 'vendor-ui',
+                test: /node_modules[\\/](lucide-react|motion|framer-motion)[\\/]/,
+                priority: 20,
+              },
+              {
+                name: 'data-world',
+                test: /src[\\/]data[\\/](globalLeagues|globalNameBanks|tacticalKnowledgeLibrary|philosophies|formations)\.ts$/,
+                priority: 15,
+              },
+            ],
+          },
+        },
+      },
     },
   };
 });
