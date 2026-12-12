@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#070D1A"/>
+  <defs>
+    <linearGradient id="shieldStroke" x1="120" y1="80" x2="392" y2="432" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="shieldFill" x1="130" y1="100" x2="380" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <path d="M256 76L396 124V250C396 340 335 408 256 440C177 408 116 340 116 250V124L256 76Z" fill="url(#shieldFill)" stroke="url(#shieldStroke)" stroke-width="18" stroke-linejoin="round"/>
+  <line x1="134" y1="256" x2="378" y2="256" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="6"/>
+  <circle cx="256" cy="256" r="42" stroke="#10B981" stroke-opacity="0.55" stroke-width="6"/>
+  <path d="M174 316C198 242 252 216 346 184C334 226 306 244 268 254C298 254 318 262 326 272C298 294 264 300 226 304C244 310 258 318 264 328C234 334 202 332 174 316Z" fill="#F1F5F9" stroke="#070D1A" stroke-width="10" stroke-linejoin="round"/>
+</svg>

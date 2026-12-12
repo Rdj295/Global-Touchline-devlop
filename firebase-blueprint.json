@@ -1,0 +1,141 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Minimal authenticated manager account root document for Garuda Touchline 2.0 Cloud Saves (zero PII stored).",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the account owner."
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "Public manager handle shown in Cloud Save header."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the cloud account root was initialized."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of latest profile sync."
+        }
+      },
+      "required": ["uid", "displayName", "createdAt", "updatedAt"]
+    },
+    "CloudCareerSave": {
+      "title": "CloudCareerSave",
+      "description": "Native Firestore map representation of a Garuda Touchline 2.0 career save slot owned strictly by the signed-in user.",
+      "type": "object",
+      "properties": {
+        "slotId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Deterministic save slot identifier (e.g. slot_1, slot_2, slot_3)."
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Owner Firebase Auth UID matching parent userId."
+        },
+        "schemaVersion": {
+          "type": "number",
+          "description": "Garuda Touchline database schema version (2)."
+        },
+        "managerName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "In-game manager name."
+        },
+        "clubId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Current managed club ID."
+        },
+        "clubName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "Current managed club name."
+        },
+        "season": {
+          "type": "number",
+          "description": "Active career season number."
+        },
+        "currentWeek": {
+          "type": "number",
+          "description": "Active career matchweek."
+        },
+        "currentDate": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 20,
+          "description": "ISO date of career progression."
+        },
+        "trophiesCount": {
+          "type": "number",
+          "description": "Total trophies won in this career."
+        },
+        "managerReputation": {
+          "type": "number",
+          "description": "Manager reputation rating (1-100)."
+        },
+        "careerData": {
+          "type": "object",
+          "description": "Native Firestore Map containing compact CareerState v2.0 snapshot (clubs, tactics, standings, cups, career history, players overrides)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of initial slot creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of latest save overwrite."
+        }
+      },
+      "required": [
+        "slotId",
+        "ownerId",
+        "schemaVersion",
+        "managerName",
+        "clubId",
+        "clubName",
+        "season",
+        "currentWeek",
+        "currentDate",
+        "trophiesCount",
+        "managerReputation",
+        "careerData",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Owner-only manager root document anchoring user Cloud Save subcollection."
+    },
+    "/users/{userId}/cloudSaves/{slotId}": {
+      "schema": { "$ref": "#/entities/CloudCareerSave" },
+      "description": "Owner-only Garuda Touchline 2.0 cloud career slots (max 3 slots per user)."
+    }
+  }
+}
