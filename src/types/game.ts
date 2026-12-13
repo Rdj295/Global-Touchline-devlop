@@ -670,6 +670,7 @@ export interface Player {
   injuryTier?: 'MINOR_KNOCK' | 'MUSCLE_STRAIN' | 'SPRAIN' | 'SEVERE_LIGAMENT';
   injuryInitialDays?: number;
   recentAppearanceWindow?: number[]; // Rolling last-5 fit-available matches (1 = played, 0 = unused)
+  consecutiveStarts?: number; // Save-safe consecutive starter appearances (subs/unused reset to 0)
   lastPraiseDate?: string; // YYYY-MM-DD 14-day cooldown for quick praise/encourage
   // Garuda Touchline 3.0 Youth Leagues & Loan Metadata
   youthSeasonStats?: PlayerYouthSeasonStats;
@@ -947,6 +948,8 @@ export interface Fixture {
   played: boolean;
   homeGoals: number;
   awayGoals: number;
+  physicalEffectsApplied?: boolean;
+  injuryEffectsApplied?: boolean;
   matchRecordId?: string;
   cupId?: CupCompetitionId;
   cupRound?: CupRoundName;
@@ -2221,6 +2224,8 @@ export interface CupMatch {
   penHome?: number;
   penAway?: number;
   winnerClubId?: string;
+  physicalEffectsApplied?: boolean;
+  injuryEffectsApplied?: boolean;
   matchRecordId?: string;
   matchday?: number;
   groupKey?: string;
@@ -2394,6 +2399,8 @@ export interface PialaPresidenMatch {
   played: boolean;
   homeGoals: number;
   awayGoals: number;
+  physicalEffectsApplied?: boolean;
+  injuryEffectsApplied?: boolean;
   penHome?: number;
   penAway?: number;
   winnerClubId?: string;

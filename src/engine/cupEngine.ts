@@ -16,7 +16,13 @@ import {
 } from '../types/game';
 import { getNationById } from '../data/globalLeagues';
 import { eurToBase } from '../i18n/translations';
-import { simulateBackgroundMatch } from './match2DEngine';
+import { applyQuickSimInjuryEffects, applyQuickSimPhysicalEffects, simulateBackgroundMatch } from './match2DEngine';
+import {
+  buildLastPlayedMatchDateByClubMap,
+  getRestDaysFromLastMatchMap,
+  indexPlayersByClub,
+  recordPlayedMatchDate,
+} from './perfUtils';
 import {
   finalizeCupTournamentAwards,
   recordBackgroundMatchForAwards,
@@ -1856,6 +1862,7 @@ export function processCupMatchesForDate(
   }
   const nextClubs: Record<string, Club> = { ...career.clubs };
   const newsItems: NewsArticle[] = [];
+  const playersByClub = indexPlayersByClub(career.players);
 
   for (const cupId of Object.keys(nextCups) as CupCompetitionId[]) {
     const cup = nextCups[cupId];
@@ -1921,7 +1928,24 @@ export function processCupMatchesForDate(
       if (!home || !away) return m;
 
       changed = true;
-      const sim = simulateBackgroundMatch(cupMatchToFixture(m, home), home, away, career.players);
+      const cupLastMatchMap = buildLastPlayedMatchDateByClubMap(career, m.date || dateISO);
+      const sim = simulateBackgroundMatch(cupMatchToFixture(m, home), home, away, career.players, playersByClub, {
+        homeRestDays: getRestDaysFromLastMatchMap(cupLastMatchMap, home.id, m.date || dateISO, 7),
+        awayRestDays: getRestDaysFromLastMatchMap(cupLastMatchMap, away.id, m.date || dateISO, 7),
+      });
+      recordPlayedMatchDate(cupLastMatchMap, home.id, away.id, m.date || dateISO);
+      applyQuickSimPhysicalEffects(career.players, sim, m, {
+        homeClubId: m.homeClubId,
+        awayClubId: m.awayClubId,
+        playersByClub,
+      });
+      applyQuickSimInjuryEffects(career.players, sim, m, {
+        date: m.date || dateISO,
+        season: career.season,
+        fixtureId: m.id,
+        userClubId: career.userClubId,
+        inbox: career.inbox,
+      });
       recordBackgroundMatchForAwards(
         career,
         cupId,
@@ -2078,7 +2102,12 @@ export function applyUserCupMatchResult(
     const h = career.clubs[m.homeClubId];
     const a = career.clubs[m.awayClubId];
     if (!h || !a) return m;
-    const sim = simulateBackgroundMatch(cupMatchToFixture(m, h), h, a, career.players);
+    const cupUserLastMap = buildLastPlayedMatchDateByClubMap(career, m.date || cupMatch.date);
+    const cupUserPlayersByClub = indexPlayersByClub(career.players);
+    const sim = simulateBackgroundMatch(cupMatchToFixture(m, h), h, a, career.players, cupUserPlayersByClub, {
+      homeRestDays: getRestDaysFromLastMatchMap(cupUserLastMap, h.id, m.date || cupMatch.date, 7),
+      awayRestDays: getRestDaysFromLastMatchMap(cupUserLastMap, a.id, m.date || cupMatch.date, 7),
+    });
     const mAllowDraw = isDrawAllowedForCupMatch(m);
     let wId: string | undefined =
       sim.homeGoals > sim.awayGoals ? h.id : sim.awayGoals > sim.homeGoals ? a.id : undefined;

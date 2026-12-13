@@ -869,10 +869,10 @@ export const TacticsView: React.FC<TacticsViewProps> = ({
         );
       })()}
 
-      {/* MAIN TWO-COLUMN FM WORKSPACE (Stacked on mobile/tablet, side-by-side on desktop) */}
-      <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
+      {/* MAIN TWO-COLUMN FM WORKSPACE (Stacked on portrait, side-by-side on landscape phones & desktop) */}
+      <div className="grid grid-cols-1 gap-3 md:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-4">
         {/* LEFT COLUMN: INTERACTIVE FORMATION PITCH + SELECTED ROLE INSPECTOR */}
-        <div className="flex flex-col gap-4">
+        <div className="flex min-w-0 flex-col gap-3 lg:gap-4">
           <section className="rounded-xl border border-slate-800 bg-[#0E172A] p-2.5 lg:p-4">
             <TacticalBoardPitch
               tactics={tactics}

@@ -465,12 +465,12 @@ export const ActionableInboxPane: React.FC<ActionableInboxPaneProps> = ({
       {/* Side-by-Side Split-Pane on Desktop, Stacked on Mobile */}
       <div
         id={urgentItems.length === 0 ? 'inbox-urgent-section' : 'inbox-messages-section'}
-        className={`grid grid-cols-1 gap-4 lg:grid-cols-12 ${
+        className={`grid grid-cols-1 gap-3 md:grid-cols-12 lg:gap-4 ${
           urgentItems.length === 0 ? getFocusHighlightClass('inbox-urgent-section') : ''
         }`}
       >
-        {/* LEFT PANE (lg:col-span-4): Search + Category Filter Chips + Date-Grouped List */}
-        <aside className="flex flex-col overflow-hidden rounded-xl border border-slate-800/90 bg-[#0B1426] lg:col-span-4 lg:sticky lg:top-20 lg:max-h-[calc(100vh-7rem)]">
+        {/* LEFT PANE (md:col-span-4): Search + Category Filter Chips + Date-Grouped List */}
+        <aside className="flex min-w-0 flex-col overflow-hidden rounded-xl border border-slate-800/90 bg-[#0B1426] md:col-span-4 md:sticky md:top-16 md:max-h-[calc(100dvh-5.5rem)] lg:top-20 lg:max-h-[calc(100vh-7rem)]">
           {/* Search Bar */}
           <div className="shrink-0 border-b border-slate-800/80 p-1.5">
             <div className="relative flex items-center">
@@ -527,7 +527,7 @@ export const ActionableInboxPane: React.FC<ActionableInboxPaneProps> = ({
           </div>
 
           {/* Date-Grouped Message List */}
-          <div className="max-h-[380px] overflow-y-auto lg:min-h-0 lg:max-h-none lg:flex-1 pb-2">
+          <div className="max-h-[340px] overflow-y-auto md:min-h-0 md:max-h-none md:flex-1 pb-2">
             {dateGroupedMessages.length === 0 ? (
               <div className="p-6 text-center text-xs text-slate-500">
                 {lang === 'id' ? 'Tidak ada pesan ditemukan.' : 'No messages found.'}
@@ -602,8 +602,8 @@ export const ActionableInboxPane: React.FC<ActionableInboxPaneProps> = ({
           </div>
         </aside>
 
-        {/* RIGHT PANE (lg:col-span-8): Message Detail + Interactive Actions */}
-        <section className="flex flex-col gap-3 rounded-xl border border-slate-800/90 bg-[#0E172A] p-4 sm:p-5 lg:col-span-8">
+        {/* RIGHT PANE (md:col-span-8): Message Detail + Interactive Actions */}
+        <section className="flex min-w-0 flex-col gap-3 rounded-xl border border-slate-800/90 bg-[#0E172A] p-3 sm:p-4 md:col-span-8 lg:p-5">
           {/* Urgent Must-Respond Action Strip (Compact & Always Actionable) */}
           {urgentItems.length > 0 && (
             <div

@@ -89,7 +89,7 @@ export const DashboardHub: React.FC<DashboardHubProps> = ({
   onDismissDeadlineOffer,
 }) => {
   const { orientation, viewportWidth } = useAdaptiveDisplay();
-  const isWideLandscape = orientation === 'landscape' && viewportWidth >= 900;
+  const isWideLandscape = orientation === 'landscape' && viewportWidth >= 640;
 
   const [showInboxView, setShowInboxView] = useState<boolean>(
     () => focusTarget === 'inbox-urgent-section',
@@ -549,15 +549,15 @@ export const DashboardHub: React.FC<DashboardHubProps> = ({
   // Landscape: Multi-column Hybrid Command Center
   if (isWideLandscape) {
     return (
-      <div className="gt-density-gap grid grid-cols-1 lg:grid-cols-12">
-        <div className="gt-density-gap flex min-w-0 flex-col lg:col-span-7">
+      <div className="gt-density-gap grid grid-cols-1 min-[640px]:grid-cols-12">
+        <div className="gt-density-gap flex min-w-0 flex-col min-[640px]:col-span-7">
           {overviewCard}
           {nextMatchCard}
           {formCard}
           {competitionCard}
           {tacticalCard}
         </div>
-        <div className="gt-density-gap flex min-w-0 flex-col lg:col-span-5">
+        <div className="gt-density-gap flex min-w-0 flex-col min-[640px]:col-span-5">
           {actionCenterCard}
           {squadCard}
           {performanceCard}

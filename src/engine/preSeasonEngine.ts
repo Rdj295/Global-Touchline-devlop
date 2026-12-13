@@ -16,8 +16,14 @@ import {
   TrainingCampTier,
 } from '../types/game';
 import { addDaysISO } from './fmEngine';
-import { fastCloneCareer } from './perfUtils';
-import { simulateBackgroundMatch } from './match2DEngine';
+import {
+  buildLastPlayedMatchDateByClubMap,
+  fastCloneCareer,
+  getRestDaysFromLastMatchMap,
+  indexPlayersByClub,
+  recordPlayedMatchDate,
+} from './perfUtils';
+import { applyQuickSimInjuryEffects, applyQuickSimPhysicalEffects, simulateBackgroundMatch } from './match2DEngine';
 import {
   finalizeCupTournamentAwards,
   resolveAndApplyMatchMotm,
@@ -1637,10 +1643,28 @@ export function processPreSeasonDay(career: CareerState): void {
         const ac = career.clubs[m.awayClubId];
         if (!hc || !ac) continue;
         const fix = pialaPresidenMatchToFixture(m, career.clubs);
-        const res = simulateBackgroundMatch(fix, hc, ac, career.players);
+        const ppPlayersByClub = indexPlayersByClub(career.players);
+        const ppLastMatchMap = buildLastPlayedMatchDateByClubMap(career, m.date || career.currentDate);
+        const res = simulateBackgroundMatch(fix, hc, ac, career.players, ppPlayersByClub, {
+          homeRestDays: getRestDaysFromLastMatchMap(ppLastMatchMap, m.homeClubId, m.date || career.currentDate, 7),
+          awayRestDays: getRestDaysFromLastMatchMap(ppLastMatchMap, m.awayClubId, m.date || career.currentDate, 7),
+        });
         m.played = true;
         m.homeGoals = res.homeGoals;
         m.awayGoals = res.awayGoals;
+        recordPlayedMatchDate(ppLastMatchMap, m.homeClubId, m.awayClubId, m.date || career.currentDate);
+        applyQuickSimPhysicalEffects(career.players, res, m, {
+          homeClubId: m.homeClubId,
+          awayClubId: m.awayClubId,
+          playersByClub: ppPlayersByClub,
+        });
+        applyQuickSimInjuryEffects(career.players, res, m, {
+          date: m.date || career.currentDate,
+          season: career.season,
+          fixtureId: m.id,
+          userClubId: career.userClubId,
+          inbox: career.inbox,
+        });
 
         if (m.stage === 'GROUP_A' || m.stage === 'GROUP_B') {
           recordPialaGroupResult(pp, m, res.homeGoals, res.awayGoals);

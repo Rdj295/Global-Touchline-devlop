@@ -469,9 +469,9 @@ export const ScoutingView: React.FC<ScoutingViewProps> = ({
         <SubTabPanel panelKey={activeSubTab}>
         {/* TAB 1: RECRUITMENT FOCUSES */}
         {activeSubTab === 'FOCUSES' && (
-          <div className="grid grid-cols-1 gap-3 lg:grid-cols-12">
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-12">
             {/* Left List of Focuses */}
-            <div className="space-y-2.5 lg:col-span-4">
+            <div className="min-w-0 space-y-2.5 md:col-span-4">
               <div className="flex items-center justify-between rounded-xl border border-slate-800 bg-[#0E172A] px-3.5 py-2.5">
                 <div>
                   <div className="text-xs font-bold text-white">
@@ -678,7 +678,7 @@ export const ScoutingView: React.FC<ScoutingViewProps> = ({
             </div>
 
             {/* Right Matched Candidates Panel */}
-            <div className="rounded-xl border border-slate-800 bg-[#0E172A] p-4 lg:col-span-8">
+            <div className="min-w-0 rounded-xl border border-slate-800 bg-[#0E172A] p-3 md:col-span-8 lg:p-4">
               {activeFocus ? (
                 <>
                   <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
@@ -905,8 +905,8 @@ export const ScoutingView: React.FC<ScoutingViewProps> = ({
             </div>
 
             {/* Regional Knowledge & Expedition Dispatch */}
-            <div className="grid grid-cols-1 gap-3 lg:grid-cols-12">
-              <div className="rounded-xl border border-slate-800 bg-[#0E172A] p-4 lg:col-span-8">
+            <div className="grid grid-cols-1 gap-3 md:grid-cols-12">
+              <div className="min-w-0 rounded-xl border border-slate-800 bg-[#0E172A] p-3 md:col-span-8 lg:p-4">
                 <h2 className="mb-3 font-display text-sm font-bold text-white">
                   {lang === 'id' ? 'Pengetahuan Wilayah & Ekspedisi Scout' : 'Regional Knowledge & Scout Dispatch'}
                 </h2>
@@ -981,7 +981,7 @@ export const ScoutingView: React.FC<ScoutingViewProps> = ({
               </div>
 
               {/* Active Scout Missions Queue */}
-              <div className="rounded-xl border border-slate-800 bg-[#0E172A] p-4 lg:col-span-4">
+              <div className="min-w-0 rounded-xl border border-slate-800 bg-[#0E172A] p-3 md:col-span-4 lg:p-4">
                 <h2 className="mb-3 font-display text-sm font-bold text-white">
                   {lang === 'id' ? 'Penugasan Berjalan' : 'Active Scout Missions'}
                 </h2>

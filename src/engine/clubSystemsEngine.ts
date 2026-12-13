@@ -1,3 +1,4 @@
+import { buildLastPlayedMatchDateByClubMap, getRestDaysFromLastMatchMap } from './perfUtils';
 import {
   BoardCulturePillar,
   BoardEvaluationRecord,
@@ -1386,12 +1387,20 @@ export function createPlayerPromise30(
  * - Mengirim peringatan 7 hari sebelum tenggat
  * - Mencatat status KEPT (+moral, +dukungan) atau BROKEN (-18 moral + efek domino Kelompok Sosial!)
  */
-export function evaluatePromisesLifecycle30(career: CareerState, startedPlayerIds?: Set<string>): void {
+export function evaluatePromisesLifecycle30(
+  career: CareerState,
+  startedPlayerIds?: Set<string>,
+  options?: { userWonMatch?: boolean; skipDynamicsRefresh?: boolean },
+): void {
   const promises = career.playerPromises;
   if (!promises || promises.length === 0) return;
 
   const userClub = career.clubs[career.userClubId];
-  const dynamics = computeClubDynamics30(userClub, career.players, career.clubDynamics);
+  if (!userClub) return;
+
+  // Lazy-computed only if a broken promise needs social-group contagion
+  let dynamics: ClubDynamicsState | null = null;
+  let anyStateMutated = false;
 
   for (const pr of promises) {
     if (pr.status !== 'ACTIVE') continue;
@@ -1401,12 +1410,20 @@ export function evaluatePromisesLifecycle30(career: CareerState, startedPlayerId
       continue;
     }
 
-    // Check progress conditions
+    // Resolve ALLOW_LOAN_MOVE before departed-player auto-resolution
+    if (pr.type === 'ALLOW_LOAN_MOVE' && p.loanedFromClubId === userClub.id) {
+      pr.currentCount = pr.targetCount;
+    } else if (p.clubId !== userClub.id) {
+      pr.status = 'KEPT';
+      continue;
+    }
+
+    // Check progress conditions (single increment per event)
     if (pr.type === 'START_MATCHES' && startedPlayerIds?.has(p.id)) {
       pr.currentCount += 1;
+    } else if (pr.type === 'IMPROVE_FORM' && options?.userWonMatch) {
+      pr.currentCount += 1;
     } else if (pr.type === 'PROMOTE_TO_FIRST_TEAM' && !p.isAcademy) {
-      pr.currentCount = pr.targetCount;
-    } else if (pr.type === 'ALLOW_LOAN_MOVE' && p.loanedFromClubId === userClub.id) {
       pr.currentCount = pr.targetCount;
     } else if (pr.type === 'NEW_CONTRACT' && p.contractYears >= 3) {
       pr.currentCount = pr.targetCount;
@@ -1424,6 +1441,7 @@ export function evaluatePromisesLifecycle30(career: CareerState, startedPlayerId
       pr.status = 'KEPT';
       p.morale = clamp(p.morale + 12, 0, 100);
       p.managerTrust = clamp((p.managerTrust ?? 70) + 10, 0, 100);
+      anyStateMutated = true;
       career.inbox.unshift({
         id: `inb_prom_kept_${pr.id}`,
         date: career.currentDate,
@@ -1456,7 +1474,11 @@ export function evaluatePromisesLifecycle30(career: CareerState, startedPlayerId
       pr.status = 'BROKEN';
       p.morale = clamp(p.morale - 18, 10, 100);
       p.managerTrust = clamp((p.managerTrust ?? 70) - 16, 10, 100);
+      anyStateMutated = true;
 
+      if (!dynamics) {
+        dynamics = career.clubDynamics ?? computeClubDynamics30(userClub, career.players);
+      }
       // Social Group domino contagion!
       const playerGroup = dynamics.socialGroups?.find((g) => g.memberIds.includes(p.id));
       if (playerGroup) {
@@ -1484,7 +1506,9 @@ export function evaluatePromisesLifecycle30(career: CareerState, startedPlayerId
     }
   }
 
-  career.clubDynamics = computeClubDynamics30(userClub, career.players, dynamics);
+  if (anyStateMutated && !options?.skipDynamicsRefresh) {
+    career.clubDynamics = computeClubDynamics30(userClub, career.players, dynamics ?? career.clubDynamics);
+  }
 }
 
 // ============================================================================
@@ -4013,58 +4037,17 @@ export function resolvePlayerConcern(
   return { career: next, messageId, messageEn };
 }
 
+/**
+ * Backward-compatible wrapper delegating to the consolidated single-source evaluator
+ * `evaluatePromisesLifecycle30` so promise progress, morale, trust, and inbox alerts
+ * are never double-processed.
+ */
 export function evaluateActivePromisesOnTick(
   career: CareerState,
   playedPlayerIds?: Set<string>,
   userWonMatch?: boolean,
 ): void {
-  if (!career.playerPromises || career.playerPromises.length === 0) return;
-
-  career.playerPromises.forEach((prom) => {
-    if (prom.status !== 'ACTIVE') return;
-    const p = career.players[prom.playerId];
-    if (!p || p.clubId !== career.userClubId) {
-      prom.status = 'KEPT';
-      return;
-    }
-
-    if (prom.type === 'START_MATCHES' && playedPlayerIds?.has(p.id)) {
-      prom.currentCount += 1;
-    }
-    if (prom.type === 'IMPROVE_FORM' && userWonMatch) {
-      prom.currentCount += 1;
-    }
-
-    if (prom.currentCount >= prom.targetCount) {
-      prom.status = 'KEPT';
-      p.morale = clamp(p.morale + 8, 25, 100);
-      p.managerTrust = clamp((p.managerTrust ?? 70) + 10, 20, 100);
-      career.inbox.unshift({
-        id: `msg_prom_kept_${prom.id}`,
-        date: career.currentDate,
-        read: false,
-        category: 'Staff',
-        titleId: `Janji Terpenuhi: ${p.name}`,
-        titleEn: `Promise Kept: ${p.name}`,
-        bodyId: `${p.name} senang karena Anda menepati janji ("${prom.labelId}"). Kepercayaan ruang ganti terhadap Anda semakin kokoh.`,
-        bodyEn: `${p.name} is delighted you honored your promise ("${prom.labelEn}"). Dressing room trust in your leadership grows stronger.`,
-      });
-    } else if (career.currentDate > prom.deadlineDate) {
-      prom.status = 'BROKEN';
-      p.morale = clamp(p.morale - 12, 20, 100);
-      p.managerTrust = clamp((p.managerTrust ?? 70) - 14, 15, 100);
-      career.inbox.unshift({
-        id: `msg_prom_brk_${prom.id}`,
-        date: career.currentDate,
-        read: false,
-        category: 'Staff',
-        titleId: `Janji Tidak Terpenuhi: ${p.name}`,
-        titleEn: `Promise Broken: ${p.name}`,
-        bodyId: `${p.name} kecewa karena janji ("${prom.labelId}") melewati tenggat waktu. Moralnya menurun.`,
-        bodyEn: `${p.name} is disappointed your promise ("${prom.labelEn}") expired unmet. His morale has dipped.`,
-      });
-    }
-  });
+  evaluatePromisesLifecycle30(career, playedPlayerIds, { userWonMatch });
 }
 
 // ============================================================================
@@ -4275,18 +4258,8 @@ export interface StaffBriefingAction {
 }
 
 export function getDaysSinceClubLastMatch(career: CareerState, clubId: string): number {
-  const curDate = career.currentDate;
-  let minDiff = 7;
-  for (let i = career.fixtures.length - 1; i >= 0; i--) {
-    const f = career.fixtures[i];
-    if (!f || !f.played) continue;
-    if (f.homeClubId !== clubId && f.awayClubId !== clubId) continue;
-    const diff = diffDaysISO(f.date, curDate);
-    if (diff >= 0 && diff < minDiff) {
-      minDiff = diff;
-    }
-  }
-  return minDiff;
+  const lastMap = buildLastPlayedMatchDateByClubMap(career, career.currentDate);
+  return getRestDaysFromLastMatchMap(lastMap, clubId, career.currentDate, 7);
 }
 
 /**
@@ -4781,9 +4754,10 @@ export function classifyInjuryTierFromDays(
 export function rollTieredInjury(
   context: 'TACKLE' | 'FATIGUE' | 'TRAINING' | 'AGGRAVATION',
   forceSevere = false,
-  options?: { isLightTrainingHighFit?: boolean },
+  options?: { isLightTrainingHighFit?: boolean; rng?: () => number },
 ): RolledInjuryProfile {
-  const r = Math.random();
+  const rand = options?.rng ?? Math.random;
+  const r = rand();
   let tier: InjurySeverityTier;
   if (options?.isLightTrainingHighFit && context === 'TRAINING' && !forceSevere) {
     tier = 'MINOR_KNOCK';
@@ -4809,7 +4783,7 @@ export function rollTieredInjury(
     else tier = 'SEVERE_LIGAMENT';
   }
 
-  const pick = <T,>(arr: T[]): T => arr[Math.floor(Math.random() * arr.length)];
+  const pick = <T,>(arr: T[]): T => arr[Math.floor(rand() * arr.length)];
 
   if (tier === 'MINOR_KNOCK') {
     const [labelId, labelEn] = pick([
@@ -4821,7 +4795,7 @@ export function rollTieredInjury(
     return {
       tier,
       severity: 'KNOCK',
-      days: 2 + Math.floor(Math.random() * 4), // 2..5 days
+      days: 2 + Math.floor(rand() * 4), // 2..5 days
       labelId,
       labelEn,
     };
@@ -4837,7 +4811,7 @@ export function rollTieredInjury(
     return {
       tier,
       severity: 'SEVERE',
-      days: 10 + Math.floor(Math.random() * 15), // 10..24 days
+      days: 10 + Math.floor(rand() * 15), // 10..24 days
       labelId,
       labelEn,
     };
@@ -4852,7 +4826,7 @@ export function rollTieredInjury(
     return {
       tier,
       severity: 'SEVERE',
-      days: 14 + Math.floor(Math.random() * 11), // 14..24 days
+      days: 14 + Math.floor(rand() * 11), // 14..24 days
       labelId,
       labelEn,
     };
@@ -4867,7 +4841,7 @@ export function rollTieredInjury(
   return {
     tier: 'SEVERE_LIGAMENT',
     severity: 'SEVERE',
-    days: 45 + Math.floor(Math.random() * 106), // 45..150 days
+    days: 45 + Math.floor(rand() * 106), // 45..150 days
     labelId,
     labelEn,
   };

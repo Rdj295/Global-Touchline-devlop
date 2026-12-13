@@ -699,7 +699,7 @@ export const MedicalCenterView: React.FC<MedicalCenterViewProps> = ({
                 </p>
               </div>
             ) : (
-              <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
+              <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
                 {injuredPlayers.map((player) => {
                   const isConcussion = (player.concussionProtocolDays ?? 0) > 0;
                   const daysLeft = Math.max(player.injuryDays, player.concussionProtocolDays ?? 0);
@@ -910,7 +910,7 @@ export const MedicalCenterView: React.FC<MedicalCenterViewProps> = ({
         {subTab === 'WORKLOAD' && (
           <div className="space-y-3">
             {/* Top Controls Row: Team Intensity + Auto-Sub Injury Bridge */}
-            <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
+            <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
               <div className="rounded-xl border border-slate-800 bg-[#0E172A] p-4">
                 <div className="text-xs font-bold text-white">
                   {lang === 'id' ? 'Intensitas Latihan Tim Mingguan' : 'Weekly Team Training Intensity'}
@@ -1067,7 +1067,7 @@ export const MedicalCenterView: React.FC<MedicalCenterViewProps> = ({
 
         {/* TAB 4: PHYSIO & MEDICAL FACILITY */}
         {subTab === 'PHYSIO' && (
-          <div className="grid grid-cols-1 gap-3 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-3">
             {/* Head Physio Card */}
             <div className="flex flex-col justify-between rounded-xl border border-slate-800 bg-[#0E172A] p-4">
               <div>

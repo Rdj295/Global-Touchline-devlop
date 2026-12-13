@@ -603,7 +603,7 @@ export const AppShell: React.FC<AppShellProps> = ({
   return (
     <div className="flex min-h-screen w-full bg-[#070D1A] text-slate-100">
       {/* DESKTOP FIXED/STICKY LEFT SIDEBAR (lg+) */}
-      <aside className="hidden lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-64 lg:shrink-0 lg:flex-col border-r border-slate-800/90 bg-[#0A1120]">
+      <aside className="hidden lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-56 xl:w-64 lg:shrink-0 lg:flex-col border-r border-slate-800/90 bg-[#0A1120]">
         {renderSidebarContent(false)}
       </aside>
 
@@ -611,7 +611,7 @@ export const AppShell: React.FC<AppShellProps> = ({
       <div className="flex min-w-0 flex-1 flex-col">
         {/* TOP HEADER BAR */}
         <header className="sticky top-0 z-30 border-b border-slate-800/90 bg-[#0A1222]/95 pt-[env(safe-area-inset-top)] backdrop-blur-md">
-          <div className="gt-safe-x mx-auto flex min-h-[54px] max-w-[1440px] flex-wrap items-center justify-between gap-2 px-2.5 py-1.5 sm:min-h-[56px] sm:px-5 sm:py-2 lg:px-6">
+          <div className="gt-safe-x gt-header-bar mx-auto flex max-w-[1440px] flex-nowrap items-center justify-between gap-2 px-2.5 py-1 sm:px-4 lg:px-5">
             {/* Left: Mobile Drawer Trigger + Manager + Current Date + News Shortcut */}
             <div className="flex min-w-0 flex-1 items-center gap-2 sm:gap-3">
               <button
@@ -690,7 +690,7 @@ export const AppShell: React.FC<AppShellProps> = ({
               <button
                 type="button"
                 onClick={() => onSelectTab('finances')}
-                className="hidden items-center gap-2 rounded-lg border border-slate-800 bg-[#0E172A] px-2.5 py-1.5 text-left transition-colors hover:border-[#1d63dc] md:flex"
+                className="hidden items-center gap-1.5 rounded-lg border border-slate-800 bg-[#0E172A] px-2 py-1 text-left transition-colors hover:border-[#1d63dc] min-[640px]:flex sm:gap-2 sm:px-2.5 sm:py-1.5"
               >
                 <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 whitespace-nowrap">
                   {tr(lang, TEXT.shell.budget)}
@@ -795,8 +795,8 @@ export const AppShell: React.FC<AppShellProps> = ({
           </div>
         </header>
 
-        {/* MAIN CONTENT CANVAS (Natural Document Scroll + Safe Areas) */}
-        <main className="gt-safe-x mx-auto w-full min-w-0 max-w-[1440px] flex-1 px-2.5 pt-3 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:px-5 sm:py-5 lg:px-6">
+        {/* MAIN CONTENT CANVAS (Natural Document Scroll + Safe Areas + Adaptive Density Tokens) */}
+        <main className="gt-main-canvas mx-auto w-full min-w-0 max-w-[1440px] flex-1">
           {children}
         </main>
       </div>

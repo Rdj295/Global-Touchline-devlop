@@ -12,6 +12,7 @@ import { buildManagerTacticalInstructions } from '../data/globalNameBanks';
 import {
   AssistantAdvice,
   AutoSubConfig,
+  CareerState,
   Club,
   ClubStaffBonuses,
   CornerRoutine,
@@ -45,12 +46,14 @@ import {
 } from '../types/game';
 import {
   buildMatchKeyFindings,
+  classifyInjuryTierFromDays,
   computeMultiFactorInjuryMultiplier,
   computeTrainingPlanImpact,
   getPlayerInjuryProneness,
   InjurySeverityTier,
   rollTieredInjury,
 } from './clubSystemsEngine';
+import { recordPlayerInjuryEvent } from './playerProfileEngine';
 import { getPhilosophyById } from '../data/philosophies';
 import {
   analyzeTacticalSynergiesAndRisks,
@@ -12834,22 +12837,639 @@ export class Match2DEngine {
   }
 }
 
+export interface AvailableMatchXIResult {
+  starters: Player[];
+  bench: Player[];
+  unavailableIds: string[];
+  availableCount: number;
+  usedFallback: boolean;
+}
+
+/**
+ * Deterministically selects an eligible starting XI (up to 11) and bench (up to 5)
+ * for a club from its registered players, strictly excluding injured, concussion-protocol,
+ * suspended, and international-duty players. Never creates fictional players.
+ */
+export function resolveAvailableMatchXI(
+  club: Club,
+  playersByClub: Player[],
+  options?: {
+    restDaysSinceLastMatch?: number;
+    consecutiveStartsByPlayer?: Record<string, number>;
+  },
+): AvailableMatchXIResult {
+  const seenIds = new Set<string>();
+  const available: Player[] = [];
+  const unavailableIds: string[] = [];
+
+  for (const p of playersByClub) {
+    if (!p || !p.id || p.clubId !== club?.id || seenIds.has(p.id)) continue;
+    seenIds.add(p.id);
+    const isInjured = (p.injuryDays ?? 0) > 0 || Boolean(p.injured);
+    const isConcussion = (p.concussionProtocolDays ?? 0) > 0;
+    const isSuspended = (p.suspendedMatches ?? 0) > 0;
+    const isIntl = Boolean(p.onInternationalDuty);
+    if (isInjured || isConcussion || isSuspended || isIntl) {
+      unavailableIds.push(p.id);
+      continue;
+    }
+    available.push(p);
+  }
+
+  const restDays = options?.restDaysSinceLastMatch ?? 5;
+  const consecMap = options?.consecutiveStartsByPlayer;
+
+  const computeConditionFactor = (p: Player): number => {
+    const fitness = clamp(safeFinite(p.fitness, 85), 0, 100);
+    const sharpness = clamp(safeFinite(p.sharpness, 75), 0, 100);
+    const base = 0.72 + (fitness / 100) * 0.22 + (sharpness / 100) * 0.1;
+
+    // Graduated fatigue rotation factor: gently prefers fit, position-suitable backups
+    // without forcing rotation when a backup is much weaker.
+    let fatigueRotFactor =
+      fitness < 62
+        ? 0.76
+        : fitness < 72
+        ? 0.85
+        : fitness < 78
+        ? 0.9
+        : fitness < 82
+        ? 0.94
+        : 1.0;
+
+    if (restDays <= 3 && fitness < 88) {
+      fatigueRotFactor *= 0.96;
+    }
+
+    const consecStarts = consecMap
+      ? (consecMap[p.id] ?? p.consecutiveStarts ?? 0)
+      : (p.consecutiveStarts ?? 0);
+    if (consecStarts >= 6) {
+      fatigueRotFactor *= 0.95;
+    } else if (consecStarts >= 4) {
+      fatigueRotFactor *= 0.97;
+    }
+
+    return base * fatigueRotFactor;
+  };
+
+  const scoreForSlot = (p: Player, slotPos: Position, preferredPlayerId?: string | null): number => {
+    const secondary = Array.isArray(p.secondaryPositions) ? p.secondaryPositions : [];
+    const suitability = getPositionSuitability(p.position, secondary, slotPos);
+    const ca = safeFinite(p.ca, 60);
+    const condFactor = computeConditionFactor(p);
+    const slotBonus = preferredPlayerId && p.id === preferredPlayerId ? 2.5 : 0;
+    return ca * suitability * condFactor + slotBonus;
+  };
+
+  const compareGeneral = (a: Player, b: Player): number => {
+    const sa = safeFinite(a.ca, 60) * computeConditionFactor(a);
+    const sb = safeFinite(b.ca, 60) * computeConditionFactor(b);
+    if (sb !== sa) return sb - sa;
+    if (safeFinite(b.ca, 60) !== safeFinite(a.ca, 60)) return safeFinite(b.ca, 60) - safeFinite(a.ca, 60);
+    if (safeFinite(b.fitness, 85) !== safeFinite(a.fitness, 85)) return safeFinite(b.fitness, 85) - safeFinite(a.fitness, 85);
+    return a.id.localeCompare(b.id);
+  };
+
+  const slots = Array.isArray(club?.tactics?.slots) ? club.tactics.slots.slice(0, 11) : [];
+  // Prioritize GK slots first so outfield slots never steal the goalkeeper
+  const orderedSlotEntries = slots
+    .map((slot, index) => ({ slot, index }))
+    .sort((a, b) => {
+      const aGk = a.slot?.position === 'GK' ? 0 : 1;
+      const bGk = b.slot?.position === 'GK' ? 0 : 1;
+      return aGk - bGk || a.index - b.index;
+    });
+
+  const usedIds = new Set<string>();
+  const startersBySlotIndex = new Map<number, Player>();
+
+  for (const { slot, index } of orderedSlotEntries) {
+    if (!slot?.position) continue;
+    let best: Player | null = null;
+    let bestScore = -Infinity;
+
+    for (const p of available) {
+      if (usedIds.has(p.id)) continue;
+      const s = scoreForSlot(p, slot.position, slot.playerId);
+      if (
+        s > bestScore ||
+        (s === bestScore && best && (
+          safeFinite(p.ca, 60) > safeFinite(best.ca, 60) ||
+          (safeFinite(p.ca, 60) === safeFinite(best.ca, 60) && p.id.localeCompare(best.id) < 0)
+        ))
+      ) {
+        best = p;
+        bestScore = s;
+      }
+    }
+
+    if (best) {
+      usedIds.add(best.id);
+      startersBySlotIndex.set(index, best);
+    }
+  }
+
+  const starters: Player[] = [];
+  for (let i = 0; i < slots.length; i++) {
+    const picked = startersBySlotIndex.get(i);
+    if (picked) starters.push(picked);
+  }
+
+  // Top up if club had fewer than 11 tactical slots defined
+  if (starters.length < 11) {
+    const remaining = available.filter((p) => !usedIds.has(p.id)).sort(compareGeneral);
+    for (const p of remaining) {
+      if (starters.length >= 11) break;
+      usedIds.add(p.id);
+      starters.push(p);
+    }
+  }
+
+  // Select up to 5 available bench players (reserve 1 GK slot on bench if available)
+  const benchPool = available.filter((p) => !usedIds.has(p.id)).sort(compareGeneral);
+  const bench: Player[] = [];
+  const benchGk = benchPool.find((p) => p.position === 'GK');
+  if (benchGk) {
+    bench.push(benchGk);
+    usedIds.add(benchGk.id);
+  }
+  for (const p of benchPool) {
+    if (bench.length >= 5) break;
+    if (usedIds.has(p.id)) continue;
+    bench.push(p);
+    usedIds.add(p.id);
+  }
+
+  return {
+    starters,
+    bench,
+    unavailableIds,
+    availableCount: available.length,
+    usedFallback: starters.length < 11,
+  };
+}
+
+export interface QuickSimParticipant {
+  playerId: string;
+  rating: number;
+  cleanSheet: boolean;
+  minutesPlayed?: number;
+  isSubstitute?: boolean;
+}
+
+export interface QuickSimPhysicalDelta {
+  playerId: string;
+  minutesPlayed: number;
+  isSubstitute: boolean;
+  fitnessDelta: number;
+  sharpnessDelta: number;
+}
+
+export const AI_MATCH_INJURY_BASE_PROB_PER_90 = 0.016;
+export const AI_MATCH_MAX_NEW_INJURIES_PER_CLUB = 2;
+export const AI_MATCH_MAX_TOTAL_INJURED_PER_CLUB = 3;
+
+export interface QuickSimInjuryEvent {
+  playerId: string;
+  playerName: string;
+  clubId: string;
+  minutesPlayed: number;
+  exposureProb: number;
+  cause: 'TACKLE' | 'FATIGUE';
+  severity: 'KNOCK' | 'SEVERE';
+  tier: InjurySeverityTier;
+  recoveryDays: number;
+  labelId: string;
+  labelEn: string;
+}
+
+export interface QuickSimMatchResult {
+  homeGoals: number;
+  awayGoals: number;
+  scorers: Array<{ playerId: string; assistId?: string }>;
+  participants: QuickSimParticipant[];
+  physicalDeltas: QuickSimPhysicalDelta[];
+  injuryEvents?: QuickSimInjuryEvent[];
+}
+
+function hashQuickSimSeed(input: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < input.length; i++) {
+    h ^= input.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+function createSeededRng(input: string): () => number {
+  let state = hashQuickSimSeed(input) || 1;
+  return () => {
+    state = (state + 0x6d2b79f5) >>> 0;
+    let t = Math.imul(state ^ (state >>> 15), 1 | state);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+export interface AIMatchInjuryExposureResult {
+  probability: number;
+  multiplier: number;
+  mitigationFactor: number;
+  congestionApplied: boolean;
+  veteranOverloadApplied: boolean;
+}
+
+/**
+ * Computes Stage 3C injury exposure probability for an AI match appearance using the
+ * shared computeMultiFactorInjuryMultiplier() system scaled strictly by minutesPlayed.
+ * Unavailable players and 0-minute players always return probability 0.
+ */
+export function computeAIMatchInjuryExposure(
+  player: Player,
+  club: Club,
+  minutesPlayed: number,
+  preMatchFitness?: number,
+  options?: {
+    restDaysSinceLastMatch?: number;
+    headPhysioSkill?: number;
+    fitnessCoachSkill?: number;
+  },
+): AIMatchInjuryExposureResult {
+  const mins = clamp(Math.round(safeFinite(minutesPlayed, 0)), 0, 90);
+  const unavailable =
+    (player.injuryDays ?? 0) > 0 ||
+    Boolean(player.injured) ||
+    (player.concussionProtocolDays ?? 0) > 0 ||
+    (player.suspendedMatches ?? 0) > 0 ||
+    Boolean(player.onInternationalDuty);
+  if (mins <= 0 || unavailable) {
+    return {
+      probability: 0,
+      multiplier: 0,
+      mitigationFactor: 1,
+      congestionApplied: false,
+      veteranOverloadApplied: false,
+    };
+  }
+
+  const condPct = clamp(safeFinite(preMatchFitness ?? player.fitness, 85), 0, 100);
+  const pressing = club?.tactics?.teamInstructions?.pressing ?? 'Standard';
+  const tempo = club?.tactics?.teamInstructions?.tempo ?? 'Standard';
+  const ssLvl =
+    (club as (Club & { facilities?: { sportsScienceLevel?: number } }) | undefined)?.facilities
+      ?.sportsScienceLevel ?? 1;
+  const medLvl =
+    club?.finances?.medicalFacilityLevel ??
+    Math.max(4, (club?.finances?.trainingFacilityLevel ?? 10) - 1);
+
+  const multi = computeMultiFactorInjuryMultiplier({
+    player,
+    conditionPct: condPct,
+    pressing,
+    tempo,
+    restDaysSinceLastMatch: options?.restDaysSinceLastMatch ?? 5,
+    sportsScienceLevel: ssLvl,
+    medicalFacilityLevel: medLvl,
+    headPhysioSkill: options?.headPhysioSkill ?? 10,
+    fitnessCoachSkill: options?.fitnessCoachSkill ?? 10,
+  });
+
+  const posFactor = player.position === 'GK' ? 0.35 : 1.0;
+  const probability = clamp(
+    AI_MATCH_INJURY_BASE_PROB_PER_90 * (mins / 90) * posFactor * multi.multiplier,
+    0,
+    0.35,
+  );
+
+  return {
+    probability,
+    multiplier: multi.multiplier,
+    mitigationFactor: multi.mitigationFactor,
+    congestionApplied: multi.congestionApplied,
+    veteranOverloadApplied: multi.veteranOverloadApplied,
+  };
+}
+
+/**
+ * Computes physical fitness drain and sharpness gain for a single AI match appearance
+ * scaled by minutesPlayed, stamina, age, team pressing/tempo, position, and pre-match fitness.
+ * Unused players (minutesPlayed <= 0) always receive 0/0.
+ */
+export function computeAIMatchPhysicalDelta(
+  player: Player,
+  club: Club,
+  minutesPlayed: number,
+  isSubstitute = false,
+): QuickSimPhysicalDelta {
+  const mins = clamp(Math.round(safeFinite(minutesPlayed, 0)), 0, 90);
+  if (mins <= 0) {
+    return {
+      playerId: player.id,
+      minutesPlayed: 0,
+      isSubstitute,
+      fitnessDelta: 0,
+      sharpnessDelta: 0,
+    };
+  }
+
+  const minutesRatio = mins / 90;
+  const stamina = clamp(safeFinite(player.attributes?.stamina, 12), 1, 20);
+  const age = safeFinite(player.age, 25);
+  const curFitness = clamp(safeFinite(player.fitness, 85), 0, 100);
+  const pressing = club?.tactics?.teamInstructions?.pressing ?? 'Standard';
+  const tempo = club?.tactics?.teamInstructions?.tempo ?? 'Standard';
+
+  const base90Drain = 24 - stamina * 0.48;
+  const ageMult = age >= 33 ? 1.16 : age >= 30 ? 1.07 : age <= 21 ? 0.96 : 1.0;
+  const pressMult =
+    pressing === 'Urgent' ? 1.16 : pressing === 'High' ? 1.08 : pressing === 'Low' ? 0.92 : 1.0;
+  const tempoMult =
+    tempo === 'Much Higher' ? 1.12 : tempo === 'Higher' ? 1.05 : tempo === 'Lower' ? 0.94 : 1.0;
+  const posMult =
+    player.position === 'GK'
+      ? 0.38
+      : player.position === 'CB'
+      ? 0.88
+      : player.position === 'CM' ||
+        player.position === 'DM' ||
+        player.position === 'LB' ||
+        player.position === 'RB' ||
+        player.position === 'LW' ||
+        player.position === 'RW'
+      ? 1.05
+      : 0.96;
+  const fatigueStateMult = curFitness < 72 ? 1.12 : 1.0;
+
+  const rawDrain =
+    base90Drain * minutesRatio * ageMult * pressMult * tempoMult * posMult * fatigueStateMult;
+  const fitnessDelta = -clamp(Math.round(rawDrain), 1, 28);
+  const sharpnessDelta = mins >= 60 ? 5 : mins >= 30 ? 3 : mins >= 10 ? 2 : 1;
+
+  return {
+    playerId: player.id,
+    minutesPlayed: mins,
+    isSubstitute,
+    fitnessDelta,
+    sharpnessDelta,
+  };
+}
+
+interface QuickSimAppearance {
+  player: Player;
+  minutesPlayed: number;
+  isSubstitute: boolean;
+}
+
+/**
+ * Deterministic minute & substitution estimator for background quickSim matches.
+ * Respects the game's actual substitution cap (5 competitive, up to 7 pre-season),
+ * never assigns minutes to unused bench players, and keeps total team minutes balanced.
+ */
+function estimateQuickSimAppearances(
+  fixture: Fixture,
+  club: Club,
+  starters: Player[],
+  bench: Player[],
+): QuickSimAppearance[] {
+  const appearances: QuickSimAppearance[] = starters.map((p) => ({
+    player: p,
+    minutesPlayed: 90,
+    isSubstitute: false,
+  }));
+
+  const maxRuleSubs = fixture?.isPreSeason ? 7 : 5;
+  const targetSubCount = fixture?.isPreSeason ? 5 : 3;
+  const outfieldBench = bench.filter((p) => p.position !== 'GK');
+  const outfieldStarterIndices = starters
+    .map((p, idx) => ({ p, idx }))
+    .filter(({ p }) => p.position !== 'GK')
+    .sort((a, b) => {
+      // Replace most fatigued/oldest outfielders first deterministically
+      const fa = safeFinite(a.p.fitness, 85);
+      const fb = safeFinite(b.p.fitness, 85);
+      if (fa !== fb) return fa - fb;
+      const aa = safeFinite(a.p.age, 25);
+      const ab = safeFinite(b.p.age, 25);
+      if (ab !== aa) return ab - aa;
+      return a.p.id.localeCompare(b.p.id);
+    });
+
+  const subCount = Math.min(maxRuleSubs, targetSubCount, outfieldBench.length, outfieldStarterIndices.length);
+  const seed = hashQuickSimSeed(`${fixture?.id ?? 'fix'}_${club?.id ?? 'club'}`);
+  const baseSubMinutes = [60, 68, 74, 80, 84];
+
+  for (let i = 0; i < subCount; i++) {
+    const starterEntry = outfieldStarterIndices[i];
+    const subPlayer = outfieldBench[i];
+    if (!starterEntry || !subPlayer) continue;
+    const offset = ((seed >> (i * 2)) & 3); // 0..3 deterministic offset
+    const subMinute = clamp((baseSubMinutes[i] ?? 75) + offset, 55, 86);
+    appearances[starterEntry.idx].minutesPlayed = subMinute;
+    appearances.push({
+      player: subPlayer,
+      minutesPlayed: 90 - subMinute,
+      isSubstitute: true,
+    });
+  }
+
+  return appearances;
+}
+
+/**
+ * Applies Stage 3B quickSim physical effects (fitness drain & sharpness gain)
+ * exactly once per match target using a save-safe `physicalEffectsApplied` guard.
+ * Never mutates stats, morale, injuries, or inbox.
+ */
+export function applyQuickSimPhysicalEffects(
+  allPlayers: Record<string, Player>,
+  result: QuickSimMatchResult,
+  target?: { physicalEffectsApplied?: boolean },
+  clubContext?: {
+    homeClubId?: string;
+    awayClubId?: string;
+    playersByClub?: Map<string | null, Player[]>;
+  },
+): boolean {
+  if (target?.physicalEffectsApplied) {
+    return false;
+  }
+  const deltas = result?.physicalDeltas ?? [];
+  const starterIds = new Set<string>();
+  for (const d of deltas) {
+    if (!d || d.minutesPlayed <= 0) continue;
+    const p = allPlayers[d.playerId];
+    if (!p) continue;
+    const unavailable =
+      (p.injuryDays ?? 0) > 0 ||
+      Boolean(p.injured) ||
+      (p.concussionProtocolDays ?? 0) > 0 ||
+      (p.suspendedMatches ?? 0) > 0 ||
+      Boolean(p.onInternationalDuty);
+    if (unavailable) continue;
+
+    p.fitness = clamp(Math.round(safeFinite(p.fitness, 85) + d.fitnessDelta), 42, 99);
+    p.sharpness = clamp(Math.round(safeFinite(p.sharpness, 75) + d.sharpnessDelta), 40, 100);
+
+    // Track true consecutive starts (distinguishing starters from substitutes)
+    if (!d.isSubstitute) {
+      starterIds.add(p.id);
+      p.consecutiveStarts = Math.min(99, (p.consecutiveStarts ?? 0) + 1);
+    } else {
+      p.consecutiveStarts = 0;
+    }
+  }
+
+  // Reset consecutiveStarts for unused squad members of participating clubs in O(squad)
+  if (clubContext?.playersByClub) {
+    const clubIds = [clubContext.homeClubId, clubContext.awayClubId];
+    for (const cid of clubIds) {
+      if (!cid) continue;
+      const squad = clubContext.playersByClub.get(cid);
+      if (!squad) continue;
+      for (const pl of squad) {
+        if (!pl || starterIds.has(pl.id)) continue;
+        if ((pl.consecutiveStarts ?? 0) !== 0) {
+          pl.consecutiveStarts = 0;
+        }
+      }
+    }
+  }
+
+  if (target) {
+    target.physicalEffectsApplied = true;
+  }
+  return true;
+}
+
+/**
+ * Applies Stage 3C quickSim injury events exactly once per match target using
+ * a save-safe `injuryEffectsApplied` guard. Uses recordPlayerInjuryEvent() to
+ * avoid duplicate injuryHistory rows and only emits inbox alerts for the user's club.
+ */
+export function applyQuickSimInjuryEffects(
+  allPlayers: Record<string, Player>,
+  result: QuickSimMatchResult,
+  target: { injuryEffectsApplied?: boolean } | undefined,
+  context: {
+    date: string;
+    season: number;
+    fixtureId?: string;
+    userClubId?: string;
+    inbox?: CareerState['inbox'];
+  },
+): number {
+  if (target?.injuryEffectsApplied) {
+    return 0;
+  }
+  const events = result?.injuryEvents ?? [];
+  const appliedByClub = new Map<string, number>();
+  let appliedCount = 0;
+
+  for (const ev of events) {
+    if (!ev || ev.minutesPlayed <= 0 || ev.recoveryDays <= 0) continue;
+    const p = allPlayers[ev.playerId];
+    if (!p) continue;
+    const unavailable =
+      (p.injuryDays ?? 0) > 0 ||
+      Boolean(p.injured) ||
+      (p.concussionProtocolDays ?? 0) > 0 ||
+      (p.suspendedMatches ?? 0) > 0 ||
+      Boolean(p.onInternationalDuty);
+    if (unavailable) continue;
+
+    const clubKey = ev.clubId || p.clubId || '';
+    const clubApplied = appliedByClub.get(clubKey) ?? 0;
+    if (clubApplied >= AI_MATCH_MAX_NEW_INJURIES_PER_CLUB) continue;
+
+    p.injuryDays = Math.max(p.injuryDays ?? 0, ev.recoveryDays);
+    p.injured = p.injuryDays > 0;
+    p.injuryInitialDays = Math.max(p.injuryInitialDays ?? 0, ev.recoveryDays);
+    const tierInfo = classifyInjuryTierFromDays(p.injuryDays, ev.tier);
+    p.injuryTier = tierInfo.tier;
+    p.recentInjuryNameId = ev.labelId;
+    p.recentInjuryNameEn = ev.labelEn;
+
+    recordPlayerInjuryEvent(
+      p,
+      context.date,
+      context.season,
+      ev.labelId,
+      ev.labelEn,
+      ev.recoveryDays,
+      ev.severity,
+    );
+
+    if (
+      context.userClubId &&
+      p.clubId === context.userClubId &&
+      Array.isArray(context.inbox)
+    ) {
+      const msgId = `msg_inj_match_${p.id}_${context.fixtureId ?? 'qsim'}_${ev.recoveryDays}`;
+      if (!context.inbox.some((m) => m.id === msgId)) {
+        context.inbox.unshift({
+          id: msgId,
+          date: context.date,
+          read: false,
+          category: 'Staff',
+          titleId: `Laporan Medis Pasca-Laga: ${p.name} (${ev.recoveryDays} Hari)`,
+          titleEn: `Post-Match Medical Report: ${p.name} (${ev.recoveryDays} Days)`,
+          bodyId: `${p.name} mengalami ${ev.labelId.toLowerCase()} (${tierInfo.labelId}) saat pertandingan dan membutuhkan pemulihan sekitar ${ev.recoveryDays} hari.`,
+          bodyEn: `${p.name} sustained a ${ev.labelEn.toLowerCase()} (${tierInfo.labelEn}) during the match and is expected to recover in around ${ev.recoveryDays} days.`,
+        });
+      }
+    }
+
+    appliedByClub.set(clubKey, clubApplied + 1);
+    appliedCount += 1;
+  }
+
+  if (target) {
+    target.injuryEffectsApplied = true;
+  }
+  return appliedCount;
+}
+
+export interface QuickSimRotationContext {
+  homeRestDays?: number;
+  awayRestDays?: number;
+  consecutiveStartsByPlayer?: Record<string, number>;
+}
+
 export function quickSimMatch(
   fixture: Fixture,
   homeClub: Club,
   awayClub: Club,
   allPlayers: Record<string, Player>,
-): {
-  homeGoals: number;
-  awayGoals: number;
-  scorers: Array<{ playerId: string; assistId?: string }>;
-  participants: Array<{ playerId: string; rating: number; cleanSheet: boolean }>;
-} {
-  const getTeamStrength = (club: Club) => {
-    const slots = Array.isArray(club?.tactics?.slots) ? club.tactics.slots : [];
-    const xi = slots
-      .map((s) => (s?.playerId ? allPlayers[s.playerId] : undefined))
-      .filter((p): p is Player => Boolean(p));
+  preIndexedPlayersByClub?: Map<string | null, Player[]>,
+  rotationContext?: QuickSimRotationContext,
+): QuickSimMatchResult {
+  let homePlayers: Player[];
+  let awayPlayers: Player[];
+  if (preIndexedPlayersByClub) {
+    homePlayers = preIndexedPlayersByClub.get(homeClub?.id) ?? [];
+    awayPlayers = preIndexedPlayersByClub.get(awayClub?.id) ?? [];
+  } else {
+    homePlayers = [];
+    awayPlayers = [];
+    for (const p of Object.values(allPlayers)) {
+      if (!p) continue;
+      if (p.clubId === homeClub?.id) homePlayers.push(p);
+      else if (p.clubId === awayClub?.id) awayPlayers.push(p);
+    }
+  }
+  const homeResolved = resolveAvailableMatchXI(homeClub, homePlayers, {
+    restDaysSinceLastMatch: rotationContext?.homeRestDays,
+    consecutiveStartsByPlayer: rotationContext?.consecutiveStartsByPlayer,
+  });
+  const awayResolved = resolveAvailableMatchXI(awayClub, awayPlayers, {
+    restDaysSinceLastMatch: rotationContext?.awayRestDays,
+    consecutiveStartsByPlayer: rotationContext?.consecutiveStartsByPlayer,
+  });
+  const homeXI = homeResolved.starters;
+  const awayXI = awayResolved.starters;
+
+  const getTeamStrength = (club: Club, xi: Player[]) => {
     if (xi.length === 0) return clamp(safeFinite(club?.reputation, 50) * 0.7, 20, 95);
     const avgCa = xi.reduce((sum, p) => sum + safeFinite(p.ca, 60), 0) / xi.length;
     const avgMorale = xi.reduce((sum, p) => sum + safeFinite(p.morale, 70), 0) / xi.length;
@@ -12863,8 +13483,8 @@ export function quickSimMatch(
     return clamp(avgCa * 0.85 + avgMorale * 0.12 + fam * 0.05 + synergyBoost, 20, 120);
   };
 
-  const homeStr = getTeamStrength(homeClub) + (fixture.cupRound === 'FINAL' ? 0 : 3.4);
-  const awayStr = getTeamStrength(awayClub);
+  const homeStr = getTeamStrength(homeClub, homeXI) + (fixture.cupRound === 'FINAL' ? 0 : 3.4);
+  const awayStr = getTeamStrength(awayClub, awayXI);
   const diff = (homeStr - awayStr) / 22;
 
   // Manager tactical style modifiers for background simulation realism
@@ -12901,14 +13521,17 @@ export function quickSimMatch(
   const awayGoals = poisson(awayLambda);
 
   const scorers: Array<{ playerId: string; assistId?: string }> = [];
-  const participants: Array<{ playerId: string; rating: number; cleanSheet: boolean }> = [];
+  const participants: QuickSimParticipant[] = [];
+  const physicalDeltas: QuickSimPhysicalDelta[] = [];
 
-  const assignGoals = (club: Club, goals: number, conceded: number) => {
-    const slots = Array.isArray(club?.tactics?.slots) ? club.tactics.slots : [];
-    const xi = slots
-      .map((s) => (s?.playerId ? allPlayers[s.playerId] : undefined))
-      .filter((p): p is Player => Boolean(p));
-    if (xi.length === 0) return;
+  const assignGoals = (
+    club: Club,
+    xi: Player[],
+    bench: Player[],
+    goals: number,
+    conceded: number,
+  ): QuickSimInjuryEvent[] => {
+    if (xi.length === 0) return [];
 
     const weights = xi.map((p) =>
       p.position === 'ST'
@@ -12948,8 +13571,17 @@ export function quickSimMatch(
       if (s.assistId) assistsById.set(s.assistId, (assistsById.get(s.assistId) ?? 0) + 1);
     }
 
+    const appearances = estimateQuickSimAppearances(fixture, club, xi, bench);
     const resultMod = goals > conceded ? 0.24 : goals === conceded ? 0.02 : -0.24;
-    xi.forEach((p) => {
+
+    const injuryEvents: QuickSimInjuryEvent[] = [];
+    const clubSquad = club.id === homeClub.id ? homePlayers : awayPlayers;
+    const preMatchInjured = clubSquad.filter(
+      (pl) => (pl.injuryDays ?? 0) > 0 || Boolean(pl.injured) || (pl.concussionProtocolDays ?? 0) > 0,
+    ).length;
+    let clubNewInjuries = 0;
+
+    appearances.forEach(({ player: p, minutesPlayed, isSubstitute }) => {
       const pGoals = goalsById.get(p.id) ?? 0;
       const pAssists = assistsById.get(p.id) ?? 0;
       const isDef = p.position === 'GK' || p.position === 'CB' || p.position === 'LB' || p.position === 'RB';
@@ -12963,14 +13595,57 @@ export function quickSimMatch(
         playerId: p.id,
         rating: Number(clamp(calibrated, 4.9, 9.5).toFixed(1)),
         cleanSheet: conceded === 0 && isDef,
+        minutesPlayed,
+        isSubstitute,
       });
+      physicalDeltas.push(computeAIMatchPhysicalDelta(p, club, minutesPlayed, isSubstitute));
+
+      if (
+        minutesPlayed > 0 &&
+        clubNewInjuries < AI_MATCH_MAX_NEW_INJURIES_PER_CLUB &&
+        preMatchInjured + clubNewInjuries < AI_MATCH_MAX_TOTAL_INJURED_PER_CLUB
+      ) {
+        const preFit = clamp(safeFinite(p.fitness, 85), 0, 100);
+        const exposure = computeAIMatchInjuryExposure(p, club, minutesPlayed, preFit);
+        if (exposure.probability > 0) {
+          const rng = createSeededRng(`${fixture?.id ?? 'fix'}|${club?.id ?? 'club'}|${p.id}|inj`);
+          if (rng() < exposure.probability) {
+            const cause: 'TACKLE' | 'FATIGUE' =
+              preFit < 72 || minutesPlayed >= 70 ? 'FATIGUE' : 'TACKLE';
+            const rolled = rollTieredInjury(cause, false, { rng });
+            injuryEvents.push({
+              playerId: p.id,
+              playerName: p.name,
+              clubId: club.id,
+              minutesPlayed,
+              exposureProb: Number(exposure.probability.toFixed(5)),
+              cause,
+              severity: rolled.tier === 'MINOR_KNOCK' ? 'KNOCK' : 'SEVERE',
+              tier: rolled.tier,
+              recoveryDays: rolled.days,
+              labelId: rolled.labelId,
+              labelEn: rolled.labelEn,
+            });
+            clubNewInjuries += 1;
+          }
+        }
+      }
     });
+
+    return injuryEvents;
   };
 
-  assignGoals(homeClub, homeGoals, awayGoals);
-  assignGoals(awayClub, awayGoals, homeGoals);
+  const homeInjuries = assignGoals(homeClub, homeXI, homeResolved.bench, homeGoals, awayGoals);
+  const awayInjuries = assignGoals(awayClub, awayXI, awayResolved.bench, awayGoals, homeGoals);
 
-  return { homeGoals, awayGoals, scorers, participants };
+  return {
+    homeGoals,
+    awayGoals,
+    scorers,
+    participants,
+    physicalDeltas,
+    injuryEvents: [...homeInjuries, ...awayInjuries],
+  };
 }
 
 export const simulateBackgroundMatch = quickSimMatch;

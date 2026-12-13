@@ -89,6 +89,12 @@
   --gt-density-gap: 0.75rem;
   --gt-card-radius: 0.75rem;
   --gt-pitch-min-h: 220px;
+  --gt-header-min-h: 52px;
+  --gt-main-px: 0.75rem;
+  --gt-main-py: 0.75rem;
+  --gt-table-py: 0.5rem;
+  --gt-table-px: 0.625rem;
+  --gt-section-gap: 0.75rem;
 }
 
 :root[data-density="compact"] {
@@ -96,6 +102,12 @@
   --gt-density-gap: 0.5rem;
   --gt-card-radius: 0.625rem;
   --gt-pitch-min-h: 185px;
+  --gt-header-min-h: 44px;
+  --gt-main-px: 0.625rem;
+  --gt-main-py: 0.5rem;
+  --gt-table-py: 0.3125rem;
+  --gt-table-px: 0.5rem;
+  --gt-section-gap: 0.5rem;
 }
 
 :root[data-density="balanced"] {
@@ -103,6 +115,12 @@
   --gt-density-gap: 0.75rem;
   --gt-card-radius: 0.75rem;
   --gt-pitch-min-h: 225px;
+  --gt-header-min-h: 52px;
+  --gt-main-px: 0.875rem;
+  --gt-main-py: 0.875rem;
+  --gt-table-py: 0.5rem;
+  --gt-table-px: 0.625rem;
+  --gt-section-gap: 0.75rem;
 }
 
 :root[data-density="comfortable"] {
@@ -110,15 +128,103 @@
   --gt-density-gap: 0.95rem;
   --gt-card-radius: 0.875rem;
   --gt-pitch-min-h: 265px;
+  --gt-header-min-h: 56px;
+  --gt-main-px: 1.25rem;
+  --gt-main-py: 1.125rem;
+  --gt-table-py: 0.625rem;
+  --gt-table-px: 0.75rem;
+  --gt-section-gap: 1rem;
+}
+
+/* Portrait Adaptive Mode */
+:root[data-orientation="portrait"] {
+  --gt-header-min-h: 50px;
+  --gt-main-px: 0.625rem;
+  --gt-main-py: 0.625rem;
+}
+
+/* Landscape Compact Mode (smartphones 640px-960px wide x 360px-520px tall) */
+:root[data-layout="COMPACT_LANDSCAPE"],
+:root[data-layout="STANDARD_LANDSCAPE"] {
+  --gt-header-min-h: 42px;
+  --gt-main-px: 0.625rem;
+  --gt-main-py: 0.5rem;
+  --gt-density-pad: 0.5rem;
+  --gt-density-gap: 0.5rem;
+  --gt-table-py: 0.28rem;
+  --gt-table-px: 0.45rem;
+  --gt-section-gap: 0.5rem;
+}
+
+:root[data-layout="WIDE_LANDSCAPE"],
+:root[data-layout="TABLET_LANDSCAPE"] {
+  --gt-header-min-h: 50px;
+  --gt-main-px: 1.25rem;
+  --gt-main-py: 0.875rem;
+}
+
+.gt-header-bar {
+  min-height: var(--gt-header-min-h);
+}
+
+.gt-main-canvas {
+  padding-left: max(var(--gt-main-px), env(safe-area-inset-left));
+  padding-right: max(var(--gt-main-px), env(safe-area-inset-right));
+  padding-top: var(--gt-main-py);
+  padding-bottom: max(0.875rem, env(safe-area-inset-bottom));
 }
 
 .gt-density-card {
   padding: var(--gt-density-pad);
   border-radius: var(--gt-card-radius);
+  min-width: 0;
 }
 
 .gt-density-gap {
   gap: var(--gt-density-gap);
+}
+
+/* Shared responsive helpers for side-by-side landscape density */
+.gt-landscape-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--gt-density-gap);
+}
+
+@media (orientation: landscape) and (min-width: 600px), (min-width: 1024px) {
+  .gt-landscape-split {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Global safe compact overrides strictly for short mobile landscape viewports (no scaling!) */
+@media (orientation: landscape) and (max-height: 540px) {
+  .gt-main-canvas .space-y-6 > :not(:first-child),
+  .gt-main-canvas .space-y-5 > :not(:first-child),
+  .gt-main-canvas .space-y-4 > :not(:first-child) {
+    margin-top: 0.5rem;
+  }
+
+  .gt-main-canvas table th,
+  .gt-main-canvas table td {
+    padding-top: var(--gt-table-py);
+    padding-bottom: var(--gt-table-py);
+  }
+
+  .gt-main-canvas h1 {
+    font-size: 1.05rem;
+    line-height: 1.25;
+  }
+
+  .gt-main-canvas h2 {
+    font-size: 0.95rem;
+    line-height: 1.25;
+  }
+
+  /* Keep modals/dialogs inside short landscape screens without clipping */
+  [class*="max-h-[90dvh]"] {
+    max-height: 94dvh;
+  }
 }
 
 .tabular-nums,

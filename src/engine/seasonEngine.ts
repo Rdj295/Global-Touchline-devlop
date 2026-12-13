@@ -17,7 +17,13 @@ import {
   evaluateWeeklyPlayerDevelopment,
   recordPlayerInjuryEvent,
 } from './playerProfileEngine';
-import { fastCloneCareer, indexPlayersByClub } from './perfUtils';
+import {
+  buildLastPlayedMatchDateByClubMap,
+  fastCloneCareer,
+  getRestDaysFromLastMatchMap,
+  indexPlayersByClub,
+  recordPlayedMatchDate,
+} from './perfUtils';
 import {
   analyzeClubSquadNeeds,
   assignUniqueShirtNumber,
@@ -36,7 +42,7 @@ import {
   scoreAITransferTarget,
   settleActiveSellOnClauses,
 } from './transferEngine';
-import { quickSimMatch } from './match2DEngine';
+import { applyQuickSimInjuryEffects, applyQuickSimPhysicalEffects, quickSimMatch } from './match2DEngine';
 import {
   computeClubStaffBonuses,
   derivePlayerPersonality,
@@ -105,7 +111,6 @@ import {
   computeMedicalRehabAccelerationPct,
   computeMultiFactorInjuryMultiplier,
   computeTrainingPlanImpact,
-  evaluateActivePromisesOnTick,
   generateSquadPlayerConcerns,
   getDaysSinceClubLastMatch,
   getPlayerInjuryProneness,
@@ -1103,12 +1108,25 @@ export function applyMatchAndAdvanceWeek(career: CareerState, matchRecord: Match
     const cleanSheetBoost = conceded === 0 && isDefensiveRole ? 3 : 0;
     const contribBoost = Math.min(6, pr.goals * 3) + Math.min(4, pr.assists * 2);
     const ratingBoost = pr.rating >= 8.2 ? 4 : pr.rating >= 7.5 ? 2 : pr.rating <= 5.7 ? -2 : 0;
-    // Captain Leadership & Teamwork buffer softens post-defeat dressing-room morale drop
+    // Single consolidated post-match morale calculation (result + personality + captain buffer + individual impact)
+    const personality = derivePlayerPersonality(p);
     const clubForCaptain = p.clubId ? next.clubs[p.clubId] : undefined;
     const capProfile = getCaptainLeadershipProfile(clubForCaptain, next.players);
     const lossDrop = Math.max(1, 4 - capProfile.lossMoraleBuffer);
-    const resultBoost = won ? 5 : lost ? -lossDrop : 1;
-    p.morale = clamp(p.morale + resultBoost + cleanSheetBoost + contribBoost + ratingBoost, 15, 100);
+    const personalityResultMod = won
+      ? personality === 'Driven' || personality === 'Diva'
+        ? 1
+        : 0
+      : lost
+      ? personality === 'Model Professional'
+        ? 1
+        : personality === 'Temperamental' || personality === 'Diva'
+        ? -2
+        : 0
+      : 0;
+    const resultBoost = (won ? 5 : lost ? -lossDrop : 1) + personalityResultMod;
+    const rawTotalDelta = clamp(resultBoost + cleanSheetBoost + contribBoost + ratingBoost, -7, 10);
+    p.morale = clamp(p.morale + rawTotalDelta, 15, 100);
 
     // Accelerated youth growth when Academy / Emergency Call-Up prospects earn real senior minutes
     if ((p.isAcademy || p.isEmergencyCallUp) && !p.isGreyTrialist && p.age <= 21) {
@@ -1120,7 +1138,7 @@ export function applyMatchAndAdvanceWeek(career: CareerState, matchRecord: Match
         syncAttributesToCaGain(p, caGain);
       }
       p.sharpness = clamp(p.sharpness + 5, 55, 100);
-      p.morale = clamp(p.morale + (isStandout ? 6 : 3), 25, 100);
+      p.morale = clamp(p.morale + (isStandout ? 3 : 1), 25, 100);
       if (p.clubId === next.userClubId && (caGain > 0 || p.seasonStats.apps === 1)) {
         const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
         const dParts = next.currentDate.split('-').map(Number);
@@ -1320,16 +1338,33 @@ export function applyMatchAndAdvanceWeek(career: CareerState, matchRecord: Match
   });
 
   const weekResults: Array<{ homeClubId: string; awayClubId: string; homeGoals: number; awayGoals: number }> = [];
-  next.fixtures
-    .filter((f) => !f.played && f.week === playedWeek)
-    .forEach((f) => {
-      const hc = next.clubs[f.homeClubId];
-      const ac = next.clubs[f.awayClubId];
-      if (!hc || !ac) return;
-      const res = quickSimMatch(f, hc, ac, next.players);
-      f.played = true;
-      f.homeGoals = res.homeGoals;
-      f.awayGoals = res.awayGoals;
+  const weekFixToSim = next.fixtures.filter((f) => !f.played && f.week === playedWeek);
+  const weekPlayersByClub = weekFixToSim.length > 0 ? indexPlayersByClub(next.players) : undefined;
+  const weekLastMatchByClub = weekFixToSim.length > 0 ? buildLastPlayedMatchDateByClubMap(next, next.currentDate) : undefined;
+  weekFixToSim.forEach((f) => {
+    const hc = next.clubs[f.homeClubId];
+    const ac = next.clubs[f.awayClubId];
+    if (!hc || !ac) return;
+    const res = quickSimMatch(f, hc, ac, next.players, weekPlayersByClub, weekLastMatchByClub ? {
+      homeRestDays: getRestDaysFromLastMatchMap(weekLastMatchByClub, f.homeClubId, f.date || next.currentDate, 7),
+      awayRestDays: getRestDaysFromLastMatchMap(weekLastMatchByClub, f.awayClubId, f.date || next.currentDate, 7),
+    } : undefined);
+    f.played = true;
+    f.homeGoals = res.homeGoals;
+    f.awayGoals = res.awayGoals;
+    if (weekLastMatchByClub) recordPlayedMatchDate(weekLastMatchByClub, f.homeClubId, f.awayClubId, f.date || next.currentDate);
+    applyQuickSimPhysicalEffects(next.players, res, f, {
+      homeClubId: f.homeClubId,
+      awayClubId: f.awayClubId,
+      playersByClub: weekPlayersByClub,
+    });
+    applyQuickSimInjuryEffects(next.players, res, f, {
+      date: f.date || next.currentDate,
+      season: next.season,
+      fixtureId: f.id,
+      userClubId: next.userClubId,
+      inbox: next.inbox,
+    });
       weekResults.push({
         homeClubId: f.homeClubId,
         awayClubId: f.awayClubId,
@@ -1376,76 +1411,43 @@ export function applyMatchAndAdvanceWeek(career: CareerState, matchRecord: Match
     }
   }
 
-  // 3. Simulate Asian Matchweek & Generate Dynamic Matchday News + Post-Match Press Conference
-  simulateAsianMatchweek(next);
+  // 3. Simulate Asian Matchweek only in legacy Asian mode (outside FIFA break) + Dynamic Matchday News
+  if (!next.isGlobalWorld && !next.fifaBreakActive) {
+    simulateAsianMatchweek(next);
+  }
   const newArticles = generateMatchdayDynamicNews(next, matchRecord);
   appendCappedNews(next, newArticles);
-  // Personality-weighted post-match dressing room morale reactions (Captain/Leaders & Personalities)
+
+  // Personality-weighted post-match reaction for NON-PLAYING senior squadmates only
+  // (playing squadmates already received their single consolidated calculation above)
   const userPlayedIds = new Set(
     (matchRecord.playerRatings ?? [])
       .filter((pr) => pr.clubId === next.userClubId)
       .map((pr) => pr.playerId),
   );
   for (const pl of Object.values(next.players)) {
-    if (!pl || pl.clubId !== next.userClubId || pl.isAcademy) continue;
+    if (!pl || pl.clubId !== next.userClubId || pl.isAcademy || userPlayedIds.has(pl.id)) continue;
     const personality = derivePlayerPersonality(pl);
-    const played = userPlayedIds.has(pl.id);
     let moraleShift = 0;
     if (userWon) {
-      moraleShift =
-        personality === 'Driven'
-          ? 3
-          : personality === 'Diva'
-          ? played
-            ? 4
-            : -2
-          : personality === 'Temperamental'
-          ? 3
-          : 2;
+      moraleShift = personality === 'Diva' ? -2 : personality === 'Driven' || personality === 'Temperamental' ? 2 : 1;
     } else if (userLost) {
       moraleShift =
         personality === 'Model Professional'
           ? -1
           : personality === 'Driven'
           ? -2
-          : personality === 'Temperamental'
-          ? -5
-          : personality === 'Diva'
-          ? -5
-          : -3;
-    } else if (!played && (pl.squadRole === 'StarPlayer' || pl.squadRole === 'ImportantPlayer') && (pl.injuryDays ?? 0) === 0) {
+          : personality === 'Temperamental' || personality === 'Diva'
+          ? -4
+          : -2;
+    } else if ((pl.squadRole === 'StarPlayer' || pl.squadRole === 'ImportantPlayer') && (pl.injuryDays ?? 0) === 0) {
       moraleShift = personality === 'Diva' ? -3 : personality === 'Temperamental' ? -2 : -1;
     }
     if (moraleShift !== 0) {
       pl.morale = clamp((pl.morale ?? 72) + moraleShift, 15, 99);
     }
   }
-
-  const userRecentForm: Array<'W' | 'D' | 'L'> = (next.matchRecords ?? [])
-    .filter((m) => m.homeClubId === next.userClubId || m.awayClubId === next.userClubId)
-    .slice(0, 5)
-    .reverse()
-    .map((m) => {
-      const h = m.homeClubId === next.userClubId;
-      const gf = h ? m.homeGoals : m.awayGoals;
-      const ga = h ? m.awayGoals : m.homeGoals;
-      return gf > ga ? 'W' : gf < ga ? 'L' : 'D';
-    });
-  const userMatchesPlayed = (next.fixtures ?? []).filter(
-    (f) => f.played && (f.homeClubId === next.userClubId || f.awayClubId === next.userClubId),
-  ).length;
-
-  next.clubDynamics = computeClubDynamics30(
-    next.clubs[next.userClubId],
-    next.players,
-    next.clubDynamics,
-    next.currentDate,
-    {
-      recentForm: userRecentForm,
-      managerPhilosophyId: next.managerProfile?.startingPhilosophyId,
-      clubMatchesPlayed: userMatchesPlayed,
-    },
-  );
+  // Note: clubDynamics is refreshed once at the end of advanceCalendarDay(next, true) to avoid duplicate calls.
   next.socialMedia = generateMatchSocialPosts(next, matchRecord);
 
   // Event-driven Inbox Media Story ONLY for major matches (big wins/losses, upsets, or derbies)
@@ -1513,8 +1515,10 @@ export function applyMatchAndAdvanceWeek(career: CareerState, matchRecord: Match
     }
   }
 
-  evaluateActivePromisesOnTick(next, participantIds, userWon);
-  evaluatePromisesLifecycle30(next, participantIds);
+  evaluatePromisesLifecycle30(next, participantIds, {
+    userWonMatch: userWon,
+    skipDynamicsRefresh: true,
+  });
   evaluateActiveClausesAndLoansAfterMatch(next);
   if (next.staffDelegation?.pressConference === 'STAFF') {
     next.activePressConference = undefined;
@@ -1546,6 +1550,172 @@ export function applyMatchAndAdvanceWeek(career: CareerState, matchRecord: Match
     return prepareEndOfSeasonGala(afterDay).finalizedCareer;
   }
   return afterDay;
+}
+
+export interface ClubMedicalContext {
+  clubId: string;
+  headPhysioSkill: number;
+  fitnessCoachSkill: number;
+  trainFacilityLvl: number;
+  medFacilityLvl: number;
+  sportsScienceLvl: number;
+  rehabAccelPct: number;
+  rehabInterval: number;
+  staffFitBonus: number;
+  facilityFitBonus: number;
+  baseRestDayGain: number;
+}
+
+/**
+ * Precomputes medical, rehab, and recovery parameters for all clubs in a single O(C + S) pass.
+ * Reuses the exact same 10%..25% rehab acceleration weighting as computeMedicalRehabAccelerationPct().
+ */
+export function buildClubMedicalContextMap(
+  clubs: CareerState['clubs'],
+  staffRecord: CareerState['staff'],
+): Map<string, ClubMedicalContext> {
+  const headPhysioByClub = new Map<string, number>();
+  const fitnessCoachByClub = new Map<string, number>();
+
+  for (const s of Object.values(staffRecord ?? {})) {
+    if (!s || !s.clubId) continue;
+    if (s.role === 'HeadPhysio') {
+      const skill = clamp(s.attributes?.physio ?? 9, 1, 20);
+      if (skill > (headPhysioByClub.get(s.clubId) ?? 0)) {
+        headPhysioByClub.set(s.clubId, skill);
+      }
+    } else if (s.role === 'FitnessCoach') {
+      const skill = clamp(s.attributes?.fitness ?? 9, 1, 20);
+      if (skill > (fitnessCoachByClub.get(s.clubId) ?? 0)) {
+        fitnessCoachByClub.set(s.clubId, skill);
+      }
+    }
+  }
+
+  const map = new Map<string, ClubMedicalContext>();
+  for (const club of Object.values(clubs ?? {})) {
+    if (!club || !club.id) continue;
+    const headPhysioSkill = headPhysioByClub.get(club.id) ?? 9;
+    const fitnessCoachSkill = fitnessCoachByClub.get(club.id) ?? 9;
+    const trainFacilityLvl = club.finances?.trainingFacilityLevel ?? 10;
+    const sportsScienceLvl =
+      (club as Club & { facilities?: { sportsScienceLevel?: number } }).facilities
+        ?.sportsScienceLevel ?? 1;
+    const medFacilityLvl =
+      club.finances?.medicalFacilityLevel ?? Math.max(4, trainFacilityLvl - 1);
+
+    const normalizedRehab = clamp(
+      (headPhysioSkill / 20) * 0.55 +
+        (fitnessCoachSkill / 20) * 0.2 +
+        ((medFacilityLvl + Math.min(3, sportsScienceLvl - 1)) / 20) * 0.25,
+      0,
+      1,
+    );
+    const rehabAccelPct = Math.round(10 + normalizedRehab * 15); // 10..25%
+    const rehabInterval = Math.max(4, Math.round(100 / Math.max(10, rehabAccelPct)));
+    const staffFitBonus = clamp(
+      Math.round((fitnessCoachSkill - 6) / 6) + (sportsScienceLvl >= 4 ? 1 : 0),
+      0,
+      3,
+    );
+    const facilityFitBonus = trainFacilityLvl >= 14 ? 2 : trainFacilityLvl >= 8 ? 1 : 0;
+    const baseRestDayGain = clamp(6 + Math.round((staffFitBonus + facilityFitBonus) * 0.6), 6, 9);
+
+    map.set(club.id, {
+      clubId: club.id,
+      headPhysioSkill,
+      fitnessCoachSkill,
+      trainFacilityLvl,
+      medFacilityLvl,
+      sportsScienceLvl,
+      rehabAccelPct,
+      rehabInterval,
+      staffFitBonus,
+      facilityFitBonus,
+      baseRestDayGain,
+    });
+  }
+  return map;
+}
+
+/**
+ * Computes daily fitness recovery gain for an AI player factoring in club facilities/staff,
+ * age, naturalFitness, rest days since last match, and post-match cooldown state.
+ */
+export function computeAIDailyFitnessRecovery(
+  player: Player,
+  ctx?: ClubMedicalContext,
+  options?: { fromPostMatch?: boolean; restDaysSinceLastMatch?: number },
+): number {
+  const curFitness = clamp(Number.isFinite(player.fitness) ? player.fitness : 85, 0, 100);
+  if (curFitness >= 100) return 0;
+
+  const fromPostMatch = Boolean(options?.fromPostMatch);
+  const restDays = options?.restDaysSinceLastMatch ?? 5;
+  const staffFitBonus = ctx?.staffFitBonus ?? 1;
+  const baseGain = fromPostMatch
+    ? 2 + (staffFitBonus >= 3 ? 1 : 0)
+    : (ctx?.baseRestDayGain ?? 7);
+
+  const naturalFitness =
+    (player as Player & { naturalFitness?: number }).naturalFitness ??
+    player.attributes?.stamina ??
+    12;
+  const age = Number.isFinite(player.age) ? player.age : 25;
+
+  let gain = baseGain;
+  if (!fromPostMatch) {
+    if (age >= 33) gain -= 1;
+    else if (age <= 23 && curFitness < 75) gain += 1;
+
+    if (restDays <= 2) gain -= 1;
+    if (naturalFitness <= 7) gain -= 1;
+  }
+
+  if (naturalFitness >= 16) {
+    gain = Math.round(gain * 1.15);
+  }
+
+  const maxGain = fromPostMatch ? 3 : 10;
+  const minGain = fromPostMatch ? 2 : 3;
+  const bounded = clamp(gain, minGain, maxGain);
+  return Math.min(bounded, Math.max(0, 100 - curFitness));
+}
+
+/**
+ * Computes weekly Monday conditioning fitness & sharpness deltas for an AI player
+ * factoring in club tactical/training intensity, fixture count, age, and staff quality.
+ */
+export function computeAIWeeklyConditioningDelta(
+  player: Player,
+  club: Club,
+  ctx?: ClubMedicalContext,
+  matchesThisWeek = 1,
+): { fitnessDelta: number; sharpnessDelta: number } {
+  const age = Number.isFinite(player.age) ? player.age : 25;
+  const curFitness = clamp(Number.isFinite(player.fitness) ? player.fitness : 85, 0, 100);
+  const pressing = club?.tactics?.teamInstructions?.pressing ?? 'Standard';
+  const tempo = club?.tactics?.teamInstructions?.tempo ?? 'Standard';
+  const teamTraining = club?.teamTraining;
+
+  let load = 0;
+  if (teamTraining === 'Physical Conditioning') load += 2;
+  else if (teamTraining === 'Recovery & Rest') load -= 2;
+  else {
+    if (pressing === 'Urgent') load += 1;
+    if (tempo === 'Much Higher') load += 1;
+  }
+
+  if (matchesThisWeek >= 2) load += 2;
+  else if (matchesThisWeek === 0) load -= 1;
+
+  if (age >= 33 && load > 0) load += 1;
+  if ((ctx?.fitnessCoachSkill ?? 9) >= 15 && load > 1) load -= 1;
+  if (curFitness < 68 && load > 0) load -= 1;
+
+  const fitnessDelta = clamp(-load, -4, 3);
+  const sharpnessDelta = matchesThisWeek >= 2 ? 2 : matchesThisWeek === 1 ? 1 : -1;
+  return { fitnessDelta, sharpnessDelta };
 }
 
 // Step forward exactly 1 calendar day (FM PC realistic Year-Month-Day loop)
@@ -1762,8 +1932,8 @@ export function advanceCalendarDay(career: CareerState, fromPostMatch = false): 
     3,
   );
   const facilityFitBonus = trainFacilityLvl >= 14 ? 2 : trainFacilityLvl >= 8 ? 1 : 0;
-  // Normal rest day recovers +10% to +15% so a player at 68-75% rebounds to 96-100% in 3-4 rest days
-  const userRestDayGain = clamp(10 + staffFitBonus + facilityFitBonus, 10, 15);
+  // Balanced rest day recovers +6% to +9% (post-match +2% to +3%) so congestion creates realistic squad rotation
+  const userRestDayGain = clamp(6 + Math.round((staffFitBonus + facilityFitBonus) * 0.6), 6, 9);
 
   const userCaptainProfile = getCaptainLeadershipProfile(userClub, next.players);
 
@@ -1781,6 +1951,9 @@ export function advanceCalendarDay(career: CareerState, fromPostMatch = false): 
   let activeDailyUserInjuredCount = Object.values(next.players).filter(
     (pl) => pl && pl.clubId === next.userClubId && !pl.isAcademy && (pl.injuryDays ?? 0) > 0,
   ).length;
+  // Precompute AI club medical/recovery contexts & cross-competition last-match dates ONCE per day in O(C + S + F)
+  const aiClubMedCtxMap = buildClubMedicalContextMap(next.clubs, next.staff);
+  const lastMatchDateByClub = buildLastPlayedMatchDateByClubMap(next, newDate);
 
   Object.values(next.players).forEach((p) => {
     if (!p) return;
@@ -1806,8 +1979,10 @@ export function advanceCalendarDay(career: CareerState, fromPostMatch = false): 
       if (isUser) {
         if (daySerial % userRehabInterval === 0) healTick += 1;
         if (p.treatmentMode === 'Specialist' && daySerial % 5 === 0) healTick += 1;
-      } else if (daySerial % 8 === 0) {
-        healTick += 1;
+      } else {
+        const aiCtx = p.clubId ? aiClubMedCtxMap.get(p.clubId) : undefined;
+        const aiRehabInterval = aiCtx?.rehabInterval ?? 8;
+        if (daySerial % aiRehabInterval === 0) healTick += 1;
       }
       p.injuryDays = Math.max(0, p.injuryDays - healTick);
       p.injured = p.injuryDays > 0;
@@ -1837,9 +2012,12 @@ export function advanceCalendarDay(career: CareerState, fromPostMatch = false): 
       const isResting = (p.restDaysRemaining ?? 0) > 0 || p.individualIntensity === 'Rest';
       const isDoubleLoad = p.individualIntensity === 'Double';
       const preRecoveryCondition = p.fitness;
+      // On Mondays, runMondayWeeklyCycle performs the single weekly training-plan injury evaluation
+      // so no player gets evaluated twice for training exposure on the same calendar day.
       if (
         isUser &&
         !fromPostMatch &&
+        dayOfWeek !== 1 &&
         !p.isAcademy &&
         !isResting &&
         activeDailyUserInjuredCount < 3 &&
@@ -1896,29 +2074,37 @@ export function advanceCalendarDay(career: CareerState, fromPostMatch = false): 
     }
 
     if (p.injuryDays <= 0 && !recoveredToday) {
-      let dailyFitGain = fromPostMatch
-        ? isUser
-          ? 3 + (staffFitBonus >= 2 ? 1 : 0)
-          : 3
-        : isUser
-        ? userRestDayGain
-        : 11;
-
-      if (isUser && !fromPostMatch) {
-        if ((p.restDaysRemaining ?? 0) > 0) {
-          p.restDaysRemaining = Math.max(0, (p.restDaysRemaining ?? 0) - 1);
-          dailyFitGain += 3;
+      let dailyFitGain: number;
+      if (isUser) {
+        dailyFitGain = fromPostMatch
+          ? 2 + (staffFitBonus >= 3 ? 1 : 0)
+          : userRestDayGain;
+        if (!fromPostMatch) {
+          if ((p.restDaysRemaining ?? 0) > 0) {
+            p.restDaysRemaining = Math.max(0, (p.restDaysRemaining ?? 0) - 1);
+            dailyFitGain += 3;
+          }
+          if (p.individualIntensity === 'Rest') dailyFitGain += 2;
+          else if (p.individualIntensity === 'Half') dailyFitGain += 1;
+          else if (p.individualIntensity === 'Double') dailyFitGain = Math.max(4, dailyFitGain - 2);
         }
-        if (p.individualIntensity === 'Rest') dailyFitGain += 2;
-        else if (p.individualIntensity === 'Half') dailyFitGain += 1;
-        else if (p.individualIntensity === 'Double') dailyFitGain = Math.max(6, dailyFitGain - 2);
-      }
-      // High Natural Fitness, Professionalism & Determination (15+) accelerates physical recovery
-      const personality = (p as Player & { personality?: string }).personality ?? 'Balanced';
-      const profScore = getPlayerProfessionalism(p);
-      const detScore = p.attributes?.determination ?? 10;
-      if ((profScore + detScore) / 2 >= 15 || naturalFitness >= 16 || /professional|model|driven/i.test(personality)) {
-        dailyFitGain = Math.round(dailyFitGain * 1.18);
+        // High Natural Fitness, Professionalism & Determination (15+) accelerates physical recovery
+        const personality = (p as Player & { personality?: string }).personality ?? 'Balanced';
+        const profScore = getPlayerProfessionalism(p);
+        const detScore = p.attributes?.determination ?? 10;
+        if ((profScore + detScore) / 2 >= 15 || naturalFitness >= 16 || /professional|model|driven/i.test(personality)) {
+          dailyFitGain = Math.round(dailyFitGain * 1.15);
+        }
+      } else {
+        const aiCtx = p.clubId ? aiClubMedCtxMap.get(p.clubId) : undefined;
+        const lastDate = p.clubId ? lastMatchDateByClub.get(p.clubId) : undefined;
+        const aiRestDays = lastDate
+          ? Math.max(0, Math.floor((dObj.getTime() - new Date(lastDate).getTime()) / 86_400_000))
+          : 5;
+        dailyFitGain = computeAIDailyFitnessRecovery(p, aiCtx, {
+          fromPostMatch,
+          restDaysSinceLastMatch: aiRestDays,
+        });
       }
       p.fitness = clamp(p.fitness + dailyFitGain, 45, 100);
     }
@@ -2136,23 +2322,39 @@ export function advanceCalendarDay(career: CareerState, fromPostMatch = false): 
 
   // 6. Simulate any non-user domestic fixtures scheduled on/before today
   safeRunStep('aiFixtures', () => {
-    next.fixtures
-      .filter(
-        (f) =>
-          f &&
-          !f.played &&
-          f.date <= newDate &&
-          f.homeClubId !== next.userClubId &&
-          f.awayClubId !== next.userClubId,
-      )
-      .forEach((f) => {
-        const hc = next.clubs[f.homeClubId];
-        const ac = next.clubs[f.awayClubId];
-        if (!hc || !ac) return;
-        const res = quickSimMatch(f, hc, ac, next.players);
-        f.played = true;
-        f.homeGoals = res.homeGoals;
-        f.awayGoals = res.awayGoals;
+    const dailyAiFix = next.fixtures.filter(
+      (f) =>
+        f &&
+        !f.played &&
+        f.date <= newDate &&
+        f.homeClubId !== next.userClubId &&
+        f.awayClubId !== next.userClubId,
+    );
+    const dailyPlayersByClub = dailyAiFix.length > 0 ? indexPlayersByClub(next.players) : undefined;
+    dailyAiFix.forEach((f) => {
+      const hc = next.clubs[f.homeClubId];
+      const ac = next.clubs[f.awayClubId];
+      if (!hc || !ac) return;
+      const res = quickSimMatch(f, hc, ac, next.players, dailyPlayersByClub, {
+        homeRestDays: getRestDaysFromLastMatchMap(lastMatchDateByClub, f.homeClubId, f.date || newDate, 7),
+        awayRestDays: getRestDaysFromLastMatchMap(lastMatchDateByClub, f.awayClubId, f.date || newDate, 7),
+      });
+      f.played = true;
+      f.homeGoals = res.homeGoals;
+      f.awayGoals = res.awayGoals;
+      recordPlayedMatchDate(lastMatchDateByClub, f.homeClubId, f.awayClubId, f.date || newDate);
+      applyQuickSimPhysicalEffects(next.players, res, f, {
+        homeClubId: f.homeClubId,
+        awayClubId: f.awayClubId,
+        playersByClub: dailyPlayersByClub,
+      });
+      applyQuickSimInjuryEffects(next.players, res, f, {
+        date: f.date || newDate,
+        season: next.season,
+        fixtureId: f.id,
+        userClubId: next.userClubId,
+        inbox: next.inbox,
+      });
         updateStandingPair(next.standings, f.homeClubId, f.awayClubId, res.homeGoals, res.awayGoals);
         res.scorers.forEach((sc) => {
           const sp = next.players[sc.playerId];
@@ -2364,8 +2566,7 @@ export function advanceCalendarDay(career: CareerState, fromPostMatch = false): 
   }
 
   safeRunStep('promisesAndOffers', () => {
-    evaluateActivePromisesOnTick(next);
-    evaluatePromisesLifecycle30(next);
+    evaluatePromisesLifecycle30(next, undefined, { skipDynamicsRefresh: true });
     maybeGenerateProactiveJobOffer(next);
     if (dObj.getUTCDay() === 1) {
       evaluateBreakoutAgentContractDemands(next);
@@ -2525,13 +2726,8 @@ function runMondayWeeklyCycle(next: CareerState): void {
     userClub.unitTrainingPlan,
     userStaffBonuses,
   );
-  userClub.tactics.familiarity = clamp(
-    userClub.tactics.familiarity + Math.max(1, Math.round(trainingImpact.weeklyFamiliarityDelta * 0.55)),
-    45,
-    100,
-  );
 
-  // Tactical Intelligence Weekly Familiarity & Role Transition Progression
+  // Tactical Intelligence Weekly Familiarity & Role Transition Progression (single source of truth for tactics.familiarity)
   const tacTick = applyWeeklyTacticalTrainingTick(next);
   if (tacTick.updatedClub) {
     next.clubs[next.userClubId] = tacTick.updatedClub;
@@ -2551,6 +2747,33 @@ function runMondayWeeklyCycle(next: CareerState): void {
   }
   const shortlistSet = new Set(next.shortlistIds ?? []);
 
+  // Precompute user-club medical staff & schedule context ONCE outside the global player loop
+  const userHeadPhysio = Object.values(next.staff ?? {}).find(
+    (s) => s && s.clubId === userClub.id && s.role === 'HeadPhysio',
+  );
+  const userFitnessCoach = Object.values(next.staff ?? {}).find(
+    (s) => s && s.clubId === userClub.id && s.role === 'FitnessCoach',
+  );
+  const restDaysSinceMatch = getDaysSinceClubLastMatch(next, userClub.id);
+  const userSportsSciLvl =
+    (userClub as Club & { facilities?: { sportsScienceLevel?: number } }).facilities?.sportsScienceLevel ?? 1;
+  const userMedFacLvl =
+    userClub.finances?.medicalFacilityLevel ?? Math.max(4, (userClub.finances?.trainingFacilityLevel ?? 10) - 1);
+  const userHeadPhysioSkill = userHeadPhysio?.attributes?.physio ?? 10;
+  const userFitnessCoachSkill = userFitnessCoach?.attributes?.fitness ?? 10;
+  const userPressingInstr = userClub.tactics?.teamInstructions?.pressing ?? 'Standard';
+  const userTempoInstr = userClub.tactics?.teamInstructions?.tempo ?? 'Standard';
+  const isTeamLightSession =
+    userClub.teamTraining === 'Recovery & Rest' || trainingImpact.fatigueTier === 'LIGHT';
+  // Precompute AI club conditioning contexts & matches-this-week map ONCE outside the global player loop
+  const weeklyClubMedCtxMap = buildClubMedicalContextMap(next.clubs, next.staff);
+  const weeklyMatchesByClub = new Map<string, number>();
+  for (const fx of next.fixtures ?? []) {
+    if (!fx || fx.week !== next.currentWeek) continue;
+    weeklyMatchesByClub.set(fx.homeClubId, (weeklyMatchesByClub.get(fx.homeClubId) ?? 0) + 1);
+    weeklyMatchesByClub.set(fx.awayClubId, (weeklyMatchesByClub.get(fx.awayClubId) ?? 0) + 1);
+  }
+
   Object.values(next.players).forEach((p) => {
     if (!p) return;
     const club = p.clubId ? next.clubs[p.clubId] : null;
@@ -2566,84 +2789,76 @@ function runMondayWeeklyCycle(next: CareerState): void {
         48,
         100,
       );
+    } else if (!isUserPlayer && club && (p.injuryDays ?? 0) === 0) {
+      const aiCtx = weeklyClubMedCtxMap.get(club.id);
+      const clubWeekMatches = weeklyMatchesByClub.get(club.id) ?? 0;
+      const aiDelta = computeAIWeeklyConditioningDelta(p, club, aiCtx, clubWeekMatches);
+      p.fitness = clamp((p.fitness ?? 85) + aiDelta.fitnessDelta, 50, 100);
+      p.sharpness = clamp((p.sharpness ?? 75) + aiDelta.sharpnessDelta, 48, 100);
     }
-
-    const isLightTrainingSession =
-      userClub.teamTraining === 'Recovery & Rest' ||
-      p.individualIntensity === 'Rest' ||
-      p.individualIntensity === 'Half' ||
-      (p.restDaysRemaining ?? 0) > 0 ||
-      trainingImpact.fatigueTier === 'LIGHT';
-    const isLightTrainingHighFit = isLightTrainingSession && (p.fitness ?? 85) > 85;
-    const userHeadPhysio = Object.values(next.staff ?? {}).find(
-      (s) => s && s.clubId === userClub.id && s.role === 'HeadPhysio',
-    );
-    const userFitnessCoach = Object.values(next.staff ?? {}).find(
-      (s) => s && s.clubId === userClub.id && s.role === 'FitnessCoach',
-    );
-    const restDaysSinceMatch = getDaysSinceClubLastMatch(next, userClub.id);
-    const userSportsSciLvl =
-      (userClub as Club & { facilities?: { sportsScienceLevel?: number } }).facilities?.sportsScienceLevel ?? 1;
-    const userMedFacLvl =
-      userClub.finances?.medicalFacilityLevel ?? Math.max(4, (userClub.finances?.trainingFacilityLevel ?? 10) - 1);
-    const multiRisk = computeMultiFactorInjuryMultiplier({
-      player: p,
-      conditionPct: p.fitness ?? 85,
-      pressing: userClub.tactics?.teamInstructions?.pressing ?? 'Standard',
-      tempo: userClub.tactics?.teamInstructions?.tempo ?? 'Standard',
-      restDaysSinceLastMatch: restDaysSinceMatch,
-      sportsScienceLevel: userSportsSciLvl,
-      medicalFacilityLevel: userMedFacLvl,
-      headPhysioSkill: userHeadPhysio?.attributes?.physio ?? 10,
-      fitnessCoachSkill: userFitnessCoach?.attributes?.fitness ?? 10,
-    });
-    const heavyLoadBonus =
-      isUserPlayer && (trainingImpact.fatigueTier === 'HEAVY' || p.individualIntensity === 'Double') ? 0.0035 : 0;
-    const baseTrainProb = isLightTrainingHighFit ? 0.001 : 0.004 + heavyLoadBonus;
-    const trainInjuryChance = clamp(baseTrainProb * multiRisk.multiplier - staffHealDays * 0.0008, 0.0008, 0.045);
 
     if (
       (p.injuryDays ?? 0) === 0 &&
       isUserPlayer &&
       !p.isAcademy &&
-      activeUserInjuredCount < 3 &&
-      Math.random() < trainInjuryChance
+      activeUserInjuredCount < 3
     ) {
-      activeUserInjuredCount += 1;
-      // Guard: light training when condition > 85% NEVER produces long-term Moderate/Major injuries
-      const rolled = rollTieredInjury('TRAINING', false, { isLightTrainingHighFit });
-      const rolledMeta = classifyInjuryTierFromDays(rolled.days, rolled.tier);
-      p.injuryDays = rolled.days;
-      p.injured = true;
-      p.injuryInitialDays = rolled.days;
-      p.injuryTier = rolled.tier;
-      p.recentInjuryNameId = rolled.labelId;
-      p.recentInjuryNameEn = rolled.labelEn;
-      p.fitness = Math.min(p.fitness ?? 80, 74);
-      recordPlayerInjuryEvent(
-        p,
-        next.currentDate,
-        next.season,
-        rolled.labelId,
-        rolled.labelEn,
-        rolled.days,
-        rolled.tier === 'MINOR_KNOCK' ? 'KNOCK' : 'SEVERE',
-      );
-      next.inbox.unshift({
-        id: `msg_inj_${p.id}_${next.currentDate}`,
-        date: next.currentDate,
-        read: false,
-        category: 'Staff',
-        titleId: `Cedera Latihan: ${p.name} (${rolled.days} Hari)`,
-        titleEn: `Training Injury: ${p.name} (${rolled.days} Days)`,
-        bodyId: `${p.name} mengalami ${rolled.labelId.toLowerCase()} saat sesi latihan (${rolledMeta.labelId}) dan diperkirakan menepi selama ${rolled.days} hari.`,
-        bodyEn: `${p.name} picked up a ${rolled.labelEn.toLowerCase()} in training (${rolledMeta.labelEn}) and is expected out for ${rolled.days} days.`,
+      const isLightTrainingSession =
+        isTeamLightSession ||
+        p.individualIntensity === 'Rest' ||
+        p.individualIntensity === 'Half' ||
+        (p.restDaysRemaining ?? 0) > 0;
+      const isLightTrainingHighFit = isLightTrainingSession && (p.fitness ?? 85) > 85;
+      const multiRisk = computeMultiFactorInjuryMultiplier({
+        player: p,
+        conditionPct: p.fitness ?? 85,
+        pressing: userPressingInstr,
+        tempo: userTempoInstr,
+        restDaysSinceLastMatch: restDaysSinceMatch,
+        sportsScienceLevel: userSportsSciLvl,
+        medicalFacilityLevel: userMedFacLvl,
+        headPhysioSkill: userHeadPhysioSkill,
+        fitnessCoachSkill: userFitnessCoachSkill,
       });
-    }
+      const heavyLoadBonus =
+        trainingImpact.fatigueTier === 'HEAVY' || p.individualIntensity === 'Double' ? 0.0035 : 0;
+      const baseTrainProb = isLightTrainingHighFit ? 0.001 : 0.004 + heavyLoadBonus;
+      const trainInjuryChance = clamp(baseTrainProb * multiRisk.multiplier - staffHealDays * 0.0008, 0.0008, 0.045);
 
-    if ((p.concussionProtocolDays ?? 0) > 0) {
-      p.concussionProtocolDays = Math.max(0, (p.concussionProtocolDays ?? 0) - 7);
+      if (Math.random() < trainInjuryChance) {
+        activeUserInjuredCount += 1;
+        // Guard: light training when condition > 85% NEVER produces long-term Moderate/Major injuries
+        const rolled = rollTieredInjury('TRAINING', false, { isLightTrainingHighFit });
+        const rolledMeta = classifyInjuryTierFromDays(rolled.days, rolled.tier);
+        p.injuryDays = rolled.days;
+        p.injured = true;
+        p.injuryInitialDays = rolled.days;
+        p.injuryTier = rolled.tier;
+        p.recentInjuryNameId = rolled.labelId;
+        p.recentInjuryNameEn = rolled.labelEn;
+        p.fitness = Math.min(p.fitness ?? 80, 74);
+        recordPlayerInjuryEvent(
+          p,
+          next.currentDate,
+          next.season,
+          rolled.labelId,
+          rolled.labelEn,
+          rolled.days,
+          rolled.tier === 'MINOR_KNOCK' ? 'KNOCK' : 'SEVERE',
+        );
+        next.inbox.unshift({
+          id: `msg_inj_${p.id}_${next.currentDate}`,
+          date: next.currentDate,
+          read: false,
+          category: 'Staff',
+          titleId: `Cedera Latihan: ${p.name} (${rolled.days} Hari)`,
+          titleEn: `Training Injury: ${p.name} (${rolled.days} Days)`,
+          bodyId: `${p.name} mengalami ${rolled.labelId.toLowerCase()} saat sesi latihan (${rolledMeta.labelId}) dan diperkirakan menepi selama ${rolled.days} hari.`,
+          bodyEn: `${p.name} picked up a ${rolled.labelEn.toLowerCase()} in training (${rolledMeta.labelEn}) and is expected out for ${rolled.days} days.`,
+        });
+      }
     }
+    // Note: concussionProtocolDays is decremented strictly 1 day per calendar tick in advanceCalendarDay.
 
     // FM27 4 New Player Status Flags real weekly effects
     if (isUserPlayer) {
@@ -3162,18 +3377,35 @@ export function startNextSeason(career: CareerState): CareerState {
   const next: CareerState = fastCloneCareer(career);
 
   // Finish any unplayed fixtures in other tiers first
-  next.fixtures
-    .filter((f) => !f.played)
-    .forEach((f) => {
-      const hc = next.clubs[f.homeClubId];
-      const ac = next.clubs[f.awayClubId];
-      if (!hc || !ac) return;
-      const res = quickSimMatch(f, hc, ac, next.players);
-      f.played = true;
-      f.homeGoals = res.homeGoals;
-      f.awayGoals = res.awayGoals;
-      updateStandingPair(next.standings, f.homeClubId, f.awayClubId, res.homeGoals, res.awayGoals);
+  const remainingSeasonFix = next.fixtures.filter((f) => !f.played);
+  const seasonEndPlayersByClub = remainingSeasonFix.length > 0 ? indexPlayersByClub(next.players) : undefined;
+  const seasonEndLastMatchByClub = remainingSeasonFix.length > 0 ? buildLastPlayedMatchDateByClubMap(next, next.currentDate) : undefined;
+  remainingSeasonFix.forEach((f) => {
+    const hc = next.clubs[f.homeClubId];
+    const ac = next.clubs[f.awayClubId];
+    if (!hc || !ac) return;
+    const res = quickSimMatch(f, hc, ac, next.players, seasonEndPlayersByClub, seasonEndLastMatchByClub ? {
+      homeRestDays: getRestDaysFromLastMatchMap(seasonEndLastMatchByClub, f.homeClubId, f.date || next.currentDate, 7),
+      awayRestDays: getRestDaysFromLastMatchMap(seasonEndLastMatchByClub, f.awayClubId, f.date || next.currentDate, 7),
+    } : undefined);
+    f.played = true;
+    f.homeGoals = res.homeGoals;
+    f.awayGoals = res.awayGoals;
+    if (seasonEndLastMatchByClub) recordPlayedMatchDate(seasonEndLastMatchByClub, f.homeClubId, f.awayClubId, f.date || next.currentDate);
+    applyQuickSimPhysicalEffects(next.players, res, f, {
+      homeClubId: f.homeClubId,
+      awayClubId: f.awayClubId,
+      playersByClub: seasonEndPlayersByClub,
     });
+    applyQuickSimInjuryEffects(next.players, res, f, {
+      date: f.date || next.currentDate,
+      season: next.season,
+      fixtureId: f.id,
+      userClubId: next.userClubId,
+      inbox: next.inbox,
+    });
+    updateStandingPair(next.standings, f.homeClubId, f.awayClubId, res.homeGoals, res.awayGoals);
+  });
 
   const userPrevClub = next.clubs[next.userClubId];
   const userPrevTier = userPrevClub.tier;
@@ -3743,17 +3975,34 @@ export function prepareEndOfSeasonGala(career: CareerState): {
   const userClub = next.clubs[next.userClubId];
 
   // Finish any remaining non-user league matches so standings & Golden Boot are 100% final
-  next.fixtures
-    .filter((f) => !f.played)
-    .forEach((f) => {
-      const hc = next.clubs[f.homeClubId];
-      const ac = next.clubs[f.awayClubId];
-      if (!hc || !ac) return;
-      const res = quickSimMatch(f, hc, ac, next.players);
-      f.played = true;
-      f.homeGoals = res.homeGoals;
-      f.awayGoals = res.awayGoals;
-      updateStandingPair(next.standings, f.homeClubId, f.awayClubId, res.homeGoals, res.awayGoals);
+  const galaRemainingFix = next.fixtures.filter((f) => !f.played);
+  const galaPlayersByClub = galaRemainingFix.length > 0 ? indexPlayersByClub(next.players) : undefined;
+  const galaLastMatchByClub = galaRemainingFix.length > 0 ? buildLastPlayedMatchDateByClubMap(next, next.currentDate) : undefined;
+  galaRemainingFix.forEach((f) => {
+    const hc = next.clubs[f.homeClubId];
+    const ac = next.clubs[f.awayClubId];
+    if (!hc || !ac) return;
+    const res = quickSimMatch(f, hc, ac, next.players, galaPlayersByClub, galaLastMatchByClub ? {
+      homeRestDays: getRestDaysFromLastMatchMap(galaLastMatchByClub, f.homeClubId, f.date || next.currentDate, 7),
+      awayRestDays: getRestDaysFromLastMatchMap(galaLastMatchByClub, f.awayClubId, f.date || next.currentDate, 7),
+    } : undefined);
+    f.played = true;
+    f.homeGoals = res.homeGoals;
+    f.awayGoals = res.awayGoals;
+    if (galaLastMatchByClub) recordPlayedMatchDate(galaLastMatchByClub, f.homeClubId, f.awayClubId, f.date || next.currentDate);
+    applyQuickSimPhysicalEffects(next.players, res, f, {
+      homeClubId: f.homeClubId,
+      awayClubId: f.awayClubId,
+      playersByClub: galaPlayersByClub,
+    });
+    applyQuickSimInjuryEffects(next.players, res, f, {
+      date: f.date || next.currentDate,
+      season: next.season,
+      fixtureId: f.id,
+      userClubId: next.userClubId,
+      inbox: next.inbox,
+    });
+    updateStandingPair(next.standings, f.homeClubId, f.awayClubId, res.homeGoals, res.awayGoals);
       res.scorers.forEach((sc) => {
         const sp = next.players[sc.playerId];
         if (sp) sp.seasonStats.goals += 1;
@@ -3936,6 +4185,15 @@ export function saveCareerToStorage(career: CareerState): void {
   void saveCareerToIndexedDB(career);
 }
 
+export async function loadCareerFromStorageAsync(careerId: string): Promise<CareerState | null> {
+  return loadCareerFromIndexedDB(careerId);
+}
+
+/**
+ * Legacy synchronous localStorage loader retained only for backward compatibility.
+ * Prefer `loadCareerFromStorageAsync` / `loadCareerFromIndexedDB` (primary IndexedDB store
+ * with transparent legacy localStorage migration).
+ */
 export function loadCareerFromStorage(careerId: string): CareerState | null {
   try {
     const raw = localStorage.getItem(`garuda_career_${careerId}`);

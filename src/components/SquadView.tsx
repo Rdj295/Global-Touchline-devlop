@@ -526,15 +526,15 @@ export const SquadView: React.FC<SquadViewProps> = ({
       <SubTabPanel panelKey={`${squadTab}-${squadFilter}`} className="flex flex-col gap-4">
       {squadTab === 'ANALYTICS' ? (
         <div className="space-y-4">
-          <div className="grid grid-cols-1 gap-3 lg:grid-cols-12">
-            <div className="lg:col-span-7">
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-12">
+            <div className="min-w-0 md:col-span-7">
               <SquadAgePotentialScatter
                 players={allClubPlayers}
                 lang={lang}
                 onInspectPlayer={onInspectPlayer}
               />
             </div>
-            <div className="lg:col-span-5">
+            <div className="min-w-0 md:col-span-5">
               <TacticalRadarChart
                 title={lang === 'id' ? 'Profil Atribut Skuad (6-Dimensi)' : 'Squad 6-Axis Attribute Profile'}
                 subtitle={
@@ -549,9 +549,9 @@ export const SquadView: React.FC<SquadViewProps> = ({
             </div>
           </div>
 
-          <div className="grid grid-cols-1 gap-3 lg:grid-cols-12">
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-12">
             {/* Positional Depth & Strength */}
-            <div className="rounded-xl border border-slate-800 bg-[#0A1222] p-3.5 lg:col-span-5">
+            <div className="min-w-0 rounded-xl border border-slate-800 bg-[#0A1222] p-3 md:col-span-5 lg:p-3.5">
               <div className="mb-3">
                 <h4 className="font-display text-xs font-bold text-slate-100">
                   {lang === 'id' ? 'Kedalaman & Kekuatan Per Lini' : 'Squad Depth & Line Strength'}
@@ -598,7 +598,7 @@ export const SquadView: React.FC<SquadViewProps> = ({
             </div>
 
             {/* Youth Pathway Tracker */}
-            <div className="rounded-xl border border-slate-800 bg-[#0A1222] p-3.5 lg:col-span-7">
+            <div className="min-w-0 rounded-xl border border-slate-800 bg-[#0A1222] p-3 md:col-span-7 lg:p-3.5">
               <div className="mb-2.5 flex items-center justify-between">
                 <div>
                   <h4 className="font-display text-xs font-bold text-slate-100">
@@ -690,8 +690,8 @@ export const SquadView: React.FC<SquadViewProps> = ({
           return (
             <div className="flex min-w-0 flex-col gap-4">
               {/* Top Captaincy & Auto-Assign Strip */}
-              <div className="grid grid-cols-1 gap-2.5 sm:gap-3 lg:grid-cols-12">
-                <div className="rounded-xl border border-slate-800 bg-[#0E172A] p-3 sm:p-4 lg:col-span-8">
+              <div className="grid grid-cols-1 gap-2.5 sm:gap-3 md:grid-cols-12">
+                <div className="min-w-0 rounded-xl border border-slate-800 bg-[#0E172A] p-3 sm:p-4 md:col-span-8">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div>
                       <h3 className="flex items-center gap-2 font-display text-sm font-bold text-white">
@@ -745,7 +745,7 @@ export const SquadView: React.FC<SquadViewProps> = ({
                   </div>
                 </div>
 
-                <div className="flex flex-col justify-between rounded-xl border border-slate-800 bg-[#0E172A] p-4 lg:col-span-4">
+                <div className="flex min-w-0 flex-col justify-between rounded-xl border border-slate-800 bg-[#0E172A] p-3 sm:p-4 md:col-span-4">
                   <div>
                     <h3 className="flex items-center gap-2 font-display text-sm font-bold text-white">
                       <Hash className="h-4 w-4 text-[#10B981]" />
@@ -935,9 +935,9 @@ export const SquadView: React.FC<SquadViewProps> = ({
         })()
       ) : squadTab === 'BEST_XI' ? (
         /* FM27 Best XI Pitch + Drag-and-Drop Captains Order Screen (Slide 07) */
-        <div className="grid min-w-0 grid-cols-1 gap-4 lg:grid-cols-12">
+        <div className="grid min-w-0 grid-cols-1 gap-3 md:grid-cols-12 lg:gap-4">
           {/* Left 7 Cols: Best XI Tactical Pitch */}
-          <div className="flex flex-col rounded-xl border border-slate-800 bg-[#0E172A] p-3 sm:p-4 lg:col-span-7">
+          <div className="flex min-w-0 flex-col rounded-xl border border-slate-800 bg-[#0E172A] p-3 sm:p-4 md:col-span-7">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
               <div>
                 <h3 className="font-display text-sm font-bold text-white">
@@ -1015,7 +1015,7 @@ export const SquadView: React.FC<SquadViewProps> = ({
           </div>
 
           {/* Right 5 Cols: FM27 Drag-and-Drop Captains Order Screen */}
-          <div className="flex flex-col rounded-xl border border-slate-800 bg-[#0E172A] p-4 lg:col-span-5">
+          <div className="flex min-w-0 flex-col rounded-xl border border-slate-800 bg-[#0E172A] p-3 sm:p-4 md:col-span-5">
             <div className="border-b border-slate-800 pb-3">
               <div className="flex items-center gap-2">
                 <Crown className="h-4 w-4 text-amber-400" />
@@ -1127,8 +1127,8 @@ export const SquadView: React.FC<SquadViewProps> = ({
         </div>
       ) : squadTab === 'DYNAMICS' ? (
         /* Modern Dressing Room: Opinions, Promises, Hierarchy & Interactive Team Meeting */
-        <div className="grid min-w-0 grid-cols-1 gap-4 lg:grid-cols-12">
-          <div className="flex flex-col gap-3 lg:col-span-7">
+        <div className="grid min-w-0 grid-cols-1 gap-3 md:grid-cols-12 lg:gap-4">
+          <div className="flex min-w-0 flex-col gap-3 md:col-span-7">
             {/* 3 Dynamics Pillars */}
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
               {[
@@ -1537,7 +1537,7 @@ export const SquadView: React.FC<SquadViewProps> = ({
           </div>
 
           {/* Right 5 cols: Multi-Step Interactive Team Meeting + Captain Voice + Meeting Log */}
-          <div className="flex flex-col gap-3 lg:col-span-5">
+          <div className="flex min-w-0 flex-col gap-3 md:col-span-5">
             <div className="rounded-xl border border-slate-800 bg-[#0E172A] p-4">
               <div className="flex items-center gap-2">
                 <Megaphone className="h-4 w-4 text-[#10B981]" />

@@ -76,3 +76,91 @@ export function indexPlayersByClub(
   }
   return map;
 }
+
+const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+
+/**
+ * Records a played match date for both clubs in O(1), keeping only the latest valid ISO date.
+ * Safe against duplicate calls or out-of-order traversal.
+ */
+export function recordPlayedMatchDate(
+  map: Map<string, string>,
+  homeClubId: string | undefined,
+  awayClubId: string | undefined,
+  dateISO: string | undefined,
+  maxDateISO?: string,
+): void {
+  if (!dateISO || !ISO_DATE_RE.test(dateISO)) return;
+  if (maxDateISO && ISO_DATE_RE.test(maxDateISO) && dateISO > maxDateISO) return;
+  if (homeClubId) {
+    const prev = map.get(homeClubId);
+    if (!prev || dateISO > prev) map.set(homeClubId, dateISO);
+  }
+  if (awayClubId) {
+    const prev = map.get(awayClubId);
+    if (!prev || dateISO > prev) map.set(awayClubId, dateISO);
+  }
+}
+
+/**
+ * Single source of truth for each club's latest ACTUALLY PLAYED match date
+ * across domestic league fixtures, cup competitions, and pre-season Piala Presiden.
+ * Never counts unplayed fixtures or dates newer than maxDateISO.
+ */
+export function buildLastPlayedMatchDateByClubMap(
+  career: Partial<Pick<CareerState, 'fixtures' | 'cups' | 'preSeason'>>,
+  maxDateISO?: string,
+): Map<string, string> {
+  const map = new Map<string, string>();
+  const cutoff = maxDateISO && ISO_DATE_RE.test(maxDateISO) ? maxDateISO : undefined;
+
+  // 1. Domestic league fixtures
+  for (const f of career.fixtures ?? []) {
+    if (!f || !f.played) continue;
+    recordPlayedMatchDate(map, f.homeClubId, f.awayClubId, f.date, cutoff);
+  }
+
+  // 2. Cup competitions (domestic, continental, super cup, etc.)
+  if (career.cups) {
+    for (const cup of Object.values(career.cups)) {
+      if (!cup || !Array.isArray(cup.matches)) continue;
+      for (const m of cup.matches) {
+        if (!m || !m.played) continue;
+        recordPlayedMatchDate(map, m.homeClubId, m.awayClubId, m.date, cutoff);
+      }
+    }
+  }
+
+  // 3. Pre-season Piala Presiden
+  const ppMatches = career.preSeason?.pialaPresiden?.matches;
+  if (Array.isArray(ppMatches)) {
+    for (const m of ppMatches) {
+      if (!m || !m.played) continue;
+      recordPlayedMatchDate(map, m.homeClubId, m.awayClubId, m.date, cutoff);
+    }
+  }
+
+  return map;
+}
+
+/**
+ * Returns non-negative rest days between a club's latest played match and targetDateISO.
+ * Returns fallback (default 7) if no valid history exists; clamped safely to [0, 60].
+ */
+export function getRestDaysFromLastMatchMap(
+  lastMatchByClub: Map<string, string>,
+  clubId: string | undefined,
+  targetDateISO: string | undefined,
+  fallback = 7,
+): number {
+  if (!clubId || !targetDateISO || !ISO_DATE_RE.test(targetDateISO)) return fallback;
+  const lastDate = lastMatchByClub.get(clubId);
+  if (!lastDate || !ISO_DATE_RE.test(lastDate)) return fallback;
+  const targetMs = Date.parse(`${targetDateISO}T00:00:00Z`);
+  const lastMs = Date.parse(`${lastDate}T00:00:00Z`);
+  if (!Number.isFinite(targetMs) || !Number.isFinite(lastMs)) return fallback;
+  const diffDays = Math.floor((targetMs - lastMs) / 86_400_000);
+  if (diffDays < 0) return 0;
+  return diffDays > 60 ? 60 : diffDays;
+}
+

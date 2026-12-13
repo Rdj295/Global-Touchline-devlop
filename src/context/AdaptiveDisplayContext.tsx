@@ -325,14 +325,14 @@ export const AdaptiveDisplayProvider: React.FC<{ children: React.ReactNode }> = 
     savePreferences(preferences);
   }, [preferences]);
 
-  // Effective density respects user choice, with gentle auto-compaction when enabled on tiny viewports
+  // Effective density respects user choice, with auto-compaction on compact & landscape-mobile viewports
   const effectiveDensity: DensityPreference = useMemo(() => {
     if (!preferences.enabled) return 'balanced';
-    if (preferences.density === 'balanced' && metrics.isCompactViewport) {
+    if (preferences.density === 'balanced' && (metrics.isCompactViewport || metrics.isLandscapeMobile)) {
       return 'compact';
     }
     return preferences.density;
-  }, [preferences.enabled, preferences.density, metrics.isCompactViewport]);
+  }, [preferences.enabled, preferences.density, metrics.isCompactViewport, metrics.isLandscapeMobile]);
 
   // Sync CSS custom properties and data attributes on <html>
   useEffect(() => {

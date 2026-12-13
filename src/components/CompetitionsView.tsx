@@ -1046,7 +1046,7 @@ export const CompetitionsView: React.FC<CompetitionsViewProps> = ({
                 )}
 
                 {cup.format === 'EAST_WEST_24' && cup.leaguePhaseStandings && (
-                  <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
+                  <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
                     {renderCompactStandingsTable(
                       lang === 'id' ? 'Wilayah Timur (12 Klub)' : 'East Region (12 Clubs)',
                       cup.leaguePhaseStandings.filter((r) => r.regionKey === 'EAST'),

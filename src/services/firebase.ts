@@ -17,10 +17,7 @@ function createFirestoreInstance(): Firestore {
       return initializeFirestore(
         app,
         {
-          experimentalForceLongPolling: true,
-          experimentalLongPollingOptions: {
-            timeoutSeconds: 20,
-          },
+          experimentalAutoDetectLongPolling: true,
         },
         firebaseConfig.firestoreDatabaseId,
       );
@@ -101,7 +98,7 @@ export async function testConnection(): Promise<void> {
       await getDocFromServer(doc(db, 'test', 'connection'));
     } catch (error) {
       if (error instanceof Error && error.message.includes('the client is offline')) {
-        console.error('Please check your Firebase configuration.');
+        console.warn('Firestore backend unreachable right now; operating in offline mode until connection recovers.');
       }
     }
   })();
