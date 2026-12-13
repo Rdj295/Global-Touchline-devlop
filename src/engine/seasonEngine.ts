@@ -31,7 +31,9 @@ import {
   canExecutePlayerDeal,
   deduplicateActiveLoans,
   getClubPrestigeLevel,
+  getPhilosophyRoleFitScore,
   getPositionCategory as getTransferPosCategory,
+  getSquadPositionBucket,
   hasWageBudgetHeadroom,
   isAIPositionCapReached,
   isClubTeamLeader,
@@ -3027,47 +3029,126 @@ function applyAttributeFocusBoost(p: Player) {
   syncAttributesToCaGain(p, 1);
 }
 
-function simulateAITransferActivity(career: CareerState) {
+export function computeAIBuyerUrgencyScore(
+  club: Club,
+  needs: ReturnType<typeof analyzeClubSquadNeeds>,
+  seniorPlayers: Player[],
+): number {
+  const seniorCount = seniorPlayers.length;
+  if (seniorCount >= 27) return 0;
+
+  let urgency = 0;
+
+  // 1. Granular position deficits & long-term injury gaps
+  let totalDeficit = 0;
+  let totalLongTermInj = 0;
+  let weakestStarterGap = 0;
+  for (const bucket of Object.values(needs.byBucket ?? {})) {
+    if (!bucket) continue;
+    totalDeficit += Math.max(0, bucket.deficit ?? 0);
+    totalLongTermInj += Math.max(0, bucket.longTermInjuredCount ?? 0);
+    if (Number.isFinite(bucket.weakestStarterCa)) {
+      const gap = Math.max(0, needs.top11AvgCa - bucket.weakestStarterCa);
+      if (gap > weakestStarterGap) weakestStarterGap = gap;
+    }
+  }
+  urgency += Math.min(48, totalDeficit * 12);
+  urgency += Math.min(32, totalLongTermInj * 14);
+  if ((needs.rbHealthyCount ?? 2) < 2) urgency += 10;
+  if ((needs.lbHealthyCount ?? 2) < 2) urgency += 10;
+
+  // 2. Thin senior squad depth
+  if (seniorCount < 18) urgency += 32;
+  else if (seniorCount < 21) urgency += 20;
+  else if (seniorCount < 23) urgency += 10;
+
+  // 3. Weakest starter quality gap relative to own squad core
+  urgency += Math.min(18, weakestStarterGap * 1.6);
+
+  // 4. Modest readiness modifier (never favors rich/high-rep clubs just for wealth)
+  const hasTransferBudget = safeNonNegMoney(club.finances?.transferBudget) >= 25_000_000;
+  if (!hasTransferBudget) urgency = Math.round(urgency * 0.65);
+
+  return Math.max(0, Math.round(urgency));
+}
+
+export function simulateAITransferActivity(career: CareerState) {
   const aiClubs = Object.values(career.clubs).filter((c) => c.id !== career.userClubId);
   if (aiClubs.length === 0) return;
 
   const playersByClub = indexPlayersByClub(career.players);
 
-  // 1. Proactive AI Free Agent Signing Sweep: during transfer windows, clubs with squad gaps
-  // actively sign unattached Free Agents (CA >= 60) so top out-of-contract players don't sit idle all season.
+  // Precompute squad & need profiles ONCE per cycle for eligible AI clubs
+  const seniorByClub = new Map<string, Player[]>();
+  const needsByClub = new Map<string, ReturnType<typeof analyzeClubSquadNeeds>>();
+  const clubUrgencyList: Array<{ item: Club; score: number }> = [];
+  for (let i = 0; i < aiClubs.length; i++) {
+    const c = aiClubs[i];
+    const senior = (playersByClub.get(c.id) ?? []).filter((pl) => pl && !pl.isAcademy);
+    seniorByClub.set(c.id, senior);
+    if (senior.length >= 27) continue;
+    const needs = analyzeClubSquadNeeds(c, career.players, senior);
+    needsByClub.set(c.id, needs);
+    const urgency = computeAIBuyerUrgencyScore(c, needs, senior);
+    if (urgency >= 12) {
+      clubUrgencyList.push({ item: c, score: urgency });
+    }
+  }
+  clubUrgencyList.sort((a, b) => b.score - a.score);
+
+  // 1. Proactive AI Free Agent Signing Sweep (scaled proportionally to world size)
   const freeAgents = (playersByClub.get(null) ?? [])
     .filter((p) => !p.isAcademy && p.ca >= 60 && !p.transferLockedUntilWindowEnd)
     .sort((a, b) => b.ca - a.ca || b.dynamicPa - a.dynamicPa);
 
   if (freeAgents.length > 0 && (career.transferWindowOpen || freeAgents[0].ca >= 72)) {
-    const maxFreeSignings = career.transferWindowOpen ? 6 : 2;
-    const scanLimit = career.transferWindowOpen ? Math.min(freeAgents.length, 24) : Math.min(freeAgents.length, 10);
+    const maxFreeSignings = career.transferWindowOpen
+      ? clamp(Math.round(aiClubs.length / 36), 2, 8)
+      : clamp(Math.round(aiClubs.length / 120), 1, 3);
+    const scanLimit = career.transferWindowOpen
+      ? Math.min(freeAgents.length, 32)
+      : Math.min(freeAgents.length, 12);
     let signedFree = 0;
 
     for (let f = 0; f < scanLimit && signedFree < maxFreeSignings; f++) {
       const fa = freeAgents[f];
-      // High-CA free agents are snapped up rapidly; CA 60+ free agents get swept during open windows
       const signChance = career.transferWindowOpen
         ? fa.ca >= 72
-          ? 0.92
+          ? 0.94
           : fa.ca >= 66
-          ? 0.78
-          : 0.58
+          ? 0.82
+          : 0.65
         : fa.ca >= 74
-        ? 0.75
-        : 0.45;
+        ? 0.78
+        : 0.5;
       if (Math.random() > signChance) continue;
 
       const natLower = (fa.nationality || '').toLowerCase();
+      const faCat = getTransferPosCategory(fa.position);
+      const faBucket = getSquadPositionBucket(fa.position);
       let bestBuyer: Club | null = null;
       let bestScore = -1e9;
-      // Fast strided sample of up to 64 AI clubs for realistic squad-gap matching
-      const step = Math.max(1, Math.floor(aiClubs.length / 64));
+
+      // Evaluate highest-need clubs first + strided sample across remaining clubs
+      const candidateBuyers: Club[] = [];
+      const seenBuyerIds = new Set<string>();
+      const topNeedCount = Math.min(36, clubUrgencyList.length);
+      for (let k = 0; k < topNeedCount; k++) {
+        const c = clubUrgencyList[k].item;
+        candidateBuyers.push(c);
+        seenBuyerIds.add(c.id);
+      }
+      const step = Math.max(1, Math.floor(aiClubs.length / 48));
       const offset = Math.floor(Math.random() * step);
       for (let idx = offset; idx < aiClubs.length; idx += step) {
         const c = aiClubs[idx];
+        if (!seenBuyerIds.has(c.id)) candidateBuyers.push(c);
+      }
+
+      for (const c of candidateBuyers) {
         const squad = playersByClub.get(c.id) ?? [];
-        const seniorCount = squad.filter((pl) => !pl.isAcademy).length;
+        const seniorSquad = seniorByClub.get(c.id) ?? squad.filter((pl) => !pl.isAcademy);
+        const seniorCount = seniorSquad.length;
         if (seniorCount >= 26) continue;
         // Enforce strict AI Squad Position Cap (max 3 GK, 5 CB, 4 FB, 6 CM/DM, 4 Wingers, 4 ST)
         if (isAIPositionCapReached(c, fa.position, squad)) continue;
@@ -3077,11 +3158,46 @@ function simulateAITransferActivity(career: CareerState) {
         const safeWageBudget = safeNonNegMoney(c.finances.wageBudgetWeekly);
         if (safeWageBudget > 0 && wageOffer > safeWageBudget * 0.24) continue;
 
-        const sameNat = (c.country || '').toLowerCase() === natLower || (natLower === 'indonesia' && c.nationId === 'IDN');
-        const posCount = squad.filter((pl) => !pl.isAcademy && pl.position === fa.position).length;
-        const posNeedBonus = posCount === 0 ? 28 : posCount === 1 ? 20 : posCount === 2 ? 7 : -6;
-        const thinSquadBonus = seniorCount < 21 ? 14 : seniorCount < 23 ? 7 : 0;
-        const score = (sameNat ? 20 : 0) + (18 - repDiff * 1.1) + posNeedBonus + thinSquadBonus + Math.random() * 8;
+        const cNeeds = needsByClub.get(c.id) ?? analyzeClubSquadNeeds(c, career.players, seniorSquad);
+        if (!hasWageBudgetHeadroom(c, wageOffer, cNeeds)) continue;
+
+        const sameNat =
+          (c.country || '').toLowerCase() === natLower ||
+          (natLower === 'indonesia' && c.nationId === 'IDN');
+        const bucketNeed = cNeeds.byBucket[faBucket];
+        const catNeed = cNeeds.byCategory[faCat];
+        const posCount = seniorSquad.filter((pl) => pl.position === fa.position).length;
+        const posNeedBonus =
+          bucketNeed && bucketNeed.deficit > 0
+            ? 24 + Math.min(12, bucketNeed.deficit * 6)
+            : posCount === 0
+            ? 24
+            : posCount === 1
+            ? 16
+            : posCount === 2
+            ? 6
+            : -8;
+        const injGapBonus = (bucketNeed?.longTermInjuredCount ?? 0) > 0 ? 14 : 0;
+        const weakestStarter = Math.min(
+          catNeed?.weakestStarterCa ?? c.reputation,
+          bucketNeed?.weakestStarterCa ?? c.reputation,
+        );
+        const caUpgrade = fa.ca - weakestStarter;
+        const upgradeBonus = caUpgrade > 0 ? Math.min(20, caUpgrade * 3.2) : Math.max(-8, caUpgrade * 1.2);
+        const thinSquadBonus = seniorCount < 20 ? 16 : seniorCount < 22 ? 9 : seniorCount < 24 ? 3 : 0;
+        const philBonus = getPhilosophyRoleFitScore(c, fa);
+
+        // Minimal randomness (0..1.5) so football need, fit, and finances drive the move
+        const score =
+          (sameNat ? 16 : 0) +
+          (14 - repDiff * 0.9) +
+          posNeedBonus +
+          injGapBonus +
+          upgradeBonus +
+          thinSquadBonus +
+          philBonus +
+          Math.random() * 1.5;
+
         if (score > bestScore) {
           bestScore = score;
           bestBuyer = c;
@@ -3107,6 +3223,9 @@ function simulateAITransferActivity(career: CareerState) {
 
       buyerBucket.push(fa);
       playersByClub.set(bestBuyer.id, buyerBucket);
+      const updatedBuyerSenior = buyerBucket.filter((pl) => !pl.isAcademy);
+      seniorByClub.set(bestBuyer.id, updatedBuyerSenior);
+      needsByClub.delete(bestBuyer.id);
       bestBuyer.tactics = buildAutoTactics(
         bestBuyer.tactics.formation,
         buyerBucket,
@@ -3131,34 +3250,66 @@ function simulateAITransferActivity(career: CareerState) {
     }
   }
 
-  // 2. Club-to-club AI transfers (fast strided candidate scan instead of scanning all 11,000+ players 3x)
+  // 2. Club-to-club AI transfers (need-prioritized buyers, world-size proportional caps, smart candidate pool)
   const allClubPlayers: Player[] = [];
+  const priorityPool: Player[] = [];
   for (const [cid, list] of playersByClub.entries()) {
     if (cid === null || cid === career.userClubId) continue;
     for (let j = 0; j < list.length; j++) {
-      if (!list[j].isAcademy) allClubPlayers.push(list[j]);
+      const pl = list[j];
+      if (!pl || pl.isAcademy) continue;
+      allClubPlayers.push(pl);
+      if (pl.transferListed || pl.loanListed || (pl.contractYears ?? 3) <= 1) {
+        priorityPool.push(pl);
+      }
     }
   }
 
-  const eventsToCreate = career.transferWindowOpen ? 3 : 1;
-  const sampleStride = Math.max(1, Math.floor(allClubPlayers.length / 750));
+  const eventsToCreate = career.transferWindowOpen
+    ? clamp(Math.round(aiClubs.length / 28), 2, 10)
+    : clamp(Math.round(aiClubs.length / 110), 1, 3);
+  const sampleStride = Math.max(1, Math.floor(allClubPlayers.length / 450));
+  const usedBuyersThisCycle = new Set<string>();
 
   for (let i = 0; i < eventsToCreate; i++) {
-    const buyer = aiClubs[Math.floor(Math.random() * aiClubs.length)];
+    const remainingPool = clubUrgencyList.filter((entry) => !usedBuyersThisCycle.has(entry.item.id));
+    if (remainingPool.length === 0) break;
+
+    const buyer = pickWeightedTransferCandidate(remainingPool, Math.min(20, remainingPool.length));
     if (!buyer) continue;
+    usedBuyersThisCycle.add(buyer.id);
 
     const buyerSenior = (playersByClub.get(buyer.id) ?? []).filter((pl) => pl && !pl.isAcademy);
     if (buyerSenior.length >= 27) continue;
-    const buyerNeeds = analyzeClubSquadNeeds(buyer, career.players, buyerSenior);
+    const buyerNeeds = needsByClub.get(buyer.id) ?? analyzeClubSquadNeeds(buyer, career.players, buyerSenior);
     const scoredCandidates: Array<{ item: Player; score: number }> = [];
-    const startOffset = Math.floor(Math.random() * sampleStride);
-    const maxCandidateChecks = 500;
+    const seenCandidateIds = new Set<string>();
+    const maxCandidateChecks = 600;
     let checked = 0;
 
-    for (let idx = startOffset; idx < allClubPlayers.length && checked < maxCandidateChecks; idx += sampleStride) {
+    // Scan priority pool (transfer-listed, loan-listed, expiring contract) first
+    const prioStart = priorityPool.length > 0 ? Math.floor(Math.random() * priorityPool.length) : 0;
+    const prioLimit = Math.min(priorityPool.length, 260);
+    for (let k = 0; k < prioLimit && checked < maxCandidateChecks; k++) {
+      const p = priorityPool[(prioStart + k) % priorityPool.length];
+      if (!p || seenCandidateIds.has(p.id)) continue;
+      seenCandidateIds.add(p.id);
       checked++;
+      if (!isRealisticAITransferTarget(buyer, p, career, buyerNeeds)) continue;
+      scoredCandidates.push({
+        item: p,
+        score: scoreAITransferTarget(buyer, p, career, buyerNeeds),
+      });
+    }
+
+    // Complement with strided scan across general club players
+    const startOffset = Math.floor(Math.random() * sampleStride);
+    for (let idx = startOffset; idx < allClubPlayers.length && checked < maxCandidateChecks; idx += sampleStride) {
       const p = allClubPlayers[idx];
-      if (!p || !isRealisticAITransferTarget(buyer, p, career, buyerNeeds)) continue;
+      if (!p || seenCandidateIds.has(p.id)) continue;
+      seenCandidateIds.add(p.id);
+      checked++;
+      if (!isRealisticAITransferTarget(buyer, p, career, buyerNeeds)) continue;
       scoredCandidates.push({
         item: p,
         score: scoreAITransferTarget(buyer, p, career, buyerNeeds),

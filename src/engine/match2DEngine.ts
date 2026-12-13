@@ -1324,6 +1324,52 @@ export class Match2DEngine {
     if (options?.userSide) this.userSide = options.userSide;
 
     // Feed AI World Manager's tacticalStyle & tendencies into opposing AI match setup
+    // plus subtle opponent-strength adaptation that preserves manager identity.
+    const estimateMatchSideStrength = (club: Club, tactics: TacticsConfig, isHome: boolean): number => {
+      const slotPlayers = (tactics?.slots ?? [])
+        .map((s) => (s.playerId ? allPlayers[s.playerId] : undefined))
+        .filter((p): p is Player => Boolean(p));
+      const baseCa =
+        slotPlayers.length > 0
+          ? slotPlayers.reduce((sum, p) => sum + safeFinite(p.ca, 60), 0) / slotPlayers.length
+          : clamp(safeFinite(club?.reputation, 50) * 0.7, 20, 95);
+      const avgMorale =
+        slotPlayers.length > 0
+          ? slotPlayers.reduce((sum, p) => sum + safeFinite(p.morale, 70), 0) / slotPlayers.length
+          : 70;
+      const fam = safeFinite(tactics?.familiarity, 70);
+      const homeAdv = isHome && fixture?.cupRound !== 'FINAL' ? 3.4 : 0;
+      return clamp(baseCa * 0.85 + avgMorale * 0.12 + fam * 0.05 + homeAdv, 20, 120);
+    };
+
+    const shiftMentality = (m: Mentality, delta: -1 | 0 | 1): Mentality => {
+      const ladder: Mentality[] = ['Very Defensive', 'Defensive', 'Balanced', 'Positive', 'Attacking'];
+      const idx = ladder.indexOf(m);
+      if (idx === -1) return m;
+      return ladder[clamp(idx + delta, 0, ladder.length - 1)];
+    };
+    const shiftLine = (
+      line: 'Low' | 'Standard' | 'High',
+      delta: -1 | 0 | 1,
+    ): 'Low' | 'Standard' | 'High' => {
+      const ladder: Array<'Low' | 'Standard' | 'High'> = ['Low', 'Standard', 'High'];
+      const idx = ladder.indexOf(line);
+      if (idx === -1) return line;
+      return ladder[clamp(idx + delta, 0, ladder.length - 1)];
+    };
+    const shiftPress = (
+      p: 'Low' | 'Standard' | 'High' | 'Urgent',
+      delta: -1 | 0 | 1,
+    ): 'Low' | 'Standard' | 'High' | 'Urgent' => {
+      const ladder: Array<'Low' | 'Standard' | 'High' | 'Urgent'> = ['Low', 'Standard', 'High', 'Urgent'];
+      const idx = ladder.indexOf(p);
+      if (idx === -1) return p;
+      return ladder[clamp(idx + delta, 0, ladder.length - 1)];
+    };
+
+    const homeEstStr = estimateMatchSideStrength(homeClub, this.homeTactics, true);
+    const awayEstStr = estimateMatchSideStrength(awayClub, this.awayTactics, false);
+
     const applyAiManagerIdentity = (side: 'home' | 'away') => {
       if (options?.userSide && options.userSide === side) return;
       const club = side === 'home' ? homeClub : awayClub;
@@ -1335,10 +1381,34 @@ export class Match2DEngine {
         coach.attackingTendency,
         coach.pressingIntensity,
       );
-      targetTactics.teamInstructions = {
+      const nextTi = {
         ...targetTactics.teamInstructions,
         ...styleOverrides,
       };
+      const adapt = computeOpponentTacticalAdaptation(
+        side === 'home' ? homeEstStr : awayEstStr,
+        side === 'home' ? awayEstStr : homeEstStr,
+        side === 'home',
+        coach.tacticalStyle,
+      );
+      if (adapt.role !== 'EVEN') {
+        if (adapt.mentalityShift !== 0) {
+          nextTi.mentality = shiftMentality(nextTi.mentality, adapt.mentalityShift);
+        }
+        if (adapt.lineShift !== 0) {
+          nextTi.defensiveLine = shiftLine(nextTi.defensiveLine, adapt.lineShift);
+        }
+        if (adapt.pressShift !== 0) {
+          nextTi.pressing = shiftPress(nextTi.pressing, adapt.pressShift);
+        }
+        if (adapt.preferCounter) {
+          nextTi.counterAttack = true;
+        }
+        if (adapt.preferPossession) {
+          nextTi.regroup = false;
+        }
+      }
+      targetTactics.teamInstructions = nextTi;
     };
     applyAiManagerIdentity('home');
     applyAiManagerIdentity('away');
@@ -12843,6 +12913,286 @@ export interface AvailableMatchXIResult {
   unavailableIds: string[];
   availableCount: number;
   usedFallback: boolean;
+  selectedFormation?: FormationId;
+  formationSwitched?: boolean;
+  outOfPositionCount?: number;
+}
+
+export interface OpponentTacticalAdaptation {
+  role: 'UNDERDOG' | 'FAVORITE' | 'EVEN';
+  strengthGap: number;
+  attackDelta: number;
+  defDelta: number;
+  mentalityShift: -1 | 0 | 1;
+  lineShift: -1 | 0 | 1;
+  pressShift: -1 | 0 | 1;
+  preferCounter: boolean;
+  preferPossession: boolean;
+}
+
+const AI_STYLE_FORMATION_PREFERENCES: Record<string, FormationId[]> = {
+  Gegenpress: ['4-2-3-1', '4-3-3', '3-4-2-1', '4-2-2-2'],
+  'Tiki-Taka': ['4-3-3', '3-2-4-1', '4-2-3-1'],
+  'Vertical Possession': ['4-2-3-1', '4-3-3', '3-4-2-1', '4-1-4-1'],
+  'Wing Play': ['4-3-3', '4-4-2', '4-2-3-1', '3-5-2'],
+  'Low-Block Counter': ['3-5-2', '5-3-2', '4-4-2', '4-1-4-1'],
+  Catenaccio: ['5-3-2', '3-5-2', '4-1-4-1', '4-4-2'],
+  'Direct Counter': ['3-5-2', '4-4-2', '4-2-3-1', '4-3-3'],
+  Balanced: ['4-2-3-1', '4-3-3', '4-4-2', '4-1-4-1'],
+};
+
+const AI_FALLBACK_CANDIDATE_FORMATIONS: FormationId[] = [
+  '4-2-3-1',
+  '4-3-3',
+  '4-4-2',
+  '3-5-2',
+  '5-3-2',
+  '3-4-2-1',
+  '4-1-4-1',
+  '4-2-2-2',
+  '4-4-2 Diamond',
+];
+
+/**
+ * Shared opponent-strength tactical adaptation helper used by both Match2D and QuickSim.
+ * Produces bounded, style-preserving adjustments without erasing manager identity.
+ */
+export function computeOpponentTacticalAdaptation(
+  selfStrength: number,
+  oppStrength: number,
+  isHome: boolean,
+  tacticalStyle?: string,
+): OpponentTacticalAdaptation {
+  const strengthGap = selfStrength - oppStrength;
+  const st = tacticalStyle ?? 'Balanced';
+  const isProactiveStyle =
+    st === 'Gegenpress' || st === 'Tiki-Taka' || st === 'Vertical Possession' || st === 'Wing Play';
+  const isCautiousStyle = st === 'Catenaccio' || st === 'Low-Block Counter';
+
+  // Evenly matched sides keep their coach's exact tactical profile
+  if (Math.abs(strengthGap) < 5.5) {
+    return {
+      role: 'EVEN',
+      strengthGap,
+      attackDelta: 0,
+      defDelta: 0,
+      mentalityShift: 0,
+      lineShift: 0,
+      pressShift: 0,
+      preferCounter: false,
+      preferPossession: false,
+    };
+  }
+
+  if (strengthGap <= -5.5) {
+    const severity = clamp((-strengthGap - 5.5) / 14, 0.25, 1.0);
+    const venueFactor = isHome ? 0.82 : 1.0;
+    const scale = severity * venueFactor;
+    // Proactive coaches dial back risk slightly rather than turning into pure Catenaccio
+    const attackDelta = isCautiousStyle
+      ? -0.04 * scale
+      : isProactiveStyle
+      ? -0.08 * scale
+      : -0.06 * scale;
+    const defDelta = isCautiousStyle
+      ? -0.14 * scale
+      : isProactiveStyle
+      ? -0.09 * scale
+      : -0.11 * scale;
+    return {
+      role: 'UNDERDOG',
+      strengthGap,
+      attackDelta: Number(attackDelta.toFixed(4)),
+      defDelta: Number(defDelta.toFixed(4)),
+      mentalityShift: -1,
+      lineShift: -1,
+      pressShift: isProactiveStyle && severity < 0.7 ? 0 : -1,
+      preferCounter: true,
+      preferPossession: false,
+    };
+  }
+
+  // Favorite (strengthGap >= 5.5)
+  const severity = clamp((strengthGap - 5.5) / 14, 0.25, 1.0);
+  const venueFactor = isHome ? 1.0 : 0.85;
+  const scale = severity * venueFactor;
+  const attackDelta = isCautiousStyle
+    ? 0.06 * scale
+    : isProactiveStyle
+    ? 0.12 * scale
+    : 0.09 * scale;
+  const defDelta = isCautiousStyle
+    ? 0.01 * scale
+    : isProactiveStyle
+    ? 0.04 * scale
+    : 0.025 * scale;
+  return {
+    role: 'FAVORITE',
+    strengthGap,
+    attackDelta: Number(attackDelta.toFixed(4)),
+    defDelta: Number(defDelta.toFixed(4)),
+    mentalityShift: 1,
+    lineShift: isCautiousStyle && severity < 0.65 ? 0 : 1,
+    pressShift: isCautiousStyle ? 0 : 1,
+    preferCounter: false,
+    preferPossession: true,
+  };
+}
+
+export interface SquadAwareFormationResult {
+  formation: FormationId;
+  slots: Club['tactics']['slots'];
+  switched: boolean;
+  currentOutOfPosition: number;
+  selectedOutOfPosition: number;
+}
+
+/**
+ * Evaluates whether an AI club's current formation suffers a genuine structural deficit
+ * among healthy available players and selects a stable, style-aligned alternative only when
+ * it meaningfully reduces out-of-position assignments or improves squad quality fit.
+ */
+export function selectSquadAwareAIFormation(
+  club: Club,
+  available: Player[],
+  conditionFactorFn?: (p: Player) => number,
+): SquadAwareFormationResult {
+  const currentFormation: FormationId = (club?.tactics?.formation ?? '4-2-3-1') as FormationId;
+  const currentSlots = Array.isArray(club?.tactics?.slots) ? club.tactics.slots.slice(0, 11) : [];
+  const baseResult: SquadAwareFormationResult = {
+    formation: currentFormation,
+    slots: currentSlots,
+    switched: false,
+    currentOutOfPosition: 0,
+    selectedOutOfPosition: 0,
+  };
+
+  if (available.length < 11) return baseResult;
+
+  const evalSlots = (slotDefs: Array<{ position: Position }>): {
+    totalScore: number;
+    outOfPosition: number;
+    missingKeySlots: number;
+  } => {
+    const ordered = slotDefs
+      .map((s, idx) => ({ pos: s.position, idx }))
+      .sort((a, b) => {
+        const aGk = a.pos === 'GK' ? 0 : 1;
+        const bGk = b.pos === 'GK' ? 0 : 1;
+        return aGk - bGk || a.idx - b.idx;
+      });
+    const used = new Set<string>();
+    let totalScore = 0;
+    let outOfPosition = 0;
+    let missingKeySlots = 0;
+
+    for (const { pos } of ordered) {
+      let best: Player | null = null;
+      let bestScore = -Infinity;
+      let bestSuit = 0;
+      for (const p of available) {
+        if (used.has(p.id)) continue;
+        const sec = Array.isArray(p.secondaryPositions) ? p.secondaryPositions : [];
+        const suit = getPositionSuitability(p.position, sec, pos);
+        const cond = conditionFactorFn ? conditionFactorFn(p) : 1.0;
+        const s = safeFinite(p.ca, 60) * suit * cond;
+        if (s > bestScore) {
+          best = p;
+          bestScore = s;
+          bestSuit = suit;
+        }
+      }
+      if (best) {
+        used.add(best.id);
+        totalScore += bestScore;
+        if (bestSuit < 0.72) outOfPosition += 1;
+        if (
+          bestSuit < 0.6 &&
+          (pos === 'GK' || pos === 'ST' || pos === 'CB' || pos === 'LW' || pos === 'RW')
+        ) {
+          missingKeySlots += 1;
+        }
+      }
+    }
+    return { totalScore, outOfPosition, missingKeySlots };
+  };
+
+  const currentTemplate = currentSlots.length === 11 ? currentSlots : FORMATIONS[currentFormation] ?? FORMATIONS['4-2-3-1'];
+  const currentEval = evalSlots(currentTemplate);
+  baseResult.currentOutOfPosition = currentEval.outOfPosition;
+  baseResult.selectedOutOfPosition = currentEval.outOfPosition;
+
+  // Hysteresis: do not touch formation unless there is a real positional deficit
+  if (currentEval.outOfPosition < 2 && currentEval.missingKeySlots < 1) {
+    return baseResult;
+  }
+
+  const stylePrefs = AI_STYLE_FORMATION_PREFERENCES[club?.headCoach?.tacticalStyle ?? ''] ?? [];
+  const candidateSet = new Set<FormationId>([...stylePrefs, ...AI_FALLBACK_CANDIDATE_FORMATIONS]);
+  candidateSet.delete(currentFormation);
+
+  let bestFormation: FormationId | null = null;
+  let bestAdjustedScore = currentEval.totalScore;
+  let bestOutOfPos = currentEval.outOfPosition;
+  let bestMissingKey = currentEval.missingKeySlots;
+  let bestRawScore = currentEval.totalScore;
+
+  for (const form of candidateSet) {
+    const tpl = FORMATIONS[form];
+    if (!tpl || tpl.length < 11) continue;
+    const ev = evalSlots(tpl);
+    const styleBonus = stylePrefs.includes(form) ? 18 : 0;
+    const adjustedScore = ev.totalScore + styleBonus;
+
+    const reducesMismatch =
+      ev.outOfPosition < currentEval.outOfPosition || ev.missingKeySlots < currentEval.missingKeySlots;
+    if (!reducesMismatch) continue;
+
+    // Require clear improvement (avoid flapping between nearly identical shapes)
+    const meaningfullyBetter =
+      ev.outOfPosition <= currentEval.outOfPosition - 2 ||
+      (ev.missingKeySlots < currentEval.missingKeySlots && ev.totalScore >= currentEval.totalScore - 4) ||
+      adjustedScore >= currentEval.totalScore + 18;
+
+    if (
+      meaningfullyBetter &&
+      (ev.outOfPosition < bestOutOfPos ||
+        (ev.outOfPosition === bestOutOfPos && adjustedScore > bestAdjustedScore))
+    ) {
+      bestFormation = form;
+      bestAdjustedScore = adjustedScore;
+      bestOutOfPos = ev.outOfPosition;
+      bestMissingKey = ev.missingKeySlots;
+      bestRawScore = ev.totalScore;
+    }
+  }
+
+  if (!bestFormation) return baseResult;
+
+  // Guard against picking an option that drops total quality drastically without fixing a key gap
+  if (bestMissingKey >= currentEval.missingKeySlots && bestRawScore < currentEval.totalScore - 10) {
+    return baseResult;
+  }
+
+  const nextTemplates = FORMATIONS[bestFormation];
+  const nextSlots = nextTemplates.map((tpl, idx) => ({
+    slotIndex: idx,
+    position: tpl.position,
+    x: tpl.x,
+    y: tpl.y,
+    role: tpl.defaultRole,
+    duty: tpl.defaultDuty,
+    playerId: null as string | null,
+    instructions: { ...DEFAULT_PLAYER_INSTRUCTIONS },
+  }));
+
+  return {
+    formation: bestFormation,
+    slots: nextSlots,
+    switched: true,
+    currentOutOfPosition: currentEval.outOfPosition,
+    selectedOutOfPosition: bestOutOfPos,
+  };
 }
 
 /**
@@ -12856,6 +13206,7 @@ export function resolveAvailableMatchXI(
   options?: {
     restDaysSinceLastMatch?: number;
     consecutiveStartsByPlayer?: Record<string, number>;
+    allowFormationFallback?: boolean;
   },
 ): AvailableMatchXIResult {
   const seenIds = new Set<string>();
@@ -12913,13 +13264,62 @@ export function resolveAvailableMatchXI(
     return base * fatigueRotFactor;
   };
 
-  const scoreForSlot = (p: Player, slotPos: Position, preferredPlayerId?: string | null): number => {
+  // Optional squad-aware formation fallback (AI clubs only; never mutates club.tactics)
+  let selectedFormation: FormationId = (club?.tactics?.formation ?? '4-2-3-1') as FormationId;
+  let formationSwitched = false;
+  let slots = Array.isArray(club?.tactics?.slots) ? club.tactics.slots.slice(0, 11) : [];
+  if (options?.allowFormationFallback) {
+    const formCheck = selectSquadAwareAIFormation(club, available, computeConditionFactor);
+    if (formCheck.switched) {
+      selectedFormation = formCheck.formation;
+      slots = formCheck.slots;
+      formationSwitched = true;
+    }
+  }
+
+  // Gentle U-21 wonderkid tiebreaker using dynamicPa without overriding much better seniors
+  const getWonderkidTiebreaker = (p: Player, suitability: number, condFactor: number): number => {
+    const age = safeFinite(p.age, 25);
+    if (age > 21 || suitability < 0.85 || condFactor < 0.85) return 0;
+    const ca = safeFinite(p.ca, 60);
+    const pot = safeFinite(p.dynamicPa, ca);
+    const upside = pot - ca;
+    if (upside < 10) return 0;
+    const ageWeight = age <= 19 ? 1.15 : 1.0;
+    return clamp((upside - 6) * 0.17 * ageWeight, 0.5, 2.8);
+  };
+
+  const scoreForSlot = (
+    p: Player,
+    slotPos: Position,
+    slotRole?: PlayerRole,
+    preferredPlayerId?: string | null,
+  ): number => {
     const secondary = Array.isArray(p.secondaryPositions) ? p.secondaryPositions : [];
     const suitability = getPositionSuitability(p.position, secondary, slotPos);
     const ca = safeFinite(p.ca, 60);
     const condFactor = computeConditionFactor(p);
+
+    // Integrate non-duplicated core components of evaluatePlayerRoleIntelligence()
+    // (attributeFit, roleFamiliarity, tacticalSynergy) so positionFit and fitness are NOT double-counted.
+    let roleMod = 1.0;
+    if (slotRole && p.attributes && suitability >= 0.45) {
+      const roleEval = evaluatePlayerRoleIntelligence(
+        p,
+        slotRole,
+        slotPos,
+        club?.tactics?.teamInstructions,
+      );
+      const roleCoreFit =
+        roleEval.attributeFit * 0.62 +
+        roleEval.roleFamiliarity * 0.24 +
+        roleEval.tacticalSynergy * 0.14;
+      roleMod = clamp(1.0 + (roleCoreFit - 65) * 0.0028, 0.89, 1.09);
+    }
+
     const slotBonus = preferredPlayerId && p.id === preferredPlayerId ? 2.5 : 0;
-    return ca * suitability * condFactor + slotBonus;
+    const youthTiebreaker = getWonderkidTiebreaker(p, suitability, condFactor);
+    return ca * suitability * condFactor * roleMod + slotBonus + youthTiebreaker;
   };
 
   const compareGeneral = (a: Player, b: Player): number => {
@@ -12931,7 +13331,6 @@ export function resolveAvailableMatchXI(
     return a.id.localeCompare(b.id);
   };
 
-  const slots = Array.isArray(club?.tactics?.slots) ? club.tactics.slots.slice(0, 11) : [];
   // Prioritize GK slots first so outfield slots never steal the goalkeeper
   const orderedSlotEntries = slots
     .map((slot, index) => ({ slot, index }))
@@ -12943,6 +13342,7 @@ export function resolveAvailableMatchXI(
 
   const usedIds = new Set<string>();
   const startersBySlotIndex = new Map<number, Player>();
+  let outOfPositionCount = 0;
 
   for (const { slot, index } of orderedSlotEntries) {
     if (!slot?.position) continue;
@@ -12951,7 +13351,7 @@ export function resolveAvailableMatchXI(
 
     for (const p of available) {
       if (usedIds.has(p.id)) continue;
-      const s = scoreForSlot(p, slot.position, slot.playerId);
+      const s = scoreForSlot(p, slot.position, slot.role, slot.playerId);
       if (
         s > bestScore ||
         (s === bestScore && best && (
@@ -12967,6 +13367,10 @@ export function resolveAvailableMatchXI(
     if (best) {
       usedIds.add(best.id);
       startersBySlotIndex.set(index, best);
+      const bestSec = Array.isArray(best.secondaryPositions) ? best.secondaryPositions : [];
+      if (getPositionSuitability(best.position, bestSec, slot.position) < 0.72) {
+        outOfPositionCount += 1;
+      }
     }
   }
 
@@ -13007,6 +13411,9 @@ export function resolveAvailableMatchXI(
     unavailableIds,
     availableCount: available.length,
     usedFallback: starters.length < 11,
+    selectedFormation,
+    formationSwitched,
+    outOfPositionCount,
   };
 }
 
@@ -13461,13 +13868,46 @@ export function quickSimMatch(
   const homeResolved = resolveAvailableMatchXI(homeClub, homePlayers, {
     restDaysSinceLastMatch: rotationContext?.homeRestDays,
     consecutiveStartsByPlayer: rotationContext?.consecutiveStartsByPlayer,
+    allowFormationFallback: true,
   });
   const awayResolved = resolveAvailableMatchXI(awayClub, awayPlayers, {
     restDaysSinceLastMatch: rotationContext?.awayRestDays,
     consecutiveStartsByPlayer: rotationContext?.consecutiveStartsByPlayer,
+    allowFormationFallback: true,
   });
   const homeXI = homeResolved.starters;
   const awayXI = awayResolved.starters;
+
+  const computeConditionStrengthMod = (xi: Player[]): number => {
+    const avgFit = clamp(
+      xi.reduce((sum, p) => sum + safeFinite(p.fitness, 85), 0) / xi.length,
+      0,
+      100,
+    );
+    const avgSharp = clamp(
+      xi.reduce((sum, p) => sum + safeFinite(p.sharpness, 75), 0) / xi.length,
+      0,
+      100,
+    );
+
+    // Gradual fitness modifier centered at 90 (peak +1.0, meaningful fatigue penalty below 80/70, clamped -8.0..+1.0)
+    const fitMod =
+      avgFit >= 90
+        ? clamp((avgFit - 90) * 0.1, 0, 1.0)
+        : avgFit >= 80
+        ? (avgFit - 90) * 0.14
+        : avgFit >= 70
+        ? -1.4 + (avgFit - 80) * 0.22
+        : clamp(-3.6 + (avgFit - 70) * 0.28, -8.0, -3.6);
+
+    // Smaller sharpness modifier centered at 75 (clamped -3.0..+1.5) so sharpness matters less than fitness
+    const sharpMod =
+      avgSharp >= 75
+        ? clamp((avgSharp - 75) * 0.06, 0, 1.5)
+        : clamp((avgSharp - 75) * 0.09, -3.0, 0);
+
+    return fitMod + sharpMod;
+  };
 
   const getTeamStrength = (club: Club, xi: Player[]) => {
     if (xi.length === 0) return clamp(safeFinite(club?.reputation, 50) * 0.7, 20, 95);
@@ -13480,27 +13920,51 @@ export function quickSimMatch(
         safeFinite(linkSummary.defensiveCoverBonusPct, 0)) *
       0.16;
     const fam = safeFinite(club?.tactics?.familiarity, 70);
-    return clamp(avgCa * 0.85 + avgMorale * 0.12 + fam * 0.05 + synergyBoost, 20, 120);
+    const conditionMod = computeConditionStrengthMod(xi);
+    return clamp(avgCa * 0.85 + avgMorale * 0.12 + fam * 0.05 + synergyBoost + conditionMod, 20, 120);
   };
 
   const homeStr = getTeamStrength(homeClub, homeXI) + (fixture.cupRound === 'FINAL' ? 0 : 3.4);
   const awayStr = getTeamStrength(awayClub, awayXI);
   const diff = (homeStr - awayStr) / 22;
 
-  // Manager tactical style modifiers for background simulation realism
-  const styleGoalMod = (club: Club): { att: number; def: number } => {
+  // Manager tactical style modifiers + shared opponent-strength adaptation for background simulation realism
+  const styleGoalMod = (
+    club: Club,
+    selfStr: number,
+    oppStr: number,
+    isHome: boolean,
+  ): { att: number; def: number } => {
     const st = club?.headCoach?.tacticalStyle;
-    if (!st) return { att: 0, def: 0 };
-    if (st === 'Gegenpress') return { att: 0.16, def: 0.08 };
-    if (st === 'Tiki-Taka' || st === 'Vertical Possession') return { att: 0.11, def: -0.05 };
-    if (st === 'Wing Play') return { att: 0.1, def: 0.04 };
-    if (st === 'Catenaccio') return { att: -0.18, def: -0.22 };
-    if (st === 'Low-Block Counter') return { att: -0.1, def: -0.16 };
-    if (st === 'Direct Counter') return { att: 0.05, def: -0.04 };
-    return { att: 0, def: 0 };
+    let att = 0;
+    let def = 0;
+    if (st === 'Gegenpress') {
+      att = 0.16;
+      def = 0.08;
+    } else if (st === 'Tiki-Taka' || st === 'Vertical Possession') {
+      att = 0.11;
+      def = -0.05;
+    } else if (st === 'Wing Play') {
+      att = 0.1;
+      def = 0.04;
+    } else if (st === 'Catenaccio') {
+      att = -0.18;
+      def = -0.22;
+    } else if (st === 'Low-Block Counter') {
+      att = -0.1;
+      def = -0.16;
+    } else if (st === 'Direct Counter') {
+      att = 0.05;
+      def = -0.04;
+    }
+    const adapt = computeOpponentTacticalAdaptation(selfStr, oppStr, isHome, st);
+    return {
+      att: att + adapt.attackDelta,
+      def: def + adapt.defDelta,
+    };
   };
-  const hMod = styleGoalMod(homeClub);
-  const aMod = styleGoalMod(awayClub);
+  const hMod = styleGoalMod(homeClub, homeStr, awayStr, true);
+  const aMod = styleGoalMod(awayClub, awayStr, homeStr, false);
 
   const homeLambda = clamp(1.32 + diff * 0.65 + hMod.att + aMod.def, 0.35, 3.5);
   const awayLambda = clamp(1.05 - diff * 0.55 + aMod.att + hMod.def, 0.3, 3.1);
