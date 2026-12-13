@@ -109,15 +109,16 @@ function patchMainActivityJava(filePath) {
     return;
   }
 
-  if (/public\s+void\s+onCreate\s*\(\s*Bundle\s+\w+\s*\)\s*\{/.test(code)) {
+  const javaOnCreateRegex = /((?:(?:public|protected|private)\s+)?void\s+onCreate\s*\(\s*Bundle\s+\w+\s*\)\s*\{)/;
+  if (javaOnCreateRegex.test(code)) {
     code = code.replace(
-      /(public\s+void\s+onCreate\s*\(\s*Bundle\s+\w+\s*\)\s*\{)/,
+      javaOnCreateRegex,
       '$1\n        setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);',
     );
   } else {
     code = code.replace(
       /(public\s+class\s+MainActivity\s+extends\s+BridgeActivity\s*\{)/,
-      `$1\n    @Override\n    public void onCreate(Bundle savedInstanceState) {\n        setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);\n        super.onCreate(savedInstanceState);\n    }\n`,
+      `$1\n    @Override\n    protected void onCreate(Bundle savedInstanceState) {\n        setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);\n        super.onCreate(savedInstanceState);\n    }\n`,
     );
   }
 
