@@ -6,12 +6,12 @@ const androidDir = path.join(root, 'android');
 const manifestPath = path.join(androidDir, 'app', 'src', 'main', 'AndroidManifest.xml');
 const javaRoot = path.join(androidDir, 'app', 'src', 'main', 'java');
 
-const REQUIRED_ORIENTATION = 'landscape';
+const REQUIRED_ORIENTATION = 'portrait';
 const REQUIRED_CONFIG_CHANGES =
   'orientation|keyboardHidden|keyboard|screenSize|locale|smallestScreenSize|screenLayout|uiMode|navigation';
 
 function fail(message) {
-  console.error(`[android-landscape] ERROR: ${message}`);
+  console.error(`[android-portrait] ERROR: ${message}`);
   process.exit(1);
 }
 
@@ -32,7 +32,7 @@ function patchManifest(filePath) {
 
     let nextAttrs = attrs;
 
-    // 1. Force android:screenOrientation="landscape"
+    // 1. Force android:screenOrientation="portrait"
     if (/android:screenOrientation\s*=\s*"[^"]*"/.test(nextAttrs)) {
       nextAttrs = nextAttrs.replace(
         /android:screenOrientation\s*=\s*"[^"]*"/,
@@ -67,10 +67,10 @@ function patchManifest(filePath) {
   // Verify final output explicitly
   const check = fs.readFileSync(filePath, 'utf8');
   if (!check.includes(`android:screenOrientation="${REQUIRED_ORIENTATION}"`)) {
-    fail('Verification failed: android:screenOrientation="landscape" missing after patch');
+    fail('Verification failed: android:screenOrientation="portrait" missing after patch');
   }
 
-  console.log(`[android-landscape] Patched ${path.relative(root, filePath)} (screenOrientation="landscape", configChanges preserved).`);
+  console.log(`[android-portrait] Patched ${path.relative(root, filePath)} (screenOrientation="portrait", configChanges preserved).`);
 }
 
 function findMainActivities(dir, found = []) {
@@ -103,27 +103,23 @@ function patchMainActivityJava(filePath) {
     );
   }
 
-  if (code.includes('SCREEN_ORIENTATION_LANDSCAPE')) {
-    fs.writeFileSync(filePath, code, 'utf8');
-    console.log(`[android-landscape] ${path.relative(root, filePath)} already locks landscape.`);
-    return;
-  }
+  code = code.replaceAll('SCREEN_ORIENTATION_LANDSCAPE', 'SCREEN_ORIENTATION_PORTRAIT');
 
   const javaOnCreateRegex = /((?:(?:public|protected|private)\s+)?void\s+onCreate\s*\(\s*Bundle\s+\w+\s*\)\s*\{)/;
-  if (javaOnCreateRegex.test(code)) {
+  if (!code.includes('SCREEN_ORIENTATION_PORTRAIT') && javaOnCreateRegex.test(code)) {
     code = code.replace(
       javaOnCreateRegex,
-      '$1\n        setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);',
+      '$1\n        setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_PORTRAIT);',
     );
-  } else {
+  } else if (!code.includes('SCREEN_ORIENTATION_PORTRAIT')) {
     code = code.replace(
       /(public\s+class\s+MainActivity\s+extends\s+BridgeActivity\s*\{)/,
-      `$1\n    @Override\n    protected void onCreate(Bundle savedInstanceState) {\n        setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);\n        super.onCreate(savedInstanceState);\n    }\n`,
+      `$1\n    @Override\n    protected void onCreate(Bundle savedInstanceState) {\n        setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_PORTRAIT);\n        super.onCreate(savedInstanceState);\n    }\n`,
     );
   }
 
   fs.writeFileSync(filePath, code, 'utf8');
-  console.log(`[android-landscape] Patched ${path.relative(root, filePath)} (SCREEN_ORIENTATION_LANDSCAPE in onCreate).`);
+  console.log(`[android-portrait] Patched ${path.relative(root, filePath)} (SCREEN_ORIENTATION_PORTRAIT in onCreate).`);
 }
 
 function patchMainActivityKotlin(filePath) {
@@ -142,22 +138,24 @@ function patchMainActivityKotlin(filePath) {
     );
   }
 
-  if (!code.includes('SCREEN_ORIENTATION_LANDSCAPE')) {
+  code = code.replaceAll('SCREEN_ORIENTATION_LANDSCAPE', 'SCREEN_ORIENTATION_PORTRAIT');
+
+  if (!code.includes('SCREEN_ORIENTATION_PORTRAIT')) {
     if (/override\s+fun\s+onCreate\s*\(\s*savedInstanceState\s*:\s*Bundle\?\s*\)\s*\{/.test(code)) {
       code = code.replace(
         /(override\s+fun\s+onCreate\s*\(\s*savedInstanceState\s*:\s*Bundle\?\s*\)\s*\{)/,
-        '$1\n        requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE',
+        '$1\n        requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_PORTRAIT',
       );
     } else {
       code = code.replace(
         /(class\s+MainActivity\s*:\s*BridgeActivity\(\)\s*\{)/,
-        `$1\n    override fun onCreate(savedInstanceState: Bundle?) {\n        requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE\n        super.onCreate(savedInstanceState)\n    }\n`,
+        `$1\n    override fun onCreate(savedInstanceState: Bundle?) {\n        requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_PORTRAIT\n        super.onCreate(savedInstanceState)\n    }\n`,
       );
     }
   }
 
   fs.writeFileSync(filePath, code, 'utf8');
-  console.log(`[android-landscape] Patched ${path.relative(root, filePath)} (SCREEN_ORIENTATION_LANDSCAPE in onCreate).`);
+  console.log(`[android-portrait] Patched ${path.relative(root, filePath)} (SCREEN_ORIENTATION_PORTRAIT in onCreate).`);
 }
 
 if (!fs.existsSync(androidDir)) {
@@ -178,4 +176,4 @@ for (const act of activities) {
   }
 }
 
-console.log('[android-landscape] Done — native Android landscape orientation configured and verified.');
+console.log('[android-portrait] Done — native Android portrait orientation configured and verified.');
