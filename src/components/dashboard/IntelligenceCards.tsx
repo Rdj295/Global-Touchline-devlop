@@ -384,7 +384,7 @@ export const NextMatchPrepCard: React.FC<{
       </div>
 
       {/* Match Preparation Intelligence Grid */}
-      <div className="grid grid-cols-1 gap-2.5 p-3.5 sm:grid-cols-3">
+      <div className="grid grid-cols-1 gap-2.5 p-3.5 min-[520px]:grid-cols-3">
         <button
           type="button"
           onClick={() => onNavigate('medical')}
@@ -464,7 +464,7 @@ export const ManagerActionCenterCard: React.FC<{
   onOpenAllInbox: () => void;
 }> = ({ items, lang, onAction, onOpenAllInbox }) => {
   const isId = lang === 'id';
-  const visible = items.slice(0, 6);
+  const visible = items.slice(0, 3);
   const hiddenCount = Math.max(0, items.length - visible.length);
 
   return (

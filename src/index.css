@@ -32,6 +32,7 @@
   html,
   body,
   #root {
+    min-height: 100svh;
     min-height: 100dvh;
     width: 100%;
     max-width: 100%;
@@ -168,6 +169,7 @@
 }
 
 .gt-main-canvas {
+  container: gt-main / inline-size;
   padding-left: max(var(--gt-main-px), env(safe-area-inset-left));
   padding-right: max(var(--gt-main-px), env(safe-area-inset-right));
   padding-top: var(--gt-main-py);
@@ -182,6 +184,16 @@
 
 .gt-density-gap {
   gap: var(--gt-density-gap);
+}
+
+@container gt-main (max-width: 420px) {
+  .gt-density-gap {
+    gap: 0.625rem;
+  }
+
+  .gt-density-card {
+    padding: 0.625rem;
+  }
 }
 
 /* Shared responsive helpers for side-by-side landscape density */

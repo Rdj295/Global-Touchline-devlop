@@ -64,25 +64,29 @@ export interface AdaptiveDisplayContextValue extends ViewportMetrics {
   orientationLockStatus: 'idle' | 'applied' | 'unsupported' | 'denied';
 }
 
-const STORAGE_KEY = 'gt_display_preferences_v1';
+const STORAGE_KEY = 'gt_display_preferences_v2';
+const LEGACY_STORAGE_KEY = 'gt_display_preferences_v1';
 
 const DEFAULT_PREFERENCES: DisplayPreferences = {
   enabled: true,
-  orientationPreference: 'landscape',
+  orientationPreference: 'auto',
   density: 'balanced',
 };
 
 function loadPreferences(): DisplayPreferences {
   if (typeof window === 'undefined') return DEFAULT_PREFERENCES;
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
+    const storedPreferences = window.localStorage.getItem(STORAGE_KEY);
+    const raw = storedPreferences ?? window.localStorage.getItem(LEGACY_STORAGE_KEY);
     if (!raw) return DEFAULT_PREFERENCES;
     const parsed = JSON.parse(raw) as Partial<DisplayPreferences>;
-    const orientationPreference: OrientationPreference =
-      parsed.orientationPreference === 'portrait' ||
-      parsed.orientationPreference === 'landscape' ||
-      parsed.orientationPreference === 'auto'
-        ? parsed.orientationPreference
+    const storedOrientation = parsed.orientationPreference;
+    const orientationPreference: OrientationPreference = !storedPreferences
+      ? 'auto'
+      : storedOrientation === 'portrait' ||
+          storedOrientation === 'landscape' ||
+          storedOrientation === 'auto'
+        ? storedOrientation
         : DEFAULT_PREFERENCES.orientationPreference;
     const density: DensityPreference =
       parsed.density === 'compact' ||
