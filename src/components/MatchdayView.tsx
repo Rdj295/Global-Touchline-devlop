@@ -46,7 +46,11 @@ import {
   Player,
   TacticsConfig,
 } from '../types/game';
-import { FORMATIONS, getPositionSuitability } from '../data/formations';
+import {
+  FORMATIONS,
+  getPositionSuitability,
+  resolveTacticalFormationLayout,
+} from '../data/formations';
 import { TIER_LABELS } from '../i18n/translations';
 import { ClubBadge } from './ClubBadge';
 import { PreMatchBriefing, PreMatchTalkPayload } from './PreMatchBriefing';
@@ -179,7 +183,19 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
 
   const [paused, setPaused] = useState(false);
   const [speed, setSpeed] = useState<1 | 2 | 3>(1);
-  const [highlightMode, setHighlightMode] = useState<HighlightMode>('KEY');
+  const [highlightMode, setHighlightMode] = useState<HighlightMode>('FULL');
+  const formationPitchRef = useRef<HTMLDivElement | null>(null);
+  const [formationPitchWidth, setFormationPitchWidth] = useState<number>(640);
+  useEffect(() => {
+    const el = formationPitchRef.current;
+    if (!el || typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver((entries) => {
+      const w = entries[0]?.contentRect?.width;
+      if (Number.isFinite(w) && w > 0) setFormationPitchWidth(w);
+    });
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
   const [showPitchSurface, setShowPitchSurface] = useState(true);
   const [subsDrawerOpen, setSubsDrawerOpen] = useState(false);
   const [selectedOutId, setSelectedOutId] = useState<string | null>(null);
@@ -1738,148 +1754,249 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
       <div className="grid grid-cols-1 gap-3 lg:grid-cols-12">
         {/* LEFT (lg:col-span-7): STATIC TACTICAL OVERVIEW (Stationary formation markers — ZERO moving ball/players) */}
         <div className="flex flex-col gap-2.5 lg:col-span-7">
-          {/* Formation & Static Mode Indicator Strip */}
-          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-800/90 bg-[#0B1426] px-3 py-1.5 text-[11px]">
-            <div className="flex items-center gap-2">
-              <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: homeClub.primaryColor }} />
-              <span className="font-bold text-white">{homeClub.shortName}</span>
-              <span className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] font-bold text-[#38BDF8]">
-                {homeClub.tactics.formation}
-              </span>
-            </div>
-            <span className="rounded border border-slate-700/80 bg-[#070D1A] px-2 py-0.5 font-display text-[10px] font-bold uppercase tracking-wider text-slate-300">
-              {lang === 'id' ? 'Tinjauan Taktik Statis' : 'Static Tactical Overview'}
-            </span>
-            <div className="flex items-center gap-2">
-              <span className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] font-bold text-amber-300">
-                {awayClub.tactics.formation}
-              </span>
-              <span className="font-bold text-white">{awayClub.shortName}</span>
-              <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: awayClub.primaryColor }} />
-            </div>
-          </div>
+          {/* Formation & Live Tactical Overview Header Strip */}
+          {(() => {
+            const liveHomeTactics = engineRef.current?.homeTactics ?? homeClub.tactics;
+            const liveAwayTactics = engineRef.current?.awayTactics ?? awayClub.tactics;
+            const useVerticalPitch = !isLandscapeMobile && formationPitchWidth < 500;
+            const pitchOrientation: 'vertical' | 'horizontal' = useVerticalPitch ? 'vertical' : 'horizontal';
+            const compactMarker = useVerticalPitch || isLandscapeMobile || formationPitchWidth < 560;
 
-          <div
-            className={`relative flex aspect-[105/68] w-full overflow-hidden rounded-xl border border-emerald-500/30 bg-[#0b3d24] ${
-              isCompactViewport || isLandscapeMobile
-                ? 'min-h-[200px]'
-                : isTablet
-                ? 'min-h-[360px]'
-                : effectiveDensity === 'comfortable'
-                ? 'min-h-[280px] sm:min-h-[360px]'
-                : 'min-h-[240px] sm:min-h-[330px]'
-            }`}
-          >
-            {/* Horizontal Pitch SVG Lines */}
-            <svg
-              viewBox="0 0 600 340"
-              preserveAspectRatio="none"
-              className="pointer-events-none absolute inset-0 h-full w-full"
-              aria-hidden="true"
-            >
-              {Array.from({ length: 12 }, (_, idx) => (
-                <rect
-                  key={idx}
-                  x={idx * 50}
-                  y={0}
-                  width={50}
-                  height={340}
-                  fill={idx % 2 === 0 ? '#0e4c2d' : '#0b4126'}
-                />
-              ))}
-              <g stroke="rgba(255,255,255,0.28)" strokeWidth="1.6" fill="none">
-                <rect x="16" y="14" width="568" height="312" rx="2" />
-                <line x1="300" y1="14" x2="300" y2="326" />
-                <circle cx="300" cy="170" r="44" />
-                <circle cx="300" cy="170" r="2.5" fill="rgba(255,255,255,0.4)" />
-                <rect x="16" y="76" width="80" height="188" />
-                <rect x="16" y="122" width="28" height="96" />
-                <rect x="504" y="76" width="80" height="188" />
-                <rect x="556" y="122" width="28" height="96" />
-              </g>
-            </svg>
+            return (
+              <>
+                <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-800/90 bg-[#0B1426] px-3 py-1.5 text-[11px]">
+                  <div className="flex items-center gap-2">
+                    <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: homeClub.primaryColor }} />
+                    <span className="font-bold text-white">{homeClub.shortName}</span>
+                    <span className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] font-bold text-[#38BDF8]">
+                      {liveHomeTactics.formation}
+                    </span>
+                  </div>
+                  <span className="rounded border border-slate-700/80 bg-[#070D1A] px-2 py-0.5 font-display text-[10px] font-bold uppercase tracking-wider text-slate-300">
+                    {lang === 'id' ? 'Formasi & Rating Langsung' : 'Live Formation & Ratings'}
+                  </span>
+                  <div className="flex items-center gap-2">
+                    <span className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] font-bold text-amber-300">
+                      {liveAwayTactics.formation}
+                    </span>
+                    <span className="font-bold text-white">{awayClub.shortName}</span>
+                    <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: awayClub.primaryColor }} />
+                  </div>
+                </div>
 
-            {/* Stationary Formation-Locked Player Markers (Live ratings & stamina update WITHOUT moving markers) */}
-            <div className="relative z-10 h-full w-full">
-              {(['home', 'away'] as const).map((side) => {
-                const isHome = side === 'home';
-                const clubObj = isHome ? homeClub : awayClub;
-                const liveSidePlayers = (snapshot?.players ?? []).filter((p) => p.side === side && !p.redCard);
-                const liveById = new Map(liveSidePlayers.map((p) => [p.id, p]));
-                const slots = clubObj.tactics.slots;
-
-                return slots.map((slot, idx) => {
-                  // Use active live player occupying this slot (or fallback to slot position)
-                  const livePlayer =
-                    (slot.playerId ? liveById.get(slot.playerId) : undefined) ?? liveSidePlayers[idx];
-                  if (!livePlayer) return null;
-
-                  // Fixed tactical coordinates mapped cleanly onto Home (left half) and Away (right half)
-                  // slot.y: 0=GK .. 100=ST; slot.x: 0=left touchline .. 100=right touchline
-                  const rawDepthNorm = slot.position === 'GK' ? 0.08 : Math.max(0.24, Math.min(0.92, (100 - slot.y) / 100));
-                  const leftPct = isHome
-                    ? 6 + rawDepthNorm * 39
-                    : 94 - rawDepthNorm * 39;
-                  const topPct = Math.max(11, Math.min(89, isHome ? slot.x : 100 - slot.x));
-                  const shortName = livePlayer.name.split(/\s+/).slice(-1)[0]?.slice(0, 8) ?? livePlayer.name;
-                  const ratingVal = Number.isFinite(livePlayer.rating) ? livePlayer.rating : 6.6;
-                  const ratingCls = getLiveRatingColor(ratingVal);
-                  const isInj = livePlayer.injurySeverity !== 'NONE';
-                  const hasYellow = livePlayer.yellowCardsCount >= 1;
-
-                  return (
-                    <button
-                      key={`static_${side}_${idx}`}
-                      type="button"
-                      onClick={() => {
-                        const fullP = career.players[livePlayer.id] ?? engineRef.current?.allPlayers[livePlayer.id];
-                        if (fullP) onInspectPlayer(fullP);
-                      }}
-                      style={{ left: `${leftPct}%`, top: `${topPct}%` }}
-                      className="group absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center focus:outline-none"
+                <div
+                  ref={formationPitchRef}
+                  className={`relative mx-auto flex w-full overflow-hidden rounded-xl border border-emerald-500/30 bg-[#0b3d24] ${
+                    useVerticalPitch
+                      ? 'aspect-[68/105] max-w-[440px] min-h-[420px]'
+                      : isLandscapeMobile
+                      ? 'aspect-[105/68] min-h-[240px]'
+                      : isTablet
+                      ? 'aspect-[105/68] min-h-[360px]'
+                      : 'aspect-[105/68] min-h-[300px] sm:min-h-[360px]'
+                  }`}
+                >
+                  {/* Proportional 105:68 Pitch SVG Markings (Horizontal or Vertical) */}
+                  {useVerticalPitch ? (
+                    <svg
+                      viewBox="0 0 680 1050"
+                      preserveAspectRatio="xMidYMid meet"
+                      className="pointer-events-none absolute inset-0 h-full w-full"
+                      aria-hidden="true"
                     >
-                      <div className="relative flex items-center">
-                        <div
-                          className={`flex h-5 w-5 items-center justify-center rounded-full border text-[9px] font-extrabold text-white shadow sm:h-6 sm:w-6 sm:text-[10px] ${
-                            isInj ? 'ring-2 ring-rose-500' : ''
-                          }`}
-                          style={{
-                            backgroundColor: livePlayer.position === 'GK' ? '#F59E0B' : clubObj.primaryColor,
-                            borderColor: livePlayer.position === 'GK' ? '#0F172A' : clubObj.secondaryColor || '#fff',
-                          }}
-                        >
-                          {livePlayer.shirtNumber}
-                        </div>
-                        <span
-                          className={`-ml-1 rounded px-1 py-[1px] font-mono text-[8px] font-extrabold leading-none shadow tabular-nums ${ratingCls}`}
-                        >
-                          {ratingVal.toFixed(1)}
-                        </span>
-                        {hasYellow && (
-                          <span className="absolute -top-1 -left-1 h-2.5 w-1.5 rounded-[1px] border border-slate-950 bg-amber-400" />
-                        )}
-                      </div>
-                      <span className="mt-0.5 max-w-[58px] truncate rounded bg-[#070D1A]/88 px-1 text-[8px] font-semibold leading-tight text-slate-100 whitespace-nowrap sm:text-[8.5px]">
-                        {shortName}
-                      </span>
-                      {/* Micro stamina bar */}
-                      <span className="mt-[1px] block h-[2px] w-7 overflow-hidden rounded-full bg-slate-900/90">
-                        <span
-                          className={`block h-full ${
-                            livePlayer.stamina < 55
-                              ? 'bg-rose-500'
-                              : livePlayer.stamina < 70
-                              ? 'bg-amber-400'
-                              : 'bg-emerald-400'
-                          }`}
-                          style={{ width: `${Math.max(5, Math.min(100, livePlayer.stamina))}%` }}
+                      {Array.from({ length: 12 }, (_, idx) => (
+                        <rect
+                          key={idx}
+                          x={0}
+                          y={idx * (1050 / 12)}
+                          width={680}
+                          height={1050 / 12 + 1}
+                          fill={idx % 2 === 0 ? '#0e4c2d' : '#0b4126'}
                         />
-                      </span>
-                    </button>
-                  );
-                });
-              })}
-            </div>
+                      ))}
+                      <g stroke="rgba(255,255,255,0.3)" strokeWidth="2.5" fill="none">
+                        <rect x="24" y="24" width="632" height="1002" rx="3" />
+                        <line x1="24" y1="525" x2="656" y2="525" />
+                        <circle cx="340" cy="525" r="88" />
+                        <circle cx="340" cy="525" r="4" fill="rgba(255,255,255,0.45)" />
+                        {/* Away Top Penalty Box */}
+                        <rect x="148" y="24" width="384" height="156" />
+                        <rect x="246" y="24" width="188" height="54" />
+                        <circle cx="340" cy="128" r="3" fill="rgba(255,255,255,0.4)" />
+                        <path d="M 276 180 A 84 84 0 0 0 404 180" />
+                        {/* Home Bottom Penalty Box */}
+                        <rect x="148" y="870" width="384" height="156" />
+                        <rect x="246" y="972" width="188" height="54" />
+                        <circle cx="340" cy="922" r="3" fill="rgba(255,255,255,0.4)" />
+                        <path d="M 276 870 A 84 84 0 0 1 404 870" />
+                      </g>
+                    </svg>
+                  ) : (
+                    <svg
+                      viewBox="0 0 1050 680"
+                      preserveAspectRatio="xMidYMid meet"
+                      className="pointer-events-none absolute inset-0 h-full w-full"
+                      aria-hidden="true"
+                    >
+                      {Array.from({ length: 12 }, (_, idx) => (
+                        <rect
+                          key={idx}
+                          x={idx * (1050 / 12)}
+                          y={0}
+                          width={1050 / 12 + 1}
+                          height={680}
+                          fill={idx % 2 === 0 ? '#0e4c2d' : '#0b4126'}
+                        />
+                      ))}
+                      <g stroke="rgba(255,255,255,0.3)" strokeWidth="2.5" fill="none">
+                        <rect x="24" y="24" width="1002" height="632" rx="3" />
+                        <line x1="525" y1="24" x2="525" y2="656" />
+                        <circle cx="525" cy="340" r="88" />
+                        <circle cx="525" cy="340" r="4" fill="rgba(255,255,255,0.45)" />
+                        {/* Home Left Penalty Box */}
+                        <rect x="24" y="148" width="156" height="384" />
+                        <rect x="24" y="246" width="54" height="188" />
+                        <circle cx="128" cy="340" r="3" fill="rgba(255,255,255,0.4)" />
+                        <path d="M 180 276 A 84 84 0 0 1 180 404" />
+                        {/* Away Right Penalty Box */}
+                        <rect x="870" y="148" width="156" height="384" />
+                        <rect x="972" y="246" width="54" height="188" />
+                        <circle cx="922" cy="340" r="3" fill="rgba(255,255,255,0.4)" />
+                        <path d="M 870 276 A 84 84 0 0 0 870 404" />
+                      </g>
+                    </svg>
+                  )}
+
+                  {/* Team Direction Badges */}
+                  <div className="pointer-events-none absolute inset-0 z-10">
+                    {useVerticalPitch ? (
+                      <>
+                        <span className="absolute top-1.5 left-2 rounded bg-[#070D1A]/75 px-1.5 py-0.5 font-mono text-[9px] font-bold text-amber-300">
+                          {awayClub.shortName} · {liveAwayTactics.formation}
+                        </span>
+                        <span className="absolute bottom-1.5 left-2 rounded bg-[#070D1A]/75 px-1.5 py-0.5 font-mono text-[9px] font-bold text-[#38BDF8]">
+                          {homeClub.shortName} · {liveHomeTactics.formation}
+                        </span>
+                      </>
+                    ) : (
+                      <>
+                        <span className="absolute bottom-1.5 left-2 rounded bg-[#070D1A]/75 px-1.5 py-0.5 font-mono text-[9px] font-bold text-[#38BDF8]">
+                          {homeClub.shortName} · {liveHomeTactics.formation} →
+                        </span>
+                        <span className="absolute bottom-1.5 right-2 rounded bg-[#070D1A]/75 px-1.5 py-0.5 font-mono text-[9px] font-bold text-amber-300">
+                          ← {awayClub.shortName} · {liveAwayTactics.formation}
+                        </span>
+                      </>
+                    )}
+                  </div>
+
+                  {/* Formation-Locked Player Markers (Live ratings, stamina, subs & tactical changes) */}
+                  <div className="relative z-10 h-full w-full">
+                    {(['home', 'away'] as const).map((side) => {
+                      const isHome = side === 'home';
+                      const clubObj = isHome ? homeClub : awayClub;
+                      const liveTactics = isHome ? liveHomeTactics : liveAwayTactics;
+                      const liveSidePlayers = (snapshot?.players ?? []).filter((p) => p.side === side && !p.redCard);
+                      const liveById = new Map(liveSidePlayers.map((p) => [p.id, p]));
+                      const liveBySlot = new Map(liveSidePlayers.map((p) => [p.slotIndex, p]));
+                      const usedPlayerIds = new Set<string>();
+
+                      // Prefer live engine slots (reflects mid-match formation switches immediately)
+                      const slots = (liveTactics?.slots ?? []).slice(0, 11);
+                      const slotLayout = resolveTacticalFormationLayout(
+                        slots.map((s) => ({
+                          position: s.position,
+                          x: s.x,
+                          y: s.y,
+                        })),
+                        side,
+                        pitchOrientation,
+                      );
+
+                      return slots.map((slot, idx) => {
+                        let livePlayer =
+                          liveBySlot.get(slot.slotIndex) ??
+                          liveBySlot.get(idx) ??
+                          (slot.playerId ? liveById.get(slot.playerId) : undefined);
+                        if (livePlayer && usedPlayerIds.has(livePlayer.id)) {
+                          livePlayer = undefined;
+                        }
+                        if (!livePlayer) {
+                          livePlayer = liveSidePlayers.find((p) => !usedPlayerIds.has(p.id));
+                        }
+                        if (!livePlayer) return null;
+                        usedPlayerIds.add(livePlayer.id);
+
+                        const coords = slotLayout[idx] ?? { leftPct: 50, topPct: 50 };
+                        const nameParts = livePlayer.name.trim().split(/\s+/);
+                        const lastWord = nameParts[nameParts.length - 1] ?? livePlayer.name;
+                        const shortName = lastWord.slice(0, compactMarker ? 7 : 9);
+                        const ratingVal = Number.isFinite(livePlayer.rating) ? livePlayer.rating : 6.6;
+                        const ratingCls = getLiveRatingColor(ratingVal);
+                        const isInj = livePlayer.injurySeverity !== 'NONE';
+                        const hasYellow = livePlayer.yellowCardsCount >= 1;
+                        const isGk = slot.position === 'GK' || livePlayer.position === 'GK';
+
+                        return (
+                          <button
+                            key={`static_${side}_${slot.slotIndex ?? idx}_${livePlayer.id}`}
+                            type="button"
+                            onClick={() => {
+                              const fullP = career.players[livePlayer.id] ?? engineRef.current?.allPlayers[livePlayer.id];
+                              if (fullP) onInspectPlayer(fullP);
+                            }}
+                            style={{ left: `${coords.leftPct}%`, top: `${coords.topPct}%` }}
+                            title={`${livePlayer.shirtNumber} ${livePlayer.name} (${slot.position}) · ${ratingVal.toFixed(1)} · ${Math.round(livePlayer.stamina)}%`}
+                            className="group absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center focus:outline-none transition-all duration-300"
+                          >
+                            <div className="relative flex items-center">
+                              <div
+                                className={`flex items-center justify-center rounded-full border-[1.5px] font-extrabold text-white shadow-md ${
+                                  compactMarker ? 'h-5 w-5 text-[9px]' : 'h-6 w-6 text-[10px]'
+                                } ${isInj ? 'ring-2 ring-rose-500' : 'group-hover:ring-2 group-hover:ring-white/80'}`}
+                                style={{
+                                  backgroundColor: isGk ? '#F59E0B' : clubObj.primaryColor,
+                                  borderColor: isGk ? '#0F172A' : clubObj.secondaryColor || '#fff',
+                                }}
+                              >
+                                {livePlayer.shirtNumber}
+                              </div>
+                              <span
+                                className={`-ml-1 rounded px-0.5 py-[1px] font-mono font-extrabold leading-none shadow tabular-nums ${
+                                  compactMarker ? 'text-[7.5px]' : 'text-[8px]'
+                                } ${ratingCls}`}
+                              >
+                                {ratingVal.toFixed(1)}
+                              </span>
+                              {hasYellow && (
+                                <span className="absolute -top-1 -left-1 h-2.5 w-1.5 rounded-[1px] border border-slate-950 bg-amber-400" />
+                              )}
+                            </div>
+                            <span
+                              className={`mt-0.5 truncate rounded bg-[#070D1A]/90 px-1 font-semibold leading-tight text-slate-100 whitespace-nowrap ${
+                                compactMarker ? 'max-w-[50px] text-[7.5px]' : 'max-w-[62px] text-[8.5px]'
+                              }`}
+                            >
+                              {shortName}
+                            </span>
+                            {/* Micro stamina bar */}
+                            <span className={`mt-[1px] block h-[2px] overflow-hidden rounded-full bg-slate-900/90 ${compactMarker ? 'w-6' : 'w-7'}`}>
+                              <span
+                                className={`block h-full ${
+                                  livePlayer.stamina < 55
+                                    ? 'bg-rose-500'
+                                    : livePlayer.stamina < 70
+                                    ? 'bg-amber-400'
+                                    : 'bg-emerald-400'
+                                }`}
+                                style={{ width: `${Math.max(5, Math.min(100, livePlayer.stamina))}%` }}
+                              />
+                            </span>
+                          </button>
+                        );
+                      });
+                    })}
+                  </div>
 
             {/* Pre-Match Kick-Off Overlay */}
             {snapshot?.phase === 'PRE_MATCH' && (
@@ -1943,6 +2060,9 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
               </div>
             )}
           </div>
+              </>
+            );
+          })()}
 
           {/* Live Possession Bar (PENGUASAAN BOLA %) */}
           <div className="flex min-h-[32px] flex-wrap items-center gap-2 rounded-xl border border-slate-800/90 bg-[#0B1426] px-3 py-1.5">

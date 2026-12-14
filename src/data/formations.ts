@@ -1110,3 +1110,104 @@ export function normalizeTactics(tactics: TacticsConfig): TacticsConfig {
     })),
   };
 }
+
+export interface TacticalFormationMarkerPoint {
+  leftPct: number;
+  topPct: number;
+  depthFromOwnGoalPct: number;
+  widthPct: number;
+}
+
+/**
+ * Projects tactical slot coordinates (slot.x: 0..100 width, slot.y: 0=own goal .. 100=attack)
+ * onto a full-pitch Matchday formation diagram (home vs away) without Y-axis inversion,
+ * preserving formation line structure and preventing marker/label overlap.
+ */
+export function resolveTacticalFormationLayout(
+  slots: ReadonlyArray<{ position: Position; x: number; y: number }>,
+  side: 'home' | 'away',
+  orientation: 'horizontal' | 'vertical' = 'horizontal',
+): TacticalFormationMarkerPoint[] {
+  const clampNum = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v));
+  const isHome = side === 'home';
+
+  const points: TacticalFormationMarkerPoint[] = slots.map((slot) => {
+    const safeY = Number.isFinite(slot.y) ? clampNum(slot.y, 0, 100) : 50;
+    const safeX = Number.isFinite(slot.x) ? clampNum(slot.x, 0, 100) : 50;
+
+    // Preserve exact GK box placement; map outfield tactical depth (18..92) cleanly
+    // into the team's own half (13.5% .. 45% of full pitch length).
+    const depthRatio = clampNum((safeY - 18) / (92 - 18), 0, 1);
+    const depthFromOwnGoalPct =
+      slot.position === 'GK' ? 5.8 : 13.5 + depthRatio * 31.5;
+
+    // Keep markers comfortably inside touchlines (10% .. 90%) and mirror away team flanks.
+    const rawWidthPct = 10 + (safeX / 100) * 80;
+    const widthPct = isHome ? rawWidthPct : 100 - rawWidthPct;
+
+    if (orientation === 'vertical') {
+      return {
+        leftPct: widthPct,
+        topPct: isHome ? 100 - depthFromOwnGoalPct : depthFromOwnGoalPct,
+        depthFromOwnGoalPct,
+        widthPct,
+      };
+    }
+
+    return {
+      leftPct: isHome ? depthFromOwnGoalPct : 100 - depthFromOwnGoalPct,
+      topPct: widthPct,
+      depthFromOwnGoalPct,
+      widthPct,
+    };
+  });
+
+  // Deterministic lightweight pairwise separation to prevent overlapping shirts/badges/names
+  // while keeping every player strictly inside their own half and touchlines.
+  const minHorizGap = orientation === 'horizontal' ? 7.6 : 15.0;
+  const minVertGap = orientation === 'horizontal' ? 14.5 : 8.2;
+
+  for (let iter = 0; iter < 5; iter++) {
+    for (let i = 0; i < points.length; i++) {
+      if (slots[i]?.position === 'GK') continue;
+      for (let j = i + 1; j < points.length; j++) {
+        if (slots[j]?.position === 'GK') continue;
+        const a = points[i];
+        const b = points[j];
+        const dx = b.leftPct - a.leftPct;
+        const dy = b.topPct - a.topPct;
+        const nx = dx / minHorizGap;
+        const ny = dy / minVertGap;
+        const ellDist = Math.hypot(nx, ny);
+        if (ellDist < 1.0) {
+          const pushScale = (1.0 - ellDist) * 0.52;
+          const pushX = (Math.abs(dx) < 0.01 ? 0.2 : Math.sign(dx)) * minHorizGap * pushScale * (Math.abs(nx) >= Math.abs(ny) ? 0.85 : 0.35);
+          const pushY = (Math.abs(dy) < 0.01 ? 0.2 : Math.sign(dy)) * minVertGap * pushScale * (Math.abs(ny) >= Math.abs(nx) ? 0.85 : 0.35);
+          a.leftPct -= pushX;
+          b.leftPct += pushX;
+          a.topPct -= pushY;
+          b.topPct += pushY;
+        }
+      }
+    }
+
+    // Re-clamp strictly inside own half & safe margins
+    for (let i = 0; i < points.length; i++) {
+      if (slots[i]?.position === 'GK') continue;
+      if (orientation === 'vertical') {
+        points[i].leftPct = clampNum(points[i].leftPct, 9.5, 90.5);
+        points[i].topPct = isHome
+          ? clampNum(points[i].topPct, 54.5, 89.0)
+          : clampNum(points[i].topPct, 11.0, 45.5);
+      } else {
+        points[i].topPct = clampNum(points[i].topPct, 9.5, 90.5);
+        points[i].leftPct = isHome
+          ? clampNum(points[i].leftPct, 11.0, 45.5)
+          : clampNum(points[i].leftPct, 54.5, 89.0);
+      }
+    }
+  }
+
+  return points;
+}
+
