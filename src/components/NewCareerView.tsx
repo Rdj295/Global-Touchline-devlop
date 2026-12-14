@@ -340,8 +340,8 @@ export const NewCareerView: React.FC<NewCareerViewProps> = ({
     <div className="flex min-h-screen w-full max-w-[100vw] flex-col overflow-x-hidden bg-[#070D1A] text-slate-100">
       {/* Top Bar */}
       <header className="sticky top-0 z-20 shrink-0 border-b border-slate-800/80 bg-[#070D1A]/95 backdrop-blur-md">
-        <div className="mx-auto flex min-h-[52px] max-w-[1440px] items-center justify-between gap-3 px-3 sm:px-5">
-          <div className="flex items-center gap-3 shrink-0">
+        <div className="mx-auto flex min-h-[52px] max-w-[1440px] items-center justify-between gap-1 px-3 sm:gap-3 sm:px-5">
+          <div className="flex shrink-0 items-center gap-1 sm:gap-3">
             {onBackToTitle && (
               <button
                 onClick={onBackToTitle}
@@ -551,7 +551,7 @@ export const NewCareerView: React.FC<NewCareerViewProps> = ({
                     {activeNations.length} / {GLOBAL_NATIONS.length} {lang === 'id' ? 'Negara' : 'Nations'}
                   </span>
                 </div>
-                <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5">
+                <div className="flex flex-wrap items-center gap-1.5 pb-0.5">
                   {FM_NATION_PRESETS.map((preset) => {
                     const isMatch =
                       preset.nations.length === activeNations.length &&

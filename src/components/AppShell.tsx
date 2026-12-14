@@ -37,6 +37,7 @@ import { ActiveNavTab, CareerState, DisplayCurrency, Language } from '../types/g
 import {
   CURRENCY_META,
   formatFullCalendarDate,
+  formatShortDayMonth,
   formatMoney,
   formatWeeklyWage,
   TEXT,
@@ -618,7 +619,7 @@ export const AppShell: React.FC<AppShellProps> = ({
                 type="button"
                 onClick={() => setDrawerOpen(true)}
                 aria-label={lang === 'id' ? 'Buka menu navigasi' : 'Open navigation menu'}
-                className="gt-pressable flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-slate-700/80 bg-[#111C31] text-slate-200 transition-colors hover:border-[#1d63dc] hover:text-white lg:hidden"
+                className="gt-pressable flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-slate-700/80 bg-[#111C31] text-slate-200 transition-colors hover:border-[#1d63dc] hover:text-white lg:hidden min-[640px]:h-9 min-[640px]:w-9"
               >
                 <Menu className="h-4 w-4" />
               </button>
@@ -640,13 +641,15 @@ export const AppShell: React.FC<AppShellProps> = ({
               <button
                 type="button"
                 onClick={() => onSelectTab('calendar')}
+                title={formatFullCalendarDate(career.currentDate, lang)}
                 className="flex min-w-0 flex-col justify-center text-left transition-opacity hover:opacity-85"
               >
-                <span className="truncate text-[10px] font-semibold uppercase tracking-wider leading-none text-slate-400">
+                <span className="hidden truncate text-[10px] font-semibold uppercase tracking-wider leading-none text-slate-400 min-[380px]:block">
                   {tr(lang, TEXT.shell.currentDate)}
                 </span>
                 <span className="mt-0.5 truncate font-display text-xs font-bold leading-tight text-white tabular-nums sm:text-sm">
-                  {formatFullCalendarDate(career.currentDate, lang)}
+                  <span className="sm:hidden">{formatShortDayMonth(career.currentDate, lang)}</span>
+                  <span className="hidden sm:inline">{formatFullCalendarDate(career.currentDate, lang)}</span>
                 </span>
               </button>
 
@@ -671,7 +674,7 @@ export const AppShell: React.FC<AppShellProps> = ({
                   onClick={onOpenSearch}
                   aria-label={lang === 'id' ? 'Pencarian global' : 'Global search'}
                   title={lang === 'id' ? 'Pencarian global' : 'Global search'}
-                  className="gt-pressable flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-slate-700/80 bg-[#111C31] text-slate-200 transition-colors hover:border-[#38BDF8] hover:text-white"
+                  className="gt-pressable flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-slate-700/80 bg-[#111C31] text-slate-200 transition-colors hover:border-[#38BDF8] hover:text-white min-[640px]:h-9 min-[640px]:w-9"
                 >
                   <Search className="h-4 w-4 text-[#38BDF8]" />
                 </button>
