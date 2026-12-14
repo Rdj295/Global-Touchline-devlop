@@ -106,6 +106,15 @@ export const MatchdayIntelTabs: React.FC<MatchdayIntelTabsProps> = ({
     { label: lang === 'id' ? 'Serangan Berbahaya' : 'Dangerous Attacks', h: homeDangerous, a: awayDangerous },
   ];
 
+  const homeYellow = snapshot.players
+    .filter((p) => p.side === 'home')
+    .reduce((s, p) => s + (p.yellowCardsCount ?? 0), 0);
+  const awayYellow = snapshot.players
+    .filter((p) => p.side === 'away')
+    .reduce((s, p) => s + (p.yellowCardsCount ?? 0), 0);
+  const homeRed = snapshot.players.filter((p) => p.side === 'home' && p.redCard).length;
+  const awayRed = snapshot.players.filter((p) => p.side === 'away' && p.redCard).length;
+
   const extendedStatRows: Array<{
     label: string;
     h: number;
@@ -116,6 +125,8 @@ export const MatchdayIntelTabs: React.FC<MatchdayIntelTabsProps> = ({
     { label: lang === 'id' ? 'Total Operan' : 'Total Passes', h: hStats.passesCompleted, a: aStats.passesCompleted, hText: `${hStats.passesCompleted}/${hStats.passesAttempted}`, aText: `${aStats.passesCompleted}/${aStats.passesAttempted}` },
     { label: lang === 'id' ? 'Sepak Pojok' : 'Corners', h: hStats.corners, a: aStats.corners },
     { label: lang === 'id' ? 'Pelanggaran' : 'Fouls', h: hStats.fouls, a: aStats.fouls },
+    { label: lang === 'id' ? 'Kartu Kuning' : 'Yellow Cards', h: homeYellow, a: awayYellow },
+    { label: lang === 'id' ? 'Kartu Merah' : 'Red Cards', h: homeRed, a: awayRed },
     ...(hStats.offsides !== undefined || aStats.offsides !== undefined
       ? [{ label: 'Offside', h: hStats.offsides ?? 0, a: aStats.offsides ?? 0 }]
       : []),
@@ -206,7 +217,11 @@ export const MatchdayIntelTabs: React.FC<MatchdayIntelTabsProps> = ({
                 <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: homeClub.primaryColor }} />
                 {homeClub.shortName}
               </span>
-              <span>{lang === 'id' ? 'Statistik Langsung' : 'Live Metrics'}</span>
+              <span>
+                {snapshot.phase === 'FULL_TIME'
+                  ? lang === 'id' ? 'Statistik Akhir' : 'Final Stats'
+                  : lang === 'id' ? 'Statistik Langsung' : 'Live Metrics'}
+              </span>
               <span className="flex items-center gap-1.5 text-sky-300">
                 {awayClub.shortName}
                 <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: awayClub.primaryColor }} />
@@ -336,14 +351,30 @@ export const MatchdayIntelTabs: React.FC<MatchdayIntelTabsProps> = ({
                               {sp.position}
                             </span>
                           </div>
-                          <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-[10px] text-slate-400">
-                            <span>{sp.goals}G · {sp.assists}A</span>
+                          <div className="mt-0.5 flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[10px] text-slate-400 tabular-nums">
+                            <span>{Math.round(sp.minutesPlayed)}&apos;</span>
                             <span>·</span>
-                            <span>{lang === 'id' ? 'Tmb' : 'Sh'} {sp.shots}</span>
+                            <span>{sp.goals}G {sp.assists}A</span>
                             <span>·</span>
-                            <span>{passAcc}%</span>
+                            <span>{lang === 'id' ? 'Op' : 'P'} {sp.passesCompleted}/{sp.passesAttempted} ({passAcc}%)</span>
+                            <span>·</span>
+                            <span>{lang === 'id' ? 'Tmb' : 'Sh'} {sp.shotsOnTarget}/{sp.shots}</span>
                             <span>·</span>
                             <span>{lang === 'id' ? 'Tek' : 'Tck'} {sp.tacklesWon}</span>
+                            <span>·</span>
+                            <span>{lang === 'id' ? 'Int' : 'Int'} {sp.interceptions}</span>
+                            {(sp.foulsCommitted ?? 0) > 0 && (
+                              <>
+                                <span>·</span>
+                                <span className="text-amber-300/90">{lang === 'id' ? 'Pel' : 'Fl'} {sp.foulsCommitted}</span>
+                              </>
+                            )}
+                            {(sp.missedBigChances ?? 0) > 0 && (
+                              <>
+                                <span>·</span>
+                                <span className="text-rose-300/90">{lang === 'id' ? 'Ggl' : 'Miss'} {sp.missedBigChances}</span>
+                              </>
+                            )}
                           </div>
                         </div>
                       </div>

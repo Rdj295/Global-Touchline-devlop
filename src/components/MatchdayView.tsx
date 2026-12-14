@@ -1671,6 +1671,8 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
                 ? 'bg-sky-500/20 text-sky-300'
                 : snapshot?.phase === 'HALF_TIME'
                 ? 'bg-amber-500/20 text-amber-300'
+                : snapshot?.phase === 'PRE_MATCH'
+                ? 'bg-slate-700/60 text-slate-300'
                 : 'bg-rose-500/20 text-rose-300'
             }`}
           >
@@ -1680,10 +1682,20 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
                   ? 'bg-sky-400'
                   : snapshot?.phase === 'HALF_TIME'
                   ? 'bg-amber-400'
+                  : snapshot?.phase === 'PRE_MATCH'
+                  ? 'bg-slate-400'
                   : 'bg-rose-400 animate-pulse'
               }`}
             />
-            {snapshot?.phase === 'FULL_TIME' ? 'FT' : snapshot?.phase === 'HALF_TIME' ? 'HT' : 'LIVE'}
+            {snapshot?.phase === 'FULL_TIME'
+              ? 'FT'
+              : snapshot?.phase === 'HALF_TIME'
+              ? 'HT'
+              : snapshot?.phase === 'PRE_MATCH'
+              ? 'PRE'
+              : snapshot?.phase === 'SECOND_HALF'
+              ? '2H'
+              : '1H'}
           </span>
 
           <div className="no-scrollbar hidden items-center gap-1 overflow-x-auto md:flex">
@@ -1764,23 +1776,36 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
 
             return (
               <>
-                <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-800/90 bg-[#0B1426] px-3 py-1.5 text-[11px]">
-                  <div className="flex items-center gap-2">
-                    <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: homeClub.primaryColor }} />
-                    <span className="font-bold text-white">{homeClub.shortName}</span>
-                    <span className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] font-bold text-[#38BDF8]">
-                      {liveHomeTactics.formation}
+                <div className="flex flex-col gap-1 rounded-xl border border-slate-800/90 bg-[#0B1426] px-3 py-1.5 text-[11px]">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex items-center gap-2">
+                      <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: homeClub.primaryColor }} />
+                      <span className="font-bold text-white">{homeClub.shortName}</span>
+                      <span className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] font-bold text-[#38BDF8]">
+                        {liveHomeTactics.formation}
+                      </span>
+                    </div>
+                    <span className="rounded border border-slate-700/80 bg-[#070D1A] px-2 py-0.5 font-display text-[10px] font-bold uppercase tracking-wider text-slate-300">
+                      {lang === 'id' ? 'Formasi & Rating Langsung' : 'Live Formation & Ratings'}
                     </span>
+                    <div className="flex items-center gap-2">
+                      <span className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] font-bold text-amber-300">
+                        {liveAwayTactics.formation}
+                      </span>
+                      <span className="font-bold text-white">{awayClub.shortName}</span>
+                      <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: awayClub.primaryColor }} />
+                    </div>
                   </div>
-                  <span className="rounded border border-slate-700/80 bg-[#070D1A] px-2 py-0.5 font-display text-[10px] font-bold uppercase tracking-wider text-slate-300">
-                    {lang === 'id' ? 'Formasi & Rating Langsung' : 'Live Formation & Ratings'}
-                  </span>
-                  <div className="flex items-center gap-2">
-                    <span className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] font-bold text-amber-300">
-                      {liveAwayTactics.formation}
+                  <div className="flex items-center justify-between border-t border-slate-800/70 pt-1 text-[9.5px] text-slate-400">
+                    <span className="truncate font-mono">
+                      {liveHomeTactics.teamInstructions?.mentality ?? 'Balanced'} · {liveHomeTactics.teamInstructions?.pressing ?? 'Standard'}
                     </span>
-                    <span className="font-bold text-white">{awayClub.shortName}</span>
-                    <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: awayClub.primaryColor }} />
+                    <span className="hidden font-display uppercase tracking-wider text-slate-500 sm:inline">
+                      {lang === 'id' ? 'Ringkasan Taktik' : 'Tactical Summary'}
+                    </span>
+                    <span className="truncate font-mono text-right">
+                      {liveAwayTactics.teamInstructions?.mentality ?? 'Balanced'} · {liveAwayTactics.teamInstructions?.pressing ?? 'Standard'}
+                    </span>
                   </div>
                 </div>
 
@@ -2103,18 +2128,29 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
             </div>
           )}
 
-          {/* 1. SERANGAN BERBAHAYA Momentum Timeline */}
+          {/* 1. SERANGAN BERBAHAYA Momentum Timeline (Engine momentumBins + team legend + time axis) */}
           <div className="shrink-0 rounded-lg border border-slate-800/90 bg-[#0B1426] p-2">
             <div className="mb-1 flex items-center justify-between gap-1">
-              <span className="font-display text-[10px] font-bold uppercase tracking-wider text-slate-300 whitespace-nowrap">
-                {lang === 'id' ? 'SERANGAN BERBAHAYA' : 'DANGEROUS ATTACKS'}
-              </span>
+              <div className="flex items-center gap-1.5">
+                <span className="font-display text-[10px] font-bold uppercase tracking-wider text-slate-300 whitespace-nowrap">
+                  {lang === 'id' ? 'MOMENTUM' : 'MOMENTUM'}
+                </span>
+                <span className="inline-flex items-center gap-1 font-mono text-[9px] text-slate-400">
+                  <span className="h-1.5 w-1.5 rounded-full" style={{ backgroundColor: homeClub.primaryColor || '#1d63dc' }} />
+                  {homeClub.shortName}
+                </span>
+                <span className="inline-flex items-center gap-1 font-mono text-[9px] text-slate-400">
+                  <span className="h-1.5 w-1.5 rounded-full" style={{ backgroundColor: awayClub.primaryColor || '#F59E0B' }} />
+                  {awayClub.shortName}
+                </span>
+              </div>
               <span className="font-mono text-[10px] font-bold text-slate-200 tabular-nums whitespace-nowrap">
                 {homeDangerousCount} - {awayDangerousCount}
               </span>
             </div>
-            <div className="relative flex h-8 items-center gap-[2px] overflow-hidden rounded border border-slate-800 bg-[#070D1A] px-1">
+            <div className="relative flex h-9 items-center gap-[2px] overflow-hidden rounded border border-slate-800 bg-[#070D1A] px-1">
               <div className="pointer-events-none absolute inset-x-0 top-1/2 h-px bg-slate-700/80" />
+              <div className="pointer-events-none absolute inset-y-0 left-1/2 w-px bg-slate-700/45" />
               {(snapshot?.momentumBins && snapshot.momentumBins.length > 0
                 ? snapshot.momentumBins
                 : Array.from({ length: 18 }, (_, i) => ({
@@ -2145,37 +2181,82 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
                 );
               })}
             </div>
+            <div className="mt-0.5 flex items-center justify-between px-0.5 font-mono text-[8.5px] text-slate-500 tabular-nums">
+              <span>0&apos;</span>
+              <span>45&apos; HT</span>
+              <span>90&apos;</span>
+            </div>
           </div>
 
-          {/* 2. PROBABILITAS MENANG Bar */}
-          <div className="shrink-0 rounded-lg border border-slate-800/90 bg-[#0B1426] p-2">
-            <div className="mb-1 flex items-center justify-between gap-1 text-[10px]">
-              <span className="font-display font-bold uppercase tracking-wider text-slate-300 whitespace-nowrap">
-                {lang === 'id' ? 'PROBABILITAS MENANG' : 'WIN PROBABILITY'}
-              </span>
-              <span className="font-mono text-[10px] font-semibold text-slate-300 tabular-nums whitespace-nowrap">
-                <span className="text-emerald-300">{lang === 'id' ? 'M' : 'W'} {winProbability.win}%</span>
-                {' • '}
-                <span className="text-slate-300">{lang === 'id' ? 'S' : 'D'} {winProbability.draw}%</span>
-                {' • '}
-                <span className="text-rose-300">{lang === 'id' ? 'K' : 'L'} {winProbability.lose}%</span>
-              </span>
+          {/* 2. Live Win Probability OR Final Match Result Card at FULL_TIME */}
+          {snapshot?.phase === 'FULL_TIME' ? (
+            <div className="shrink-0 rounded-lg border border-sky-500/35 bg-[#0D1A33] p-2.5">
+              <div className="flex items-center justify-between gap-2">
+                <span className="font-display text-[10px] font-bold uppercase tracking-wider text-sky-300">
+                  {lang === 'id' ? 'HASIL AKHIR' : 'FINAL RESULT'}
+                </span>
+                {(() => {
+                  const uGoals = userSide === 'home' ? snapshot.homeGoals : snapshot.awayGoals;
+                  const oGoals = userSide === 'home' ? snapshot.awayGoals : snapshot.homeGoals;
+                  const diff = uGoals - oGoals;
+                  const cls =
+                    diff > 0
+                      ? 'bg-emerald-500/20 text-emerald-300'
+                      : diff < 0
+                      ? 'bg-rose-500/20 text-rose-300'
+                      : 'bg-slate-600/30 text-slate-200';
+                  const lbl =
+                    diff > 0
+                      ? lang === 'id' ? 'MENANG' : 'WIN'
+                      : diff < 0
+                      ? lang === 'id' ? 'KALAH' : 'LOSS'
+                      : lang === 'id' ? 'SERI' : 'DRAW';
+                  return (
+                    <span className={`rounded px-2 py-0.5 font-mono text-[10px] font-extrabold ${cls}`}>
+                      {lbl}
+                    </span>
+                  );
+                })()}
+              </div>
+              <div className="mt-1 flex items-center justify-between gap-2">
+                <span className="font-mono text-sm font-extrabold text-white tabular-nums">
+                  {homeClub.shortName} {snapshot.homeGoals} - {snapshot.awayGoals} {awayClub.shortName}
+                </span>
+                <span className="font-mono text-[10px] text-slate-400 tabular-nums">
+                  xG {(homeStats?.xG ?? 0).toFixed(2)} - {(awayStats?.xG ?? 0).toFixed(2)}
+                </span>
+              </div>
             </div>
-            <div className="flex h-2 w-full overflow-hidden rounded-full bg-slate-800">
-              <div
-                className="h-full bg-emerald-500 transition-all duration-300"
-                style={{ width: `${winProbability.win}%` }}
-              />
-              <div
-                className="h-full bg-slate-500 transition-all duration-300"
-                style={{ width: `${winProbability.draw}%` }}
-              />
-              <div
-                className="h-full bg-rose-500 transition-all duration-300"
-                style={{ width: `${winProbability.lose}%` }}
-              />
+          ) : (
+            <div className="shrink-0 rounded-lg border border-slate-800/90 bg-[#0B1426] p-2">
+              <div className="mb-1 flex items-center justify-between gap-1 text-[10px]">
+                <span className="font-display font-bold uppercase tracking-wider text-slate-300 whitespace-nowrap">
+                  {lang === 'id' ? 'PROBABILITAS MENANG' : 'WIN PROBABILITY'}
+                </span>
+                <span className="font-mono text-[10px] font-semibold text-slate-300 tabular-nums whitespace-nowrap">
+                  <span className="text-emerald-300">{lang === 'id' ? 'M' : 'W'} {winProbability.win}%</span>
+                  {' • '}
+                  <span className="text-slate-300">{lang === 'id' ? 'S' : 'D'} {winProbability.draw}%</span>
+                  {' • '}
+                  <span className="text-rose-300">{lang === 'id' ? 'K' : 'L'} {winProbability.lose}%</span>
+                </span>
+              </div>
+              <div className="flex h-2 w-full overflow-hidden rounded-full bg-slate-800">
+                <div
+                  className="h-full bg-emerald-500 transition-all duration-300"
+                  style={{ width: `${winProbability.win}%` }}
+                />
+                <div
+                  className="h-full bg-slate-500 transition-all duration-300"
+                  style={{ width: `${winProbability.draw}%` }}
+                />
+                <div
+                  className="h-full bg-rose-500 transition-all duration-300"
+                  style={{ width: `${winProbability.lose}%` }}
+                />
+              </div>
             </div>
-          </div>
+          )}
 
           {/* 3. Interactive Manager Intel Panel (Live Stats / Players / Coaching Staff / Commentary) */}
           {snapshot && (
@@ -2240,7 +2321,7 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
       </div>
 
       {/* 3. Bottom Control Dock */}
-      <footer className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-800/90 bg-[#0B1426] px-3 py-2.5">
+      <footer className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-800/90 bg-[#0B1426] px-3 py-2.5 pb-[max(0.625rem,env(safe-area-inset-bottom))]">
         {/* Left: MENTALITAS Selector + TAYANGAN 2D Filter */}
         <div className="flex shrink-0 items-center gap-1.5">
           <label className="flex items-center gap-1">
