@@ -1206,6 +1206,7 @@ export interface MatchPlayerRating {
   npxG?: number;
   shotsOnTarget?: number;
   dribblesCompleted?: number;
+  dribblesAttempted?: number;
   chancesCreated?: number;
   openPlayKeyPasses?: number;
   keyTackles?: number;

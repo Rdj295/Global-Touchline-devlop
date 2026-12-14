@@ -661,6 +661,7 @@ export interface SimPlayer {
   npxG: number;
   shotsOnTarget: number;
   dribblesCompleted: number;
+  dribblesAttempted: number;
   chancesCreated: number;
   openPlayKeyPasses: number;
   keyTackles: number;
@@ -1055,6 +1056,7 @@ export class Match2DEngine {
   private freeBallStallTimer = 0;
   private setPieceWatchdogTimer = 0;
   private lastSetPieceKey: string | null = null;
+  private passMissedByIds = new Set<string>();
 
   private varChecksCount = 0;
   private varRedCardUsed = false;
@@ -1155,6 +1157,7 @@ export class Match2DEngine {
   private homeDynamicInjuries = 0;
   private awayDynamicInjuries = 0;
   private lastInjuryCheckMinute = 0;
+  private fatigueInjuryCountBySide: { home: number; away: number } = { home: 0, away: 0 };
   private matchInjuriesLog = new Map<
     string,
     {
@@ -1804,6 +1807,7 @@ export class Match2DEngine {
       npxG: 0,
       shotsOnTarget: 0,
       dribblesCompleted: 0,
+      dribblesAttempted: 0,
       chancesCreated: 0,
       openPlayKeyPasses: 0,
       keyTackles: 0,
@@ -3794,7 +3798,7 @@ export class Match2DEngine {
     // Keep active squad injuries realistic (1-3 players at a time, never half the squad)
     if (
       cause !== 'AGGRAVATION' &&
-      victim.injurySeverity === 'NONE' &&
+      (victim.injurySeverity === 'NONE' || victim.injurySeverity === 'NIGGLE') &&
       (teamInjCount >= 2 || preMatchInjured + teamInjCount >= 3)
     ) {
       return;
@@ -3918,15 +3922,20 @@ export class Match2DEngine {
 
       // Existing knocks gradually deteriorate if player is forced to continue playing
       if (p.injurySeverity === 'KNOCK') {
-        const drop = 1.4 + Math.random() * 1.2 + (p.stamina < 68 ? 1.1 : 0);
+        const drop = 0.6 + Math.random() * 0.6 + (p.stamina < 58 ? 0.5 : 0);
         p.injuryHealth = clamp(p.injuryHealth - drop, 15, 100);
         if (p.injuryHealth < 34) {
           this.inflictMatchInjury(p, 'AGGRAVATION', true);
           continue;
         }
       } else if (p.injurySeverity === 'NIGGLE') {
-        p.injuryHealth = clamp(p.injuryHealth - (0.55 + (p.stamina < 72 ? 0.65 : 0)), 42, 100);
-        if (p.injuryHealth < 58 && Math.random() < 0.16 * proneMult) {
+        p.injuryHealth = clamp(p.injuryHealth - (0.35 + (p.stamina < 60 ? 0.35 : 0)), 42, 100);
+        if (
+          this.fatigueInjuryCountBySide[p.side] < 2 &&
+          p.injuryHealth < 58 &&
+          Math.random() < 0.06 * proneMult
+        ) {
+          this.fatigueInjuryCountBySide[p.side]++;
           this.inflictMatchInjury(p, 'FATIGUE', false);
           continue;
         }
@@ -3944,6 +3953,7 @@ export class Match2DEngine {
       const strainThreshold = isHighTempoCounter ? 78 : 72;
       const minThreshold = isHighTempoCounter ? 28 : 36;
       if (
+        this.fatigueInjuryCountBySide[p.side] < 2 &&
         p.injurySeverity === 'NONE' &&
         p.position !== 'GK' &&
         p.stamina < strainThreshold &&
@@ -3968,13 +3978,15 @@ export class Match2DEngine {
               fitnessCoachSkill: staffSkill,
             })
           : { multiplier: proneMult, veteranOverloadApplied: false, congestionApplied: false, mitigationFactor: 1 };
-        const fatigueDepth = clamp((strainThreshold - p.stamina) / 24, 0.12, 1.65);
-        const counterStrainMult = isHighTempoCounter ? 1.28 : 1.0;
+        const clampedRiskMult = clamp(multiRisk.multiplier, 0.45, 2.8);
+        const fatigueDepth = clamp((strainThreshold - p.stamina) / 30, 0.10, 1.05);
+        const counterStrainMult = isHighTempoCounter ? 1.22 : 1.0;
         const pressingLoadMult =
-          sideTi.pressing === 'Urgent' ? 1.35 : sideTi.pressing === 'High' ? 1.18 : 1.0;
+          sideTi.pressing === 'Urgent' ? 1.30 : sideTi.pressing === 'High' ? 1.15 : 1.0;
         const chance =
-          0.0038 * (0.5 + fatigueDepth * 2.0) * multiRisk.multiplier * counterStrainMult * pressingLoadMult;
+          0.0012 * (0.45 + fatigueDepth * 1.35) * clampedRiskMult * counterStrainMult * pressingLoadMult;
         if (Math.random() < chance) {
+          this.fatigueInjuryCountBySide[p.side]++;
           this.inflictMatchInjury(p, 'FATIGUE', false);
         }
       }
@@ -4266,6 +4278,9 @@ export class Match2DEngine {
     const prevMentality = aiTactics.teamInstructions.mentality;
 
     const aiCoach = aiClub.headCoach;
+    const aiCoachRep = clamp(safeFinite(aiCoach?.reputation ?? 60, 60), 30, 99);
+    const aiIsExperiencedCoach = aiCoachRep >= 72;
+    const aiIsNoviceCoach = aiCoachRep < 55;
     const aiAttackingTrait = aiCoach?.attackingTendency ?? 65;
     const aiPressingTrait = aiCoach?.pressingIntensity ?? 65;
     const aiIsDefensiveCoach =
@@ -4274,23 +4289,44 @@ export class Match2DEngine {
       aiAttackingTrait <= 52;
     const aiIsHighPressCoach =
       aiCoach?.tacticalStyle === 'Gegenpress' || aiPressingTrait >= 80;
-    const chaseMinute = aiAttackingTrait >= 78 ? 66 : 70;
-    const protectMinute = aiIsDefensiveCoach ? 74 : 80;
+
+    // Live AI outfield stamina so tired squads avoid suicidal urgent pressing late on
+    const aiOutfield = this.simPlayers.filter((p) => p.side === aiSide && !p.redCard && p.position !== 'GK');
+    const aiAvgStamina =
+      aiOutfield.length > 0
+        ? aiOutfield.reduce((sum, p) => sum + safeFinite(p.stamina, 80), 0) / aiOutfield.length
+        : 80;
+    const aiSquadTired = aiAvgStamina < 62;
+    const oppUnderPressure = oppStats.xG - aiStats.xG;
+
+    // Manager quality shifts reaction timing subtly (experienced coaches adapt earlier; novices react later)
+    const repMinuteOffset = aiIsExperiencedCoach ? -3 : aiIsNoviceCoach ? 4 : 0;
+    const chaseMinute = clamp((aiAttackingTrait >= 78 ? 66 : 70) + repMinuteOffset, 60, 76);
+    const protectMinute = clamp((aiIsDefensiveCoach ? 74 : 80) + repMinuteOffset, 68, 85);
 
     if (min >= chaseMinute && aiGoalDiff < 0) {
-      // 70'+ (or 66'+ for attacking coaches) trailing: push defensive line up with Attacking / High Press
+      // Trailing late: push defensive line up with Attacking / High Press (respecting extreme fatigue)
       const chasingClose = aiGoalDiff >= -2;
       aiTactics.teamInstructions.mentality = 'Attacking';
+      const wantsUrgent = min >= 78 || !chasingClose || aiIsHighPressCoach;
       aiTactics.teamInstructions.pressing =
-        min >= 78 || !chasingClose || aiIsHighPressCoach ? 'Urgent' : 'High';
+        aiSquadTired && !aiIsNoviceCoach
+          ? 'High'
+          : wantsUrgent
+          ? 'Urgent'
+          : 'High';
       aiTactics.teamInstructions.defensiveLine = 'High';
       aiTactics.teamInstructions.lineOfEngagement = 'High';
       aiTactics.teamInstructions.tempo = min >= 78 || aiGoalDiff <= -2 ? 'Much Higher' : 'Higher';
-      aiTactics.teamInstructions.counterPress = true;
+      aiTactics.teamInstructions.counterPress = !aiSquadTired || min >= 83;
       aiTactics.teamInstructions.regroup = false;
     } else if (min >= protectMinute && aiGoalDiff === 1) {
-      // 80'+ (or 74'+ for Catenaccio / Low-Block coaches) protecting a 1-goal lead: shift to Cautious / Low Block
-      aiTactics.teamInstructions.mentality = aiIsDefensiveCoach && min >= 84 ? 'Very Defensive' : 'Defensive';
+      // Protecting a 1-goal lead (or defending heavy opponent xG threat): shift to compact low/mid block
+      const underHeavyFire = oppUnderPressure > 0.55;
+      aiTactics.teamInstructions.mentality =
+        (aiIsDefensiveCoach && min >= 84) || (aiIsExperiencedCoach && underHeavyFire && min >= 82)
+          ? 'Very Defensive'
+          : 'Defensive';
       aiTactics.teamInstructions.defensiveLine = 'Low';
       aiTactics.teamInstructions.lineOfEngagement = 'Low';
       aiTactics.teamInstructions.pressing = 'Low';
@@ -4300,23 +4336,27 @@ export class Match2DEngine {
       aiTactics.teamInstructions.counterAttack = true;
       aiTactics.teamInstructions.defensiveCompactness = 'Compact';
     } else if (min >= 76 && aiGoalDiff >= 2) {
-      // Comfortable 2+ goal cushion: controlled Balanced game management
-      aiTactics.teamInstructions.mentality = aiIsHighPressCoach ? 'Positive' : 'Balanced';
+      // Comfortable 2+ goal cushion: controlled game management conserving stamina
+      aiTactics.teamInstructions.mentality = aiIsHighPressCoach && !aiSquadTired ? 'Positive' : 'Balanced';
       aiTactics.teamInstructions.defensiveLine = 'Standard';
-      aiTactics.teamInstructions.pressing = aiIsHighPressCoach ? 'High' : 'Standard';
-      aiTactics.teamInstructions.regroup = !aiIsHighPressCoach;
+      aiTactics.teamInstructions.pressing = aiIsHighPressCoach && !aiSquadTired ? 'High' : 'Standard';
+      aiTactics.teamInstructions.regroup = !aiIsHighPressCoach || aiSquadTired;
       aiTactics.teamInstructions.counterAttack = true;
     } else if (min >= 50 && min < chaseMinute) {
-      if (aiGoalDiff < 0 || (oppStats.xG - aiStats.xG > 0.75 && aiGoalDiff === 0)) {
+      if (aiGoalDiff < 0 || (oppUnderPressure > (aiIsExperiencedCoach ? 0.55 : 0.78) && aiGoalDiff === 0)) {
         if (aiGoalDiff < 0) {
           aiTactics.teamInstructions.mentality = 'Positive';
-          aiTactics.teamInstructions.lineOfEngagement = 'High';
+          aiTactics.teamInstructions.lineOfEngagement = aiSquadTired ? 'Standard' : 'High';
           aiTactics.teamInstructions.tempo = 'Higher';
         } else {
           aiTactics.teamInstructions.defensiveLine = 'Standard';
+          aiTactics.teamInstructions.pressing = aiSquadTired ? 'Low' : 'Standard';
           aiTactics.teamInstructions.regroup = true;
           aiTactics.teamInstructions.counterAttack = true;
         }
+      } else if (aiSquadTired && aiTactics.teamInstructions.pressing === 'Urgent' && aiIsExperiencedCoach) {
+        // Experienced manager moderates pressing when squad energy dips below 62%
+        aiTactics.teamInstructions.pressing = 'High';
       }
     }
 
@@ -5797,7 +5837,7 @@ export class Match2DEngine {
         this.getMinute() >= 65 ||
         (p.side === 'home' ? this.homeGoals < this.awayGoals : this.awayGoals < this.homeGoals);
       const determinationBoost = lateOrTrailing ? (p.determination - 10) * 0.0055 : 0;
-      const staminaFactor = clamp(0.71 + (p.stamina / 100) * 0.29 + determinationBoost, 0.68, 1.05);
+      const staminaFactor = clamp(0.86 + (p.stamina / 100) * 0.14 + determinationBoost, 0.83, 1.05);
       // SEVERE injuries immediately prevent normal sprinting (player halts/limps until substituted or withdrawn)
       const injurySpeedMult =
         p.injurySeverity === 'SEVERE'
@@ -6373,7 +6413,7 @@ export class Match2DEngine {
           : 11.5) + philProf.pressRadiusMod;
       // Specialist role press radius: Destroyer/Stopper close down aggressively; Anchor/Cover protect depth
       // Stage 5: Stamina & Work Rate smoothly modulate pressing radius so tired defenders protect shape
-      const defStaminaFactor = clamp((p.stamina - 30) / 55, 0.55, 1.0);
+      const defStaminaFactor = clamp(0.82 + (p.stamina / 100) * 0.18, 0.82, 1.0);
       const defWorkRateFactor = clamp(0.88 + (p.workRate - 10) * 0.015, 0.80, 1.08);
       const rawPressRadius = clamp(
         (pressRadiusBase +
@@ -6736,7 +6776,7 @@ export class Match2DEngine {
       0.25,
       1.0,
     );
-    const staminaFreshness = clamp((p.stamina - 35) / 50, 0.35, 1.0);
+    const staminaFreshness = clamp(0.62 + (p.stamina / 100) * 0.38, 0.62, 1.0);
     const mistimeThreshold =
       (oppTactics.teamInstructions.offsideTrap ? 0.72 : 0.84) + (runTimingQuality - 0.55) * 0.22;
     const timingWave = Math.sin(this.matchSeconds * 0.12 + p.slotIndex * 1.9);
@@ -6898,10 +6938,18 @@ export class Match2DEngine {
           ? PITCH_H * 0.31 // Left half-space
           : PITCH_H * 0.69; // Right half-space
       const laneX =
-        p.side === 'home'
-          ? clamp(Math.min(oppDefLineX - 4.5, this.ball.x + (phase === 'FINAL_THIRD' ? 8 : 11)), 42, PITCH_W - 15)
-          : clamp(Math.max(oppDefLineX + 4.5, this.ball.x - (phase === 'FINAL_THIRD' ? 8 : 11)), 15, PITCH_W - 42);
-      return { x: laneX, y: targetLaneY, intent: phase === 'FINAL_THIRD' ? 'SUPPORT_TRIANGLE' : 'OVERLAP' };
+        phase === 'FINAL_THIRD' && p.position === 'AM'
+          ? p.side === 'home'
+            ? clamp(Math.min(shoulderX, Math.max(oppDefLineX + 1.0, this.ball.x + 9.5)), 48, PITCH_W - 10.5)
+            : clamp(Math.max(shoulderX, Math.min(oppDefLineX - 1.0, this.ball.x - 9.5)), 10.5, PITCH_W - 48)
+          : phase === 'FINAL_THIRD'
+          ? p.side === 'home'
+            ? clamp(Math.min(oppDefLineX - 1.5, this.ball.x + 8.5), 45, PITCH_W - 13.5)
+            : clamp(Math.max(oppDefLineX + 1.5, this.ball.x - 8.5), 13.5, PITCH_W - 45)
+          : p.side === 'home'
+          ? clamp(Math.min(oppDefLineX - 4.0, this.ball.x + 11.5), 42, PITCH_W - 15)
+          : clamp(Math.max(oppDefLineX + 4.0, this.ball.x - 11.5), 15, PITCH_W - 42);
+      return { x: laneX, y: targetLaneY, intent: phase === 'FINAL_THIRD' && p.position === 'AM' ? 'BOX_CRASH' : phase === 'FINAL_THIRD' ? 'SUPPORT_TRIANGLE' : 'OVERLAP' };
     }
 
     // A2. Libero stepping into midfield & Wide Centre-Back pushing wide into support
@@ -7901,16 +7949,21 @@ export class Match2DEngine {
                   fitnessCoachSkill: carrierStaffSkill,
                 }).multiplier
               : 1.0;
+            const gkBoxProtection =
+              carrier.position === 'GK' && this.isInsideOwnPenaltyBox(carrier.side, carrier.x, carrier.y)
+                ? 0.45
+                : 1.0;
             const baseFoulInj =
-              0.11 +
-              (nearestDef.instructions.tackleHarder ? 0.065 : 0) +
-              (defTeamTi.getStuckIn ? 0.035 : 0) +
-              (carrier.injurySeverity === 'NIGGLE' || carrier.injurySeverity === 'KNOCK' ? 0.08 : 0);
-            const foulInjChance = clamp(baseFoulInj * clamp(foulRisk, 0.55, 1.9), 0.04, 0.42);
+              (0.022 +
+                (nearestDef.instructions.tackleHarder ? 0.016 : 0) +
+                (defTeamTi.getStuckIn ? 0.010 : 0) +
+                (carrier.injurySeverity === 'NIGGLE' || carrier.injurySeverity === 'KNOCK' ? 0.025 : 0)) *
+              gkBoxProtection;
+            const foulInjChance = clamp(baseFoulInj * clamp(foulRisk, 0.55, 1.65), 0.008, 0.095);
             if (Math.random() < foulInjChance) {
               const heavyHit =
-                (nearestDef.instructions.tackleHarder || Math.hypot(nearestDef.vx, nearestDef.vy) > 5.0) &&
-                Math.random() < 0.22;
+                (nearestDef.instructions.tackleHarder || Math.hypot(nearestDef.vx, nearestDef.vy) > 5.2) &&
+                Math.random() < 0.14;
               this.inflictMatchInjury(carrier, 'TACKLE', heavyHit);
             }
 
@@ -8064,12 +8117,18 @@ export class Match2DEngine {
             carrier.injurySeverity === 'KNOCK' ||
             carrierProne >= 12 ||
             isHardTackleContext;
+          const gkTackleProt =
+            carrier.position === 'GK' && this.isInsideOwnPenaltyBox(carrier.side, carrier.x, carrier.y)
+              ? 0.45
+              : 1.0;
+          const staminaTackleRiskMult = clamp(0.88 + Math.max(0, 75 - carrier.stamina) * 0.012, 0.88, 1.42);
           if (tackleRiskActive) {
             const tackleChance =
-              0.018 *
-              clamp(carrierProne / 10, 0.55, 1.9) *
-              (carrier.stamina < 72 ? 1.65 : 0.85) *
-              (isHardTackleContext ? 1.25 : 1.0);
+              0.011 *
+              clamp(carrierProne / 10, 0.55, 1.75) *
+              staminaTackleRiskMult *
+              (isHardTackleContext ? 1.2 : 1.0) *
+              gkTackleProt;
             if (Math.random() < tackleChance) {
               this.inflictMatchInjury(carrier, 'TACKLE', false);
             }
@@ -8107,9 +8166,9 @@ export class Match2DEngine {
         : tactics.teamInstructions.tempo === 'Higher'
         ? 1.25
         : tactics.teamInstructions.tempo === 'Lower'
-        ? 0.82
+        ? 0.96
         : tactics.teamInstructions.tempo === 'Much Lower'
-        ? 0.68
+        ? 0.84
         : 1.0) * philProf.tempoMod;
 
     // Fluid, decisive pro-tempo cycle — attackers inside the box & pressed GKs react rapidly!
@@ -8125,16 +8184,16 @@ export class Match2DEngine {
     const baseRate = gkFootPressed
       ? 8.5
       : gkHandsNow
-      ? 1.9
+      ? 2.2
       : carrier.position === 'GK'
-      ? 2.8
+      ? 3.2
       : inStrikeBox
-      ? 5.6
+      ? 6.5
       : inDangerZone
-      ? 3.8
+      ? 4.6
       : underPressure
-      ? 2.25
-      : 1.6;
+      ? 3.0
+      : 2.35;
     const decisionTick = baseRate * tempoMult * decisionsTempoBoost * dt;
     if (!gkMustRelease && !gkFootPressed && Math.random() > decisionTick) return;
 
@@ -8211,7 +8270,7 @@ export class Match2DEngine {
           ? 0.16
           : 0;
       const shootPropensity =
-        (distToGoal < 15.0 ? 0.92 : distToGoal < 20.0 ? 0.72 : 0.34) +
+        (distToGoal < 15.0 ? 0.92 : distToGoal < 19.5 ? 0.72 : 0.22) +
         strikerInstinct +
         (isClear1v1OrUnmarked ? 0.20 : 0) +
         (carrier.instructions.shootMore ? 0.16 : 0) +
@@ -8226,49 +8285,97 @@ export class Match2DEngine {
       }
     }
 
-    // 2. Continue Dribble / 1v1 Feint if space ahead (Philosophy + Role + Player Traits)
+    // 2. Continue Dribble / Context-Aware 1v1 Feint (Attributes, Pace, Crowding, Space, Position & Match Risk)
     const dribbleTraitBonus = carrier.traits.includes('RunsWithBallOften')
-      ? 0.16
+      ? 0.14
       : carrier.traits.includes('CutsInside')
-      ? 0.09
+      ? 0.08
       : 0;
     const philDribbleBonus =
       philId === 'inverted_wing_overload' || philId === 'nusantara_wings' || philId === 'total_football' || philId === 'wing_play'
-        ? 0.12
+        ? 0.10
         : philId === 'bielsaball'
-        ? 0.07
+        ? 0.06
         : 0;
-    const dribbleChance =
-      (carrier.instructions.dribbleMore ? 0.36 : 0.16) +
-      dribbleTraitBonus +
-      philDribbleBonus +
-      (carrier.dribbling - 10) * 0.015 +
-      (carrier.agility - 10) * 0.012;
+    const posDribbleBias =
+      carrier.position === 'LW' || carrier.position === 'RW'
+        ? 0.08
+        : carrier.position === 'AM' || carrier.position === 'ST'
+        ? 0.04
+        : carrier.position === 'CB' || carrier.position === 'DM'
+        ? -0.07
+        : 0;
+    const inOwnDefThird = carrier.side === 'home' ? carrier.x < PITCH_W * 0.34 : carrier.x > PITCH_W * 0.66;
+    const closeOppsForDribble = this.simPlayers.filter(
+      (o) => o.side === oppSide && !o.redCard && dist(carrier.x, carrier.y, o.x, o.y) < 7.5,
+    ).length;
+    const crowdPenalty = closeOppsForDribble >= 3 ? -0.14 : closeOppsForDribble === 2 ? -0.06 : 0;
+    const spaceBonus = nearestDefDist > 8.0 ? 0.06 : nearestDefDist > 4.5 ? 0.02 : -0.02;
+    const dribbleChance = clamp(
+      (carrier.instructions.dribbleMore ? 0.34 : 0.15) +
+        dribbleTraitBonus +
+        philDribbleBonus +
+        posDribbleBias +
+        (carrier.dribbling - 10) * 0.012 +
+        (carrier.agility - 10) * 0.008 +
+        (carrier.pace - 10) * 0.006 +
+        crowdPenalty +
+        spaceBonus -
+        (inOwnDefThird ? 0.08 : 0),
+      0.04,
+      0.58,
+    );
     if (carrier.position !== 'GK' && !inDangerZone && Math.random() < dribbleChance) {
-      if (nearestDef && dist(carrier.x, carrier.y, nearestDef.x, nearestDef.y) < 6.2 && (carrier.dribbling >= 11 || carrier.agility >= 13)) {
-        carrier.feintTimer = 0.45;
-        carrier.dribblesCompleted++;
-        // Event-tracked progressive carry & bypassed press attempt
-        const carryProg = carrier.side === 'home' ? carrier.x / PITCH_W : (PITCH_W - carrier.x) / PITCH_W;
-        if (carryProg >= 0.30) {
-          carrier.progressiveCarries++;
-          if (carrier.side === 'home') this.homeProgressiveCarries++;
-          else this.awayProgressiveCarries++;
+      if (nearestDef && nearestDefDist < 6.2) {
+        carrier.dribblesAttempted++;
+        const atkDuel = carrier.dribbling * 0.48 + carrier.agility * 0.28 + carrier.pace * 0.24;
+        const defDuel = nearestDef.tackling * 0.44 + nearestDef.agility * 0.28 + nearestDef.pace * 0.28;
+        const crowdSuccessPen = closeOppsForDribble >= 3 ? 0.18 : closeOppsForDribble === 2 ? 0.08 : 0;
+        const spaceSuccessBonus = clamp((nearestDefDist - 2.0) * 0.04, 0, 0.14);
+        const dribbleSuccessProb = clamp(
+          0.46 + (atkDuel - defDuel) * 0.032 + spaceSuccessBonus - crowdSuccessPen,
+          0.14,
+          0.84,
+        );
+        if (Math.random() < dribbleSuccessProb) {
+          carrier.feintTimer = 0.45;
+          carrier.dribblesCompleted++;
+          const carryProg = carrier.side === 'home' ? carrier.x / PITCH_W : (PITCH_W - carrier.x) / PITCH_W;
+          if (carryProg >= 0.30) {
+            carrier.progressiveCarries++;
+            if (carrier.side === 'home') this.homeProgressiveCarries++;
+            else this.awayProgressiveCarries++;
+          }
+          if (nearestDef.side === 'home') this.homePressAttempts++;
+          else this.awayPressAttempts++;
+          this.pitchEffects.push({
+            kind: 'DRIBBLE_FEINT',
+            x: carrier.x,
+            y: carrier.y,
+            angle: carrier.facing,
+            timer: 0.45,
+            maxTimer: 0.45,
+            color: carrier.side === 'home' ? '#10B981' : '#38BDF8',
+          });
+        } else if (nearestDefDist < 3.4 && nearestDef.actionCooldown <= 0 && Math.random() < 0.22) {
+          // Failed tight-quarters take-on results in a real dispossession
+          const defStats = oppSide === 'home' ? this.homeStats : this.awayStats;
+          nearestDef.tacklesWon++;
+          defStats.tacklesWon++;
+          carrier.turnoversLost++;
+          this.ball.prevTouchPlayerId = this.ball.lastTouchPlayerId;
+          this.ball.prevTouchClubId = this.ball.lastTouchClubId;
+          this.ball.ownerId = nearestDef.id;
+          this.ball.lastTouchPlayerId = nearestDef.id;
+          this.ball.lastTouchClubId = nearestDef.clubId;
+          this.ball.turnoverProtectionTimer = 0.45;
+          nearestDef.actionCooldown = 0.24;
+          carrier.actionCooldown = 0.65;
+          return;
         }
-        if (nearestDef.side === 'home') this.homePressAttempts++;
-        else this.awayPressAttempts++;
-        this.pitchEffects.push({
-          kind: 'DRIBBLE_FEINT',
-          x: carrier.x,
-          y: carrier.y,
-          angle: carrier.facing,
-          timer: 0.45,
-          maxTimer: 0.45,
-          color: carrier.side === 'home' ? '#10B981' : '#38BDF8',
-        });
       }
       if (!underPressure || carrier.feintTimer > 0) {
-        carrier.actionCooldown = 0.36;
+        carrier.actionCooldown = 0.26;
         return;
       }
     }
@@ -8302,7 +8409,7 @@ export class Match2DEngine {
       decisionsNorm * 0.35 -
       (underPressure && composureNorm < 0 ? 0.25 : 0);
     const progressiveWeight =
-      (directness === 'More Direct' || carrier.role === 'No-Nonsense Centre-Back' ? 0.72 : 0.42) +
+      (directness === 'More Direct' || carrier.role === 'No-Nonsense Centre-Back' ? 0.80 : 0.54) +
       visionNorm * 0.14;
     const oppLineForPass = this.computeSecondLastDefenderX(oppSide);
 
@@ -8455,13 +8562,13 @@ export class Match2DEngine {
       // Patient Build-Up Recycling: if vertical lane is congested, reward calm sideways/triangle reset over forcing turnover
       if (
         (directness === 'Shorter' || philId === 'tiki_taka' || philId === 'positional_modern' || philId === 'positional_play' || philId === 'filanesia') &&
-        laneRisk < 1.5 &&
-        targetSpace >= 6.5 &&
-        d >= 7 &&
+        laneRisk < 1.8 &&
+        targetSpace >= 6.0 &&
+        d >= 6 &&
         d <= 22 &&
         tm.position !== 'GK'
       ) {
-        score += 6.5;
+        score += 10.5;
       }
       // Leading Through-Ball to runner sprinting in behind / overlapping (boosted by Take More Risks, Playmakers & Tactical Matchups)!
       else if (
@@ -9174,6 +9281,7 @@ export class Match2DEngine {
     this.ball.passType = passType;
     this.ball.passDistanceBucket = passBucket;
     this.ball.shotInFlight = false;
+    this.passMissedByIds.clear();
     if (fromGkHands) {
       // FIFA Law 12: Opponents cannot obstruct a GK releasing the ball from their hands!
       this.ball.gkProtectedReleaseTimer = 0.44;
@@ -9713,11 +9821,21 @@ export class Match2DEngine {
       if (gk && Math.abs(gk.x - goalLineX) > 3.8 && meta.flavor !== 'CHIP_LOB') {
         const sweptDistGk = pointToSegmentDist(gk.x, gk.y, prevBallX, prevBallY, this.ball.x, this.ball.y);
         if (sweptDistGk <= 1.48) {
-          const smotherProb = clamp(0.34 + ((gk.reflexes + gk.handling) / 40) * 0.28 - meta.xG * 0.3, 0.18, 0.62);
+          const shooterForSmother = this.simPlayers.find((p) => p.id === meta.shooterId);
+          const gk1v1Rating =
+            (gk.reflexes * 0.4 + gk.handling * 0.25 + gk.decisions * 0.2 + gk.agility * 0.15) / 20;
+          const shooterComposurePen = shooterForSmother
+            ? ((shooterForSmother.composure * 0.6 + shooterForSmother.finishing * 0.4 - 10) / 20) * 0.12
+            : 0;
+          const smotherProb = clamp(
+            0.33 + gk1v1Rating * 0.30 - shooterComposurePen - meta.xG * 0.3,
+            0.16,
+            0.64,
+          );
           if (Math.random() < smotherProb) {
             meta.gkEvaluated = true;
             const attStats = attackingRight ? this.homeStats : this.awayStats;
-            const shooter = this.simPlayers.find((p) => p.id === meta.shooterId);
+            const shooter = shooterForSmother;
             attStats.shotsOnTarget++;
             if (shooter) {
               shooter.shotsOnTarget++;
@@ -9803,13 +9921,16 @@ export class Match2DEngine {
           attStats.shotsOnTarget++;
           if (shooter) shooter.shotsOnTarget++;
 
-          const gkQuality = gk ? (gk.reflexes * 0.6 + gk.handling * 0.4) / 20 : 0.55;
+          const gkStaminaMod = gk ? clamp(0.94 + (safeFinite(gk.stamina, 90) / 100) * 0.06, 0.94, 1.0) : 1.0;
+          const gkQuality = gk
+            ? ((gk.reflexes * 0.46 + gk.handling * 0.26 + gk.positioning * 0.16 + gk.decisions * 0.12) / 20) * gkStaminaMod
+            : 0.55;
           const gkReachPenalty = gk ? clamp(Math.abs(gk.y - projectedY) / 5.4, 0, 0.54) : 0.42;
           const gkStrandedBonus =
             gk && (Math.abs(gk.y - projectedY) > 3.7 || Math.abs(gk.x - goalLineX) > 7.5) ? 0.28 : 0;
           const goalProb = wasPenaltyShot
             ? clamp(0.84 - gkQuality * 0.14 + (shooter ? (shooter.composure - 10) * 0.008 : 0), 0.72, 0.90)
-            : clamp(0.24 + meta.xG * 1.25 + gkReachPenalty * 0.28 + gkStrandedBonus - gkQuality * 0.22, 0.16, 0.92);
+            : clamp(0.34 + meta.xG * 1.25 + gkReachPenalty * 0.28 + gkStrandedBonus - gkQuality * 0.24, 0.22, 0.92);
 
           if (Math.random() >= goalProb) {
             // GOALKEEPER MAKES THE SAVE IN FRONT OF THE LINE!
@@ -10259,7 +10380,14 @@ export class Match2DEngine {
       return;
     }
 
-    for (const p of this.simPlayers) {
+    // Prioritize intended receiver slightly ahead of defenders when both are simultaneously in reach
+    const passCheckPlayers = this.ball.passTargetId
+      ? [...this.simPlayers].sort((a, b) =>
+          a.id === this.ball.passTargetId ? -1 : b.id === this.ball.passTargetId ? 1 : 0,
+        )
+      : this.simPlayers;
+
+    for (const p of passCheckPlayers) {
       if (p.redCard || p.actionCooldown > 0) continue;
       // FIFA Law 12: Opponents cannot illegally obstruct/block a goalkeeper's protected hand release!
       if (
@@ -10274,14 +10402,38 @@ export class Match2DEngine {
       const interceptLinkSummary = p.side === 'home' ? this.homeLinkSummary : this.awayLinkSummary;
       const defInterceptBonus =
         isDefendingPass && p.position !== 'GK'
-          ? interceptLinkSummary.defensiveCoverBonusPct * 0.025 +
+          ? interceptLinkSummary.defensiveCoverBonusPct * 0.018 +
             (interceptLinkSummary.playerStrongLinks[p.id]?.some((c) => c === 'DEFENSIVE' || c === 'MIDFIELD')
-              ? 0.09
+              ? 0.05
               : 0)
           : 0;
-      const reach = p.position === 'GK' ? 2.4 : 1.75 + defInterceptBonus;
+      const reach =
+        p.position === 'GK'
+          ? 2.25
+          : isDefendingPass
+          ? 1.52 + defInterceptBonus
+          : 1.72;
       // Swept-segment pass reception & interception prevents fast ground passes tunneling through players
-      if (pointToSegmentDist(p.x, p.y, prevBallX, prevBallY, this.ball.x, this.ball.y) <= reach) {
+      const segDist = pointToSegmentDist(p.x, p.y, prevBallX, prevBallY, this.ball.x, this.ball.y);
+      if (segDist <= reach) {
+        // Probabilistic single-attempt interception check for defending outfielders
+        // Prevents an artificial 100%-capture wall around every defender while rewarding anticipation, agility & tight marking
+        if (isDefendingPass && p.position !== 'GK' && this.ball.passFromId) {
+          if (this.passMissedByIds.has(p.id)) continue;
+          const distFactor = segDist <= 0.58 ? 1.0 : clamp(1.0 - (segDist - 0.58) / Math.max(0.25, reach - 0.58), 0.18, 1.0);
+          const speedPenalty = clamp((ballHorizSpeed - 12) / 30, 0, 0.38);
+          const heightPenalty = clamp((this.ball.z - 0.35) / 2.2, 0, 0.44);
+          const defReadSkill = (p.anticipation * 0.42 + p.decisions * 0.28 + p.agility * 0.18 + p.positioning * 0.12) / 20;
+          const interceptProb = clamp(
+            (0.25 + defReadSkill * 0.54) * (0.42 + distFactor * 0.58) - speedPenalty * 0.24 - heightPenalty * 0.22,
+            0.08,
+            0.90,
+          );
+          if (Math.random() > interceptProb) {
+            this.passMissedByIds.add(p.id);
+            continue;
+          }
+        }
         let wasTeammateFootBackpass = false;
         if (this.ball.passFromId && this.ball.lastTouchClubId === p.clubId && this.ball.passFromId !== p.id) {
           // STRICT FIFA LAW 11 OPEN-PLAY OFFSIDE ENFORCEMENT ON RECEPTION!
@@ -10538,9 +10690,9 @@ export class Match2DEngine {
           }
 
           const touchDelay = clamp(
-            0.30 - (touchSkill - 0.5) * 0.26 + difficulty * 0.18,
-            0.07,
-            0.48,
+            0.20 - (touchSkill - 0.5) * 0.18 + difficulty * 0.14,
+            0.05,
+            0.32,
           );
           p.actionCooldown = wasTeammateFootBackpass
             ? 0.08
@@ -12763,6 +12915,7 @@ export class Match2DEngine {
         npxG: p.npxG,
         shotsOnTarget: p.shotsOnTarget,
         dribblesCompleted: p.dribblesCompleted,
+        dribblesAttempted: p.dribblesAttempted,
         chancesCreated: p.chancesCreated,
         openPlayKeyPasses: p.openPlayKeyPasses,
         keyTackles: p.keyTackles,
