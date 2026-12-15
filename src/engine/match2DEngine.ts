@@ -723,6 +723,7 @@ export interface SimBall {
   prevTouchClubId: string | null;
   shotInFlight: boolean;
   shotMeta?: {
+    shotId?: string;
     shooterId: string;
     shooterName: string;
     clubId: string;
@@ -732,7 +733,10 @@ export interface SimBall {
     targetY: number;
     gkDived?: boolean;
     gkEvaluated?: boolean;
+    outcomeRecorded?: boolean;
     isOwnGoal?: boolean;
+    isNonShotCrossing?: boolean;
+    isPenaltyShot?: boolean;
     flavor?: ShotFlavor;
     scenarioTagId?: string;
     scenarioTagEn?: string;
@@ -5234,7 +5238,7 @@ export class Match2DEngine {
           textEn: `Fourth official signals +${this.firstHalfAddedMins} minutes of first-half added time.`,
         });
       }
-      if (this.matchSeconds >= 2700 + this.firstHalfAddedMins * 60) {
+      if (this.matchSeconds >= 2700 + this.firstHalfAddedMins * 60 && !this.ball.shotInFlight) {
         this.matchSeconds = 2700;
         this.phase = 'HALF_TIME';
         this.advantageState = null;
@@ -5268,7 +5272,7 @@ export class Match2DEngine {
           textEn: `Second-half added time signaled: +${this.secondHalfAddedMins} minutes!`,
         });
       }
-      if (this.matchSeconds >= 5400 + this.secondHalfAddedMins * 60) {
+      if (this.matchSeconds >= 5400 + this.secondHalfAddedMins * 60 && !this.ball.shotInFlight) {
         this.matchSeconds = 5400 + this.secondHalfAddedMins * 60;
         this.phase = 'FULL_TIME';
         this.advantageState = null;
@@ -7910,11 +7914,11 @@ export class Match2DEngine {
             nearestDef.aggression >= 15 &&
             (Boolean(nearestDef.instructions.tackleHarder) || Boolean(defTeamTi.getStuckIn));
           const foulProb = Math.max(
-            0.03,
+            0.04,
             (nearestDef.instructions.tackleHarder ? 0.15 : 0.085) +
-              (oiHardTackle ? 0.065 : oiEaseOff ? -0.045 : 0) +
-              (defTeamTi.getStuckIn ? 0.04 : 0) +
-              (aggressiveHardTackle ? 0.065 : 0),
+              (oiHardTackle ? 0.04 : oiEaseOff ? -0.03 : 0) +
+              (defTeamTi.getStuckIn ? 0.03 : 0) +
+              (aggressiveHardTackle ? 0.04 : 0),
           );
           if (Math.random() < foulProb) {
             const defStats = oppSide === 'home' ? this.homeStats : this.awayStats;
@@ -9552,10 +9556,10 @@ export class Match2DEngine {
       : flavor === 'REBOUND_TAPIN'
       ? 0.72
       : isUnmarkedBoxChance
-      ? clamp((20 - finishSkill) * 0.11 + distToGoal * 0.024, 0.55, 1.38)
+      ? clamp((20 - finishSkill) * 0.15 + distToGoal * 0.038, 0.85, 2.05)
       : flavor === 'FINESSE_CURVE'
-      ? clamp((20 - finishSkill) * 0.16 + distToGoal * 0.042 + pressureSpreadAdd, 0.85, 2.35)
-      : clamp((21 - finishSkill) * 0.18 + distToGoal * 0.048 + pressureSpreadAdd, 0.95, 2.75);
+      ? clamp((20 - finishSkill) * 0.22 + distToGoal * 0.058 + pressureSpreadAdd, 1.35, 3.35)
+      : clamp((21 - finishSkill) * 0.25 + distToGoal * 0.068 + pressureSpreadAdd, 1.45, 3.85);
 
     // Choose the open side of the goal AWAY from GK's current position!
     const openSideSign = oppGk
@@ -9577,17 +9581,17 @@ export class Match2DEngine {
       : flavor === 'REBOUND_TAPIN'
       ? openSideSign * 1.35
       : flavor === 'FINESSE_CURVE'
-      ? (shooter.y < PITCH_H / 2 ? 1 : -1) * 2.45
+      ? (shooter.y < PITCH_H / 2 ? 1 : -1) * 2.65
       : isUnmarkedBoxChance
-      ? openSideSign * 2.15
-      : openSideSign * 2.0;
+      ? openSideSign * 2.35
+      : openSideSign * 2.45;
 
-    let rawTargetY = PITCH_H / 2 + cornerBias + (Math.random() - 0.5) * spread * 1.9;
-    // Guarantee realistic on-target clinical finishing on genuine open-goal tap-ins (rarely blazing wide)
-    if (isOpenGoal && distToGoal < 14 && Math.random() < 0.93) {
-      rawTargetY = clamp(rawTargetY, PITCH_H / 2 - 2.95, PITCH_H / 2 + 2.95);
-    } else if (isUnmarkedBoxChance && distToGoal < 13 && Math.random() < 0.78) {
-      rawTargetY = clamp(rawTargetY, PITCH_H / 2 - 3.35, PITCH_H / 2 + 3.35);
+    let rawTargetY = PITCH_H / 2 + cornerBias + (Math.random() - 0.5) * spread * 2.4;
+    // Clinical finishing on open goals; unmarked box chances remain realistic with occasional wide misses
+    if (isOpenGoal && distToGoal < 14 && Math.random() < 0.80) {
+      rawTargetY = clamp(rawTargetY, PITCH_H / 2 - 3.05, PITCH_H / 2 + 3.05);
+    } else if (isUnmarkedBoxChance && distToGoal < 13 && Math.random() < 0.56) {
+      rawTargetY = clamp(rawTargetY, PITCH_H / 2 - 3.45, PITCH_H / 2 + 3.45);
     }
     const targetY = rawTargetY;
 
@@ -9662,6 +9666,7 @@ export class Match2DEngine {
     this.ball.curveY = perpY * swerveMag;
     this.ball.trail = [{ x: this.ball.x, y: this.ball.y, z: this.ball.z }];
     this.ball.shotMeta = {
+      shotId: `sh_${this.fixture.id}_${this.shots.length + 1}_${Math.round(this.matchSeconds)}_${Math.random().toString(36).slice(2, 5)}`,
       shooterId: shooter.id,
       shooterName: shooter.name,
       clubId: shooter.clubId,
@@ -9670,6 +9675,8 @@ export class Match2DEngine {
       originY: (shooter.y / PITCH_H) * 100,
       targetY,
       gkDived: false,
+      outcomeRecorded: false,
+      isPenaltyShot: isPenalty,
       flavor,
       scenarioTagId: this.activeScenarioId ?? undefined,
       scenarioTagEn: this.activeScenarioEn ?? undefined,
@@ -9854,8 +9861,9 @@ export class Match2DEngine {
               timer: 0.48,
               maxTimer: 0.48,
             });
+            meta.outcomeRecorded = true;
             this.shots.push({
-              id: `sh_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
+              id: meta.shotId ?? `sh_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
               minute: this.getMinute(),
               clubId: meta.clubId,
               playerId: meta.shooterId,
@@ -9918,9 +9926,6 @@ export class Match2DEngine {
           const shooter = this.simPlayers.find((p) => p.id === meta.shooterId);
           const wasPenaltyShot = Boolean(this.pendingPenalty?.kicked);
 
-          attStats.shotsOnTarget++;
-          if (shooter) shooter.shotsOnTarget++;
-
           const gkStaminaMod = gk ? clamp(0.94 + (safeFinite(gk.stamina, 90) / 100) * 0.06, 0.94, 1.0) : 1.0;
           const gkQuality = gk
             ? ((gk.reflexes * 0.46 + gk.handling * 0.26 + gk.positioning * 0.16 + gk.decisions * 0.12) / 20) * gkStaminaMod
@@ -9935,6 +9940,10 @@ export class Match2DEngine {
           if (Math.random() >= goalProb) {
             // GOALKEEPER MAKES THE SAVE IN FRONT OF THE LINE!
             if (wasPenaltyShot) this.pendingPenalty = null;
+            if (!meta.outcomeRecorded) {
+              attStats.shotsOnTarget++;
+              if (shooter) shooter.shotsOnTarget++;
+            }
             if (shooter && meta.xG >= 0.28) shooter.missedBigChances++;
 
             const saveX = attackingRight ? PITCH_W - 2.3 : 2.3;
@@ -9955,17 +9964,20 @@ export class Match2DEngine {
               });
             }
             this.crowdEnergy = Math.max(this.crowdEnergy, 0.55);
-            this.shots.push({
-              id: `sh_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
-              minute: this.getMinute(),
-              clubId: meta.clubId,
-              playerId: meta.shooterId,
-              playerName: meta.shooterName,
-              x: meta.originX,
-              y: meta.originY,
-              xG: meta.xG,
-              outcome: 'Saved',
-            });
+            if (!meta.outcomeRecorded) {
+              meta.outcomeRecorded = true;
+              this.shots.push({
+                id: meta.shotId ?? `sh_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
+                minute: this.getMinute(),
+                clubId: meta.clubId,
+                playerId: meta.shooterId,
+                playerName: meta.shooterName,
+                x: meta.originX,
+                y: meta.originY,
+                xG: meta.xG,
+                outcome: 'Saved',
+              });
+            }
             this.pushEvent({
               type: 'Save',
               clubId: defSide === 'home' ? this.homeClub.id : this.awayClub.id,
@@ -9978,10 +9990,30 @@ export class Match2DEngine {
                 : `Diving save by ${gk?.name ?? 'the keeper'} parries ${meta.shooterName}'s strike!`,
             });
 
-            // 34% tip behind for Corner Kick
+            // 34% tip behind: physically deflect the ball over the goal line off the GK's gloves
+            // so the real ball-out check awards the corner kick based on last touch!
             if (!wasPenaltyShot && Math.random() < 0.34) {
-              const cornerSide: 'top' | 'bottom' = saveY < PITCH_H / 2 ? 'top' : 'bottom';
-              this.setupCornerKick(attackingRight ? 'home' : 'away', cornerSide);
+              const tipSign = saveY < PITCH_H / 2 ? -1 : 1;
+              this.ball.x = attackingRight ? PITCH_W - 1.4 : 1.4;
+              this.ball.y = PITCH_H / 2 + tipSign * (GOAL_HALF_WIDTH + 1.15);
+              this.ball.z = Math.max(0.8, this.ball.z);
+              this.ball.vx = (attackingRight ? 1 : -1) * 14.5;
+              this.ball.vy = tipSign * 10.5;
+              this.ball.vz = 2.4;
+              this.ball.curveX = 0;
+              this.ball.curveY = 0;
+              this.ball.ownerId = null;
+              this.ball.shotInFlight = false;
+              this.ball.shotMeta = undefined;
+              this.ball.passFromId = null;
+              this.ball.passTargetId = null;
+              if (gk) {
+                this.ball.prevTouchPlayerId = this.ball.lastTouchPlayerId;
+                this.ball.prevTouchClubId = this.ball.lastTouchClubId;
+                this.ball.lastTouchClubId = gk.clubId;
+                this.ball.lastTouchPlayerId = gk.id;
+                gk.actionCooldown = 0.65;
+              }
               return;
             }
             // 18% parry wide into live play (creates authentic FM rebound tap-in chances!)
@@ -10086,17 +10118,20 @@ export class Match2DEngine {
       if ((hitPost || hitCrossbar) && meta && Math.random() < 0.72) {
         const shooter = this.simPlayers.find((p) => p.id === meta.shooterId);
         if (shooter && meta.xG >= 0.28) shooter.missedBigChances++;
-        this.shots.push({
-          id: `sh_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
-          minute: this.getMinute(),
-          clubId: meta.clubId,
-          playerId: meta.shooterId,
-          playerName: meta.shooterName,
-          x: meta.originX,
-          y: meta.originY,
-          xG: meta.xG,
-          outcome: 'OffTarget',
-        });
+        if (!meta.outcomeRecorded) {
+          meta.outcomeRecorded = true;
+          this.shots.push({
+            id: meta.shotId ?? `sh_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
+            minute: this.getMinute(),
+            clubId: meta.clubId,
+            playerId: meta.shooterId,
+            playerName: meta.shooterName,
+            x: meta.originX,
+            y: meta.originY,
+            xG: meta.xG,
+            outcome: 'OffTarget',
+          });
+        }
         this.onAudio?.('post');
         this.crowdEnergy = Math.max(this.crowdEnergy, 0.72);
         const postX = attackingRight ? PITCH_W - 0.35 : 0.35;
@@ -10182,25 +10217,18 @@ export class Match2DEngine {
                 .filter((p) => p.side === attSide && !p.redCard && p.position !== 'GK')
                 .sort((a, b) => dist(a.x, a.y, goalLineX, crossY) - dist(b.x, b.y, goalLineX, crossY))[0];
 
-          const attStats = attackingRight ? this.homeStats : this.awayStats;
-          attStats.shots++;
-          attStats.shotsOnTarget++;
-          attStats.xG = Number((attStats.xG + 0.35).toFixed(2));
-          if (scorerCandidate && !isOwnGoal) {
-            scorerCandidate.shots++;
-            scorerCandidate.shotsOnTarget++;
-            scorerCandidate.xG += 0.35;
-          }
           resolvedMeta = {
+            shotId: `sh_${this.fixture.id}_${this.shots.length + 1}_${Math.round(this.matchSeconds)}_${Math.random().toString(36).slice(2, 5)}`,
             shooterId: scorerCandidate?.id ?? '',
             shooterName: scorerCandidate?.name ?? (isOwnGoal ? 'Bek Lawan' : 'Penyerang'),
             clubId: attClubId,
-            xG: 0.35,
+            xG: isOwnGoal ? 0 : 0.35,
             originX: attackingRight ? 92 : 8,
             originY: (crossY / PITCH_H) * 100,
             targetY: crossY,
             flavor: 'REBOUND_TAPIN',
             isOwnGoal,
+            isNonShotCrossing: true,
           };
         }
 
@@ -10260,17 +10288,20 @@ export class Match2DEngine {
         const shooter = this.simPlayers.find((p) => p.id === meta.shooterId);
         if (shooter && meta.xG >= 0.28) shooter.missedBigChances++;
         if (wasPenaltyShot) this.pendingPenalty = null;
-        this.shots.push({
-          id: `sh_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
-          minute: this.getMinute(),
-          clubId: meta.clubId,
-          playerId: meta.shooterId,
-          playerName: meta.shooterName,
-          x: meta.originX,
-          y: meta.originY,
-          xG: meta.xG,
-          outcome: 'OffTarget',
-        });
+        if (!meta.outcomeRecorded) {
+          meta.outcomeRecorded = true;
+          this.shots.push({
+            id: meta.shotId ?? `sh_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
+            minute: this.getMinute(),
+            clubId: meta.clubId,
+            playerId: meta.shooterId,
+            playerName: meta.shooterName,
+            x: meta.originX,
+            y: meta.originY,
+            xG: meta.xG,
+            outcome: 'OffTarget',
+          });
+        }
         if (meta.xG >= 0.18) {
           const overBar = this.ball.z > CROSSBAR_HEIGHT && offsetFromCenter <= GOAL_HALF_WIDTH;
           this.pushEvent({
@@ -10332,17 +10363,20 @@ export class Match2DEngine {
           defLinkSummary.defensiveCoverBonusPct * 0.009 +
           (hasDefPartner ? 0.04 : 0);
         if (d <= 1.25 && Math.random() < blockProb) {
-          this.shots.push({
-            id: `sh_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
-            minute: this.getMinute(),
-            clubId: meta.clubId,
-            playerId: meta.shooterId,
-            playerName: meta.shooterName,
-            x: meta.originX,
-            y: meta.originY,
-            xG: meta.xG,
-            outcome: 'Blocked',
-          });
+          if (!meta.outcomeRecorded) {
+            meta.outcomeRecorded = true;
+            this.shots.push({
+              id: meta.shotId ?? `sh_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
+              minute: this.getMinute(),
+              clubId: meta.clubId,
+              playerId: meta.shooterId,
+              playerName: meta.shooterName,
+              x: meta.originX,
+              y: meta.originY,
+              xG: meta.xG,
+              outcome: 'Blocked',
+            });
+          }
           p.blocks++;
           p.clearances++;
           p.blockTimer = 0.5;
@@ -10368,11 +10402,30 @@ export class Match2DEngine {
           }
           this.ball.shotInFlight = false;
           this.ball.shotMeta = undefined;
-          this.ball.ownerId = p.id;
           this.ball.prevTouchPlayerId = this.ball.lastTouchPlayerId;
           this.ball.prevTouchClubId = this.ball.lastTouchClubId;
           this.ball.lastTouchPlayerId = p.id;
           this.ball.lastTouchClubId = p.clubId;
+          // Physical deflection off the blocker: keep the ball live with realistic rebound momentum.
+          // If the deflected ball crosses the goal line outside the frame, lastTouchClubId === defClubId naturally awards a corner!
+          const attSideFromBlock: 'home' | 'away' = meta.clubId === this.homeClub.id ? 'home' : 'away';
+          const blockDistGoalLine = attSideFromBlock === 'home' ? PITCH_W - p.x : p.x;
+          if (blockDistGoalLine < 20 && Math.abs(this.ball.vy) > 1.5 && Math.random() < 0.42) {
+            const defSign = p.y < PITCH_H / 2 ? -1 : 1;
+            const forwardSpeed = clamp(Math.hypot(this.ball.vx, this.ball.vy) * 0.45, 7.5, 15.0);
+            this.ball.ownerId = null;
+            this.ball.passFromId = null;
+            this.ball.passTargetId = null;
+            this.ball.vx = (attSideFromBlock === 'home' ? 1 : -1) * forwardSpeed * 0.72;
+            this.ball.vy = defSign * forwardSpeed * 0.85;
+            this.ball.vz = 1.8 + Math.random() * 1.4;
+            this.ball.curveX = 0;
+            this.ball.curveY = 0;
+            this.ball.recentReboundTimer = 1.6;
+            p.actionCooldown = 0.55;
+            break;
+          }
+          this.ball.ownerId = p.id;
           p.actionCooldown = 0.25;
           break;
         }
@@ -10760,17 +10813,36 @@ export class Match2DEngine {
     }
     this.recomputeNormalizedRatings();
 
-    this.shots.push({
-      id: `sh_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
-      minute: this.getMinute(),
-      clubId: meta.clubId,
-      playerId: meta.shooterId,
-      playerName: meta.shooterName,
-      x: meta.originX,
-      y: meta.originY,
-      xG: meta.xG,
-      outcome: 'Goal',
-    });
+    if (!meta.isOwnGoal) {
+      const attStats = attackingRight ? this.homeStats : this.awayStats;
+      if (meta.isNonShotCrossing) {
+        attStats.shots++;
+        attStats.xG = Number((attStats.xG + meta.xG).toFixed(2));
+        if (shooter) {
+          shooter.shots++;
+          shooter.xG = Number((shooter.xG + meta.xG).toFixed(2));
+        }
+      }
+      if (!meta.outcomeRecorded) {
+        attStats.shotsOnTarget++;
+        if (shooter) shooter.shotsOnTarget++;
+      }
+    }
+
+    if (!meta.isOwnGoal && !meta.outcomeRecorded) {
+      meta.outcomeRecorded = true;
+      this.shots.push({
+        id: meta.shotId ?? `sh_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
+        minute: this.getMinute(),
+        clubId: meta.clubId,
+        playerId: meta.shooterId,
+        playerName: meta.shooterName,
+        x: meta.originX,
+        y: meta.originY,
+        xG: meta.xG,
+        outcome: 'Goal',
+      });
+    }
 
     const club = attackingRight ? this.homeClub : this.awayClub;
     const scoreStr = `(${this.homeGoals}-${this.awayGoals})`;
@@ -11308,6 +11380,20 @@ export class Match2DEngine {
       } else {
         unfreezeClock();
         const defSide = goalCtx.attackingRight ? 'away' : 'home';
+        if (!goalCtx.meta.isOwnGoal && !goalCtx.meta.isNonShotCrossing && !goalCtx.meta.outcomeRecorded) {
+          goalCtx.meta.outcomeRecorded = true;
+          this.shots.push({
+            id: goalCtx.meta.shotId ?? `sh_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
+            minute: this.getMinute(),
+            clubId: goalCtx.meta.clubId,
+            playerId: goalCtx.meta.shooterId,
+            playerName: goalCtx.meta.shooterName,
+            x: goalCtx.meta.originX,
+            y: goalCtx.meta.originY,
+            xG: goalCtx.meta.xG,
+            outcome: 'Blocked',
+          });
+        }
         this.pushEvent({
           type: 'VAR',
           clubId: goalCtx.meta.clubId,
@@ -11324,6 +11410,22 @@ export class Match2DEngine {
       if (varState.decisionOverturned) {
         unfreezeClock();
         const defSide = goalCtx.attackingRight ? 'away' : 'home';
+        if (!goalCtx.meta.isOwnGoal && !goalCtx.meta.isNonShotCrossing) {
+          const attStats = goalCtx.attackingRight ? this.homeStats : this.awayStats;
+          const shooter = this.simPlayers.find((p) => p.id === goalCtx.meta.shooterId);
+          attStats.shots = Math.max(0, attStats.shots - 1);
+          attStats.xG = Math.max(0, Number((attStats.xG - goalCtx.meta.xG).toFixed(2)));
+          if (goalCtx.meta.xG >= 0.18) {
+            attStats.bigChances = Math.max(0, attStats.bigChances - 1);
+          }
+          if (shooter) {
+            shooter.shots = Math.max(0, shooter.shots - 1);
+            shooter.xG = Math.max(0, Number((shooter.xG - goalCtx.meta.xG).toFixed(2)));
+            if (!goalCtx.meta.isPenaltyShot) {
+              shooter.npxG = Math.max(0, Number((shooter.npxG - goalCtx.meta.xG).toFixed(2)));
+            }
+          }
+        }
         this.pushEvent({
           type: 'VAR',
           clubId: goalCtx.meta.clubId,
@@ -11344,8 +11446,7 @@ export class Match2DEngine {
       const offender = this.simPlayers.find((p) => p.id === foulCtx.offenderId);
       if (foulCtx.awarded) {
         if (offender && !offender.yellowCard) {
-          offender.yellowCard = true;
-          offender.rating = Math.max(4.5, offender.rating - 0.35);
+          this.issueYellowCard(offender);
         }
         this.setupLivePenaltyKick(foulCtx.attackingSide);
       } else if (foulCtx.isOutsideBox) {
@@ -11404,7 +11505,11 @@ export class Match2DEngine {
           });
           this.handlePlayerSentOff(offender);
         } else if (!offender.yellowCard) {
+          offender.yellowCardsCount += 1;
           offender.yellowCard = true;
+          if (this.getMinute() <= 45) {
+            offender.firstHalfYellow = true;
+          }
           offender.rating = Math.max(4.5, offender.rating - 0.3);
           this.officials.referee.cardPopup = {
             type: 'YELLOW',
