@@ -23,6 +23,7 @@ import { GLOBAL_NATIONS, getLeagueMeta, getNationById } from '../data/globalLeag
 import { getNextGlobalYouthMatch } from '../engine/livingAcademyEngine';
 import { formatMoney, formatShortDayMonth, TEXT, TIER_LABELS, tr } from '../i18n/translations';
 import { ClubBadge } from './ClubBadge';
+import { LeagueLogo, NationFlag } from './MediaVisuals';
 import { CompetitionAwardsPanel } from './CompetitionAwardsPanel';
 import { RivalryTrackerPanel } from './RivalryTrackerPanel';
 
@@ -409,6 +410,18 @@ export const CompetitionsView: React.FC<CompetitionsViewProps> = ({
             <ChevronDown className="pointer-events-none absolute right-2 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
           </div>
 
+          {selectionKind === 'LEAGUE' && viewedWorldLeagueId && (
+            <div className="flex shrink-0 items-center gap-1.5">
+              <NationFlag nationId={viewedWorldLeagueId.split('_')[0]} size={13} />
+              <LeagueLogo
+                leagueId={viewedWorldLeagueId}
+                shortName={viewedWorldLeagueId.replace('_', ' ')}
+                division={viewedWorldLeagueId.endsWith('_2') ? 2 : 1}
+                size={24}
+              />
+            </div>
+          )}
+
           {showGroupToggle && (
             <div className="flex shrink-0 items-center rounded bg-[#070D1A] p-0.5">
               {(['WEST', 'EAST'] as const).map((g) => (
@@ -436,6 +449,8 @@ export const CompetitionsView: React.FC<CompetitionsViewProps> = ({
           >
             <Trophy className="h-3.5 w-3.5 shrink-0 text-amber-400" />
             <ClubBadge
+              clubId={leaderSummary.club.id}
+              clubName={leaderSummary.club.name}
               shortName={leaderSummary.club.shortName}
               primaryColor={leaderSummary.club.primaryColor}
               secondaryColor={leaderSummary.club.secondaryColor}
@@ -584,6 +599,8 @@ export const CompetitionsView: React.FC<CompetitionsViewProps> = ({
                               className="flex items-center gap-2 text-left transition-colors hover:text-[#38BDF8]"
                             >
                               <ClubBadge
+                                clubId={club.id}
+                                clubName={club.name}
                                 shortName={club.shortName}
                                 primaryColor={club.primaryColor}
                                 secondaryColor={club.secondaryColor}

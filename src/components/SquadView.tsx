@@ -55,6 +55,7 @@ import {
   validateClubShirtNumberAssignment,
 } from '../engine/transferEngine';
 import { FMStarRating, FMMoraleIndicator, PlayerStatusCues } from './FMWidgets';
+import { NationFlag, PlayerAvatar } from './MediaVisuals';
 import { SquadAgePotentialScatter, TacticalRadarChart, RadarAxisItem } from './VisualAnalyticsCharts';
 
 interface SquadViewProps {
@@ -1765,7 +1766,7 @@ export const SquadView: React.FC<SquadViewProps> = ({
           )}
 
           {/* Scrollable Horizontal Table */}
-          <div className="w-full overflow-x-auto">
+          <div className="w-full overflow-x-auto overscroll-x-contain">
             <table className="w-full min-w-[740px] border-collapse text-xs">
               <thead className="bg-[#0A1120]">
                 <tr className="border-b border-slate-800 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
@@ -1783,7 +1784,9 @@ export const SquadView: React.FC<SquadViewProps> = ({
                     </button>
                   </th>
                   <th className="w-12 px-1.5 py-1.5 text-center">POS</th>
-                  <th className="px-2 py-1.5 text-left">{lang === 'id' ? 'PEMAIN' : 'PLAYER'}</th>
+                  <th className="sticky left-0 z-10 border-r border-slate-800/80 bg-[#0A1120] px-2 py-1.5 text-left sm:static sm:border-r-0">
+                    {lang === 'id' ? 'PEMAIN' : 'PLAYER'}
+                  </th>
                   {(
                     [
                       { key: 'age' as SortKey, label: lang === 'id' ? 'USIA' : 'AGE', align: 'center' },
@@ -1942,11 +1945,44 @@ export const SquadView: React.FC<SquadViewProps> = ({
                       </td>
 
                       {/* PEMAIN */}
-                      <td className="max-w-[200px] px-2">
+                      <td className="sticky left-0 z-10 max-w-[185px] border-r border-slate-800/70 bg-[#0E172A] px-2 transition-colors group-hover:bg-[#13223D] sm:static sm:max-w-[230px] sm:border-r-0 sm:bg-transparent">
                         <div className="flex items-center gap-1.5">
+                          <PlayerAvatar
+                            playerId={p.id}
+                            playerName={p.name}
+                            primaryColor={userClub.primaryColor}
+                            secondaryColor={userClub.secondaryColor}
+                            shirtNumber={p.shirtNumber}
+                            size={24}
+                          />
+                          <NationFlag nationality={p.nationality} size={10} />
                           <span className="truncate font-semibold text-slate-100 group-hover:text-white">
                             {p.name}
                           </span>
+                          {p.profileVerified === 'full' && (
+                            <span
+                              title={
+                                lang === 'id'
+                                  ? 'Profil Asli Lengkap (bio, role & riwayat multi-musim)'
+                                  : 'Full Verified Profile (bio, roles & multi-season history)'
+                              }
+                              className="inline shrink-0 rounded border border-emerald-500/35 bg-emerald-500/12 px-1 py-0.5 font-mono text-[8px] font-bold leading-none text-emerald-300 sm:text-[8.5px]"
+                            >
+                              FULL
+                            </span>
+                          )}
+                          {p.profileVerified === 'bio_only' && (
+                            <span
+                              title={
+                                lang === 'id'
+                                  ? 'Bio & Role Terverifikasi (fisik, kaki & posisi)'
+                                  : 'Verified Bio & Roles (physicals, foot & positions)'
+                              }
+                              className="inline shrink-0 rounded border border-sky-500/35 bg-sky-500/12 px-1 py-0.5 font-mono text-[8px] font-bold leading-none text-sky-300 sm:text-[8.5px]"
+                            >
+                              BIO
+                            </span>
+                          )}
                           {isXI && (
                             <span className="shrink-0 rounded bg-emerald-500/15 px-1 py-0.5 font-mono text-[9px] font-bold text-emerald-300">
                               XI

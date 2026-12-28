@@ -2190,15 +2190,30 @@ export function applyUserCupMatchResult(
   for (const pr of record.playerRatings) {
     const p = updatedPlayers[pr.playerId];
     if (!p) continue;
+    const isHomePr = pr.clubId === record.homeClubId;
+    const concededPr = isHomePr ? record.awayGoals : record.homeGoals;
+    const addCleanSheet = concededPr === 0 && (p.position === 'GK' || p.position === 'CB') ? 1 : 0;
+    const yellows = pr.yellowCards ?? 0;
+    const reds = pr.redCards ?? 0;
+    const redBanAdd = reds > 0 ? (yellows >= 2 ? 1 : 2) : 0;
     updatedPlayers[pr.playerId] = {
       ...p,
       fitness: Math.max(48, Math.round(p.fitness - 16)),
       sharpness: Math.min(100, Math.round(p.sharpness + 5)),
+      suspendedMatches: (p.suspendedMatches ?? 0) + redBanAdd,
       seasonStats: {
         ...p.seasonStats,
         apps: p.seasonStats.apps + 1,
         goals: p.seasonStats.goals + pr.goals,
         assists: p.seasonStats.assists + pr.assists,
+        xG: Number((p.seasonStats.xG + (pr.xG ?? 0)).toFixed(2)),
+        xA: Number((p.seasonStats.xA + (pr.xA ?? 0)).toFixed(2)),
+        passesCompleted: p.seasonStats.passesCompleted + (pr.passesCompleted ?? 0),
+        passesAttempted: p.seasonStats.passesAttempted + (pr.passesAttempted ?? 0),
+        tacklesWon: p.seasonStats.tacklesWon + (pr.tacklesWon ?? 0),
+        cleanSheets: p.seasonStats.cleanSheets + addCleanSheet,
+        yellowCards: p.seasonStats.yellowCards + yellows,
+        redCards: p.seasonStats.redCards + reds,
         ratingSum: Number((p.seasonStats.ratingSum + pr.rating).toFixed(2)),
         ratingCount: p.seasonStats.ratingCount + 1,
       },

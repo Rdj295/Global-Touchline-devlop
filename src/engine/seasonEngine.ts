@@ -3334,8 +3334,13 @@ export function simulateAITransferActivity(career: CareerState) {
           )
         : buyerNeeds.top11AvgCa;
 
-    // Protect AI Team Leaders unless a 1.4x-1.8x premium bid arrives
+    // Protect AI Team Leaders and high-upside young core prospects unless a premium bid arrives
     const isSellerLeader = isClubTeamLeader(target, sellerClubObj, sellerSenior);
+    const isSellerProspect =
+      Boolean(sellerClubObj) &&
+      target.age <= 22 &&
+      target.dynamicPa >= sellerTop11Avg + 4 &&
+      !target.transferListed;
     const isYouthLoanCandidate =
       Boolean(sellerClubObj) &&
       target.age >= 17 &&
@@ -3348,6 +3353,8 @@ export function simulateAITransferActivity(career: CareerState) {
 
     const feeMult = isSellerLeader
       ? 1.4 + Math.random() * 0.4 // 1.4x - 1.8x Team Leader protection multiplier
+      : isSellerProspect
+      ? 1.3 + Math.random() * 0.3 // 1.3x - 1.6x Wonderkid/young core protection multiplier
       : buyer.region === 'ASIA'
       ? 1.0 + Math.random() * 0.22
       : 0.92 + Math.random() * 0.2;
@@ -3430,7 +3437,12 @@ export function simulateAITransferActivity(career: CareerState) {
       } else {
         target.isLoanedOut = false;
         target.loanedFromClubId = undefined;
-        target.contractYears = 2 + Math.floor(Math.random() * 2);
+        target.contractYears =
+          target.age >= 32
+            ? 1 + Math.floor(Math.random() * 2)
+            : target.age <= 24
+            ? 3 + Math.floor(Math.random() * 2)
+            : 2 + Math.floor(Math.random() * 2);
         target.wageWeekly = calculateClubAwareWeeklyWage(target.ca, buyer);
       }
       purgeCompetingOffersForPlayer(career, target.id);
@@ -3842,6 +3854,50 @@ export function startNextSeason(career: CareerState): CareerState {
     applySeasonEndAgingCurve(p, prevSeasonApps);
     p.contractYears = Math.max(1, p.contractYears - 1);
     const valClub = p.clubId ? next.clubs[p.clubId] : undefined;
+    // Realistic AI contract renewals so real clubs retain core starters and high-upside youth
+    if (
+      valClub &&
+      valClub.id !== next.userClubId &&
+      !p.isLoanedOut &&
+      !p.transferListed &&
+      p.contractYears <= 1
+    ) {
+      const clubRep = valClub.reputation || 65;
+      const isCoreStarter = p.ca >= clubRep - 4;
+      const isBrightYouth = p.age <= 24 && p.dynamicPa >= clubRep + 2;
+      const isRealRetained = Boolean(p.isRealDatabasePlayer) && p.ca >= clubRep - 6;
+      const agingFringe = p.age >= 33 && p.ca < clubRep - 2;
+      if (!agingFringe && (isCoreStarter || isBrightYouth || isRealRetained)) {
+        const seed =
+          p.id.split('').reduce((acc, ch) => acc + ch.charCodeAt(0), 0) + next.season * 17;
+        const roll = Math.abs(seed) % 100;
+        const renewChance = p.age >= 33 ? 52 : isBrightYouth ? 84 : isCoreStarter ? 78 : 65;
+        if (roll < renewChance) {
+          p.contractYears =
+            p.age <= 25
+              ? roll % 2 === 0
+                ? 4
+                : 3
+              : p.age <= 29
+              ? roll % 2 === 0
+                ? 3
+                : 2
+              : p.age <= 32
+              ? 2
+              : p.ca >= clubRep + 1
+              ? 2
+              : 1;
+          const targetWage = calculateClubAwareWeeklyWage(p.ca, valClub);
+          if (p.wageWeekly > 0) {
+            p.wageWeekly = Math.round(
+              clamp(targetWage, p.wageWeekly * 0.85, p.wageWeekly * 1.15),
+            );
+          } else {
+            p.wageWeekly = targetWage;
+          }
+        }
+      }
+    }
     p.marketValue = calculateMarketValue(p.ca, p.dynamicPa, p.age, valClub?.tier ?? null, p.contractYears);
     p.fitness = 96;
     p.injuryDays = 0;

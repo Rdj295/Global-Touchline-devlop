@@ -129,8 +129,11 @@ export const CloudSaveModal: React.FC<CloudSaveModalProps> = ({
     setStatusMsg(null);
     try {
       setActiveCloudSlot(slotId);
-      await saveCareerToCloud(user, slotId, career);
-      await refreshSlots(user.uid);
+      const savedMeta = await saveCareerToCloud(user, slotId, career, {
+        existingMeta: slots[slotId] ?? null,
+        skipIfUnchanged: false,
+      });
+      setSlots((prev) => ({ ...prev, [slotId]: savedMeta }));
       setStatusMsg({
         type: 'ok',
         text:
@@ -185,7 +188,11 @@ export const CloudSaveModal: React.FC<CloudSaveModalProps> = ({
     setStatusMsg(null);
     try {
       await deleteCloudSave(user.uid, slotId);
-      await refreshSlots(user.uid);
+      setSlots((prev) => {
+        const next = { ...prev };
+        delete next[slotId];
+        return next;
+      });
       setStatusMsg({
         type: 'ok',
         text: lang === 'id' ? 'Slot Cloud berhasil dihapus.' : 'Cloud slot deleted.',

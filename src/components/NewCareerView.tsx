@@ -1,4 +1,4 @@
-import React, { useMemo, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Upload,
   Trash2,
@@ -15,6 +15,10 @@ import {
   Check,
   Gauge,
   Layers,
+  Database,
+  AlertTriangle,
+  CheckCircle2,
+  Sparkles,
 } from 'lucide-react';
 import {
   ALL_GLOBAL_CLUBS,
@@ -47,6 +51,8 @@ import {
 } from '../i18n/translations';
 import { CareerSlotMeta } from '../engine/seasonEngine';
 import { ClubBadge } from './ClubBadge';
+import { LeagueLogo, NationFlag } from './MediaVisuals';
+import { useMedia } from '../context/MediaContext';
 import {
   COACH_PORTRAITS,
   FM_ATMOSPHERE_BANNERS,
@@ -60,6 +66,15 @@ import {
   TACTICAL_PHILOSOPHIES,
   getPhilosophyById,
 } from '../data/philosophies';
+import {
+  BUILT_IN_REAL_PACK_ID,
+  getCachedBuiltInRealPlayersPack,
+  loadBuiltInRealPlayersPack,
+} from '../data/builtInRealPackMeta';
+import { computeLeagueCoverageReport } from '../engine/realDatabaseEngine';
+import { loadDatabasePack } from '../services/databasePackStore';
+import type { DatabasePack, LeagueCoverageReport, NewCareerDatabaseMode } from '../types/database';
+import type { DatabaseManagerTab } from './DatabaseManagerModal';
 
 interface NewCareerViewProps {
   lang: Language;
@@ -73,11 +88,13 @@ interface NewCareerViewProps {
     managerProfile: ManagerProfile,
     activeNations: NationId[],
     currency: DisplayCurrency,
+    dbConfig?: { mode: NewCareerDatabaseMode; packId: string | null },
   ) => void;
   onLoadCareer: (careerId: string) => void;
   onDeleteCareer: (careerId: string) => void;
   onImportCareer: (career: CareerState) => void;
   onBackToTitle?: () => void;
+  onOpenDatabaseManager?: (tab?: DatabaseManagerTab) => void;
 }
 
 const HERO_STADIUM_SRC = FM_ATMOSPHERE_BANNERS.careerTunnel;
@@ -132,6 +149,7 @@ export const NewCareerView: React.FC<NewCareerViewProps> = ({
   onDeleteCareer,
   onImportCareer,
   onBackToTitle,
+  onOpenDatabaseManager,
 }) => {
   const [setupStep, setSetupStep] = useState<'NATIONS' | 'CLUB' | 'MANAGER'>('NATIONS');
 
@@ -158,6 +176,69 @@ export const NewCareerView: React.FC<NewCareerViewProps> = ({
   const [bannerFailed, setBannerFailed] = useState<Record<string, boolean>>({});
   const [importError, setImportError] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
+
+  // Mandatory Database Mode selection (never silently auto-chosen)
+  const { packMetas, activePackId, coverage, selectActivePack } = useMedia();
+  const [dbMode, setDbMode] = useState<NewCareerDatabaseMode>('UNSELECTED');
+  const [selectedPackId, setSelectedPackId] = useState<string>(BUILT_IN_REAL_PACK_ID);
+  const [selectedPackData, setSelectedPackData] = useState<DatabasePack | null>(() =>
+    getCachedBuiltInRealPlayersPack(),
+  );
+  const [coverageWarningAccepted, setCoverageWarningAccepted] = useState<boolean>(false);
+
+  // Keep selectedPackId aligned when user saves/picks a pack inside DatabaseManagerModal
+  useEffect(() => {
+    if (activePackId && packMetas.some((m) => m.id === activePackId)) {
+      setSelectedPackId(activePackId);
+    }
+  }, [activePackId, packMetas]);
+
+  useEffect(() => {
+    if (!selectedPackId) {
+      setSelectedPackData(null);
+      return;
+    }
+    if (selectedPackId === BUILT_IN_REAL_PACK_ID) {
+      const cached = getCachedBuiltInRealPlayersPack();
+      if (cached) {
+        setSelectedPackData(cached);
+        return;
+      }
+      let cancelled = false;
+      void loadBuiltInRealPlayersPack()
+        .then((pack) => {
+          if (!cancelled) setSelectedPackData(pack);
+        })
+        .catch(() => {
+          if (!cancelled) setSelectedPackData(null);
+        });
+      return () => {
+        cancelled = true;
+      };
+    }
+    let cancelled = false;
+    void loadDatabasePack(selectedPackId).then((pack) => {
+      if (!cancelled) setSelectedPackData(pack);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [selectedPackId, packMetas]);
+
+  const activeNationsKey = activeNations.join(',');
+  useEffect(() => {
+    setCoverageWarningAccepted(false);
+  }, [activeNationsKey, selectedPackId, dbMode]);
+
+  const coverageReport = useMemo(
+    () => computeLeagueCoverageReport(activeNations, selectedPackData),
+    [activeNations, selectedPackData],
+  );
+  const hasCoverageGap =
+    coverageReport.missingLeagues.length > 0 || coverageReport.partialLeagues.length > 0;
+  const canLaunchCareer =
+    dbMode === 'GENERATOR' ||
+    (dbMode === 'REAL_PLAYERS' && Boolean(selectedPackData) && (!hasCoverageGap || coverageWarningAccepted));
 
   const worldLoad = useMemo(() => estimateWorldLoad(activeNations), [activeNations]);
 
@@ -296,6 +377,7 @@ export const NewCareerView: React.FC<NewCareerViewProps> = ({
   };
 
   const handleLaunchCareer = () => {
+    if (!canLaunchCareer) return;
     const cleanName = managerName.trim() || 'Alex Morgan';
     const ensuredNations = activeNations.includes(selectedClub.nationId)
       ? activeNations
@@ -308,7 +390,10 @@ export const NewCareerView: React.FC<NewCareerViewProps> = ({
       startingPhilosophyId: selectedPhilosophy.id,
       leadershipStyle,
     };
-    onStartNewCareer(cleanName, selectedClub.id, profile, ensuredNations, currency);
+    onStartNewCareer(cleanName, selectedClub.id, profile, ensuredNations, currency, {
+      mode: dbMode,
+      packId: dbMode === 'REAL_PLAYERS' ? selectedPackId : null,
+    });
   };
 
   const handleImportFile = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -1432,17 +1517,43 @@ export const NewCareerView: React.FC<NewCareerViewProps> = ({
                     </div>
                     <div className="mt-1 flex items-center gap-1.5 text-[11px] font-semibold text-[#10B981]">
                       <ClubBadge
+                        clubId={selectedClub.id}
+                        clubName={selectedClub.name}
                         shortName={selectedClub.shortName}
                         primaryColor={selectedClub.primaryColor}
                         secondaryColor={selectedClub.secondaryColor}
-                        size={16}
+                        size={18}
                       />
+                      <NationFlag nationId={selectedClub.nationId} size={11} />
                       <span className="truncate">
                         {selectedClub.name} ({selectedClubLeague.shortName})
                       </span>
+                      <LeagueLogo
+                        leagueId={selectedClubLeague.id}
+                        shortName={selectedClubLeague.shortName}
+                        division={selectedClubLeague.division}
+                        size={16}
+                      />
                     </div>
                   </div>
                 </div>
+
+                <MandatoryDatabaseModeSelector
+                  lang={lang}
+                  dbMode={dbMode}
+                  onChangeMode={setDbMode}
+                  selectedPackId={selectedPackId}
+                  onSelectPack={(id) => {
+                    setSelectedPackId(id);
+                    void selectActivePack(id);
+                  }}
+                  packMetas={packMetas}
+                  coverage={coverage}
+                  coverageReport={coverageReport}
+                  warningAccepted={coverageWarningAccepted}
+                  onToggleWarningAccepted={setCoverageWarningAccepted}
+                  onOpenDatabaseManager={onOpenDatabaseManager}
+                />
 
                 <div className="rounded-lg border border-slate-800 bg-[#0A1222] p-3 text-xs">
                   <div className="flex items-center justify-between text-[11px] text-slate-400">
@@ -1489,7 +1600,19 @@ export const NewCareerView: React.FC<NewCareerViewProps> = ({
                 </div>
               </div>
 
-              <div className="mt-4 flex items-center gap-2">
+              {!canLaunchCareer && (
+                <p className="mt-3 text-center text-[11px] font-medium text-[#FBBF24]">
+                  {dbMode === 'UNSELECTED'
+                    ? lang === 'id'
+                      ? 'Pilih dulu mode Database Pemain (Pemain Asli atau Generator) untuk memulai.'
+                      : 'Choose a Player Database mode (Real Players or Generator) to start.'
+                    : lang === 'id'
+                    ? 'Centang konfirmasi peringatan liga di atas untuk melanjutkan.'
+                    : 'Tick the league coverage warning box above to continue.'}
+                </p>
+              )}
+
+              <div className="mt-3 flex items-center gap-2">
                 <button
                   type="button"
                   onClick={() => setSetupStep('CLUB')}
@@ -1500,8 +1623,9 @@ export const NewCareerView: React.FC<NewCareerViewProps> = ({
                 </button>
                 <button
                   type="button"
+                  disabled={!canLaunchCareer}
                   onClick={handleLaunchCareer}
-                  className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-[#10B981] px-4 py-2.5 font-display text-xs font-bold text-[#04120D] transition-colors hover:bg-[#34D399] whitespace-nowrap"
+                  className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-[#10B981] px-4 py-2.5 font-display text-xs font-bold text-[#04120D] transition-colors hover:bg-[#34D399] disabled:cursor-not-allowed disabled:opacity-40 whitespace-nowrap"
                 >
                   <Play className="h-4 w-4 fill-current" />
                   {lang === 'id'
@@ -1513,6 +1637,212 @@ export const NewCareerView: React.FC<NewCareerViewProps> = ({
           </section>
         )}
       </main>
+    </div>
+  );
+};
+
+const MandatoryDatabaseModeSelector: React.FC<{
+  lang: Language;
+  dbMode: NewCareerDatabaseMode;
+  onChangeMode: (mode: NewCareerDatabaseMode) => void;
+  selectedPackId: string;
+  onSelectPack: (packId: string) => void;
+  packMetas: ReturnType<typeof useMedia>['packMetas'];
+  coverage: ReturnType<typeof useMedia>['coverage'];
+  coverageReport: LeagueCoverageReport;
+  warningAccepted: boolean;
+  onToggleWarningAccepted: (checked: boolean) => void;
+  onOpenDatabaseManager?: (tab?: DatabaseManagerTab) => void;
+}> = ({
+  lang,
+  dbMode,
+  onChangeMode,
+  selectedPackId,
+  onSelectPack,
+  packMetas,
+  coverage,
+  coverageReport,
+  warningAccepted,
+  onToggleWarningAccepted,
+  onOpenDatabaseManager,
+}) => {
+  const activeMeta = packMetas.find((m) => m.id === selectedPackId);
+  const gapLeagues = [...coverageReport.partialLeagues, ...coverageReport.missingLeagues];
+  const hasGap = gapLeagues.length > 0;
+
+  return (
+    <div
+      className={`rounded-lg border p-3 text-xs transition-colors ${
+        dbMode === 'UNSELECTED'
+          ? 'border-[#D97706]/60 bg-[#D97706]/8'
+          : 'border-slate-800 bg-[#0A1222]'
+      }`}
+    >
+      <div className="flex items-center justify-between gap-2">
+        <span className="inline-flex items-center gap-1.5 text-[11px] font-bold text-white">
+          <Database className="h-3.5 w-3.5 text-[#10B981]" />
+          {lang === 'id' ? 'Mode Database Pemain *' : 'Player Database Mode *'}
+        </span>
+        {onOpenDatabaseManager && (
+          <button
+            type="button"
+            onClick={() => onOpenDatabaseManager('PATCH')}
+            className="text-[11px] font-semibold text-[#38BDF8] hover:text-white"
+          >
+            {lang === 'id' ? 'Patch / Kelola →' : 'Patch / Manage →'}
+          </button>
+        )}
+      </div>
+
+      {/* Mandatory choice cards */}
+      <div className="mt-2 grid grid-cols-2 gap-2">
+        <button
+          type="button"
+          onClick={() => onChangeMode('REAL_PLAYERS')}
+          className={`flex flex-col items-start rounded-lg border px-2.5 py-2 text-left transition-colors ${
+            dbMode === 'REAL_PLAYERS'
+              ? 'border-[#10B981] bg-[#10B981]/15 text-white'
+              : 'border-slate-700 bg-[#070D1A] text-slate-300 hover:border-slate-500'
+          }`}
+        >
+          <span className="inline-flex items-center gap-1 text-[11px] font-bold">
+            <Database className={`h-3 w-3 ${dbMode === 'REAL_PLAYERS' ? 'text-[#10B981]' : 'text-slate-400'}`} />
+            {lang === 'id' ? 'Pemain Asli' : 'Real Players'}
+          </span>
+          <span className="mt-0.5 text-[10px] text-slate-400">
+            {lang === 'id' ? 'Update 2026/27 + Pack' : '2026/27 Update + Packs'}
+          </span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => onChangeMode('GENERATOR')}
+          className={`flex flex-col items-start rounded-lg border px-2.5 py-2 text-left transition-colors ${
+            dbMode === 'GENERATOR'
+              ? 'border-[#38BDF8] bg-[#38BDF8]/15 text-white'
+              : 'border-slate-700 bg-[#070D1A] text-slate-300 hover:border-slate-500'
+          }`}
+        >
+          <span className="inline-flex items-center gap-1 text-[11px] font-bold">
+            <Sparkles className={`h-3 w-3 ${dbMode === 'GENERATOR' ? 'text-[#38BDF8]' : 'text-slate-400'}`} />
+            {lang === 'id' ? 'Generator' : 'Generator'}
+          </span>
+          <span className="mt-0.5 text-[10px] text-slate-400">
+            {lang === 'id' ? 'Pemain fiksi seimbang' : 'Balanced fictional world'}
+          </span>
+        </button>
+      </div>
+
+      {/* Unselected prompt */}
+      {dbMode === 'UNSELECTED' && (
+        <div className="mt-2 flex items-start gap-1.5 text-[10.5px] leading-snug text-[#FDE68A]">
+          <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#FBBF24]" />
+          <span>
+            {lang === 'id'
+              ? 'Wajib pilih salah satu sebelum memulai karier baru.'
+              : 'Required: pick one mode before launching a new career.'}
+          </span>
+        </div>
+      )}
+
+      {/* Generator active note */}
+      {dbMode === 'GENERATOR' && (
+        <div className="mt-2 flex items-start gap-1.5 rounded border border-[#38BDF8]/30 bg-[#38BDF8]/8 px-2.5 py-1.5 text-[10.5px] text-slate-200">
+          <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#38BDF8]" />
+          <span>
+            {lang === 'id'
+              ? 'Seluruh klub memakai skuad generator prosedural penuh. Paket pemain asli tidak diterapkan.'
+              : 'All clubs use full procedural squads. Real-player packs are skipped.'}
+          </span>
+        </div>
+      )}
+
+      {/* Real players active details + coverage check */}
+      {dbMode === 'REAL_PLAYERS' && (
+        <div className="mt-2 space-y-2">
+          <select
+            value={selectedPackId}
+            onChange={(e) => onSelectPack(e.target.value)}
+            className="w-full rounded border border-slate-700 bg-[#070D1A] px-2.5 py-1.5 text-[11px] text-white"
+          >
+            {packMetas.map((m) => (
+              <option key={m.id} value={m.id}>
+                {m.name} ({m.playerCount})
+              </option>
+            ))}
+          </select>
+
+          {activeMeta && (
+            <div className="space-y-1">
+              <div className="font-mono text-[10px] tabular-nums text-slate-400">
+                v{activeMeta.version} · {activeMeta.transferWindowLabel ?? activeMeta.updatedAt.slice(0, 10)} ·{' '}
+                {coverage.players} {lang === 'id' ? 'foto' : 'photos'} · {coverage.clubs}{' '}
+                {lang === 'id' ? 'logo' : 'logos'}
+              </div>
+              {(activeMeta.verifiedPlayerCount || activeMeta.freeAgentCount) && (
+                <div className="flex flex-wrap items-center gap-1.5 font-mono text-[10px] tabular-nums">
+                  {activeMeta.verifiedPlayerCount ? (
+                    <span className="rounded border border-emerald-500/35 bg-emerald-500/10 px-1.5 py-0.5 text-emerald-300">
+                      {activeMeta.verifiedPlayerCount.toLocaleString()}{' '}
+                      {lang === 'id' ? 'terverifikasi' : 'verified'}
+                      {activeMeta.fullHistoryCount
+                        ? ` (${activeMeta.fullHistoryCount} ${lang === 'id' ? 'riwayat penuh' : 'full'})`
+                        : ''}
+                    </span>
+                  ) : null}
+                  {activeMeta.freeAgentCount ? (
+                    <span className="rounded border border-amber-400/35 bg-amber-500/10 px-1.5 py-0.5 text-amber-300">
+                      {activeMeta.freeAgentCount} {lang === 'id' ? 'bebas transfer asli' : 'real free agents'}
+                    </span>
+                  ) : null}
+                </div>
+              )}
+            </div>
+          )}
+
+          {!hasGap ? (
+            <div className="flex items-start gap-1.5 rounded border border-[#10B981]/35 bg-[#10B981]/10 px-2.5 py-1.5 text-[10.5px] text-[#6EE7B7]">
+              <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+              <span>
+                {lang === 'id'
+                  ? `Semua ${coverageReport.totalActiveLeagues} liga aktif sudah tercakup data pemain asli.`
+                  : `All ${coverageReport.totalActiveLeagues} active leagues are covered by real-player data.`}
+              </span>
+            </div>
+          ) : (
+            <div className="space-y-2 rounded border border-[#D97706]/45 bg-[#D97706]/10 px-2.5 py-2 text-[10.5px]">
+              <div className="flex items-start gap-1.5 text-[#FDE68A]">
+                <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#FBBF24]" />
+                <div className="min-w-0">
+                  <div className="font-bold">
+                    {lang === 'id'
+                      ? `${coverageReport.missingLeagues.length} liga kosong · ${coverageReport.partialLeagues.length} liga sebagian`
+                      : `${coverageReport.missingLeagues.length} missing · ${coverageReport.partialLeagues.length} partial leagues`}
+                  </div>
+                  <div className="mt-0.5 max-h-14 overflow-y-auto text-[10px] leading-snug text-amber-200/85">
+                    {gapLeagues.slice(0, 8).map((l) => `${l.leagueName} (${l.coveredClubs}/${l.totalClubs})`).join(' · ')}
+                    {gapLeagues.length > 8 ? ` · +${gapLeagues.length - 8} lainnya` : ''}
+                  </div>
+                </div>
+              </div>
+
+              <label className="flex cursor-pointer items-start gap-2 rounded bg-[#070D1A]/60 px-2 py-1.5 text-[10px] leading-snug text-slate-200">
+                <input
+                  type="checkbox"
+                  checked={warningAccepted}
+                  onChange={(e) => onToggleWarningAccepted(e.target.checked)}
+                  className="mt-0.5 h-3.5 w-3.5 shrink-0 accent-[#10B981]"
+                />
+                <span>
+                  {lang === 'id'
+                    ? 'Saya mengerti, isi sisa klub/liga yang belum punya data asli dengan Generator.'
+                    : 'I understand — fill remaining uncovered clubs/leagues with Generator.'}
+                </span>
+              </label>
+            </div>
+          )}
+        </div>
+      )}
     </div>
   );
 };

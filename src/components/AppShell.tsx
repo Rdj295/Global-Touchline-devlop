@@ -49,8 +49,9 @@ import { getCoachPortraitSrc } from '../data/visualAssets';
 import { addDaysISO } from '../engine/fmEngine';
 import { getUrgentManagerItems, getUserNextFixture, isSeasonComplete } from '../engine/seasonEngine';
 import { ClubBadge } from './ClubBadge';
+import { LeagueLogo, NationFlag } from './MediaVisuals';
 import { DisplaySettingsModal } from './DisplaySettingsModal';
-import { PWAInstallButton } from './PWAInstallButton';
+import { Database as DatabaseIcon } from 'lucide-react';
 
 export type SaveStatus = 'idle' | 'saving' | 'saved_local' | 'syncing_cloud' | 'synced_cloud' | 'error';
 
@@ -74,6 +75,7 @@ interface AppShellProps {
   onOpenInGameEditor?: () => void;
   onOpenSearch?: () => void;
   onOpenCloudSave?: () => void;
+  onOpenDatabaseManager?: () => void;
   cloudUserEmail?: string | null;
   onSaveNow: () => void;
   onExportJson: () => void;
@@ -148,6 +150,7 @@ export const AppShell: React.FC<AppShellProps> = ({
   onOpenPressConference,
   onOpenSearch,
   onOpenCloudSave,
+  onOpenDatabaseManager,
   cloudUserEmail,
   onSaveNow,
   onExportJson,
@@ -302,15 +305,28 @@ export const AppShell: React.FC<AppShellProps> = ({
       <div className="flex shrink-0 items-center justify-between gap-2.5 border-b border-slate-800/80 px-4 py-3.5">
         <div className="flex min-w-0 items-center gap-2.5">
           <ClubBadge
+            clubId={userClub.id}
+            clubName={userClub.name}
             shortName={userClub.shortName}
             primaryColor={userClub.primaryColor}
             secondaryColor={userClub.secondaryColor}
-            size={34}
+            size={36}
           />
           <div className="min-w-0">
             <div className="truncate font-display text-sm font-bold text-white">{userClub.name}</div>
-            <div className="truncate text-[11px] text-slate-400">
-              {userLeagueShort} · {lang === 'id' ? `Musim ${career.season}` : `Season ${career.season}`}
+            <div className="mt-0.5 flex items-center gap-1.5 truncate text-[11px] text-slate-400">
+              {userClub.nationId && <NationFlag nationId={userClub.nationId} size={11} />}
+              {userClub.worldLeagueId && (
+                <LeagueLogo
+                  leagueId={userClub.worldLeagueId}
+                  shortName={userLeagueShort}
+                  division={userClub.division ?? (userClub.tier === 'LIGA_1' ? 1 : 2)}
+                  size={15}
+                />
+              )}
+              <span className="truncate">
+                {userLeagueShort} · {lang === 'id' ? `Musim ${career.season}` : `Season ${career.season}`}
+              </span>
             </div>
           </div>
         </div>
@@ -373,10 +389,22 @@ export const AppShell: React.FC<AppShellProps> = ({
                 <span>Cloud</span>
               </button>
             )}
+            {onOpenDatabaseManager && (
+              <button
+                type="button"
+                onClick={() => {
+                  if (isMobileDrawer) closeDrawer();
+                  onOpenDatabaseManager();
+                }}
+                title={lang === 'id' ? 'Database & Media Pemain' : 'Player Database & Media'}
+                className="gt-pressable flex min-h-[34px] flex-1 items-center justify-center gap-1.5 rounded-lg border border-slate-800 bg-[#0E172A] px-2 py-1 text-[11px] font-medium text-slate-200 hover:border-[#10B981]/60 hover:text-white whitespace-nowrap"
+              >
+                <DatabaseIcon className="h-3.5 w-3.5 shrink-0 text-[#10B981]" />
+                <span>DB</span>
+              </button>
+            )}
           </div>
         )}
-
-        <PWAInstallButton lang={lang} showGuideFallback className="w-full" />
 
         {/* Grouped Full Navigation */}
         <div className="space-y-4">

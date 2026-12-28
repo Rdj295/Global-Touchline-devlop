@@ -24,7 +24,7 @@ service cloud.firestore {
     }
 
     function isValidSlotId(id) {
-      return id is string && id.size() >= 1 && id.size() <= 32 && id.matches('^[a-zA-Z0-9_\\-]+$');
+      return id is string && id in ['slot_1', 'slot_2', 'slot_3'];
     }
 
     function incoming() {
@@ -33,6 +33,11 @@ service cloud.firestore {
 
     function existing() {
       return resource.data;
+    }
+
+    function parentUserExistsAndOwned(userId) {
+      return exists(/databases/$(database)/documents/users/$(userId))
+        && get(/databases/$(database)/documents/users/$(userId)).data.uid == request.auth.uid;
     }
 
     // Validation Blueprint: UserProfile
@@ -50,7 +55,82 @@ service cloud.firestore {
         && data.updatedAt is timestamp;
     }
 
-    // Validation Blueprint: CloudCareerSave
+    // Validation Blueprint: CompressedCareerEnvelope
+    function isValidCompressedCareerData(envelope) {
+      return envelope is map
+        && envelope.keys().hasAll(['__encoding', 'version', 'uncompressedBytes', 'data'])
+        && envelope.keys().hasOnly(['__encoding', 'version', 'uncompressedBytes', 'data'])
+        && envelope.__encoding is string
+        && envelope.__encoding == 'gzip_b64_v1'
+        && envelope.version is number
+        && envelope.version == 2
+        && envelope.uncompressedBytes is number
+        && envelope.uncompressedBytes >= 0
+        && envelope.uncompressedBytes <= 50000000
+        && envelope.data is string
+        && envelope.data.size() >= 1
+        && envelope.data.size() <= 920000;
+    }
+
+    // Validation Blueprint: CloudSaveMeta (lightweight slot summary)
+    function isValidCloudSaveMeta(data, userId, slotId) {
+      return data.keys().hasAll([
+          'slotId', 'ownerId', 'schemaVersion', 'managerName',
+          'clubId', 'clubName', 'season', 'currentWeek',
+          'currentDate', 'trophiesCount', 'managerReputation',
+          'payloadEncoding', 'compressedBytes', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'slotId', 'ownerId', 'schemaVersion', 'managerName',
+          'clubId', 'clubName', 'season', 'currentWeek',
+          'currentDate', 'trophiesCount', 'managerReputation',
+          'payloadEncoding', 'compressedBytes', 'createdAt', 'updatedAt'
+        ])
+        && data.slotId is string
+        && data.slotId == slotId
+        && isValidSlotId(data.slotId)
+        && data.ownerId is string
+        && data.ownerId == request.auth.uid
+        && data.ownerId == userId
+        && isValidId(data.ownerId)
+        && data.schemaVersion is number
+        && data.schemaVersion >= 2
+        && data.schemaVersion <= 10
+        && data.managerName is string
+        && data.managerName.size() >= 1
+        && data.managerName.size() <= 64
+        && data.clubId is string
+        && data.clubId.size() >= 1
+        && data.clubId.size() <= 64
+        && data.clubId.matches('^[a-zA-Z0-9_\\-]+$')
+        && data.clubName is string
+        && data.clubName.size() >= 1
+        && data.clubName.size() <= 80
+        && data.season is number
+        && data.season >= 1
+        && data.season <= 500
+        && data.currentWeek is number
+        && data.currentWeek >= 1
+        && data.currentWeek <= 120
+        && data.currentDate is string
+        && data.currentDate.size() >= 8
+        && data.currentDate.size() <= 20
+        && data.trophiesCount is number
+        && data.trophiesCount >= 0
+        && data.trophiesCount <= 500
+        && data.managerReputation is number
+        && data.managerReputation >= 1
+        && data.managerReputation <= 100
+        && data.payloadEncoding is string
+        && data.payloadEncoding in ['gzip_b64_v1', 'legacy_map']
+        && data.compressedBytes is number
+        && data.compressedBytes >= 0
+        && data.compressedBytes <= 950000
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // Validation Blueprint: CloudCareerSave (full compressed payload)
     function isValidCloudCareerSave(data, userId, slotId) {
       return data.keys().hasAll([
           'slotId', 'ownerId', 'schemaVersion', 'managerName',
@@ -99,9 +179,38 @@ service cloud.firestore {
         && data.managerReputation is number
         && data.managerReputation >= 1
         && data.managerReputation <= 100
-        && data.careerData is map
+        && isValidCompressedCareerData(data.careerData)
         && data.createdAt is timestamp
         && data.updatedAt is timestamp;
+    }
+
+    function payloadMatchesMetaAfter(userId, slotId, meta) {
+      let payloadPath = /databases/$(database)/documents/users/$(userId)/cloudSaves/$(slotId);
+      return existsAfter(payloadPath)
+        && getAfter(payloadPath).data.ownerId == request.auth.uid
+        && getAfter(payloadPath).data.slotId == slotId
+        && getAfter(payloadPath).data.season == meta.season
+        && getAfter(payloadPath).data.currentWeek == meta.currentWeek
+        && getAfter(payloadPath).data.updatedAt == meta.updatedAt;
+    }
+
+    function metaMatchesPayloadAfter(userId, slotId, payload) {
+      let metaPath = /databases/$(database)/documents/users/$(userId)/cloudSaveMeta/$(slotId);
+      return existsAfter(metaPath)
+        && getAfter(metaPath).data.ownerId == request.auth.uid
+        && getAfter(metaPath).data.slotId == slotId
+        && getAfter(metaPath).data.season == payload.season
+        && getAfter(metaPath).data.currentWeek == payload.currentWeek
+        && getAfter(metaPath).data.updatedAt == payload.updatedAt;
+    }
+
+    function existingLegacyPayloadOwned(userId, slotId, meta) {
+      let payloadPath = /databases/$(database)/documents/users/$(userId)/cloudSaves/$(slotId);
+      return exists(payloadPath)
+        && get(payloadPath).data.ownerId == request.auth.uid
+        && get(payloadPath).data.slotId == slotId
+        && get(payloadPath).data.season == meta.season
+        && get(payloadPath).data.currentWeek == meta.currentWeek;
     }
 
     match /users/{userId} {
@@ -126,6 +235,50 @@ service cloud.firestore {
 
       allow delete: if isVerifiedUser() && isValidId(userId) && isOwner(userId);
 
+      // Lightweight slot summaries (~400 B each) queried by the Cloud Save modal
+      match /cloudSaveMeta/{slotId} {
+        allow get: if isValidId(userId) && isValidSlotId(slotId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId) && resource.data.ownerId == request.auth.uid;
+
+        allow create: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidSlotId(slotId)
+          && isOwner(userId)
+          && isValidCloudSaveMeta(incoming(), userId, slotId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && parentUserExistsAndOwned(userId)
+          && (
+            payloadMatchesMetaAfter(userId, slotId, incoming())
+            || existingLegacyPayloadOwned(userId, slotId, incoming())
+          );
+
+        allow update: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidSlotId(slotId)
+          && isOwner(userId)
+          && isValidCloudSaveMeta(incoming(), userId, slotId)
+          && incoming().slotId == existing().slotId
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'schemaVersion', 'managerName', 'clubId', 'clubName',
+            'season', 'currentWeek', 'currentDate', 'trophiesCount',
+            'managerReputation', 'payloadEncoding', 'compressedBytes',
+            'updatedAt'
+          ])
+          && parentUserExistsAndOwned(userId)
+          && payloadMatchesMetaAfter(userId, slotId, incoming());
+
+        allow delete: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidSlotId(slotId)
+          && isOwner(userId)
+          && !existsAfter(/databases/$(database)/documents/users/$(userId)/cloudSaves/$(slotId));
+      }
+
+      // Full compressed career payload (~880 KB max), fetched only on explicit Load
       match /cloudSaves/{slotId} {
         allow get: if isValidId(userId) && isValidSlotId(slotId) && isOwner(userId);
         allow list: if isValidId(userId) && isOwner(userId) && resource.data.ownerId == request.auth.uid;
@@ -137,8 +290,8 @@ service cloud.firestore {
           && isValidCloudCareerSave(incoming(), userId, slotId)
           && incoming().createdAt == request.time
           && incoming().updatedAt == request.time
-          && exists(/databases/$(database)/documents/users/$(userId))
-          && get(/databases/$(database)/documents/users/$(userId)).data.uid == request.auth.uid;
+          && parentUserExistsAndOwned(userId)
+          && metaMatchesPayloadAfter(userId, slotId, incoming());
 
         allow update: if isVerifiedUser()
           && isValidId(userId)
@@ -154,10 +307,14 @@ service cloud.firestore {
             'season', 'currentWeek', 'currentDate', 'trophiesCount',
             'managerReputation', 'careerData', 'updatedAt'
           ])
-          && exists(/databases/$(database)/documents/users/$(userId))
-          && get(/databases/$(database)/documents/users/$(userId)).data.uid == request.auth.uid;
+          && parentUserExistsAndOwned(userId)
+          && metaMatchesPayloadAfter(userId, slotId, incoming());
 
-        allow delete: if isVerifiedUser() && isValidId(userId) && isValidSlotId(slotId) && isOwner(userId);
+        allow delete: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidSlotId(slotId)
+          && isOwner(userId)
+          && !existsAfter(/databases/$(database)/documents/users/$(userId)/cloudSaveMeta/$(slotId));
       }
     }
   }

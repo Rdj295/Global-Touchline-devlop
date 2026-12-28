@@ -74,12 +74,12 @@ import {
   seedPlayerCareerHistory,
 } from '../engine/playerProfileEngine';
 import { ClubBadge } from './ClubBadge';
+import { NationFlag, PlayerAvatar } from './MediaVisuals';
 import { motion } from 'motion/react';
 import {
   FMStarRating,
   FMMoraleIndicator,
   PositionPitchMap,
-  PlayerSilhouetteBadge,
   PlayerStatusCues,
   MOTION_TIMING,
   SMOOTH_EASE,
@@ -464,6 +464,10 @@ export const PlayerModal: React.FC<PlayerModalProps> = ({
         r.leagueLabel !== 'Division 1' &&
         r.leagueLabel !== 'Division 2',
     );
+    // Real database players never receive fabricated random clubs from the generator
+    if (player.isRealDatabasePlayer || player.profileVerified === 'full') {
+      return realRecorded;
+    }
     const hasPreSaveRows = realRecorded.some((r) => r.season <= 0);
     if (realRecorded.length === 0 || !hasPreSaveRows) {
       const seeded = seedPlayerCareerHistory(player, club, career.season, career.clubs);
@@ -476,6 +480,16 @@ export const PlayerModal: React.FC<PlayerModalProps> = ({
     }
     return realRecorded;
   }, [player, club, career.season, career.clubs]);
+
+  const topRoleEntry = useMemo(() => {
+    if (!player.roleFamiliarity) return null;
+    const entries = Object.entries(player.roleFamiliarity).filter(
+      (pair): pair is [string, number] => typeof pair[1] === 'number',
+    );
+    if (entries.length === 0) return null;
+    entries.sort((a, b) => b[1] - a[1]);
+    return { role: entries[0][0], familiarity: Math.round(entries[0][1]) };
+  }, [player.roleFamiliarity]);
 
   const lastClubInfo = useMemo(
     () => (!club ? getPlayerLastClubInfo({ ...player, careerHistory: resolvedCareerHistory }) : null),
@@ -615,13 +629,13 @@ export const PlayerModal: React.FC<PlayerModalProps> = ({
         <div className="border-b border-slate-800 px-3 py-3 sm:px-5 sm:py-3.5">
           <div className="flex items-start justify-between gap-3">
             <div className="flex min-w-0 items-center gap-2.5 sm:gap-3">
-              <PlayerSilhouetteBadge
-                name={player.name}
+              <PlayerAvatar
+                playerId={player.id}
+                playerName={player.name}
                 shirtNumber={player.shirtNumber || undefined}
-                position={player.position}
                 primaryColor={club?.primaryColor ?? '#334155'}
                 secondaryColor={club?.secondaryColor ?? '#E2E8F0'}
-                size="md"
+                size={52}
               />
               {club ? (
                 <button
@@ -636,6 +650,8 @@ export const PlayerModal: React.FC<PlayerModalProps> = ({
                   title={lang === 'id' ? 'Lihat Profil Klub' : 'Inspect Club Profile'}
                 >
                   <ClubBadge
+                    clubId={club.id}
+                    clubName={club.name}
                     shortName={club.shortName}
                     primaryColor={club.primaryColor}
                     secondaryColor={club.secondaryColor}
@@ -691,6 +707,7 @@ export const PlayerModal: React.FC<PlayerModalProps> = ({
                       #{player.shirtNumber || '—'}
                     </span>
                   )}
+                  <NationFlag nationality={player.nationality} size={13} />
                   <h2 className="truncate font-display text-base font-bold text-white sm:text-lg">
                     {player.name}
                   </h2>
@@ -1032,6 +1049,17 @@ export const PlayerModal: React.FC<PlayerModalProps> = ({
                           {player.potentialTrend}
                         </dd>
                       </div>
+                      {topRoleEntry && (
+                        <div className="flex justify-between">
+                          <dt className="text-slate-400">{lang === 'id' ? 'Role Taktis' : 'Tactical Role'}</dt>
+                          <dd className="truncate pl-2 font-semibold text-amber-300" title={topRoleEntry.role}>
+                            {topRoleEntry.role}{' '}
+                            <span className="font-mono text-[10px] text-slate-400 tabular-nums">
+                              {topRoleEntry.familiarity}%
+                            </span>
+                          </dd>
+                        </div>
+                      )}
                       <div className="flex justify-between">
                         <dt className="text-slate-400">{lang === 'id' ? 'Moral' : 'Morale'}</dt>
                         <dd><FMMoraleIndicator morale={player.morale} lang={lang} /></dd>
@@ -1467,9 +1495,24 @@ export const PlayerModal: React.FC<PlayerModalProps> = ({
                         </div>
                       )}
                     </div>
-                    <span className="font-mono text-[11px] text-slate-400 tabular-nums">
-                      {combinedCareerRows.length} {lang === 'id' ? 'musim tercatat' : 'seasons logged'}
-                    </span>
+                    <div className="flex flex-wrap items-center gap-2">
+                      {player.profileVerified === 'full' ? (
+                        <span className="rounded border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-emerald-300">
+                          {lang === 'id' ? 'Data Asli Terverifikasi' : 'Verified Real Data'}
+                        </span>
+                      ) : player.profileVerified === 'bio_only' ? (
+                        <span className="rounded border border-sky-500/30 bg-sky-500/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-sky-300">
+                          {lang === 'id' ? 'Bio & Role Terverifikasi' : 'Bio & Role Verified'}
+                        </span>
+                      ) : player.isRealDatabasePlayer ? (
+                        <span className="rounded border border-slate-700 bg-slate-800/70 px-2 py-0.5 text-[10px] font-medium text-slate-300">
+                          {lang === 'id' ? 'Riwayat bertahap' : 'History pending batch'}
+                        </span>
+                      ) : null}
+                      <span className="font-mono text-[11px] text-slate-400 tabular-nums">
+                        {combinedCareerRows.length} {lang === 'id' ? 'musim tercatat' : 'seasons logged'}
+                      </span>
+                    </div>
                   </div>
                   <div className="overflow-x-auto">
                     <table className="w-full min-w-[540px] text-xs">

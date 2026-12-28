@@ -2,7 +2,7 @@
   "entities": {
     "UserProfile": {
       "title": "UserProfile",
-      "description": "Minimal authenticated manager account root document for Garuda Touchline 2.0 Cloud Saves (zero PII stored).",
+      "description": "Minimal authenticated manager account root document for Global Touchline Cloud Saves (zero PII stored).",
       "type": "object",
       "properties": {
         "uid": {
@@ -31,17 +31,18 @@
       },
       "required": ["uid", "displayName", "createdAt", "updatedAt"]
     },
-    "CloudCareerSave": {
-      "title": "CloudCareerSave",
-      "description": "Native Firestore map representation of a Garuda Touchline 2.0 career save slot owned strictly by the signed-in user.",
+    "CloudSaveMeta": {
+      "title": "CloudSaveMeta",
+      "description": "Lightweight (~400 B) slot summary document listed by the Cloud Save modal so full career payloads are never downloaded just to list slots.",
       "type": "object",
       "properties": {
         "slotId": {
           "type": "string",
-          "minLength": 1,
-          "maxLength": 32,
-          "pattern": "^[a-zA-Z0-9_\\-]+$",
-          "description": "Deterministic save slot identifier (e.g. slot_1, slot_2, slot_3)."
+          "enum": ["slot_1", "slot_2", "slot_3"],
+          "minLength": 6,
+          "maxLength": 6,
+          "pattern": "^slot_[123]$",
+          "description": "Fixed save slot identifier (strictly slot_1, slot_2, or slot_3)."
         },
         "ownerId": {
           "type": "string",
@@ -52,7 +53,7 @@
         },
         "schemaVersion": {
           "type": "number",
-          "description": "Garuda Touchline database schema version (2)."
+          "description": "Global Touchline database schema version (2–10)."
         },
         "managerName": {
           "type": "string",
@@ -75,11 +76,11 @@
         },
         "season": {
           "type": "number",
-          "description": "Active career season number."
+          "description": "Active career season number (1–500)."
         },
         "currentWeek": {
           "type": "number",
-          "description": "Active career matchweek."
+          "description": "Active career matchweek (1–120)."
         },
         "currentDate": {
           "type": "string",
@@ -89,15 +90,120 @@
         },
         "trophiesCount": {
           "type": "number",
-          "description": "Total trophies won in this career."
+          "description": "Total trophies won in this career (0–500)."
         },
         "managerReputation": {
           "type": "number",
-          "description": "Manager reputation rating (1-100)."
+          "description": "Manager reputation rating (1–100)."
+        },
+        "payloadEncoding": {
+          "type": "string",
+          "enum": ["gzip_b64_v1", "legacy_map"],
+          "minLength": 10,
+          "maxLength": 16,
+          "description": "Encoding format of the paired cloudSaves payload document."
+        },
+        "compressedBytes": {
+          "type": "number",
+          "description": "Approximate stored payload size in bytes (0–950000)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of initial slot creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of latest save overwrite."
+        }
+      },
+      "required": [
+        "slotId",
+        "ownerId",
+        "schemaVersion",
+        "managerName",
+        "clubId",
+        "clubName",
+        "season",
+        "currentWeek",
+        "currentDate",
+        "trophiesCount",
+        "managerReputation",
+        "payloadEncoding",
+        "compressedBytes",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CloudCareerSave": {
+      "title": "CloudCareerSave",
+      "description": "Full compressed career payload document owned strictly by the signed-in user and synced atomically with cloudSaveMeta.",
+      "type": "object",
+      "properties": {
+        "slotId": {
+          "type": "string",
+          "enum": ["slot_1", "slot_2", "slot_3"],
+          "minLength": 6,
+          "maxLength": 6,
+          "pattern": "^slot_[123]$",
+          "description": "Fixed save slot identifier (strictly slot_1, slot_2, or slot_3)."
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Owner Firebase Auth UID matching parent userId."
+        },
+        "schemaVersion": {
+          "type": "number",
+          "description": "Global Touchline database schema version (2–10)."
+        },
+        "managerName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "In-game manager name."
+        },
+        "clubId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Current managed club ID."
+        },
+        "clubName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "Current managed club name."
+        },
+        "season": {
+          "type": "number",
+          "description": "Active career season number (1–500)."
+        },
+        "currentWeek": {
+          "type": "number",
+          "description": "Active career matchweek (1–120)."
+        },
+        "currentDate": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 20,
+          "description": "ISO date of career progression."
+        },
+        "trophiesCount": {
+          "type": "number",
+          "description": "Total trophies won in this career (0–500)."
+        },
+        "managerReputation": {
+          "type": "number",
+          "description": "Manager reputation rating (1–100)."
         },
         "careerData": {
           "type": "object",
-          "description": "Native Firestore Map containing compact CareerState v2.0 snapshot (clubs, tactics, standings, cups, career history, players overrides)."
+          "description": "Compressed envelope map ({ __encoding: 'gzip_b64_v1', version: 2, uncompressedBytes: number, data: base64 string <= 920000 chars }). Legacy uncompressed maps remain readable for automatic migration."
         },
         "createdAt": {
           "type": "string",
@@ -131,11 +237,15 @@
   "firestore": {
     "/users/{userId}": {
       "schema": { "$ref": "#/entities/UserProfile" },
-      "description": "Owner-only manager root document anchoring user Cloud Save subcollection."
+      "description": "Owner-only manager root document anchoring user Cloud Save subcollections."
+    },
+    "/users/{userId}/cloudSaveMeta/{slotId}": {
+      "schema": { "$ref": "#/entities/CloudSaveMeta" },
+      "description": "Owner-only lightweight slot metadata documents (strictly slot_1, slot_2, slot_3) queried by the Cloud Save modal."
     },
     "/users/{userId}/cloudSaves/{slotId}": {
       "schema": { "$ref": "#/entities/CloudCareerSave" },
-      "description": "Owner-only Garuda Touchline 2.0 cloud career slots (max 3 slots per user)."
+      "description": "Owner-only compressed career payload documents (strictly slot_1, slot_2, slot_3), loaded only on explicit slot load."
     }
   }
 }

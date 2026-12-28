@@ -4,6 +4,7 @@ import http from 'http';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { GoogleGenAI, Type, ThinkingLevel } from '@google/genai';
+import { registerOfficialFootballProxyRoutes } from './src/server/officialFootballProxy';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -426,6 +427,8 @@ ${JSON.stringify(groundedContext)}`;
       res.status(500).json({ error: message });
     }
   });
+
+  registerOfficialFootballProxyRoutes(app);
 
   if (process.env.NODE_ENV !== 'production') {
     const { createServer: createViteServer } = await import('vite');

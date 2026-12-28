@@ -2164,11 +2164,11 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
               </div>
             </div>
 
-            <div className="overflow-x-auto lg:min-h-0 lg:flex-1 lg:overflow-auto">
+            <div className="overflow-x-auto overscroll-x-contain lg:min-h-0 lg:flex-1 lg:overflow-auto">
               <table className="w-full min-w-[780px] text-left text-xs">
                 <thead className="sticky top-0 z-20 border-b border-slate-800 bg-[#0A1222] font-mono text-[10px] text-slate-400">
                   <tr>
-                    <th className="sticky left-0 z-20 bg-[#0A1222] px-3 py-2.5">{lang === 'id' ? 'Pemain' : 'Player'}</th>
+                    <th className="sticky left-0 z-30 min-w-[140px] max-w-[175px] border-r border-slate-800/80 bg-[#0A1222] px-2.5 py-2.5 shadow-[4px_0_12px_-6px_rgba(0,0,0,0.65)] sm:max-w-[220px] sm:px-3">{lang === 'id' ? 'Pemain' : 'Player'}</th>
                     <th className="px-2 py-2.5">Pos</th>
                     {(
                       [
@@ -2201,10 +2201,12 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
                 </thead>
                 <tbody className="divide-y divide-slate-800/60">
                   {per90Rows.map((row) => (
-                    <tr key={row.playerId} className="hover:bg-[#152238]/60">
-                      <td className="sticky left-0 z-10 bg-[#0E172A] px-3 py-2 font-semibold text-white">
-                        {row.name}
-                        <span className="ml-1.5 font-mono text-[10px] text-slate-500">{row.minutesPlayed}&apos;</span>
+                    <tr key={row.playerId} className="group hover:bg-[#152238]/60">
+                      <td className="sticky left-0 z-10 min-w-[140px] max-w-[175px] border-r border-slate-800/75 bg-[#0E172A] px-2.5 py-2 font-semibold text-white shadow-[4px_0_12px_-6px_rgba(0,0,0,0.65)] transition-colors group-hover:bg-[#152238] sm:max-w-[220px] sm:px-3">
+                        <div className="flex items-center justify-between gap-1.5">
+                          <span className="truncate">{row.name}</span>
+                          <span className="shrink-0 font-mono text-[10px] text-slate-500">{row.minutesPlayed}&apos;</span>
+                        </div>
                       </td>
                       <td className="px-2 py-2 font-mono text-[#38BDF8]">{row.position}</td>
                       <td className="px-2 py-2 text-right font-mono font-bold text-[#10B981] tabular-nums">

@@ -17,7 +17,8 @@ function createFirestoreInstance(): Firestore {
       return initializeFirestore(
         app,
         {
-          experimentalAutoDetectLongPolling: true,
+          // Force long-polling in browsers to avoid WebChannel streaming hangs in proxied/iframe networks
+          experimentalForceLongPolling: true,
         },
         firebaseConfig.firestoreDatabaseId,
       );
@@ -97,7 +98,20 @@ export async function testConnection(): Promise<void> {
     try {
       await getDocFromServer(doc(db, 'test', 'connection'));
     } catch (error) {
-      if (error instanceof Error && error.message.includes('the client is offline')) {
+      const code =
+        typeof error === 'object' && error !== null && 'code' in error
+          ? String((error as { code?: unknown }).code)
+          : '';
+      // Default-deny firestore.rules rejects test/connection with permission-denied, which confirms the backend responded.
+      if (code === 'permission-denied') {
+        return;
+      }
+      const message = error instanceof Error ? error.message : String(error);
+      if (
+        code === 'unavailable' ||
+        message.includes('the client is offline') ||
+        message.includes('Could not reach Cloud Firestore backend')
+      ) {
         console.warn('Firestore backend unreachable right now; operating in offline mode until connection recovers.');
       }
     }

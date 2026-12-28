@@ -1,4 +1,5 @@
-import React, { useId } from 'react';
+import React, { useId, useState } from 'react';
+import { useMedia } from '../context/MediaContext';
 
 interface ClubBadgeProps {
   shortName: string;
@@ -6,6 +7,12 @@ interface ClubBadgeProps {
   secondaryColor: string;
   size?: number;
   className?: string;
+  /** Optional GT club ID to resolve uploaded/API custom club logo automatically. */
+  clubId?: string;
+  /** Optional club full name to help match uploaded logos named after the club. */
+  clubName?: string;
+  /** Optional direct logo URL override. */
+  logoUrl?: string;
 }
 
 type CrestPattern = 'HALVES' | 'STRIPES' | 'HOOPS' | 'SASH' | 'CHEVRON';
@@ -25,11 +32,44 @@ export const ClubBadge: React.FC<ClubBadgeProps> = ({
   secondaryColor,
   size = 32,
   className = '',
+  clubId,
+  clubName,
+  logoUrl,
 }) => {
   const uid = useId().replace(/:/g, '');
   const clipId = `crest_clip_${uid}`;
   const pattern = pickCrestPattern(shortName);
   const fontSize = size < 26 ? 9 : size < 38 ? 10.5 : 13;
+  const { resolveMediaUrl, markUrlFailed, mediaVersion } = useMedia();
+  const [localErrUrl, setLocalErrUrl] = useState<string | null>(null);
+
+  const resolvedUrl = resolveMediaUrl('club', clubId, clubName ?? shortName, logoUrl);
+  // mediaVersion ensures immediate re-render when an asset is uploaded/deleted
+  void mediaVersion;
+
+  if (resolvedUrl && resolvedUrl !== localErrUrl) {
+    return (
+      <span
+        className={`inline-flex shrink-0 items-center justify-center overflow-hidden ${className}`}
+        style={{ width: size, height: size }}
+      >
+        <img
+          src={resolvedUrl}
+          alt={clubName ?? shortName}
+          width={size}
+          height={size}
+          loading="lazy"
+          decoding="async"
+          referrerPolicy="no-referrer"
+          className="h-full w-full object-contain drop-shadow-[0_1px_2px_rgba(0,0,0,0.45)]"
+          onError={() => {
+            setLocalErrUrl(resolvedUrl);
+            markUrlFailed(resolvedUrl);
+          }}
+        />
+      </span>
+    );
+  }
 
   return (
     <svg
@@ -55,7 +95,7 @@ export const ClubBadge: React.FC<ClubBadgeProps> = ({
         strokeWidth="2.1"
       />
 
-      {/* Clipped Vector Pattern (Stripes / Hoops / Sash / Halves / Chevron) */}
+      {/* Clipped Vector Pattern */}
       <g clipPath={`url(#${clipId})`}>
         {pattern === 'STRIPES' && (
           <>

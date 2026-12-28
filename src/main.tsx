@@ -1,8 +1,8 @@
 import {createRoot} from 'react-dom/client';
 import {registerSW} from 'virtual:pwa-register';
 import App from './App.tsx';
-import {OfflineIndicator} from './components/PWAInstallButton.tsx';
 import {AdaptiveDisplayProvider} from './context/AdaptiveDisplayContext.tsx';
+import {MediaProvider} from './context/MediaContext.tsx';
 import './index.css';
 
 if (import.meta.env.PROD) {
@@ -11,7 +11,8 @@ if (import.meta.env.PROD) {
 
 createRoot(document.getElementById('root')!).render(
   <AdaptiveDisplayProvider>
-    <App />
-    <OfflineIndicator />
+    <MediaProvider>
+      <App />
+    </MediaProvider>
   </AdaptiveDisplayProvider>,
 );

@@ -1662,7 +1662,7 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
       {/* ===================================================================== */}
 
       {/* 1. Top Scoreboard Header */}
-      <header className="flex min-h-[46px] flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-800/90 bg-[#0B1426] px-3 py-2">
+      <header className="flex min-h-[46px] flex-wrap items-center justify-between gap-1.5 rounded-xl border border-slate-800/90 bg-[#0B1426] px-2 py-1.5 sm:gap-2 sm:px-3 sm:py-2">
         {/* Left: ● LIVE Badge + 4-Step Match Phase Tabs */}
         <div className="flex min-w-0 items-center gap-1.5 sm:gap-2">
           <span
@@ -1717,11 +1717,11 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
         </div>
 
         {/* Right: Home vs Away Crests, Live Score & Match Clock */}
-        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">
           <button
             type="button"
             onClick={() => onInspectClub?.(homeClub.id)}
-            className="flex items-center gap-1.5 hover:text-emerald-300"
+            className="flex items-center gap-1 hover:text-emerald-300 sm:gap-1.5"
           >
             <span className="hidden max-w-[110px] truncate text-xs font-bold text-white sm:inline">
               {homeClub.shortName}
@@ -1734,7 +1734,7 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
             />
           </button>
 
-          <div className="flex items-center gap-1.5 rounded border border-slate-700/80 bg-[#070D1A] px-2.5 py-0.5 font-mono text-base font-extrabold text-white tabular-nums">
+          <div className="flex items-center gap-1 rounded border border-slate-700/80 bg-[#070D1A] px-2 py-0.5 font-mono text-sm font-extrabold text-white tabular-nums sm:gap-1.5 sm:px-2.5 sm:text-base">
             <span>{snapshot?.homeGoals ?? 0}</span>
             <span className="text-slate-600">-</span>
             <span>{snapshot?.awayGoals ?? 0}</span>
@@ -1743,7 +1743,7 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
           <button
             type="button"
             onClick={() => onInspectClub?.(awayClub.id)}
-            className="flex items-center gap-1.5 hover:text-emerald-300"
+            className="flex items-center gap-1 hover:text-emerald-300 sm:gap-1.5"
           >
             <ClubBadge
               shortName={awayClub.shortName}
@@ -1756,7 +1756,7 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
             </span>
           </button>
 
-          <span className="min-w-[38px] rounded bg-emerald-500/15 px-1.5 py-0.5 text-center font-mono text-xs font-extrabold text-emerald-400 tabular-nums">
+          <span className="min-w-[34px] rounded bg-emerald-500/15 px-1 py-0.5 text-center font-mono text-[11px] font-extrabold text-emerald-400 tabular-nums sm:min-w-[38px] sm:px-1.5 sm:text-xs">
             {minuteClockLabel}
           </span>
         </div>
@@ -1776,27 +1776,27 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
 
             return (
               <>
-                <div className="flex flex-col gap-1 rounded-xl border border-slate-800/90 bg-[#0B1426] px-3 py-1.5 text-[11px]">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <div className="flex items-center gap-2">
-                      <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: homeClub.primaryColor }} />
-                      <span className="font-bold text-white">{homeClub.shortName}</span>
-                      <span className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] font-bold text-[#38BDF8]">
+                <div className="flex flex-col gap-1 rounded-xl border border-slate-800/90 bg-[#0B1426] px-2.5 py-1.5 text-[11px] sm:px-3">
+                  <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
+                    <div className="flex min-w-0 items-center gap-1.5 sm:gap-2">
+                      <span className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ backgroundColor: homeClub.primaryColor }} />
+                      <span className="truncate font-bold text-white">{homeClub.shortName}</span>
+                      <span className="shrink-0 rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] font-bold text-[#38BDF8]">
                         {liveHomeTactics.formation}
                       </span>
                     </div>
-                    <span className="rounded border border-slate-700/80 bg-[#070D1A] px-2 py-0.5 font-display text-[10px] font-bold uppercase tracking-wider text-slate-300">
+                    <span className="order-last w-full rounded border border-slate-700/80 bg-[#070D1A] px-2 py-0.5 text-center font-display text-[9.5px] font-bold uppercase tracking-wider text-slate-300 sm:order-none sm:w-auto sm:text-[10px]">
                       {lang === 'id' ? 'Formasi & Rating Langsung' : 'Live Formation & Ratings'}
                     </span>
-                    <div className="flex items-center gap-2">
-                      <span className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] font-bold text-amber-300">
+                    <div className="flex min-w-0 items-center gap-1.5 sm:gap-2">
+                      <span className="shrink-0 rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] font-bold text-amber-300">
                         {liveAwayTactics.formation}
                       </span>
-                      <span className="font-bold text-white">{awayClub.shortName}</span>
-                      <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: awayClub.primaryColor }} />
+                      <span className="truncate font-bold text-white">{awayClub.shortName}</span>
+                      <span className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ backgroundColor: awayClub.primaryColor }} />
                     </div>
                   </div>
-                  <div className="flex items-center justify-between border-t border-slate-800/70 pt-1 text-[9.5px] text-slate-400">
+                  <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5 border-t border-slate-800/70 pt-1 text-[9.5px] text-slate-400">
                     <span className="truncate font-mono">
                       {liveHomeTactics.teamInstructions?.mentality ?? 'Balanced'} · {liveHomeTactics.teamInstructions?.pressing ?? 'Standard'}
                     </span>

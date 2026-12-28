@@ -1724,21 +1724,23 @@ export function evaluatePlayerWillingness(
   }
 
   if (isFreeAgent) {
-    if (targetLevel === 1 && player.ca >= 66) {
+    const isExperiencedVet = player.age >= 35;
+    const isLatePrimeVet = player.age >= 32 && player.age < 35;
+    if (targetLevel === 1 && player.ca >= (isExperiencedVet ? 74 : isLatePrimeVet ? 70 : 66)) {
       return {
         level: 'REJECTED',
         score: 15,
-        wageMultiplier: 1.6,
+        wageMultiplier: 1.55,
         minRoleRequired: 'StarPlayer',
         reasonId: `Meski berstatus bebas transfer, ${player.name} (CA ${player.ca}) mengincar kompetisi dengan reputasi lebih tinggi.`,
         reasonEn: `Even as a free agent, ${player.name} (CA ${player.ca}) is holding out for a higher-reputation division.`,
       };
     }
-    if (targetLevel === 2 && player.ca >= 74 && player.age < 35) {
+    if (targetLevel === 2 && player.ca >= 74 && player.age < 33) {
       return {
         level: 'REJECTED',
         score: 18,
-        wageMultiplier: 1.55,
+        wageMultiplier: 1.5,
         minRoleRequired: 'StarPlayer',
         reasonId: `${player.name} (CA ${player.ca}) menilai level ${targetProfile.labelId} belum sepadan dengan kalibernya saat ini.`,
         reasonEn: `${player.name} (CA ${player.ca}) feels ${targetProfile.labelEn} does not match their current playing caliber.`,
@@ -1762,9 +1764,11 @@ export function evaluatePlayerWillingness(
   let score = 58;
 
   if (isFreeAgent) {
-    score += 18;
-    const expectedRep = player.ca + 2;
-    score += Math.max(-28, Math.min(20, (targetClub.reputation - expectedRep) * 1.4));
+    score += player.age >= 35 ? 24 : player.age >= 32 ? 21 : 18;
+    const ageRepRelief =
+      player.age >= 38 ? 11 : player.age >= 35 ? 7 : player.age >= 33 ? 4 : 0;
+    const expectedRep = player.ca + 2 - ageRepRelief;
+    score += Math.max(-24, Math.min(22, (targetClub.reputation - expectedRep) * 1.35));
     if (!isForeignForTarget) score += 8;
   } else {
     if (levelDelta >= 2) score += 26;
@@ -1799,19 +1803,22 @@ export function evaluatePlayerWillingness(
   score = Math.max(0, Math.min(100, Math.round(score)));
 
   if (score >= 76) {
+    const vetWageDiscount = isFreeAgent ? (player.age >= 36 ? 0.84 : player.age >= 33 ? 0.9 : 0.94) : 0.96;
     return {
       level: 'EAGER',
       score,
-      wageMultiplier: 0.96,
+      wageMultiplier: vetWageDiscount,
       minRoleRequired: caGapVsTop11 >= 4 ? 'ImportantPlayer' : 'RegularStarter',
-      reasonId:
-        levelDelta >= 1
-          ? `${player.name} sangat antusias naik kasta dan bergabung ke ${targetClub.name}.`
-          : `${player.name} sangat tertarik dengan proyek ${targetClub.name}.`,
-      reasonEn:
-        levelDelta >= 1
-          ? `${player.name} is eager to step up and join ${targetClub.name}.`
-          : `${player.name} is very keen on the project at ${targetClub.name}.`,
+      reasonId: isFreeAgent && player.age >= 33
+        ? `${player.name} bersedia melunakkan tuntutan gaji demi menit bermain reguler bersama ${targetClub.name}.`
+        : levelDelta >= 1
+        ? `${player.name} sangat antusias naik kasta dan bergabung ke ${targetClub.name}.`
+        : `${player.name} sangat tertarik dengan proyek ${targetClub.name}.`,
+      reasonEn: isFreeAgent && player.age >= 33
+        ? `${player.name} is willing to soften wage demands for regular football with ${targetClub.name}.`
+        : levelDelta >= 1
+        ? `${player.name} is eager to step up and join ${targetClub.name}.`
+        : `${player.name} is very keen on the project at ${targetClub.name}.`,
     };
   }
 

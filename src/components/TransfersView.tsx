@@ -133,7 +133,7 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
     });
   }, [career.activeLoans, career.players, career.userClubId]);
 
-  const [tab, setTab] = useState<'MARKET' | 'BOSMAN' | 'INCOMING' | 'LOANS_CLAUSES' | 'FREE' | 'SHORTLIST' | 'FEED'>('MARKET');
+  const [tab, setTab] = useState<'MARKET' | 'BOSMAN' | 'INCOMING' | 'LOANS_CLAUSES' | 'FREE_AGENTS' | 'FREE' | 'SHORTLIST' | 'FEED'>('MARKET');
   const [actionFeedback, setActionFeedback] = useState<{ ok: boolean; text: string } | null>(null);
   const [loanOutPlayerId, setLoanOutPlayerId] = useState<string>('');
   const [loanOutDestClubId, setLoanOutDestClubId] = useState<string>('');
@@ -144,12 +144,13 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
   const [posFilter, setPosFilter] = useState<'ALL' | PositionCategory>('ALL');
   const [onlyListed, setOnlyListed] = useState(false);
   const [onlyRealistic, setOnlyRealistic] = useState(false);
+  const [onlyRealFreeAgents, setOnlyRealFreeAgents] = useState(false);
   const [visibleLimit, setVisibleLimit] = useState(40);
   const deferredSearch = useDeferredValue(search);
 
   useEffect(() => {
     setVisibleLimit(40);
-  }, [tab, deferredSearch, leagueFilter, posFilter, onlyListed, onlyRealistic]);
+  }, [tab, deferredSearch, leagueFilter, posFilter, onlyListed, onlyRealistic, onlyRealFreeAgents]);
 
   const userClub = career.clubs[career.userClubId];
   const { idClubCount, asiaClubCount } = useMemo(() => {
@@ -200,10 +201,12 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
       const entry = indexedPool[i];
       const { p } = entry;
       if (tab === 'BOSMAN' && (p.clubId === null || p.contractYears > 1)) continue;
+      if (tab === 'FREE_AGENTS' && p.clubId !== null) continue;
       if (tab === 'FREE' && p.clubId !== null && !p.loanListed) continue;
       if (tab === 'SHORTLIST' && !shortlistSet.has(p.id)) continue;
       if (tab === 'MARKET' && p.clubId === null) continue;
-      if (onlyListed && !p.transferListed && !p.loanListed) continue;
+      if (onlyRealFreeAgents && !(p.clubId === null && p.isRealDatabasePlayer)) continue;
+      if (tab !== 'FREE_AGENTS' && onlyListed && !p.transferListed && !p.loanListed) continue;
       if (posFilter !== 'ALL' && entry.posCat !== posFilter) continue;
       if (leagueFilter !== 'ALL' && tab === 'MARKET') {
         const c = p.clubId ? career.clubs[p.clubId] : null;
@@ -244,7 +247,16 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
       }
       matched.push(p);
     }
-    matched.sort((a, b) => b.marketValue - a.marketValue || b.ca - a.ca);
+    if (tab === 'FREE_AGENTS') {
+      matched.sort(
+        (a, b) =>
+          Number(Boolean(b.isRealDatabasePlayer)) - Number(Boolean(a.isRealDatabasePlayer)) ||
+          b.ca - a.ca ||
+          b.dynamicPa - a.dynamicPa,
+      );
+    } else {
+      matched.sort((a, b) => b.marketValue - a.marketValue || b.ca - a.ca);
+    }
     return matched.slice(0, 160);
   }, [
     indexedPool,
@@ -257,7 +269,17 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
     posFilter,
     onlyListed,
     onlyRealistic,
+    onlyRealFreeAgents,
   ]);
+
+  const realFreeAgentCount = useMemo(() => {
+    let count = 0;
+    for (let i = 0; i < indexedPool.length; i++) {
+      const p = indexedPool[i].p;
+      if (p.clubId === null && p.isRealDatabasePlayer) count++;
+    }
+    return count;
+  }, [indexedPool]);
 
   const visibleMarketPlayers = useMemo(
     () => marketPlayers.slice(0, visibleLimit),
@@ -417,6 +439,12 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
                     ? `Pinjaman & Klausul (${uniqueActiveLoans.length})`
                     : `Loans & Clauses (${uniqueActiveLoans.length})`,
                 ],
+                [
+                  'FREE_AGENTS',
+                  lang === 'id'
+                    ? `Bebas Transfer${realFreeAgentCount > 0 ? ` (${realFreeAgentCount})` : ''}`
+                    : `Free Agents${realFreeAgentCount > 0 ? ` (${realFreeAgentCount})` : ''}`,
+                ],
                 ['FREE', lang === 'id' ? 'Bebas & Pinjaman' : 'Free & Loans'],
                 ['SHORTLIST', `Shortlist (${career.shortlistIds.length})`],
                 ['FEED', lang === 'id' ? 'Aktivitas Live' : 'Live Feed'],
@@ -424,7 +452,10 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
             ).map(([id, label]) => (
               <button
                 key={id}
-                onClick={() => setTab(id)}
+                onClick={() => {
+                  setTab(id);
+                  if (id !== 'FREE_AGENTS' && id !== 'FREE') setOnlyRealFreeAgents(false);
+                }}
                 className={`gt-pressable relative shrink-0 whitespace-nowrap rounded-md px-2.5 py-1 text-xs font-semibold ${
                   tab === id
                     ? id === 'INCOMING' && pendingOffers.length > 0
@@ -547,6 +578,20 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
                 <option value="MID">MID</option>
                 <option value="FWD">FWD</option>
               </select>
+              {(tab === 'FREE_AGENTS' || tab === 'FREE') && realFreeAgentCount > 0 && (
+                <button
+                  onClick={() => setOnlyRealFreeAgents((v) => !v)}
+                  className={`gt-pressable h-[36px] whitespace-nowrap rounded-lg border px-3 font-medium ${
+                    onlyRealFreeAgents
+                      ? 'border-amber-400/70 bg-amber-500/15 text-amber-300'
+                      : 'border-slate-800 bg-[#070D1A] text-slate-300 hover:border-slate-700 hover:text-white'
+                  }`}
+                >
+                  {lang === 'id'
+                    ? `Bintang Bebas Asli (${realFreeAgentCount})`
+                    : `Real Free Agents (${realFreeAgentCount})`}
+                </button>
+              )}
               {tab === 'MARKET' && (
                 <button
                   onClick={() => setOnlyListed(!onlyListed)}
@@ -1171,6 +1216,11 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
                           <span className="truncate">{p.name}</span>
                           <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-slate-400 transition-colors group-hover:text-[#38BDF8]" />
                         </button>
+                        {!club && p.isRealDatabasePlayer && (
+                          <span className="shrink-0 rounded border border-amber-400/50 bg-amber-500/15 px-1.5 py-0.2 font-mono text-[9px] font-bold text-amber-300">
+                            REAL FA
+                          </span>
+                        )}
                       </div>
                       <div className="mt-0.5 flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[11px] text-slate-400">
                         <span className="font-mono tabular-nums">{p.age}{lang === 'id' ? ' th' : 'y'}</span>
@@ -1423,6 +1473,11 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
                             <span>{p.name}</span>
                             <ArrowUpRight className="h-3 w-3 shrink-0 text-slate-400 transition-colors group-hover:text-[#38BDF8]" />
                           </button>
+                          {!club && p.isRealDatabasePlayer && (
+                            <span className="shrink-0 rounded border border-amber-400/50 bg-amber-500/15 px-1.5 py-0.2 font-mono text-[9px] font-bold text-amber-300">
+                              REAL FA
+                            </span>
+                          )}
                           <PlayerStatusCues player={p} lang={lang} />
                         </div>
                         <div className="flex items-center gap-1.5 text-[11px] text-slate-400">

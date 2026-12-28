@@ -16,6 +16,7 @@ import {
   Calendar,
   UserCheck,
   Loader2,
+  Database,
 } from 'lucide-react';
 import { CareerState, DisplayCurrency, Language } from '../types/game';
 import { CareerSlotMeta } from '../engine/seasonEngine';
@@ -27,7 +28,6 @@ import {
   TIER_LABELS,
 } from '../i18n/translations';
 import { ClubBadge } from './ClubBadge';
-import { PWAInstallButton } from './PWAInstallButton';
 import {
   CompetitionEmblemSvg,
   GlobalTouchlineCrest,
@@ -47,6 +47,7 @@ interface StartScreenViewProps {
   onDeleteCareer: (careerId: string) => void;
   onImportCareer: (career: CareerState) => void;
   onOpenCloudSave?: () => void;
+  onOpenDatabaseManager?: () => void;
   cloudUserName?: string | null;
   onReplayIntro?: () => void;
   isLoadingCareer?: boolean;
@@ -86,6 +87,7 @@ export const StartScreenView: React.FC<StartScreenViewProps> = ({
   onDeleteCareer,
   onImportCareer,
   onOpenCloudSave,
+  onOpenDatabaseManager,
   cloudUserName,
   onReplayIntro,
   isLoadingCareer = false,
@@ -250,9 +252,8 @@ export const StartScreenView: React.FC<StartScreenViewProps> = ({
             </div>
           </div>
 
-          {/* Right: Install App + Currency Toggle + Language Toggle + Compact Replay Intro */}
+          {/* Right: Currency Toggle + Language Toggle + Compact Replay Intro */}
           <div className="flex shrink-0 items-center gap-1 sm:gap-2">
-            <PWAInstallButton lang={lang} compact showGuideFallback />
             {/* Currency selector */}
             <div
               className="flex items-center rounded-lg border border-slate-800 bg-slate-900/85 p-0.5"
@@ -596,6 +597,21 @@ export const StartScreenView: React.FC<StartScreenViewProps> = ({
                   {lang === 'id' ? 'Impor .JSON' : 'Import .JSON'}
                 </span>
               </button>
+
+              {onOpenDatabaseManager && (
+                <button
+                  type="button"
+                  onClick={onOpenDatabaseManager}
+                  className="gt-pressable col-span-2 flex min-h-[42px] items-center justify-center gap-2 rounded-xl border border-emerald-500/35 bg-slate-900/75 px-3 py-2 text-[11.5px] font-semibold text-emerald-300 backdrop-blur-sm hover:border-emerald-400 hover:text-white"
+                >
+                  <Database className="h-3.5 w-3.5 shrink-0 text-emerald-400" />
+                  <span className="truncate">
+                    {lang === 'id'
+                      ? 'Database Pemain Asli & Media (Foto/Logo)'
+                      : 'Real-Player Database & Media (Photos/Logos)'}
+                  </span>
+                </button>
+              )}
             </div>
 
             {importError && (

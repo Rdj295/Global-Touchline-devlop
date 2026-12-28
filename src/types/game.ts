@@ -698,6 +698,8 @@ export interface Player {
   heightCm?: number;
   weightKg?: number;
   careerHistory?: PlayerCareerHistoryEntry[];
+  profileVerified?: 'full' | 'bio_only' | 'estimated';
+  isRealDatabasePlayer?: boolean;
   injuryHistory?: PlayerInjuryRecord[];
   lastContractRenewalSeason?: number;
   lastAgentDemandDate?: string;

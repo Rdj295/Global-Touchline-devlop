@@ -183,25 +183,51 @@ import {
   generatePressSocialPosts,
   generateTransferSocialPosts,
 } from './engine/socialMediaEngine';
-import { testConnection } from './services/firebase';
 import { getActiveCloudSlot, saveCareerToCloud, subscribeAuth } from './services/cloudSave';
 import { StartScreenView } from './components/StartScreenView';
 import { CinematicSplashIntro } from './components/CinematicSplashIntro';
-import { NewCareerView } from './components/NewCareerView';
 import { AppShell, SaveStatus } from './components/AppShell';
 import { DashboardHub } from './components/DashboardHub';
-import { ActionableInboxPane } from './components/ActionableInboxPane';
-import { CalendarView } from './components/CalendarView';
-import { SquadView } from './components/SquadView';
-import { PlayerModal } from './components/PlayerModal';
-import { ClubProfileModal } from './components/ClubProfileModal';
-import { PressCompletionPayload, PressConferenceModal } from './components/PressConferenceModal';
-import { TransferNegotiationModal } from './components/TransferNegotiationModal';
+import type { PressCompletionPayload } from './components/PressConferenceModal';
 import { CalendarProcessingModal } from './components/CalendarProcessingModal';
-import { GlobalSearchModal } from './components/GlobalSearchModal';
-import { CloudSaveModal } from './components/CloudSaveModal';
-import { ScoutCompareDock, ScoutCompareModal } from './components/ScoutCompareModal';
-import { YouthMatchLiveModal } from './components/YouthMatchLiveModal';
+import type { DatabaseManagerTab } from './components/DatabaseManagerModal';
+import { getActiveNewCareerPackId, loadDatabasePack } from './services/databasePackStore';
+import { applyDatabasePackToCareer } from './engine/realDatabaseEngine';
+import {
+  BUILT_IN_REAL_PACK_ID,
+  loadBuiltInRealPlayersPack,
+} from './data/builtInRealPackMeta';
+import type { NewCareerDatabaseMode } from './types/database';
+import { ScoutCompareDock } from './components/ScoutCompareModal';
+
+// Lazy-loaded heavy setup views & modals to keep initial boot and dev preview requests minimal
+const NewCareerView = lazy(() =>
+  import('./components/NewCareerView').then((m) => ({ default: m.NewCareerView })),
+);
+const ClubProfileModal = lazy(() =>
+  import('./components/ClubProfileModal').then((m) => ({ default: m.ClubProfileModal })),
+);
+const PressConferenceModal = lazy(() =>
+  import('./components/PressConferenceModal').then((m) => ({ default: m.PressConferenceModal })),
+);
+const TransferNegotiationModal = lazy(() =>
+  import('./components/TransferNegotiationModal').then((m) => ({ default: m.TransferNegotiationModal })),
+);
+const GlobalSearchModal = lazy(() =>
+  import('./components/GlobalSearchModal').then((m) => ({ default: m.GlobalSearchModal })),
+);
+const CloudSaveModal = lazy(() =>
+  import('./components/CloudSaveModal').then((m) => ({ default: m.CloudSaveModal })),
+);
+const DatabaseManagerModal = lazy(() =>
+  import('./components/DatabaseManagerModal').then((m) => ({ default: m.DatabaseManagerModal })),
+);
+const ScoutCompareModal = lazy(() =>
+  import('./components/ScoutCompareModal').then((m) => ({ default: m.ScoutCompareModal })),
+);
+const YouthMatchLiveModal = lazy(() =>
+  import('./components/YouthMatchLiveModal').then((m) => ({ default: m.YouthMatchLiveModal })),
+);
 
 // Code-split heavy views via React.lazy for lightweight initial bundle & fast navigation
 const BoardView = lazy(() => import('./components/BoardView').then((m) => ({ default: m.BoardView })));
@@ -222,6 +248,18 @@ const CompetitionsView = lazy(() =>
   import('./components/CompetitionsView').then((m) => ({ default: m.CompetitionsView })),
 );
 const StaffView = lazy(() => import('./components/StaffView').then((m) => ({ default: m.StaffView })));
+const ActionableInboxPane = lazy(() =>
+  import('./components/ActionableInboxPane').then((m) => ({ default: m.ActionableInboxPane })),
+);
+const CalendarView = lazy(() =>
+  import('./components/CalendarView').then((m) => ({ default: m.CalendarView })),
+);
+const SquadView = lazy(() =>
+  import('./components/SquadView').then((m) => ({ default: m.SquadView })),
+);
+const PlayerModal = lazy(() =>
+  import('./components/PlayerModal').then((m) => ({ default: m.PlayerModal })),
+);
 
 const LazyViewFallback: React.FC = () => (
   <div className="flex flex-1 items-center justify-center rounded-xl border border-slate-800 bg-[#0E172A] p-8 text-xs text-slate-400">
@@ -272,6 +310,8 @@ export default function App() {
   const [statusToast, setStatusToast] = useState<string | null>(null);
   const [searchModalOpen, setSearchModalOpen] = useState(false);
   const [cloudModalOpen, setCloudModalOpen] = useState(false);
+  const [dbModalOpen, setDbModalOpen] = useState(false);
+  const [dbModalInitialTab, setDbModalInitialTab] = useState<DatabaseManagerTab | undefined>(undefined);
   const [firebaseUser, setFirebaseUser] = useState<User | null>(null);
   const [compareSlots, setCompareSlots] = useState<[string | null, string | null]>([null, null]);
   const [compareModalOpen, setCompareModalOpen] = useState(false);
@@ -307,7 +347,6 @@ export default function App() {
 
   useEffect(() => {
     const unsub = subscribeAuth((user) => setFirebaseUser(user));
-    void testConnection();
     // Hydrate saved careers from IndexedDB & auto-migrate any legacy localStorage blobs
     void listSavedCareersAsync().then((slots) => setSavedCareers(slots));
     return () => unsub();
@@ -442,7 +481,9 @@ export default function App() {
         const runCloudSync = async () => {
           setSaveStatus('syncing_cloud');
           try {
-            await saveCareerToCloud(activeUser, getActiveCloudSlot(), snapshot);
+            await saveCareerToCloud(activeUser, getActiveCloudSlot(), snapshot, {
+              skipIfUnchanged: !options?.manualFeedback,
+            });
             setSaveStatus('synced_cloud');
             if (options?.manualFeedback) {
               showToast(
@@ -551,6 +592,7 @@ export default function App() {
     managerProfile?: ManagerProfile,
     activeNations?: NationId[],
     chosenCurrency?: DisplayCurrency,
+    dbConfig?: { mode: NewCareerDatabaseMode; packId: string | null },
   ) => {
     const effectiveCurrency = chosenCurrency ?? currency;
     setActiveCurrency(effectiveCurrency);
@@ -564,6 +606,44 @@ export default function App() {
     setCareer(fresh);
     setActiveTab('hub');
     void persistCareer(fresh, { immediateCloud: true });
+
+    // Strictly honor user's explicit mode choice (Generator skips all packs)
+    if (dbConfig?.mode === 'GENERATOR') {
+      setStatusToast(
+        lang === 'id'
+          ? 'Karier baru dibuat dengan Mode Generator Prosedural.'
+          : 'New career created in Procedural Generator mode.',
+      );
+      setTimeout(() => setStatusToast(null), 3500);
+      return;
+    }
+
+    // Apply selected real-player database pack (built-in 2026/27 or custom pack)
+    void (async () => {
+      const packId =
+        dbConfig?.mode === 'REAL_PLAYERS'
+          ? dbConfig.packId ?? BUILT_IN_REAL_PACK_ID
+          : await getActiveNewCareerPackId();
+      if (!packId) return;
+      const pack =
+        packId === BUILT_IN_REAL_PACK_ID
+          ? await loadBuiltInRealPlayersPack()
+          : await loadDatabasePack(packId);
+      if (!pack) return;
+      const { career: patched, summary } = await applyDatabasePackToCareer(
+        fresh,
+        pack,
+        'AUTO_REPLACE_COVERED',
+      );
+      setCareer(patched);
+      void persistCareer(patched, { immediateCloud: true });
+      setStatusToast(
+        lang === 'id'
+          ? `Database "${pack.name}" diterapkan (${summary.clubsUpdated} klub, ${summary.playersUpdated + summary.playersAdded} pemain, ${summary.mediaApplied} media).`
+          : `Database "${pack.name}" applied (${summary.clubsUpdated} clubs, ${summary.playersUpdated + summary.playersAdded} players, ${summary.mediaApplied} media).`,
+      );
+      setTimeout(() => setStatusToast(null), 4500);
+    })();
   };
 
   const handleResetToDb2027 = () => {
@@ -3607,6 +3687,7 @@ export default function App() {
               onDeleteCareer={handleDeleteCareer}
               onImportCareer={handleImportCareer}
               onOpenCloudSave={() => setCloudModalOpen(true)}
+              onOpenDatabaseManager={() => setDbModalOpen(true)}
               cloudUserName={firebaseUser?.displayName ?? firebaseUser?.email ?? null}
               onReplayIntro={() => setShowSplashIntro(true)}
               isLoadingCareer={isLoadingCareer}
@@ -3620,18 +3701,30 @@ export default function App() {
             )}
           </>
         ) : (
-          <NewCareerView
-            lang={lang}
-            onChangeLang={setLang}
-            currency={currency}
-            onChangeCurrency={handleChangeCurrency}
-            savedCareers={savedCareers}
-            onStartNewCareer={handleStartNewCareer}
-            onLoadCareer={handleLoadCareer}
-            onDeleteCareer={handleDeleteCareer}
-            onImportCareer={handleImportCareer}
-            onBackToTitle={() => setPreGameScreen('TITLE')}
-          />
+          <Suspense
+            fallback={
+              <div className="flex min-h-screen items-center justify-center bg-[#060B14] text-emerald-400">
+                <Loader2 className="h-7 w-7 animate-spin" />
+              </div>
+            }
+          >
+            <NewCareerView
+              lang={lang}
+              onChangeLang={setLang}
+              currency={currency}
+              onChangeCurrency={handleChangeCurrency}
+              savedCareers={savedCareers}
+              onStartNewCareer={handleStartNewCareer}
+              onLoadCareer={handleLoadCareer}
+              onDeleteCareer={handleDeleteCareer}
+              onImportCareer={handleImportCareer}
+              onBackToTitle={() => setPreGameScreen('TITLE')}
+              onOpenDatabaseManager={(tab) => {
+                setDbModalInitialTab(tab);
+                setDbModalOpen(true);
+              }}
+            />
+          </Suspense>
         )}
         {isLoadingCareer && (
           <div
@@ -3656,14 +3749,32 @@ export default function App() {
             </div>
           </div>
         )}
-        <CloudSaveModal
-          open={cloudModalOpen}
-          user={firebaseUser}
-          career={null}
-          lang={lang}
-          onClose={() => setCloudModalOpen(false)}
-          onCareerLoaded={handleLoadCloudCareer}
-        />
+        {cloudModalOpen && (
+          <Suspense fallback={null}>
+            <CloudSaveModal
+              open={cloudModalOpen}
+              user={firebaseUser}
+              career={null}
+              lang={lang}
+              onClose={() => setCloudModalOpen(false)}
+              onCareerLoaded={handleLoadCloudCareer}
+            />
+          </Suspense>
+        )}
+        {dbModalOpen && (
+          <Suspense fallback={null}>
+            <DatabaseManagerModal
+              open={dbModalOpen}
+              initialTab={dbModalInitialTab}
+              onClose={() => {
+                setDbModalOpen(false);
+                setDbModalInitialTab(undefined);
+              }}
+              lang={lang}
+              career={null}
+            />
+          </Suspense>
+        )}
       </div>
     );
   }
@@ -4181,6 +4292,7 @@ export default function App() {
         onOpenPressConference={() => setPressModalOpen(true)}
         onOpenSearch={() => setSearchModalOpen(true)}
         onOpenCloudSave={() => setCloudModalOpen(true)}
+        onOpenDatabaseManager={() => setDbModalOpen(true)}
         cloudUserEmail={firebaseUser?.email ?? null}
         onSaveNow={handleSaveNow}
         onExportJson={handleExportJson}
@@ -4237,77 +4349,83 @@ export default function App() {
         )}
 
         {activeTab === 'inbox' && (
-          <ActionableInboxPane
-            career={career}
-            lang={lang}
-            onMarkInboxRead={handleMarkInboxRead}
-            onInspectPlayer={handleInspectPlayer}
-            onInspectClub={(clubId) => setInspectedClubId(clubId)}
-            onUpdateTrainingSchedule={handleUpdateWeeklyTrainingSchedule}
-            onExecuteStaffAdvice={handleExecuteStaffAdvice}
-            onOpenMatchAnalytics={handleOpenMatchAnalytics}
-            onStartNextSeason={() => handleStartNextSeasonFlow(career, true)}
-            isSeasonComplete={isSeasonComplete(career)}
-            onRespondIncomingOffer={handleRespondIncomingOffer}
-            onAutoRegisterSquad={handleAutoRegisterSquad}
-            onLaunchMatch={() => setActiveTab('matchday')}
-            onOpenPressConference={() => setPressModalOpen(true)}
-            onAcceptDeadlineOffer={handleAcceptDeadlineOffer}
-            onDismissDeadlineOffer={handleDismissDeadlineOffer}
-            onOpenTransfers={(target) => handleSelectNavTab('transfers', target)}
-            onNavigate={handleSelectNavTab}
-            focusTarget={focusTarget}
-            onClearFocusTarget={handleClearFocusTarget}
-          />
+          <Suspense fallback={<LazyViewFallback />}>
+            <ActionableInboxPane
+              career={career}
+              lang={lang}
+              onMarkInboxRead={handleMarkInboxRead}
+              onInspectPlayer={handleInspectPlayer}
+              onInspectClub={(clubId) => setInspectedClubId(clubId)}
+              onUpdateTrainingSchedule={handleUpdateWeeklyTrainingSchedule}
+              onExecuteStaffAdvice={handleExecuteStaffAdvice}
+              onOpenMatchAnalytics={handleOpenMatchAnalytics}
+              onStartNextSeason={() => handleStartNextSeasonFlow(career, true)}
+              isSeasonComplete={isSeasonComplete(career)}
+              onRespondIncomingOffer={handleRespondIncomingOffer}
+              onAutoRegisterSquad={handleAutoRegisterSquad}
+              onLaunchMatch={() => setActiveTab('matchday')}
+              onOpenPressConference={() => setPressModalOpen(true)}
+              onAcceptDeadlineOffer={handleAcceptDeadlineOffer}
+              onDismissDeadlineOffer={handleDismissDeadlineOffer}
+              onOpenTransfers={(target) => handleSelectNavTab('transfers', target)}
+              onNavigate={handleSelectNavTab}
+              focusTarget={focusTarget}
+              onClearFocusTarget={handleClearFocusTarget}
+            />
+          </Suspense>
         )}
 
         {activeTab === 'calendar' && (
-          <CalendarView
-            career={career}
-            lang={lang}
-            onAdvanceOneDay={handleAdvanceOneDay}
-            onContinueToNextStop={() => handleContinueDay()}
-            onProcessToDate={(iso) => handleContinueDay(iso)}
-            onLaunchMatch={() => setActiveTab('matchday')}
-            onInspectClub={(clubId) => setInspectedClubId(clubId)}
-            onNavigate={handleSelectNavTab}
-            onBookTrainingCamp={handleBookTrainingCamp}
-            onScheduleFriendly={handleScheduleFriendly}
-            onCancelFriendly={handleCancelFriendly}
-            onSetPreSeasonFocus={handleSetPreSeasonFocus}
-            onAcceptPreSeasonInvitation={handleAcceptPreSeasonInvitation}
-            onDeclinePreSeasonInvitations={handleDeclinePreSeasonInvitations}
-            onAutoArrangeFriendlies={handleAutoArrangeFriendlies}
-            onInviteTrialist={handleInviteTrialist}
-            onReleaseTrialist={handleReleaseTrialist}
-            onToggleAcademyCallUp={handleToggleAcademyCallUp}
-            onInspectPlayer={(p) => setInspectedPlayerId(p.id)}
-            onStartNegotiation={(p) => setNegotiatingPlayerId(p.id)}
-          />
+          <Suspense fallback={<LazyViewFallback />}>
+            <CalendarView
+              career={career}
+              lang={lang}
+              onAdvanceOneDay={handleAdvanceOneDay}
+              onContinueToNextStop={() => handleContinueDay()}
+              onProcessToDate={(iso) => handleContinueDay(iso)}
+              onLaunchMatch={() => setActiveTab('matchday')}
+              onInspectClub={(clubId) => setInspectedClubId(clubId)}
+              onNavigate={handleSelectNavTab}
+              onBookTrainingCamp={handleBookTrainingCamp}
+              onScheduleFriendly={handleScheduleFriendly}
+              onCancelFriendly={handleCancelFriendly}
+              onSetPreSeasonFocus={handleSetPreSeasonFocus}
+              onAcceptPreSeasonInvitation={handleAcceptPreSeasonInvitation}
+              onDeclinePreSeasonInvitations={handleDeclinePreSeasonInvitations}
+              onAutoArrangeFriendlies={handleAutoArrangeFriendlies}
+              onInviteTrialist={handleInviteTrialist}
+              onReleaseTrialist={handleReleaseTrialist}
+              onToggleAcademyCallUp={handleToggleAcademyCallUp}
+              onInspectPlayer={(p) => setInspectedPlayerId(p.id)}
+              onStartNegotiation={(p) => setNegotiatingPlayerId(p.id)}
+            />
+          </Suspense>
         )}
 
         {activeTab === 'squad' && (
-          <SquadView
-            career={career}
-            lang={lang}
-            onInspectPlayer={(p) => setInspectedPlayerId(p.id)}
-            onHoldTeamMeeting={handleHoldTeamMeeting}
-            onRunInteractiveMeeting={handleRunInteractiveMeeting}
-            onResolveConcern={handleResolveConcern}
-            onCreatePlayerPromise={handleCreatePlayerPromise}
-            onUpdateCaptainOrder={handleUpdateCaptainOrder}
-            onUpdateShirtNumber={handleUpdateShirtNumber}
-            onAutoAssignSquadNumbers={handleAutoAssignSquadNumbers}
-            onTidySeniorSquad={handleTidySeniorSquad}
-            onApplyBestXI={handleApplyBestXI}
-            onAutoRegisterSquad={handleAutoRegisterSquad}
-            onTogglePlayerRegistration={handleTogglePlayerRegistration}
-            compareIds={compareIds}
-            onToggleCompare={handleToggleComparePlayer}
-            onNavigate={handleSelectNavTab}
-            focusTarget={focusTarget}
-            onClearFocusTarget={handleClearFocusTarget}
-          />
+          <Suspense fallback={<LazyViewFallback />}>
+            <SquadView
+              career={career}
+              lang={lang}
+              onInspectPlayer={(p) => setInspectedPlayerId(p.id)}
+              onHoldTeamMeeting={handleHoldTeamMeeting}
+              onRunInteractiveMeeting={handleRunInteractiveMeeting}
+              onResolveConcern={handleResolveConcern}
+              onCreatePlayerPromise={handleCreatePlayerPromise}
+              onUpdateCaptainOrder={handleUpdateCaptainOrder}
+              onUpdateShirtNumber={handleUpdateShirtNumber}
+              onAutoAssignSquadNumbers={handleAutoAssignSquadNumbers}
+              onTidySeniorSquad={handleTidySeniorSquad}
+              onApplyBestXI={handleApplyBestXI}
+              onAutoRegisterSquad={handleAutoRegisterSquad}
+              onTogglePlayerRegistration={handleTogglePlayerRegistration}
+              compareIds={compareIds}
+              onToggleCompare={handleToggleComparePlayer}
+              onNavigate={handleSelectNavTab}
+              focusTarget={focusTarget}
+              onClearFocusTarget={handleClearFocusTarget}
+            />
+          </Suspense>
         )}
 
         <Suspense fallback={<LazyViewFallback />}>
@@ -4514,90 +4632,98 @@ export default function App() {
       </AppShell>
 
       {inspectedPlayer && (
-        <PlayerModal
-          key={`player-modal-${inspectedPlayer.id}-${inspectedPlayerInitialTab}`}
-          player={inspectedPlayer}
-          career={career}
-          lang={lang}
-          initialTab={inspectedPlayerInitialTab}
-          onClose={() => {
-            setInspectedPlayerId(null);
-            setInspectedPlayerInitialTab('OVERVIEW');
-          }}
-          onToggleShortlist={handleToggleShortlist}
-          onStartNegotiation={(p) => {
-            setNegotiatingDealType('PERMANENT');
-            setNegotiatingPlayerId(p.id);
-          }}
-          onUpdateTrainingFocus={handleUpdateTrainingFocus}
-          onUpdatePrimaryTrainingFocus={handleUpdatePrimaryTrainingFocus}
-          onToggleTransferList={handleToggleTransferList}
-          onToggleLoanList={handleToggleLoanList}
-          onPromoteAcademy={handlePromoteAcademy}
-          onInspectClub={(clubId) => {
-            setInspectedPlayerId(null);
-            setInspectedClubId(clubId);
-          }}
-          onScoutPlayer={handleScoutPlayer}
-          onPlayerTalk={handlePlayerTalk}
-          onPraisePlayer={handlePraisePlayer}
-          onTogglePlayerFlag={handleTogglePlayerFlag}
-          onSignBosman={handleSignBosman}
-          onTriggerReleaseClause={handleTriggerReleaseClause}
-          onRecallLoanPlayer={handleRecallLoanPlayer}
-          onTerminateLoan={handleTerminateLoan}
-          onComparePlayer={handleOpenCompareForPlayer}
-          onRenewContract={handleRenewPlayerContract}
-          onOfferToClubs={handleOfferPlayerToClubs}
-          onUpdateShirtNumber={handleUpdateShirtNumber}
-          onUpdateCaptainOrder={handleUpdateCaptainOrder}
-          onCreatePlayerPromise={handleCreatePlayerPromise}
-        />
+        <Suspense fallback={null}>
+          <PlayerModal
+            key={`player-modal-${inspectedPlayer.id}-${inspectedPlayerInitialTab}`}
+            player={inspectedPlayer}
+            career={career}
+            lang={lang}
+            initialTab={inspectedPlayerInitialTab}
+            onClose={() => {
+              setInspectedPlayerId(null);
+              setInspectedPlayerInitialTab('OVERVIEW');
+            }}
+            onToggleShortlist={handleToggleShortlist}
+            onStartNegotiation={(p) => {
+              setNegotiatingDealType('PERMANENT');
+              setNegotiatingPlayerId(p.id);
+            }}
+            onUpdateTrainingFocus={handleUpdateTrainingFocus}
+            onUpdatePrimaryTrainingFocus={handleUpdatePrimaryTrainingFocus}
+            onToggleTransferList={handleToggleTransferList}
+            onToggleLoanList={handleToggleLoanList}
+            onPromoteAcademy={handlePromoteAcademy}
+            onInspectClub={(clubId) => {
+              setInspectedPlayerId(null);
+              setInspectedClubId(clubId);
+            }}
+            onScoutPlayer={handleScoutPlayer}
+            onPlayerTalk={handlePlayerTalk}
+            onPraisePlayer={handlePraisePlayer}
+            onTogglePlayerFlag={handleTogglePlayerFlag}
+            onSignBosman={handleSignBosman}
+            onTriggerReleaseClause={handleTriggerReleaseClause}
+            onRecallLoanPlayer={handleRecallLoanPlayer}
+            onTerminateLoan={handleTerminateLoan}
+            onComparePlayer={handleOpenCompareForPlayer}
+            onRenewContract={handleRenewPlayerContract}
+            onOfferToClubs={handleOfferPlayerToClubs}
+            onUpdateShirtNumber={handleUpdateShirtNumber}
+            onUpdateCaptainOrder={handleUpdateCaptainOrder}
+            onCreatePlayerPromise={handleCreatePlayerPromise}
+          />
+        </Suspense>
       )}
 
       {inspectedClubId && (
-        <ClubProfileModal
-          key={`club-modal-${inspectedClubId}`}
-          clubId={inspectedClubId}
-          career={career}
-          lang={lang}
-          onClose={() => setInspectedClubId(null)}
-          onSelectPlayer={(p) => {
-            setInspectedClubId(null);
-            setInspectedPlayerId(p.id);
-          }}
-          onScoutClub={handleScoutClub}
-        />
+        <Suspense fallback={null}>
+          <ClubProfileModal
+            key={`club-modal-${inspectedClubId}`}
+            clubId={inspectedClubId}
+            career={career}
+            lang={lang}
+            onClose={() => setInspectedClubId(null)}
+            onSelectPlayer={(p) => {
+              setInspectedClubId(null);
+              setInspectedPlayerId(p.id);
+            }}
+            onScoutClub={handleScoutClub}
+          />
+        </Suspense>
       )}
 
       {pressModalOpen && career.activePressConference && !career.activePressConference.completed && (
-        <PressConferenceModal
-          key="press-modal"
-          session={career.activePressConference}
-          career={career}
-          clubName={userClub.name}
-          lang={lang}
-          onClose={() => setPressModalOpen(false)}
-          onComplete={handleCompletePressConference}
-        />
+        <Suspense fallback={null}>
+          <PressConferenceModal
+            key="press-modal"
+            session={career.activePressConference}
+            career={career}
+            clubName={userClub.name}
+            lang={lang}
+            onClose={() => setPressModalOpen(false)}
+            onComplete={handleCompletePressConference}
+          />
+        </Suspense>
       )}
 
       {negotiatingPlayer && (
-        <TransferNegotiationModal
-          key={`negotiation-modal-${negotiatingPlayer.id}-${negotiatingDealType}`}
-          player={negotiatingPlayer}
-          career={career}
-          lang={lang}
-          initialDealType={negotiatingDealType}
-          onClose={() => {
-            setNegotiatingPlayerId(null);
-            setNegotiatingDealType('PERMANENT');
-          }}
-          onCompleteTransfer={handleCompleteTransfer}
-          onResolveStarNumberRequest={handleResolveStarNumberRequest}
-          onSignBosman={handleSignBosman}
-          onRecordAgentInquiry={handleRecordAgentInquiry}
-        />
+        <Suspense fallback={null}>
+          <TransferNegotiationModal
+            key={`negotiation-modal-${negotiatingPlayer.id}-${negotiatingDealType}`}
+            player={negotiatingPlayer}
+            career={career}
+            lang={lang}
+            initialDealType={negotiatingDealType}
+            onClose={() => {
+              setNegotiatingPlayerId(null);
+              setNegotiatingDealType('PERMANENT');
+            }}
+            onCompleteTransfer={handleCompleteTransfer}
+            onResolveStarNumberRequest={handleResolveStarNumberRequest}
+            onSignBosman={handleSignBosman}
+            onRecordAgentInquiry={handleRecordAgentInquiry}
+          />
+        </Suspense>
       )}
 
       {calendarProcessState.open && (
@@ -4632,25 +4758,50 @@ export default function App() {
         />
       )}
 
-      <GlobalSearchModal
-        open={searchModalOpen}
-        career={career}
-        lang={lang}
-        onClose={() => setSearchModalOpen(false)}
-        onSelectPlayer={(p) => setInspectedPlayerId(p.id)}
-        onSelectClub={(cid) => setInspectedClubId(cid)}
-        onNavigate={(tab) => handleSelectNavTab(tab)}
-        onOpenCloudSave={() => setCloudModalOpen(true)}
-      />
+      {searchModalOpen && (
+        <Suspense fallback={null}>
+          <GlobalSearchModal
+            open={searchModalOpen}
+            career={career}
+            lang={lang}
+            onClose={() => setSearchModalOpen(false)}
+            onSelectPlayer={(p) => setInspectedPlayerId(p.id)}
+            onSelectClub={(cid) => setInspectedClubId(cid)}
+            onNavigate={(tab) => handleSelectNavTab(tab)}
+            onOpenCloudSave={() => setCloudModalOpen(true)}
+          />
+        </Suspense>
+      )}
 
-      <CloudSaveModal
-        open={cloudModalOpen}
-        user={firebaseUser}
-        career={career}
-        lang={lang}
-        onClose={() => setCloudModalOpen(false)}
-        onCareerLoaded={handleLoadCloudCareer}
-      />
+      {cloudModalOpen && (
+        <Suspense fallback={null}>
+          <CloudSaveModal
+            open={cloudModalOpen}
+            user={firebaseUser}
+            career={career}
+            lang={lang}
+            onClose={() => setCloudModalOpen(false)}
+            onCareerLoaded={handleLoadCloudCareer}
+          />
+        </Suspense>
+      )}
+
+      {dbModalOpen && (
+        <Suspense fallback={null}>
+          <DatabaseManagerModal
+            open={dbModalOpen}
+            onClose={() => setDbModalOpen(false)}
+            lang={lang}
+            career={career}
+            onCareerUpdated={(nextCareer, msg) => {
+              setCareer(nextCareer);
+              void persistCareer(nextCareer, { immediateCloud: true });
+              setStatusToast(msg);
+              setTimeout(() => setStatusToast(null), 4000);
+            }}
+          />
+        </Suspense>
+      )}
 
       <ScoutCompareDock
         career={career}
@@ -4661,34 +4812,40 @@ export default function App() {
         onClear={handleClearCompare}
       />
 
-      <ScoutCompareModal
-        open={compareModalOpen}
-        career={career}
-        lang={lang}
-        compareSlots={compareSlots}
-        onClose={() => setCompareModalOpen(false)}
-        onSetSlot={handleSetCompareSlot}
-        onSwapSlots={handleSwapCompareSlots}
-        onClearSlots={handleClearCompare}
-        onInspectPlayer={(p) => setInspectedPlayerId(p.id)}
-        onInspectClub={(cid) => setInspectedClubId(cid)}
-        onToggleShortlist={handleToggleShortlist}
-        onStartNegotiation={(p) => setNegotiatingPlayerId(p.id)}
-        onScoutPlayer={handleScoutPlayer}
-      />
+      {compareModalOpen && (
+        <Suspense fallback={null}>
+          <ScoutCompareModal
+            open={compareModalOpen}
+            career={career}
+            lang={lang}
+            compareSlots={compareSlots}
+            onClose={() => setCompareModalOpen(false)}
+            onSetSlot={handleSetCompareSlot}
+            onSwapSlots={handleSwapCompareSlots}
+            onClearSlots={handleClearCompare}
+            onInspectPlayer={(p) => setInspectedPlayerId(p.id)}
+            onInspectClub={(cid) => setInspectedClubId(cid)}
+            onToggleShortlist={handleToggleShortlist}
+            onStartNegotiation={(p) => setNegotiatingPlayerId(p.id)}
+            onScoutPlayer={handleScoutPlayer}
+          />
+        </Suspense>
+      )}
 
       {activeYouthLiveMatch && (
-        <YouthMatchLiveModal
-          key={`youth-live-${activeYouthLiveMatch.match.id}`}
-          career={career}
-          compId={activeYouthLiveMatch.compId}
-          match={activeYouthLiveMatch.match}
-          lang={lang}
-          customTitleId={activeYouthLiveMatch.isGlobalYouth ? career.globalYouthLeague?.nameId : undefined}
-          customTitleEn={activeYouthLiveMatch.isGlobalYouth ? career.globalYouthLeague?.nameEn : undefined}
-          onComplete={handleCompleteYouthLiveMatch}
-          onClose={() => setActiveYouthLiveMatch(null)}
-        />
+        <Suspense fallback={null}>
+          <YouthMatchLiveModal
+            key={`youth-live-${activeYouthLiveMatch.match.id}`}
+            career={career}
+            compId={activeYouthLiveMatch.compId}
+            match={activeYouthLiveMatch.match}
+            lang={lang}
+            customTitleId={activeYouthLiveMatch.isGlobalYouth ? career.globalYouthLeague?.nameId : undefined}
+            customTitleEn={activeYouthLiveMatch.isGlobalYouth ? career.globalYouthLeague?.nameEn : undefined}
+            onComplete={handleCompleteYouthLiveMatch}
+            onClose={() => setActiveYouthLiveMatch(null)}
+          />
+        </Suspense>
       )}
     </>
   );

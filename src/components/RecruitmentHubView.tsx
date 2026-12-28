@@ -92,7 +92,7 @@ import { SubTabPanel } from './FMWidgets';
 
 export type RecruitmentHubTab = 'ADVISOR' | 'OVERVIEW' | 'MARKET' | 'SCOUTING' | 'SHORTLIST' | 'DEALS';
 
-type MarketSubFilter = 'ALL_CLUBS' | 'BOSMAN' | 'FREE_LOAN';
+type MarketSubFilter = 'ALL_CLUBS' | 'BOSMAN' | 'FREE_AGENTS' | 'FREE_LOAN';
 type MarketLeagueFilter =
   | 'ALL'
   | 'EUROPE_ALL'
@@ -233,6 +233,7 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
   const [maxAgeFilter, setMaxAgeFilter] = useState<number>(38);
   const [onlyListed, setOnlyListed] = useState(false);
   const [onlyRealistic, setOnlyRealistic] = useState(false);
+  const [onlyRealFreeAgents, setOnlyRealFreeAgents] = useState(false);
   const [sortBy, setSortBy] = useState<MarketSortKey>('VALUE');
   const [visibleLimit, setVisibleLimit] = useState(36);
 
@@ -266,7 +267,7 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
 
   useEffect(() => {
     setVisibleLimit(36);
-  }, [marketSegment, deferredSearch, leagueFilter, posFilter, maxAgeFilter, onlyListed, onlyRealistic, sortBy]);
+  }, [marketSegment, deferredSearch, leagueFilter, posFilter, maxAgeFilter, onlyListed, onlyRealistic, onlyRealFreeAgents, sortBy]);
 
   // Financial & Foreign Quota summary for Command Strip (single pass reused across all tabs)
   const { wageRoom, foreignCount, maxForeign, ownSeniorSquad, clubAvgCa, userClubNeeds } = useMemo(() => {
@@ -422,10 +423,12 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
       const entry = indexedPool[i];
       const { p } = entry;
       if (marketSegment === 'BOSMAN' && (p.clubId === null || p.contractYears > 1)) continue;
+      if (marketSegment === 'FREE_AGENTS' && p.clubId !== null) continue;
       if (marketSegment === 'FREE_LOAN' && p.clubId !== null && !p.loanListed) continue;
       if (marketSegment === 'ALL_CLUBS' && p.clubId === null) continue;
+      if (onlyRealFreeAgents && !(p.clubId === null && p.isRealDatabasePlayer)) continue;
       if (p.age > maxAgeFilter) continue;
-      if (onlyListed && !p.transferListed && !p.loanListed) continue;
+      if (marketSegment !== 'FREE_AGENTS' && onlyListed && !p.transferListed && !p.loanListed) continue;
       if (posFilter !== 'ALL' && entry.posCat !== posFilter) continue;
       if (leagueFilter !== 'ALL' && marketSegment === 'ALL_CLUBS') {
         const c = p.clubId ? career.clubs[p.clubId] : null;
@@ -473,6 +476,13 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
       matched.sort((a, b) => a.contractYears - b.contractYears || b.marketValue - a.marketValue);
     } else if (sortBy === 'FIT') {
       matched.sort((a, b) => b.ca - a.ca || b.dynamicPa - a.dynamicPa);
+    } else if (marketSegment === 'FREE_AGENTS') {
+      matched.sort(
+        (a, b) =>
+          Number(Boolean(b.isRealDatabasePlayer)) - Number(Boolean(a.isRealDatabasePlayer)) ||
+          b.ca - a.ca ||
+          b.dynamicPa - a.dynamicPa,
+      );
     } else {
       matched.sort((a, b) => b.marketValue - a.marketValue || b.ca - a.ca);
     }
@@ -497,8 +507,18 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
     maxAgeFilter,
     onlyListed,
     onlyRealistic,
+    onlyRealFreeAgents,
     sortBy,
   ]);
+
+  const realFreeAgentCount = useMemo(() => {
+    let count = 0;
+    for (let i = 0; i < indexedPool.length; i++) {
+      const p = indexedPool[i].p;
+      if (p.clubId === null && p.isRealDatabasePlayer) count++;
+    }
+    return count;
+  }, [indexedPool]);
 
   const visibleMarketPlayers = useMemo(
     () => marketPlayers.slice(0, visibleLimit),
@@ -2154,13 +2174,22 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
                       [
                         ['ALL_CLUBS', lang === 'id' ? 'Pasar Klub' : 'Club Market'],
                         ['BOSMAN', lang === 'id' ? 'Kontrak ≤1 Th' : 'Bosman ≤1Y'],
-                        ['FREE_LOAN', lang === 'id' ? 'Bebas & Pinjam' : 'Free & Loan'],
+                        [
+                          'FREE_AGENTS',
+                          lang === 'id'
+                            ? `Bebas Transfer${realFreeAgentCount > 0 ? ` (${realFreeAgentCount} Asli)` : ''}`
+                            : `Free Agents${realFreeAgentCount > 0 ? ` (${realFreeAgentCount} Real)` : ''}`,
+                        ],
+                        ['FREE_LOAN', lang === 'id' ? 'Pinjam' : 'Free & Loan'],
                       ] as const
                     ).map(([seg, lbl]) => (
                       <button
                         key={seg}
                         type="button"
-                        onClick={() => setMarketSegment(seg)}
+                        onClick={() => {
+                          setMarketSegment(seg);
+                          if (seg !== 'FREE_AGENTS' && seg !== 'FREE_LOAN') setOnlyRealFreeAgents(false);
+                        }}
                         className={`min-h-[38px] sm:min-h-[30px] shrink-0 rounded px-2.5 py-1 text-[11px] font-semibold whitespace-nowrap ${
                           marketSegment === seg
                             ? 'bg-[#152238] text-[#10B981]'
@@ -2238,17 +2267,34 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
                     <option value="CONTRACT">{lang === 'id' ? 'Urut: Sisa Kontrak' : 'Sort: Contract Left'}</option>
                   </select>
 
-                  <button
-                    type="button"
-                    onClick={() => setOnlyListed((v) => !v)}
-                    className={`min-h-[34px] rounded-lg border px-2.5 text-[11px] font-semibold ${
-                      onlyListed
-                        ? 'border-[#10B981]/60 bg-[#10B981]/15 text-[#10B981]'
-                        : 'border-slate-700 bg-[#070D1A] text-slate-400 hover:text-white'
-                    }`}
-                  >
-                    {lang === 'id' ? 'Daftar Jual/Pinjam' : 'Listed Only'}
-                  </button>
+                  {(marketSegment === 'FREE_AGENTS' || marketSegment === 'FREE_LOAN') && realFreeAgentCount > 0 && (
+                    <button
+                      type="button"
+                      onClick={() => setOnlyRealFreeAgents((v) => !v)}
+                      className={`min-h-[34px] rounded-lg border px-2.5 text-[11px] font-semibold ${
+                        onlyRealFreeAgents
+                          ? 'border-amber-400/60 bg-amber-500/15 text-amber-300'
+                          : 'border-slate-700 bg-[#070D1A] text-slate-400 hover:text-white'
+                      }`}
+                    >
+                      {lang === 'id'
+                        ? `Bintang Bebas Asli (${realFreeAgentCount})`
+                        : `Real Free Agents (${realFreeAgentCount})`}
+                    </button>
+                  )}
+                  {marketSegment !== 'FREE_AGENTS' && (
+                    <button
+                      type="button"
+                      onClick={() => setOnlyListed((v) => !v)}
+                      className={`min-h-[34px] rounded-lg border px-2.5 text-[11px] font-semibold ${
+                        onlyListed
+                          ? 'border-[#10B981]/60 bg-[#10B981]/15 text-[#10B981]'
+                          : 'border-slate-700 bg-[#070D1A] text-slate-400 hover:text-white'
+                      }`}
+                    >
+                      {lang === 'id' ? 'Daftar Jual/Pinjam' : 'Listed Only'}
+                    </button>
+                  )}
                   <button
                     type="button"
                     onClick={() => setOnlyRealistic((v) => !v)}
@@ -2312,6 +2358,11 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
                                       {p.name}
                                     </span>
                                     <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-slate-400 transition-colors group-hover:text-[#38BDF8]" />
+                                    {!pClub && p.isRealDatabasePlayer && (
+                                      <span className="rounded border border-amber-400/50 bg-amber-500/15 px-1.5 py-0.2 font-mono text-[9px] font-bold text-amber-300">
+                                        {lang === 'id' ? 'REAL FA' : 'REAL FA'}
+                                      </span>
+                                    )}
                                     {sv.isWonderkidRevealed && (
                                       <span className="rounded border border-amber-400/50 bg-amber-500/15 px-1 py-0.2 font-mono text-[9px] font-bold text-amber-300">
                                         ★ WK
@@ -2381,11 +2432,11 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
                       </div>
 
                       {/* Desktop High-Density Tabular Grid (lg+) */}
-                      <div className="hidden overflow-x-auto rounded-xl border border-slate-800 bg-[#0E172A] lg:block">
+                      <div className="hidden overflow-x-auto overscroll-x-contain rounded-xl border border-slate-800 bg-[#0E172A] lg:block">
                         <table className="w-full min-w-[780px] text-left text-xs">
                           <thead className="border-b border-slate-800 bg-[#0A1222] text-[10.5px] font-semibold uppercase tracking-wider text-slate-400">
                             <tr>
-                              <th className="sticky left-0 z-20 bg-[#0A1222] px-3 py-2.5">{lang === 'id' ? 'Pemain' : 'Player'}</th>
+                              <th className="sticky left-0 z-20 min-w-[190px] max-w-[250px] border-r border-slate-800/80 bg-[#0A1222] px-3 py-2.5 shadow-[4px_0_12px_-6px_rgba(0,0,0,0.65)]">{lang === 'id' ? 'Pemain' : 'Player'}</th>
                               <th className="px-2 py-2.5">{lang === 'id' ? 'Klub' : 'Club'}</th>
                               <th className="px-2 py-2.5 text-right">{lang === 'id' ? 'Usia' : 'Age'}</th>
                               <th className="px-2 py-2.5 text-right">CA / PA</th>
@@ -2414,11 +2465,11 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
                                 <tr
                                   key={p.id}
                                   onClick={() => setSelectedPlayerId(p.id)}
-                                  className={`cursor-pointer transition-colors ${
+                                  className={`group cursor-pointer transition-colors ${
                                     isSelected ? 'bg-[#152238]/90' : 'hover:bg-[#131F35]/60'
                                   }`}
                                 >
-                                  <td className={`sticky left-0 z-10 px-3 py-2 ${isSelected ? 'bg-[#152238]' : 'bg-[#0E172A]'}`}>
+                                  <td className={`sticky left-0 z-10 min-w-[190px] max-w-[250px] border-r border-slate-800/75 px-3 py-2 shadow-[4px_0_12px_-6px_rgba(0,0,0,0.65)] transition-colors ${isSelected ? 'bg-[#152238]' : 'bg-[#0E172A] group-hover:bg-[#131F35]'}`}>
                                     <div className="flex items-center gap-2">
                                       <span className="w-7 font-mono text-[11px] font-bold text-[#38BDF8]">
                                         {p.position}
@@ -2436,6 +2487,11 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
                                             <span className="truncate">{p.name}</span>
                                             <ArrowUpRight className="h-3 w-3 shrink-0 text-slate-400 transition-colors group-hover:text-[#38BDF8]" />
                                           </button>
+                                          {!pClub && p.isRealDatabasePlayer && (
+                                            <span className="shrink-0 rounded border border-amber-400/50 bg-amber-500/15 px-1.5 py-0.2 font-mono text-[9px] font-bold text-amber-300">
+                                              REAL FA
+                                            </span>
+                                          )}
                                           <PlayerStatusCues player={p} lang={lang} />
                                         </div>
                                         <div className="text-[10.5px] text-slate-400">
@@ -3910,6 +3966,21 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
                 </div>
               </div>
 
+              {(marketSegment === 'FREE_AGENTS' || marketSegment === 'FREE_LOAN') && realFreeAgentCount > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setOnlyRealFreeAgents((v) => !v)}
+                  className={`min-h-[44px] w-full rounded-lg border font-semibold ${
+                    onlyRealFreeAgents
+                      ? 'border-amber-400/60 bg-amber-500/15 text-amber-300'
+                      : 'border-slate-800 bg-[#070D1A] text-slate-300'
+                  }`}
+                >
+                  {lang === 'id'
+                    ? `Hanya Bintang Bebas Asli (${realFreeAgentCount})`
+                    : `Real Free Agents Only (${realFreeAgentCount})`}
+                </button>
+              )}
               <div className="grid grid-cols-2 gap-2">
                 <button
                   type="button"
