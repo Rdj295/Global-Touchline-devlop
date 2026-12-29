@@ -30,6 +30,7 @@ import {
 import { applyPhilosophyRolesToSlots, getPhilosophyById, TACTICAL_PHILOSOPHIES } from '../data/philosophies';
 import { getManagerBackgroundMeta } from '../data/visualAssets';
 import { eurToBase, setActiveCurrency } from '../i18n/translations';
+import { calculateCalibratedWeeklyWage, resolveInitialContractYears } from './contractEconomyEngine';
 import { createDefaultManagerProfile, generateInitialStaffWorld } from './staffEngine';
 import { generateGlobalSeasonCups, normalizeCareerCupNames } from './cupEngine';
 import {
@@ -219,10 +220,16 @@ export function calculateMarketValue(
   else if (safeAge <= 23) ageMult = 1.14;
   else if (safeAge <= 26) ageMult = 1.05;
   else if (safeAge <= 28) ageMult = 0.94;
-  else if (safeAge <= 30) ageMult = 0.74;
-  else if (safeAge <= 32) ageMult = 0.50;
-  else if (safeAge <= 34) ageMult = 0.30;
-  else ageMult = 0.16;
+  else if (safeAge <= 30) ageMult = 0.78;
+  else if (safeAge <= 32) ageMult = 0.58;
+  else if (safeAge === 33) ageMult = 0.45;
+  else if (safeAge === 34) ageMult = 0.36;
+  else ageMult = 0.22;
+
+  // World-class veterans retain stronger commercial & sporting market value
+  if (safeAge >= 31 && safeCa >= 84) {
+    ageMult = Math.min(0.75, ageMult + 0.12);
+  }
 
   // Contract-length value decay: <= 1 yr reduces valuation cleanly by 35%
   const contractMult =
@@ -827,9 +834,16 @@ function generateProceduralPlayerForClub(
   const rawAttrs = generateAttributesForPosition(pos, ca, rng, age);
   const attributes = applyClubDnaToAttributes(rawAttrs, seedClub.clubDna, seedClub.nationId, pos, rng);
 
-  const contractYears = 1 + Math.floor(rng() * 4);
+  const contractYears = resolveInitialContractYears({
+    name,
+    clubId: club.id,
+    position: pos,
+    age,
+    ca,
+    clubReputation: seedClub.reputation,
+  });
   const marketValue = calculateMarketValue(ca, dynamicPa, age, club.tier, contractYears);
-  const wageWeekly = calculateWeeklyWage(ca, club.tier);
+  const wageWeekly = calculateCalibratedWeeklyWage(ca, club, age);
 
   const preferredFoot: 'Right' | 'Left' | 'Either' =
     pos === 'LB' || pos === 'LW'
@@ -1663,7 +1677,7 @@ export function createNewCareer(
     academyMentoringPairs: [],
     academyLoanReports: [],
     v3Hydrated: true,
-    economyCalibrationVersion: 4,
+    economyCalibrationVersion: 5,
   };
 
   // Hydrate 3 Tactical Slots & Strict Pre-Season 45-55% Match Sharpness on new career

@@ -57,6 +57,9 @@ import {
 import { FMStarRating, FMMoraleIndicator, PlayerStatusCues } from './FMWidgets';
 import { NationFlag, PlayerAvatar } from './MediaVisuals';
 import { SquadAgePotentialScatter, TacticalRadarChart, RadarAxisItem } from './VisualAnalyticsCharts';
+import { ContractRenewalProposal, ContractRenewalResult } from '../engine/playerProfileEngine';
+import { getExpiringContractPlayers } from '../engine/recruitmentOverhaulEngine';
+import { BatchRenewalDrawer } from './recruitment/BatchRenewalDrawer';
 
 interface SquadViewProps {
   career: CareerState;
@@ -85,6 +88,7 @@ interface SquadViewProps {
   onTogglePlayerRegistration?: (playerId: string) => void;
   compareIds?: string[];
   onToggleCompare?: (playerId: string) => void;
+  onRenewContract?: (playerId: string, offer: ContractRenewalProposal) => ContractRenewalResult;
   onNavigate?: (tab: ActiveNavTab, focusTarget?: string) => void;
   focusTarget?: string | null;
   onClearFocusTarget?: () => void;
@@ -101,7 +105,7 @@ type SortKey =
   | 'rating'
   | 'contractYears';
 
-type SquadChipFilter = 'ALL' | 'GK' | 'DEF' | 'MID' | 'ATT' | 'ACADEMY' | 'LOANED';
+type SquadChipFilter = 'ALL' | 'GK' | 'DEF' | 'MID' | 'ATT' | 'EXPIRING' | 'ACADEMY' | 'LOANED';
 
 function getPosBadgeClass(pos: Position): string {
   const cat = getPositionCategory(pos);
@@ -137,22 +141,29 @@ export const SquadView: React.FC<SquadViewProps> = ({
   onTogglePlayerRegistration,
   compareIds = [],
   onToggleCompare,
+  onRenewContract,
   focusTarget,
   onClearFocusTarget,
 }) => {
   const [squadTab, setSquadTab] = useState<'SENIOR' | 'NUMBERS' | 'ANALYTICS' | 'DYNAMICS' | 'BEST_XI'>(() =>
     focusTarget === 'player-concerns-section' ? 'DYNAMICS' : 'SENIOR',
   );
+  const [batchRenewalOpen, setBatchRenewalOpen] = useState(false);
 
   useEffect(() => {
     if (focusTarget === 'player-concerns-section') setSquadTab('DYNAMICS');
-    else if (focusTarget === 'squad-registration-section' || focusTarget === 'squad-senior-section') {
+    else if (focusTarget === 'squad-expiring-section') {
+      setSquadTab('SENIOR');
+      setSquadFilter('EXPIRING');
+    } else if (focusTarget === 'squad-registration-section' || focusTarget === 'squad-senior-section') {
       setSquadTab('SENIOR');
     }
   }, [focusTarget]);
 
   const { getFocusHighlightClass } = useFocusTarget(focusTarget, onClearFocusTarget);
-  const [squadFilter, setSquadFilter] = useState<SquadChipFilter>('ALL');
+  const [squadFilter, setSquadFilter] = useState<SquadChipFilter>(() =>
+    focusTarget === 'squad-expiring-section' ? 'EXPIRING' : 'ALL',
+  );
   const [search, setSearch] = useState('');
   const [sortKey, setSortKey] = useState<SortKey>('ca');
   const [sortDesc, setSortDesc] = useState(true);
@@ -223,6 +234,15 @@ export const SquadView: React.FC<SquadViewProps> = ({
     [career.players, career.userClubId],
   );
 
+  const expiringEntries = useMemo(
+    () => getExpiringContractPlayers(career, career.userClubId),
+    [career],
+  );
+  const expiringIdSet = useMemo(
+    () => new Set(expiringEntries.map((e) => e.player.id)),
+    [expiringEntries],
+  );
+
   const filterCounts = useMemo(() => {
     const gk = seniorPlayersAll.filter((p) => getPositionCategory(p.position) === 'GK').length;
     const def = seniorPlayersAll.filter((p) => getPositionCategory(p.position) === 'DEF').length;
@@ -234,10 +254,11 @@ export const SquadView: React.FC<SquadViewProps> = ({
       DEF: def,
       MID: mid,
       ATT: att,
+      EXPIRING: expiringEntries.length,
       ACADEMY: academyPlayersAll.length,
       LOANED: loanedOutPlayersAll.length,
     };
-  }, [seniorPlayersAll, academyPlayersAll, loanedOutPlayersAll]);
+  }, [seniorPlayersAll, academyPlayersAll, loanedOutPlayersAll, expiringEntries.length]);
 
   const players = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -253,6 +274,7 @@ export const SquadView: React.FC<SquadViewProps> = ({
         if (squadFilter === 'DEF' && getPositionCategory(p.position) !== 'DEF') return false;
         if (squadFilter === 'MID' && getPositionCategory(p.position) !== 'MID') return false;
         if (squadFilter === 'ATT' && getPositionCategory(p.position) !== 'FWD') return false;
+        if (squadFilter === 'EXPIRING' && !expiringIdSet.has(p.id)) return false;
         if (q && !p.name.toLowerCase().includes(q) && !p.position.toLowerCase().includes(q) && !String(p.shirtNumber).includes(q)) {
           return false;
         }
@@ -399,6 +421,7 @@ export const SquadView: React.FC<SquadViewProps> = ({
     { id: 'DEF', label: 'DEF', count: filterCounts.DEF },
     { id: 'MID', label: 'MID', count: filterCounts.MID },
     { id: 'ATT', label: 'ATT', count: filterCounts.ATT },
+    { id: 'EXPIRING', label: lang === 'id' ? 'Kontrak ≤1th' : 'Expiring ≤1y', count: filterCounts.EXPIRING },
     { id: 'ACADEMY', label: tr(lang, TEXT.teamHub.academy), count: filterCounts.ACADEMY },
     { id: 'LOANED', label: tr(lang, TEXT.teamHub.loanedOut), count: filterCounts.LOANED },
   ];
@@ -510,17 +533,33 @@ export const SquadView: React.FC<SquadViewProps> = ({
           </div>
 
           {/* Utility Actions */}
-          {onAutoAssignSquadNumbers && (
-            <button
-              type="button"
-              onClick={onAutoAssignSquadNumbers}
-              className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-3 text-xs font-semibold text-emerald-300 hover:bg-emerald-500/20 whitespace-nowrap"
-              title={lang === 'id' ? 'Atur otomatis nomor punggung 1–99' : 'Auto-assign realistic 1–99 numbers'}
-            >
-              <Wand2 className="h-3.5 w-3.5" />
-              <span>{lang === 'id' ? 'No. Auto' : 'Auto #'}</span>
-            </button>
-          )}
+          <div className="flex flex-wrap items-center gap-1.5">
+            {onRenewContract && expiringEntries.length > 0 && (
+              <button
+                type="button"
+                onClick={() => setBatchRenewalOpen(true)}
+                className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-amber-500/45 bg-amber-500/15 px-3 text-xs font-bold text-amber-200 hover:bg-amber-500/25 whitespace-nowrap"
+              >
+                <Clock className="h-3.5 w-3.5" />
+                <span>
+                  {lang === 'id'
+                    ? `Perpanjang (${expiringEntries.length})`
+                    : `Batch Renew (${expiringEntries.length})`}
+                </span>
+              </button>
+            )}
+            {onAutoAssignSquadNumbers && (
+              <button
+                type="button"
+                onClick={onAutoAssignSquadNumbers}
+                className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-3 text-xs font-semibold text-emerald-300 hover:bg-emerald-500/20 whitespace-nowrap"
+                title={lang === 'id' ? 'Atur otomatis nomor punggung 1–99' : 'Auto-assign realistic 1–99 numbers'}
+              >
+                <Wand2 className="h-3.5 w-3.5" />
+                <span>{lang === 'id' ? 'No. Auto' : 'Auto #'}</span>
+              </button>
+            )}
+          </div>
         </div>
       )}
 
@@ -2154,6 +2193,16 @@ export const SquadView: React.FC<SquadViewProps> = ({
         </div>
       )}
       </SubTabPanel>
+
+      {batchRenewalOpen && onRenewContract && (
+        <BatchRenewalDrawer
+          players={expiringEntries.map((e) => e.player)}
+          career={career}
+          lang={lang}
+          onClose={() => setBatchRenewalOpen(false)}
+          onRenewContract={onRenewContract}
+        />
+      )}
     </div>
   );
 };

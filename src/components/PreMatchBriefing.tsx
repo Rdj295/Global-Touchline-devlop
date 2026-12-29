@@ -54,6 +54,7 @@ import {
 } from '../engine/preMatchBroadcast';
 import { ClubBadge } from './ClubBadge';
 import { TeamTalkModal } from './TeamTalkModal';
+import { OppositionMatchupPanel } from './tactics/OppositionMatchupPanel';
 
 export interface PreMatchTalkPayload {
   moraleDelta: number;
@@ -1192,6 +1193,25 @@ export const PreMatchBriefing: React.FC<PreMatchBriefingProps> = ({
                 </button>
               </div>
             </div>
+          )}
+
+          {/* Active Tactical Feedback + Opposition Matchup & 1-Tap Counter Preset */}
+          {userClub && oppClub && (
+            <OppositionMatchupPanel
+              career={career}
+              userClub={userClub}
+              oppClub={oppClub}
+              lang={lang}
+              onApplyCounterPreset={
+                onUpdateOppositionInstructions
+                  ? (preset) =>
+                      onUpdateOppositionInstructions({
+                        ...oppositionInstructions,
+                        ...preset,
+                      })
+                  : undefined
+              }
+            />
           )}
         </div>
       )}

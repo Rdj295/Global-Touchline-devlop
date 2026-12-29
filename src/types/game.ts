@@ -2759,6 +2759,8 @@ export interface ActiveLoanAgreement {
   mandatoryAppsThreshold: number; // e.g., 15 appearances
   appearancesOnLoan: number;
   canRecall: boolean;
+  baselineCa?: number;
+  extensionCount?: number;
   status: 'ACTIVE' | 'BOUGHT' | 'RECALLED' | 'COMPLETED';
 }
 
@@ -2966,6 +2968,7 @@ export interface AcademyLoanReport {
   caGain: number;
   summaryId: string;
   summaryEn: string;
+  season?: number;
 }
 
 export interface GlobalYouthStandingRow {

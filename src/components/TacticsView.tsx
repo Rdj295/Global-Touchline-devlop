@@ -10,6 +10,7 @@ import {
   Globe,
 } from 'lucide-react';
 import { TacticalBoardPitch } from './TacticalBoardPitch';
+import { OppositionMatchupPanel } from './tactics/OppositionMatchupPanel';
 import {
   analyzeTacticalSynergiesAndRisks,
   TacticalPhaseView,
@@ -196,11 +197,20 @@ export const TacticsView: React.FC<TacticsViewProps> = ({
   career,
   lang,
   onUpdateTactics,
+  onUpdateOppositionInstructions,
   onUpdateSetPieces,
   onInspectPlayer,
 }) => {
   const club = career.clubs[career.userClubId];
   const tactics = useMemo(() => normalizeTactics(club.tactics), [club.tactics]);
+  const nextOppClub = useMemo(() => {
+    const nextFix = career.fixtures.find(
+      (f) => !f.played && (f.homeClubId === club.id || f.awayClubId === club.id),
+    );
+    if (!nextFix) return null;
+    const oppId = nextFix.homeClubId === club.id ? nextFix.awayClubId : nextFix.homeClubId;
+    return career.clubs[oppId] ?? null;
+  }, [career.fixtures, career.clubs, club.id]);
 
   const [selectedSlotIdx, setSelectedSlotIdx] = useState<number | null>(0);
   const [swapSource, setSwapSource] = useState<
@@ -1057,6 +1067,31 @@ export const TacticsView: React.FC<TacticsViewProps> = ({
               )}
             </section>
           )}
+
+          {/* Tactical Profile Feedback & Next Opponent Matchup */}
+          <OppositionMatchupPanel
+            career={career}
+            userClub={club}
+            oppClub={nextOppClub}
+            lang={lang}
+            overrideTactics={tactics}
+            onApplyCounterPreset={
+              onUpdateOppositionInstructions
+                ? (preset) => {
+                    const mapped: OppositionInstructionsMap = {};
+                    Object.entries(preset).forEach(([playerId, rule]) => {
+                      mapped[playerId] = {
+                        tightMarking: rule.tightMarking,
+                        triggerPress: rule.triggerPress,
+                        tackling: rule.tackleHarder ? 'Hard' : 'Normal',
+                        showOntoFoot: rule.showOntoFoot ?? 'None',
+                      };
+                    });
+                    onUpdateOppositionInstructions(mapped);
+                  }
+                : undefined
+            }
+          />
         </div>
 
         {/* RIGHT COLUMN: TACTICAL FAMILIARITY + 3-PHASE FM INSTRUCTIONS + XI/BENCH */}

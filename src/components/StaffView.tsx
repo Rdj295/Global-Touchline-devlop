@@ -362,7 +362,7 @@ export const StaffView: React.FC<StaffViewProps> = ({
 
       {/* Sub-Navigation Bar (5 Single-Line Modern Staff Tabs) */}
       <div className="flex min-w-0 shrink-0 flex-wrap items-center justify-between gap-2 overflow-hidden rounded-xl border border-slate-800 bg-[#0E172A] px-2.5 py-1.5">
-        <div className="flex w-full max-w-full items-center gap-1 overflow-x-auto rounded-lg bg-[#070D1A] p-1 no-scrollbar sm:w-auto">
+        <div className="flex w-full max-w-full items-center gap-1 overflow-x-auto overscroll-x-contain rounded-lg bg-[#070D1A] p-1 no-scrollbar sm:w-auto">
           <button
             onClick={() => setActiveSubTab('BRIEFING')}
             className={`relative flex shrink-0 items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap ${

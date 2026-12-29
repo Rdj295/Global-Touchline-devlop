@@ -814,6 +814,7 @@ export function runMonthlyAcademyEvaluation(career: CareerState, dateISO: string
       caGain: lp.loanSeasonStats.caGain,
       summaryId: `${lp.name} mencatat ${lp.loanSeasonStats.apps} laga (${lp.loanSeasonStats.goals}G/${lp.loanSeasonStats.assists}A, avg ${lp.loanSeasonStats.avgRating.toFixed(2)}) di ${dest.name}.`,
       summaryEn: `${lp.name} logged ${lp.loanSeasonStats.apps} apps (${lp.loanSeasonStats.goals}G/${lp.loanSeasonStats.assists}A, ${lp.loanSeasonStats.avgRating.toFixed(2)} avg) at ${dest.name}.`,
+      season: career.season,
     });
   }
 
@@ -840,7 +841,7 @@ export function runMonthlyAcademyEvaluation(career: CareerState, dateISO: string
     ...career,
     players: nextPlayers,
     academyMentoringPairs: nextPairs,
-    academyLoanReports: [...newLoanReports, ...(career.academyLoanReports ?? [])].slice(0, 20),
+    academyLoanReports: [...newLoanReports, ...(career.academyLoanReports ?? [])].slice(0, 120),
     lastAcademyReportMonth: monthKeyOf(dateISO),
     inbox: [inboxMsg, ...career.inbox].slice(0, 60),
   };
@@ -1001,6 +1002,8 @@ export function sendAcademyPlayerToDiv2Loan(
     mandatoryAppsThreshold: 0,
     appearancesOnLoan: 0,
     canRecall: true,
+    baselineCa: p.ca,
+    extensionCount: 0,
     status: 'ACTIVE',
   };
 

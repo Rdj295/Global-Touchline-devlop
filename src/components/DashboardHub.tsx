@@ -30,6 +30,7 @@ import {
 import { useAdaptiveDisplay } from '../context/AdaptiveDisplayContext';
 import { ClubBadge } from './ClubBadge';
 import { ActionableInboxPane } from './ActionableInboxPane';
+import { DashboardFeaturedMediaCard } from './media/DashboardFeaturedMediaCard';
 import { PlayerModalTab } from '../hooks/useFocusTarget';
 import {
   AssistantCoachInsightCard,
@@ -94,11 +95,13 @@ export const DashboardHub: React.FC<DashboardHubProps> = ({
   const [showInboxView, setShowInboxView] = useState<boolean>(
     () => focusTarget === 'inbox-urgent-section',
   );
+  const [inboxInitialMode, setInboxInitialMode] = useState<'INBOX' | 'MEDIA'>('INBOX');
   const [localInboxFocus, setLocalInboxFocus] = useState<string | null>(null);
   const [tableScope, setTableScope] = useState<'AUTO' | 'LEAGUE' | 'PIALA_PRESIDEN'>('AUTO');
 
   useEffect(() => {
     if (focusInboxSignal > 0) {
+      setInboxInitialMode('INBOX');
       setShowInboxView(true);
       setLocalInboxFocus('inbox-urgent-section');
     }
@@ -243,6 +246,7 @@ export const DashboardHub: React.FC<DashboardHubProps> = ({
         <ActionableInboxPane
           career={career}
           lang={lang}
+          initialMode={inboxInitialMode}
           onMarkInboxRead={onMarkInboxRead}
           onInspectPlayer={onInspectPlayer}
           onInspectClub={onInspectClub}
@@ -546,6 +550,19 @@ export const DashboardHub: React.FC<DashboardHubProps> = ({
     <AssistantCoachInsightCard insight={coachInsight} lang={lang} onNavigate={onNavigate} />
   );
 
+  const mediaCard = (
+    <DashboardFeaturedMediaCard
+      career={career}
+      lang={lang}
+      onOpenMediaFeed={() => {
+        setInboxInitialMode('MEDIA');
+        setShowInboxView(true);
+      }}
+      onInspectPlayer={onInspectPlayer}
+      onInspectClub={onInspectClub}
+    />
+  );
+
   // Landscape: Multi-column Hybrid Command Center
   if (isWideLandscape) {
     return (
@@ -553,6 +570,7 @@ export const DashboardHub: React.FC<DashboardHubProps> = ({
         <div className="gt-density-gap flex min-w-0 flex-col min-[640px]:col-span-7">
           {overviewCard}
           {nextMatchCard}
+          {mediaCard}
           {formCard}
           {competitionCard}
           {tacticalCard}
@@ -574,6 +592,7 @@ export const DashboardHub: React.FC<DashboardHubProps> = ({
     <div className="gt-density-gap flex flex-col">
       {overviewCard}
       {nextMatchCard}
+      {mediaCard}
       {actionCenterCard}
       {squadCard}
       {performanceCard}

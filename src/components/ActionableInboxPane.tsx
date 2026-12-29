@@ -54,6 +54,7 @@ import {
   tr,
 } from '../i18n/translations';
 import { PlayerModalTab, useFocusTarget } from '../hooks/useFocusTarget';
+import { LiveMediaFeed } from './media/LiveMediaFeed';
 
 interface ActionableInboxPaneProps {
   career: CareerState;
@@ -76,6 +77,7 @@ interface ActionableInboxPaneProps {
   onNavigate?: (tab: ActiveNavTab, focusTarget?: string) => void;
   focusTarget?: string | null;
   onClearFocusTarget?: () => void;
+  initialMode?: 'INBOX' | 'MEDIA';
 }
 
 type InboxCategoryChip = 'ALL' | 'MATCH' | 'TRANSFER' | 'INJURY' | 'ACADEMY' | 'GENERAL';
@@ -260,7 +262,9 @@ export const ActionableInboxPane: React.FC<ActionableInboxPaneProps> = ({
   onNavigate,
   focusTarget,
   onClearFocusTarget,
+  initialMode = 'INBOX',
 }) => {
+  const [paneMode, setPaneMode] = useState<'INBOX' | 'MEDIA'>(initialMode);
   const [filter, setFilter] = useState<InboxCategoryChip>('ALL');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [selectedId, setSelectedId] = useState<string | null>(career.inbox[0]?.id ?? null);
@@ -462,6 +466,54 @@ export const ActionableInboxPane: React.FC<ActionableInboxPaneProps> = ({
 
   return (
     <div className="flex w-full flex-col gap-3">
+      {/* Mode Switcher: Actionable Inbox vs Live Football Media Feed */}
+      <div className="flex items-center justify-between gap-2 rounded-xl border border-slate-800 bg-[#0E172A] px-2.5 py-1.5">
+        <div className="flex items-center gap-1 rounded-lg bg-[#070D1A] p-1">
+          <button
+            type="button"
+            onClick={() => setPaneMode('INBOX')}
+            className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-md px-3 py-1.5 text-xs font-semibold transition-colors ${
+              paneMode === 'INBOX'
+                ? 'bg-[#152238] text-white'
+                : 'text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            <Mail className="h-3.5 w-3.5" />
+            <span>{lang === 'id' ? 'Kotak Masuk' : 'Inbox'}</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => setPaneMode('MEDIA')}
+            className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-md px-3 py-1.5 text-xs font-semibold transition-colors ${
+              paneMode === 'MEDIA'
+                ? 'bg-[#152238] text-sky-300'
+                : 'text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            <Newspaper className="h-3.5 w-3.5" />
+            <span>{lang === 'id' ? 'Berita & Media' : 'News & Media'}</span>
+          </button>
+        </div>
+        <span className="hidden text-xs text-slate-400 sm:inline">
+          {paneMode === 'MEDIA'
+            ? lang === 'id'
+              ? 'Chanel global, lokal & insider transfer'
+              : 'Global, local & transfer insider desk'
+            : lang === 'id'
+            ? 'Keputusan klub & laporan staf'
+            : 'Club decisions & staff reports'}
+        </span>
+      </div>
+
+      {paneMode === 'MEDIA' ? (
+        <LiveMediaFeed
+          career={career}
+          lang={lang}
+          onInspectPlayer={(p) => onInspectPlayer(p)}
+          onInspectClub={onInspectClub}
+        />
+      ) : (
+        <>
       {/* Side-by-Side Split-Pane on Desktop, Stacked on Mobile */}
       <div
         id={urgentItems.length === 0 ? 'inbox-urgent-section' : 'inbox-messages-section'}
@@ -1618,6 +1670,8 @@ export const ActionableInboxPane: React.FC<ActionableInboxPaneProps> = ({
           )}
         </section>
       </div>
+        </>
+      )}
     </div>
   );
 };

@@ -57,6 +57,7 @@ import {
   OfferToClubsResult,
   updateClubShirtNumber,
 } from './engine/playerProfileEngine';
+import { extendActiveLoanAgreement } from './engine/recruitmentOverhaulEngine';
 import { resolveClubId2027 } from './data/globalLeagues';
 import { sanitizeLegacyCareerPlayerNames } from './data/globalNameBanks';
 import { getStaffRoleMeta, normalizeCareerState } from './engine/staffEngine';
@@ -1560,10 +1561,10 @@ export default function App() {
         category: 'PRESS_QUOTE',
         importance: 'major',
         source: result.walkedOut
-          ? 'Touchline Broadcast TV'
+          ? 'Sky Sports News'
           : result.delegatedToAssistant
-          ? 'Stadium Voice Desk'
-          : 'Global Football Daily',
+          ? 'BBC Sport'
+          : 'ESPN FC',
         readMinutes: 2,
         tagLabelId: result.walkedOut
           ? 'DRAMA RUANG MEDIA'
@@ -4212,6 +4213,16 @@ export default function App() {
     return { ok: res.ok, messageId: res.messageId, messageEn: res.messageEn };
   };
 
+  const handleExtendLoanPlayer = (loanId: string) => {
+    const res = extendActiveLoanAgreement(career, loanId);
+    if (res.ok) {
+      setCareer(res.career);
+      void persistCareer(res.career);
+    }
+    showToast(lang === 'id' ? res.messageId : res.messageEn);
+    return { ok: res.ok, messageId: res.messageId, messageEn: res.messageEn };
+  };
+
   const handleTerminateLoan = (loanId: string) => {
     const res = terminateIncomingLoan(career, loanId);
     if (res.ok) {
@@ -4421,6 +4432,7 @@ export default function App() {
               onTogglePlayerRegistration={handleTogglePlayerRegistration}
               compareIds={compareIds}
               onToggleCompare={handleToggleComparePlayer}
+              onRenewContract={handleRenewPlayerContract}
               onNavigate={handleSelectNavTab}
               focusTarget={focusTarget}
               onClearFocusTarget={handleClearFocusTarget}
@@ -4524,10 +4536,10 @@ export default function App() {
               lang={lang}
               initialTab={
                 activeTab === 'scouting'
-                  ? 'SCOUTING'
+                  ? 'SCOUT'
                   : career.deadlineDayActive
-                  ? 'DEALS'
-                  : 'ADVISOR'
+                  ? 'NEGOTIATIONS'
+                  : 'MARKET'
               }
               onInspectPlayer={(p) => setInspectedPlayerId(p.id)}
               onInspectClub={(clubId) => setInspectedClubId(clubId)}
@@ -4553,9 +4565,11 @@ export default function App() {
               onDismissDeadlineOffer={handleDismissDeadlineOffer}
               onActivateLoanBuyOption={handleActivateLoanBuyOption}
               onRecallLoanPlayer={handleRecallLoanPlayer}
+              onExtendLoanPlayer={handleExtendLoanPlayer}
               onSendPlayerOutOnLoan={handleSendPlayerOutOnLoan}
               onSignBosman={handleSignBosman}
               onTriggerReleaseClause={handleTriggerReleaseClause}
+              onRenewContract={handleRenewPlayerContract}
               compareIds={compareIds}
               onToggleCompare={handleToggleComparePlayer}
               onOpenCompareModal={() => setCompareModalOpen(true)}

@@ -1402,7 +1402,7 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
           </div>
 
           {/* DESKTOP VIEW (>= 768px): High-density tabular grid with zero header clipping */}
-          <div className="hidden w-full overflow-x-auto md:block">
+          <div className="hidden w-full overflow-x-auto overscroll-x-contain md:block">
             <table className="w-full min-w-[920px] text-xs">
               <thead className="sticky top-0 z-10 bg-[#0A1120]">
                 <tr className="border-b border-slate-800 text-slate-300">

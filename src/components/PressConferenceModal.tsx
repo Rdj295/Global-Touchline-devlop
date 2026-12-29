@@ -18,6 +18,7 @@ import {
   PressTone,
 } from '../types/game';
 import { resolveAssistantPressDelegation } from '../engine/pressNewsEngine';
+import { buildContextualFanReaction } from '../engine/matchdayInsightEngine';
 import { FM_ATMOSPHERE_BANNERS, STUDIO_OVERLAY_GRADIENT } from '../data/visualAssets';
 
 export interface PressCompletionPayload {
@@ -115,6 +116,19 @@ export const PressConferenceModal: React.FC<PressConferenceModalProps> = ({
       { morale: 0, board: 0, playerMorale: 0, playerTrust: 0, rivalPressure: 0 },
     );
   }, [picked, delegatedResult]);
+
+  const fanReaction = useMemo(
+    () =>
+      buildContextualFanReaction({
+        clubName,
+        context: session.context,
+        moraleDelta: totals.morale,
+        boardDelta: totals.board,
+        rivalPressure: totals.rivalPressure,
+        delegated: Boolean(delegatedResult),
+      }),
+    [clubName, session.context, totals, delegatedResult],
+  );
 
   const handleChoose = (opt: PressAnswerOption) => {
     setPicked((prev) => [...prev, opt]);
@@ -254,18 +268,41 @@ export const PressConferenceModal: React.FC<PressConferenceModalProps> = ({
                       onClick={() => handleChoose(opt)}
                       className="w-full rounded-lg border border-slate-800 bg-[#0A1222] px-4 py-3 text-left transition-colors hover:border-emerald-500/60 hover:bg-[#152238]"
                     >
-                      <div className="flex items-center justify-between gap-2 text-xs">
+                      <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                         <span className={`font-semibold ${toneMeta.color}`}>
                           {lang === 'id' ? toneMeta.id : toneMeta.en}
                         </span>
-                        <span className="font-mono text-[11px] tabular-nums text-slate-500">
-                          {opt.moraleDelta !== 0
-                            ? `${lang === 'id' ? 'Moral' : 'Morale'} ${opt.moraleDelta > 0 ? `+${opt.moraleDelta}` : opt.moraleDelta}`
-                            : ''}
-                          {opt.rivalPressureDelta && opt.rivalPressureDelta > 0
-                            ? `${opt.moraleDelta !== 0 ? ' · ' : ''}${lang === 'id' ? 'Tekanan Lawan' : 'Opponent Pressure'} +${opt.rivalPressureDelta}`
-                            : ''}
-                        </span>
+                        <div className="flex flex-wrap items-center gap-1.5 font-mono text-[10.5px] tabular-nums">
+                          {opt.moraleDelta !== 0 && (
+                            <span
+                              className={`rounded border px-1.5 py-0.5 ${
+                                opt.moraleDelta > 0
+                                  ? 'border-emerald-500/35 bg-emerald-500/12 text-emerald-300'
+                                  : 'border-rose-500/35 bg-rose-500/12 text-rose-300'
+                              }`}
+                            >
+                              {lang === 'id' ? 'Moral' : 'Morale'}{' '}
+                              {opt.moraleDelta > 0 ? `+${opt.moraleDelta}` : opt.moraleDelta}
+                            </span>
+                          )}
+                          {opt.boardDelta !== 0 && (
+                            <span
+                              className={`rounded border px-1.5 py-0.5 ${
+                                opt.boardDelta > 0
+                                  ? 'border-sky-500/35 bg-sky-500/12 text-sky-300'
+                                  : 'border-rose-500/35 bg-rose-500/12 text-rose-300'
+                              }`}
+                            >
+                              {lang === 'id' ? 'Dewan' : 'Board'}{' '}
+                              {opt.boardDelta > 0 ? `+${opt.boardDelta}` : opt.boardDelta}
+                            </span>
+                          )}
+                          {opt.rivalPressureDelta && opt.rivalPressureDelta > 0 ? (
+                            <span className="rounded border border-amber-500/35 bg-amber-500/12 px-1.5 py-0.5 text-amber-300">
+                              {lang === 'id' ? 'Psywar' : 'Pressure'} +{opt.rivalPressureDelta}
+                            </span>
+                          ) : null}
+                        </div>
                       </div>
                       <p className="mt-1 text-xs leading-relaxed text-slate-200 sm:text-sm">
                         “{lang === 'id' ? opt.textId : opt.textEn}”
@@ -363,6 +400,39 @@ export const PressConferenceModal: React.FC<PressConferenceModalProps> = ({
                   <div className="mt-1 font-mono text-lg font-bold tabular-nums text-amber-300">
                     {totals.rivalPressure > 0 ? `+${totals.rivalPressure}` : '0'}
                   </div>
+                </div>
+              </div>
+
+              {/* Contextual Fan & Media Reaction Storyline Card */}
+              <div className="rounded-xl border border-slate-800 bg-[#0A1222] p-3.5 space-y-2.5">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-300">
+                    <MessageSquareQuote className="h-3.5 w-3.5 text-emerald-400" />
+                    <span>{lang === 'id' ? 'Reaksi Media & Suporter' : 'Fan & Media Reaction'}</span>
+                  </div>
+                  <span
+                    className={`rounded-md border px-2 py-0.5 text-[10.5px] font-bold ${fanReaction.moodBadgeClass}`}
+                  >
+                    {lang === 'id' ? fanReaction.moodLabelId : fanReaction.moodLabelEn}
+                  </span>
+                </div>
+                <p className="text-xs font-semibold text-white">
+                  {lang === 'id' ? fanReaction.headlineId : fanReaction.headlineEn}
+                </p>
+                <div className="grid gap-2 sm:grid-cols-2">
+                  {fanReaction.fanTweets.map((tw) => (
+                    <div
+                      key={tw.handle}
+                      className="rounded-lg border border-slate-800/80 bg-[#0E172A] px-2.5 py-2 text-[11px]"
+                    >
+                      <div className="font-mono text-[10px] font-bold text-sky-400">
+                        {tw.handle}
+                      </div>
+                      <p className="mt-1 leading-snug text-slate-200">
+                        “{lang === 'id' ? tw.textId : tw.textEn}”
+                      </p>
+                    </div>
+                  ))}
                 </div>
               </div>
 

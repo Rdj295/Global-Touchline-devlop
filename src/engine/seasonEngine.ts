@@ -1508,7 +1508,7 @@ export function applyMatchAndAdvanceWeek(career: CareerState, matchRecord: Match
         relatedClubId: oppClubM.id,
         mediaStory: {
           storyType: derby ? 'HEADLINE' : margin > 0 ? 'FAN_REACTION' : 'HEADLINE',
-          outlet: derby ? 'Matchday Live Desk' : 'Global Football Daily',
+          outlet: derby ? 'Sky Sports News' : 'Kompas Bola',
           sentiment: margin > 0 ? 'POSITIVE' : margin < 0 ? 'CRITICAL' : 'NEUTRAL',
           fanQuoteId,
           fanQuoteEn,
@@ -2483,7 +2483,7 @@ export function advanceCalendarDay(career: CareerState, fromPostMatch = false): 
           relatedClubIds: [buyer.id, next.userClubId],
           relatedPlayerIds: [p.id],
           importance: 'major',
-          source: buyer.confederation === 'EUROPE' ? 'Euro Transfer Wire' : buyer.region === 'ASIA' ? 'Asia Football Wire' : 'Global Football Daily',
+          source: buyer.confederation === 'EUROPE' ? 'Fabrizio Romano' : buyer.region === 'ASIA' ? 'AFC Hub' : 'ESPN FC',
           readMinutes: 2,
           tagLabelId: buyer.nationId !== userClub.nationId ? 'Minat Klub Internasional' : 'Tawaran Resmi',
           tagLabelEn: buyer.nationId !== userClub.nationId ? 'International Bid' : 'Official Bid',
@@ -3641,6 +3641,36 @@ export function startNextSeason(career: CareerState): CareerState {
         c.tier = 'LIGA_2';
         c.group = t2Meta.hasGroups ? (idx % 2 === 0 ? 'WEST' : 'EAST') : 'NATIONAL';
         c.reputation = Math.max(45, c.reputation - 3);
+
+        // Parachute payment & gradual Tier 2 wage structure step-down
+        const repScale = clamp(0.55 + ((c.reputation - 50) / 50) * 0.85, 0.5, 1.45);
+        const parachute = eurToBase(
+          Math.round(Math.min(t1Meta.baseBudgetEur * 0.22, t2Meta.baseBudgetEur * 1.15)),
+        );
+        c.finances.balance += parachute;
+        c.finances.transferBudget += Math.round(parachute * 0.35);
+
+        const t2AvgWeeklyWage = eurToBase(Math.round((t2Meta.baseWageAnnualEur / 52) / 22));
+        let clubWeeklyPayroll = 0;
+        Object.values(next.players).forEach((p) => {
+          if (p.clubId !== cid || p.isAcademy) return;
+          // Realistic 12% relegation wage-drop clause for senior earners above Tier 2 average
+          if (p.age >= 21 && (p.wageWeekly ?? 0) > t2AvgWeeklyWage * 1.15) {
+            p.wageWeekly = Math.max(
+              Math.round(t2AvgWeeklyWage * 0.9),
+              Math.round((p.wageWeekly ?? 0) * 0.88),
+            );
+          }
+          clubWeeklyPayroll += p.wageWeekly ?? 0;
+        });
+
+        const t2TargetWeeklyBudget = eurToBase(Math.round((t2Meta.baseWageAnnualEur / 52) * repScale));
+        c.finances.wageBudgetWeekly = Math.max(
+          Math.round(clubWeeklyPayroll * 0.95),
+          Math.round(c.finances.wageBudgetWeekly * 0.78),
+          t2TargetWeeklyBudget,
+        );
+        sanitizeClubFinances(c);
         if (cid === next.userClubId) wasRelegated = true;
       });
 
@@ -3652,9 +3682,26 @@ export function startNextSeason(career: CareerState): CareerState {
         c.tier = 'LIGA_1';
         c.group = 'NATIONAL';
         c.reputation = Math.min(94, c.reputation + 4);
+        const repScale = clamp(0.55 + ((c.reputation - 50) / 50) * 0.85, 0.5, 1.5);
         const promoBonus = eurToBase(Math.round(t1Meta.baseBudgetEur * 0.45));
         c.finances.transferBudget += promoBonus;
         c.finances.balance += Math.round(promoBonus * 1.4);
+
+        // Lift Tier 1 weekly wage budget so newly promoted clubs (incl. user) can compete & retain talent
+        let clubWeeklyPayroll = 0;
+        Object.values(next.players).forEach((p) => {
+          if (p.clubId !== cid || p.isAcademy) return;
+          clubWeeklyPayroll += p.wageWeekly ?? 0;
+        });
+        const t1FloorWeeklyBudget = eurToBase(
+          Math.round((t1Meta.baseWageAnnualEur / 52) * repScale * 0.65),
+        );
+        c.finances.wageBudgetWeekly = Math.max(
+          c.finances.wageBudgetWeekly,
+          t1FloorWeeklyBudget,
+          Math.round(clubWeeklyPayroll * 1.22),
+        );
+        sanitizeClubFinances(c);
         if (cid === next.userClubId) wasPromoted = true;
       });
 

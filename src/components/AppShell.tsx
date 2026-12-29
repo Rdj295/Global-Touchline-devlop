@@ -45,6 +45,7 @@ import {
   tr,
 } from '../i18n/translations';
 import { getLeagueMeta } from '../data/globalLeagues';
+import { resolveMediaChannelForArticle } from '../data/mediaChannels';
 import { getCoachPortraitSrc } from '../data/visualAssets';
 import { addDaysISO } from '../engine/fmEngine';
 import { getUrgentManagerItems, getUserNextFixture, isSeasonComplete } from '../engine/seasonEngine';
@@ -228,7 +229,9 @@ export const AppShell: React.FC<AppShellProps> = ({
   const latestNewsHeadline = useMemo(() => {
     const topNews = career.newsFeed?.[0];
     if (topNews) {
-      return lang === 'id' ? topNews.titleId : topNews.titleEn;
+      const { channel } = resolveMediaChannelForArticle(topNews);
+      const title = lang === 'id' ? topNews.titleId : topNews.titleEn;
+      return `${channel.name} · ${title}`;
     }
     const topInbox = career.inbox?.[0];
     if (topInbox) {

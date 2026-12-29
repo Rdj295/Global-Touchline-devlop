@@ -30,6 +30,11 @@ import {
 import { getManagerBackgroundMeta } from '../data/visualAssets';
 import { calculateMarketValue, calculateWeeklyWage, MAX_REALISTIC_PLAYER_VALUE_EUR } from './worldGenerator';
 import {
+  calculateCalibratedWeeklyWage,
+  reconcileClubWageStructure,
+  resolveInitialContractYears,
+} from './contractEconomyEngine';
+import {
   evaluatePlayerRoleSuitability,
   generatePhysicalBio,
   rebalanceUnrealisticFreeAgentsAndHistories,
@@ -1186,6 +1191,95 @@ export function normalizeCareerState(career: CareerState): CareerState {
       userClub.setPieceTakers = assignDefaultSetPieceTakers(userClub, finalCareer.players);
     }
     finalCareer.economyCalibrationVersion = 4;
+  }
+
+  // One-time v5 Migration: Diverse real/deterministic contracts, league-calibrated wages & formula market values
+  if ((finalCareer.economyCalibrationVersion ?? 0) < 5) {
+    const loanedPlayerIds = new Set<string>(
+      (finalCareer.activeLoans ?? []).map((l) => l.playerId),
+    );
+    const activePromiseIds = new Set<string>(
+      (finalCareer.playerPromises ?? []).map((pr) => pr.playerId),
+    );
+
+    const seniorAll = Object.values(finalCareer.players).filter(
+      (p) => p.clubId !== null && !p.isAcademy && !loanedPlayerIds.has(p.id),
+    );
+    const countThreeYr = seniorAll.filter((p) => p.contractYears === 3).length;
+    const isUniformThreeYrBug =
+      seniorAll.length > 0 && countThreeYr / seniorAll.length >= 0.55;
+    const isEarlyCareer = finalCareer.season <= 1 && finalCareer.currentWeek <= 8;
+    const shouldRedistributeContracts = isEarlyCareer || isUniformThreeYrBug;
+
+    const squadBuckets = new Map<string, Player[]>();
+    for (const p of Object.values(finalCareer.players)) {
+      const pClub = p.clubId ? finalCareer.clubs[p.clubId] : null;
+      if (p.clubId === null) {
+        p.contractYears = 0;
+        const faVal = Math.min(
+          maxPlayerValBase,
+          Math.max(eurToBase(45_000), calculateMarketValue(p.ca, p.dynamicPa, p.age, null, 0)),
+        );
+        p.marketValue = faVal;
+        p.lastWeekValue = faVal;
+        continue;
+      }
+
+      // Redistribute uniform 3-year contracts safely without touching loans or active user contract promises
+      if (
+        shouldRedistributeContracts &&
+        !loanedPlayerIds.has(p.id) &&
+        !activePromiseIds.has(p.id) &&
+        (isEarlyCareer || p.contractYears === 3)
+      ) {
+        p.contractYears = resolveInitialContractYears({
+          name: p.name,
+          clubId: p.clubId,
+          position: p.position,
+          age: p.age,
+          ca: p.ca,
+          clubReputation: pClub?.reputation ?? 65,
+        });
+      }
+
+      // Recalibrate wage to club/league prestige & age curve (skip mid-career user club negotiated deals)
+      const isEstablishedUserDeal =
+        p.clubId === finalCareer.userClubId && finalCareer.season > 1 && p.contractYears !== 3;
+      if (pClub && !p.isAcademy && !isEstablishedUserDeal) {
+        p.wageWeekly = calculateCalibratedWeeklyWage(p.ca, pClub, p.age);
+      }
+
+      // Recalculate ALL market values consistently from CA, PA, age & remaining contract length
+      const calibratedVal = Math.min(
+        maxPlayerValBase,
+        Math.max(
+          eurToBase(45_000),
+          calculateMarketValue(p.ca, p.dynamicPa, p.age, pClub?.tier ?? null, p.contractYears),
+        ),
+      );
+      p.marketValue = calibratedVal;
+      p.lastWeekValue = calibratedVal;
+      if (p.releaseClause > 0) {
+        p.releaseClause = Math.min(maxClauseBase, Math.round(calibratedVal * 1.85));
+      }
+
+      let b = squadBuckets.get(p.clubId);
+      if (!b) {
+        b = [];
+        squadBuckets.set(p.clubId, b);
+      }
+      b.push(p);
+    }
+
+    // Reconcile every club's wage budget against its calibrated senior payroll
+    for (const [cid, squad] of squadBuckets.entries()) {
+      const club = finalCareer.clubs[cid];
+      if (!club) continue;
+      const preserveUserWages = cid === finalCareer.userClubId && finalCareer.season > 1;
+      reconcileClubWageStructure(club, squad, preserveUserWages);
+    }
+
+    finalCareer.economyCalibrationVersion = 5;
   }
 
   return finalCareer;

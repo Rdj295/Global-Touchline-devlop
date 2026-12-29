@@ -244,7 +244,7 @@ export const BoardView: React.FC<BoardViewProps> = ({
       )}
 
       {/* Sub-tab Strip */}
-      <div className="flex shrink-0 items-center gap-1.5 overflow-x-auto no-scrollbar">
+      <div className="flex shrink-0 items-center gap-1.5 overflow-x-auto overscroll-x-contain no-scrollbar">
         {subTabs.map(({ id, labelId, labelEn, icon: Icon }) => {
           const active = subTab === id;
           return (

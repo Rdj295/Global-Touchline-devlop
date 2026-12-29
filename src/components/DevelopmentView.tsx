@@ -38,6 +38,7 @@ import { getNationById } from '../data/globalLeagues';
 import { getPositionCategory } from '../data/formations';
 import { getPlayerScoutView } from '../engine/fmEngine';
 import { getWonderkidGrowthStatus } from '../engine/playerProfileEngine';
+import { getWonderkidTier } from '../engine/recruitmentOverhaulEngine';
 import { getNextUserYouthMatch } from '../engine/youthCompetitionsEngine';
 import { getNextGlobalYouthMatch } from '../engine/livingAcademyEngine';
 import { ClubBadge } from './ClubBadge';
@@ -1214,14 +1215,18 @@ export const DevelopmentView: React.FC<DevelopmentViewProps> = ({
                           <span className="shrink-0 font-mono text-[10px] text-slate-400">
                             {p.ca}
                           </span>
-                          {isWonderkid && (
-                            <span
-                              title={lang === 'id' ? wk.labelId : wk.labelEn}
-                              className="shrink-0 rounded bg-amber-500/20 px-1 py-0.5 font-mono text-[9px] font-bold text-amber-300"
-                            >
-                              WK
-                            </span>
-                          )}
+                          {(() => {
+                            const wkTier = getWonderkidTier(p);
+                            if (wkTier.tier === 'NONE') return null;
+                            return (
+                              <span
+                                title={lang === 'id' ? wk.labelId : wk.labelEn}
+                                className={`shrink-0 rounded border px-1 py-0.5 text-[9px] font-bold ${wkTier.badgeClass}`}
+                              >
+                                {lang === 'id' ? wkTier.labelId : wkTier.labelEn}
+                              </span>
+                            );
+                          })()}
                         </div>
                       </td>
 

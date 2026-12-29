@@ -302,7 +302,7 @@ export const FinancesView: React.FC<FinancesViewProps> = ({
 
       {/* 5 Sub-Tab Switcher */}
       <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-800 bg-[#0E172A] px-2.5 py-1.5 min-w-0 overflow-hidden">
-        <div className="flex w-full max-w-full items-center gap-1 overflow-x-auto rounded-lg bg-[#070D1A] p-1 no-scrollbar sm:w-auto">
+        <div className="flex w-full max-w-full items-center gap-1 overflow-x-auto overscroll-x-contain rounded-lg bg-[#070D1A] p-1 no-scrollbar sm:w-auto">
           <button
             onClick={() => setSubTab('OVERVIEW')}
             className={`gt-pressable relative flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-md px-3 py-1.5 text-xs font-semibold ${
@@ -1253,7 +1253,7 @@ export const FinancesView: React.FC<FinancesViewProps> = ({
               </span>
             </div>
 
-            <div className="w-full overflow-x-auto">
+            <div className="w-full overflow-x-auto overscroll-x-contain">
               <table className="w-full min-w-[580px] text-xs">
                 <thead className="sticky top-0 z-20 bg-[#0A1120]">
                   <tr className="border-b border-slate-800 text-slate-400">

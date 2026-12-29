@@ -37,7 +37,13 @@ import {
   buildAutoTactics,
   calculateMarketValue,
   calculateWeeklyWage,
+  MAX_REALISTIC_PLAYER_VALUE_EUR,
 } from './worldGenerator';
+import {
+  calculateCalibratedWeeklyWage,
+  reconcileClubWageStructure,
+  resolveInitialContractYears,
+} from './contractEconomyEngine';
 import {
   bulkUpsertMediaAssets,
   normalizeMediaTarget,
@@ -1001,12 +1007,22 @@ function materializeNewPlayer(
   season: number,
 ): Player {
   const { attributes, ca, dynamicPa } = buildDeterministicAttributes(entry, club.reputation);
-  const marketValueBase = entry.marketValueEur
-    ? eurToBase(entry.marketValueEur)
-    : calculateMarketValue(ca, dynamicPa, entry.age, club.tier);
+  const safeAge = clamp(entry.age, 15, 45);
+  const contractYears = entry.contractYears
+    ? clamp(entry.contractYears, 1, 6)
+    : resolveInitialContractYears({
+        name: entry.name,
+        clubId: club.id,
+        position: entry.position,
+        age: safeAge,
+        ca,
+        clubReputation: club.reputation,
+      });
+  // Always recompute valuation from CA, PA, age & remaining contract length
+  const marketValueBase = calculateMarketValue(ca, dynamicPa, safeAge, club.tier, contractYears);
   const wageWeeklyBase = entry.wageWeeklyEur
     ? eurToBase(entry.wageWeeklyEur)
-    : calculateWeeklyWage(ca, club.tier);
+    : calculateCalibratedWeeklyWage(ca, club, safeAge);
   const nationality = entry.nationality || getLeagueNationLabel(club);
   const nationLabel = getLeagueNationLabel(club).toLowerCase();
   const isForeign = nationality.toLowerCase() !== nationLabel;
@@ -1016,7 +1032,7 @@ function materializeNewPlayer(
   const playerId = entry.id.startsWith('real_')
     ? entry.id
     : `real_${normalizeMediaTarget(club.id)}_${deterministicHash(`${entry.name}:${entry.position}`).toString(36)}`;
-  const fallbackBio = generatePhysicalBio(playerId, entry.position, clamp(entry.age, 15, 45));
+  const fallbackBio = generatePhysicalBio(playerId, entry.position, safeAge);
   const roleFamiliarity = inferDefaultRoleFamiliarity(
     entry.position,
     attributes,
@@ -1030,7 +1046,7 @@ function materializeNewPlayer(
     name: entry.name,
     nationality,
     isForeign,
-    age: clamp(entry.age, 15, 45),
+    age: safeAge,
     shirtNumber,
     preferredFoot,
     position: entry.position,
@@ -1045,8 +1061,8 @@ function materializeNewPlayer(
     injuryDays: 0,
     injured: false,
     wageWeekly: Math.max(1, Math.round(wageWeeklyBase)),
-    contractYears: clamp(entry.contractYears ?? 3, 1, 6),
-    releaseClause: Math.round(marketValueBase * 1.9),
+    contractYears,
+    releaseClause: Math.min(eurToBase(280_000_000), Math.round(marketValueBase * 1.85)),
     marketValue: Math.max(1, Math.round(marketValueBase)),
     lastWeekValue: Math.max(1, Math.round(marketValueBase)),
     transferListed: false,
@@ -1301,14 +1317,32 @@ export async function applyDatabasePackToCareer(
         if (existingMatch) {
           if (mode === 'ADD_ONLY') continue;
           const { attributes, ca, dynamicPa } = buildDeterministicAttributes(entry, club.reputation);
-          const marketValueBase = entry.marketValueEur
-            ? eurToBase(entry.marketValueEur)
-            : existingMatch.marketValue;
+          const safeAge = clamp(entry.age, 15, 45);
+          const nextContractYears = entry.contractYears
+            ? clamp(entry.contractYears, 1, 6)
+            : resolveInitialContractYears({
+                name: entry.name,
+                clubId: club.id,
+                position: entry.position,
+                age: safeAge,
+                ca,
+                clubReputation: club.reputation,
+              });
+          const marketValueBase = calculateMarketValue(
+            ca,
+            dynamicPa,
+            safeAge,
+            club.tier,
+            nextContractYears,
+          );
+          const nextWageBase = entry.wageWeeklyEur
+            ? eurToBase(entry.wageWeeklyEur)
+            : calculateCalibratedWeeklyWage(ca, club, safeAge);
           nextPlayers[existingMatch.id] = {
             ...existingMatch,
             name: entry.name,
             nationality: entry.nationality || existingMatch.nationality,
-            age: clamp(entry.age, 15, 45),
+            age: safeAge,
             position: entry.position,
             secondaryPositions: entry.secondaryPositions ?? existingMatch.secondaryPositions,
             preferredFoot: entry.preferredFoot ?? existingMatch.preferredFoot,
@@ -1334,7 +1368,13 @@ export async function applyDatabasePackToCareer(
             dynamicPa,
             attributes: entry.attributes ? attributes : existingMatch.attributes,
             marketValue: Math.max(1, Math.round(marketValueBase)),
-            contractYears: entry.contractYears ?? existingMatch.contractYears,
+            lastWeekValue: Math.max(1, Math.round(marketValueBase)),
+            releaseClause:
+              existingMatch.releaseClause > 0
+                ? Math.min(eurToBase(280_000_000), Math.round(marketValueBase * 1.85))
+                : 0,
+            wageWeekly: Math.max(1, Math.round(nextWageBase)),
+            contractYears: nextContractYears,
           };
           playersUpdated += 1;
           if (entry.photoUrl) {
@@ -1357,29 +1397,41 @@ export async function applyDatabasePackToCareer(
           if (fallbackIdx >= 0) {
             const slot = unreplacedPool.splice(fallbackIdx, 1)[0];
             const { attributes, ca, dynamicPa } = buildDeterministicAttributes(entry, club.reputation);
-            const mv = entry.marketValueEur
-              ? eurToBase(entry.marketValueEur)
-              : calculateMarketValue(ca, dynamicPa, entry.age, club.tier);
+            const safeAge = clamp(entry.age, 15, 45);
+            const nextContractYears = entry.contractYears
+              ? clamp(entry.contractYears, 1, 6)
+              : resolveInitialContractYears({
+                  name: entry.name,
+                  clubId: club.id,
+                  position: entry.position,
+                  age: safeAge,
+                  ca,
+                  clubReputation: club.reputation,
+                });
+            const mv = Math.min(
+              eurToBase(MAX_REALISTIC_PLAYER_VALUE_EUR),
+              calculateMarketValue(ca, dynamicPa, safeAge, club.tier, nextContractYears),
+            );
             const wage = entry.wageWeeklyEur
               ? eurToBase(entry.wageWeeklyEur)
-              : calculateWeeklyWage(ca, club.tier);
+              : calculateCalibratedWeeklyWage(ca, club, safeAge);
             const nationLabel = getLeagueNationLabel(club).toLowerCase();
             nextPlayers[slot.id] = {
               ...slot,
               name: entry.name,
               nationality: entry.nationality || slot.nationality,
               isForeign: (entry.nationality || slot.nationality).toLowerCase() !== nationLabel,
-              age: clamp(entry.age, 15, 45),
+              age: safeAge,
               shirtNumber: entry.shirtNumber ? pickUniqueShirtNumber(usedNumbers, entry.shirtNumber) : slot.shirtNumber,
               position: entry.position,
               secondaryPositions: entry.secondaryPositions ?? [],
               preferredFoot: entry.preferredFoot ?? slot.preferredFoot,
               heightCm:
                 entry.heightCm ??
-                generatePhysicalBio(slot.id, entry.position, clamp(entry.age, 15, 45)).heightCm,
+                generatePhysicalBio(slot.id, entry.position, safeAge).heightCm,
               weightKg:
                 entry.weightKg ??
-                generatePhysicalBio(slot.id, entry.position, clamp(entry.age, 15, 45)).weightKg,
+                generatePhysicalBio(slot.id, entry.position, safeAge).weightKg,
               roleFamiliarity: inferDefaultRoleFamiliarity(
                 entry.position,
                 attributes,
@@ -1394,8 +1446,9 @@ export async function applyDatabasePackToCareer(
               dynamicPa,
               marketValue: Math.max(1, Math.round(mv)),
               lastWeekValue: Math.max(1, Math.round(mv)),
+              releaseClause: Math.min(eurToBase(280_000_000), Math.round(mv * 1.85)),
               wageWeekly: Math.max(1, Math.round(wage)),
-              contractYears: clamp(entry.contractYears ?? slot.contractYears, 1, 6),
+              contractYears: nextContractYears,
               seasonStats: createZeroSeasonStats(),
             };
             playersUpdated += 1;
@@ -1439,13 +1492,16 @@ export async function applyDatabasePackToCareer(
       }
     }
 
-    // Safety guardrail: rebuild club tactics using live roster so XI has zero dangling IDs
+    // Safety guardrail: reconcile club wage structure + rebuild tactics using live roster
     const clubSquad = Object.values(nextPlayers).filter((p) => p.clubId === clubId && !p.isLoanedOut);
     if (clubSquad.length >= 11) {
-      nextClubs[clubId] = {
+      const updatedClub: Club = {
         ...club,
+        finances: { ...club.finances },
         tactics: buildAutoTactics(club.tactics.formation, clubSquad),
       };
+      reconcileClubWageStructure(updatedClub, clubSquad, false);
+      nextClubs[clubId] = updatedClub;
       tacticsRebuilt += 1;
     }
   }

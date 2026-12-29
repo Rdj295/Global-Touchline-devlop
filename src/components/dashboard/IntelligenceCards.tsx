@@ -603,14 +603,22 @@ export const SquadIntelligenceCard: React.FC<{
             {isId ? 'Lelah' : '<75% Fit'}
           </div>
         </div>
-        <div className="rounded-lg border border-slate-800 bg-[#0A1222] px-1.5 py-2">
-          <div className="font-mono text-sm font-extrabold text-sky-300 tabular-nums">
+        <button
+          type="button"
+          onClick={() => onNavigate('squad')}
+          className="rounded-lg border border-slate-800 bg-[#0A1222] px-1.5 py-2 transition-colors hover:border-amber-500/45 hover:bg-amber-500/10"
+        >
+          <div
+            className={`font-mono text-sm font-extrabold tabular-nums ${
+              intel.expiringContracts.length > 0 ? 'text-amber-300' : 'text-sky-300'
+            }`}
+          >
             {intel.expiringContracts.length}
           </div>
           <div className="truncate text-[10px] text-slate-400">
             {isId ? 'Kontrak' : 'Expiring'}
           </div>
-        </div>
+        </button>
       </div>
 
       {/* Position Depth Bars */}

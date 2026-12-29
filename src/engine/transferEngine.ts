@@ -27,6 +27,7 @@ import {
   sanitizeClubFinances,
 } from './clubSystemsEngine';
 import { indexPlayersByClub } from './perfUtils';
+import { calculateCalibratedWeeklyWage } from './contractEconomyEngine';
 
 function clamp(v: number, min: number, max: number): number {
   if (!Number.isFinite(v)) return min;
@@ -1246,15 +1247,15 @@ export function getClubPrestigeProfile(club: Club): ClubPrestigeProfile {
       };
     }
 
-    // Level 5: Upper Europe (NED_1, POR_1, ENG_2) + Top East/West Asia (JPN_1, KOR_1, CHN_1, QAT_1)
-    if (['NED_1', 'POR_1', 'ENG_2', 'JPN_1', 'KOR_1', 'CHN_1', 'QAT_1'].includes(meta.id)) {
+    // Level 5: Upper Europe (NED_1, POR_1, ENG_2) + Top East/West Asia + Brazil & MLS
+    if (['NED_1', 'POR_1', 'ENG_2', 'JPN_1', 'KOR_1', 'CHN_1', 'QAT_1', 'BRA_1', 'USA_1'].includes(meta.id)) {
       return {
         level: 5,
         labelId: meta.name,
         labelEn: meta.name,
         maxForeign,
         strictDomestic: false,
-        wageMultiplier: 1.0,
+        wageMultiplier: meta.id === 'BRA_1' ? 0.92 : meta.id === 'USA_1' ? 0.90 : 0.98,
       };
     }
 
@@ -1266,7 +1267,7 @@ export function getClubPrestigeProfile(club: Club): ClubPrestigeProfile {
         labelEn: meta.name,
         maxForeign,
         strictDomestic: false,
-        wageMultiplier: 0.85,
+        wageMultiplier: meta.id === 'AUS_1' ? 0.84 : 0.80,
       };
     }
 
@@ -1391,19 +1392,8 @@ export function isPlayerForeignForClub(player: Player, club: Club): boolean {
   return player.nationality.toLowerCase() !== clubCountry.toLowerCase();
 }
 
-export function calculateClubAwareWeeklyWage(ca: number, club: Club | null): number {
-  let eurWeekly = 500;
-  if (ca >= 85) {
-    eurWeekly = 120_000 + Math.pow(ca - 84, 1.85) * 14_000;
-  } else if (ca >= 75) {
-    eurWeekly = 28_000 + Math.pow(ca - 74, 1.72) * 2_200;
-  } else if (ca >= 65) {
-    eurWeekly = 4_200 + Math.pow(ca - 64, 1.65) * 540;
-  } else {
-    eurWeekly = 550 + Math.max(0, ca - 45) * 190;
-  }
-  const mult = club ? getClubPrestigeProfile(club).wageMultiplier : 0.9;
-  return Math.max(eurToBase(350), eurToBase(Math.round(eurWeekly * mult)));
+export function calculateClubAwareWeeklyWage(ca: number, club: Club | null, age = 25): number {
+  return calculateCalibratedWeeklyWage(ca, club, age);
 }
 
 export function analyzeClubSquadNeeds(
