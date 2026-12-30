@@ -101,6 +101,7 @@ interface PlayerModalProps {
   onUpdatePrimaryTrainingFocus?: (playerId: string, focus: PrimaryTrainingFocus) => void;
   onToggleTransferList: (playerId: string) => void;
   onToggleLoanList?: (playerId: string) => void;
+  onReleasePlayer?: (playerId: string) => { ok: boolean; messageId: string; messageEn: string };
   onPromoteAcademy?: (playerId: string) => void;
   onInspectClub?: (clubId: string) => void;
   onScoutPlayer?: (playerId: string, instant?: boolean, focusType?: 'GENERAL' | 'POTENTIAL') => void;
@@ -207,6 +208,7 @@ export const PlayerModal: React.FC<PlayerModalProps> = ({
   onUpdatePrimaryTrainingFocus,
   onToggleTransferList,
   onToggleLoanList,
+  onReleasePlayer,
   onPromoteAcademy,
   onInspectClub,
   onScoutPlayer,
@@ -227,6 +229,8 @@ export const PlayerModal: React.FC<PlayerModalProps> = ({
 }) => {
   const [activeTab, setActiveTab] = useState<PlayerProfileTab>(initialTab);
   const [transferNotice, setTransferNotice] = useState<{ ok: boolean; text: string } | null>(null);
+  const [confirmReleaseOpen, setConfirmReleaseOpen] = useState(false);
+  const [releaseNotice, setReleaseNotice] = useState<{ ok: boolean; text: string } | null>(null);
   const [dossier, setDossier] = useState<AIScoutDossier | null>(null);
   const [loadingDossier, setLoadingDossier] = useState(false);
   const [dossierError, setDossierError] = useState<string | null>(null);
@@ -2360,6 +2364,83 @@ export const PlayerModal: React.FC<PlayerModalProps> = ({
                               </button>
                             )}
                           </div>
+
+                          {onReleasePlayer && !player.isAcademy && !player.isLoanedOut && !player.loanedFromClubId && (
+                            <div className="mt-2 border-t border-slate-800/80 pt-3">
+                              {(() => {
+                                const remYrs = Math.max(0, Math.min(4, player.contractYears || 0));
+                                const severance =
+                                  remYrs > 0 ? Math.round(player.wageWeekly * 52 * remYrs * 0.35) : 0;
+                                if (!confirmReleaseOpen) {
+                                  return (
+                                    <button
+                                      type="button"
+                                      onClick={() => {
+                                        setReleaseNotice(null);
+                                        setConfirmReleaseOpen(true);
+                                      }}
+                                      className="min-h-[36px] w-full rounded-lg border border-rose-500/40 bg-rose-500/10 px-3 text-xs font-semibold text-rose-300 transition-colors hover:border-rose-400/70 hover:bg-rose-500/15 whitespace-nowrap"
+                                    >
+                                      {lang === 'id'
+                                        ? `Lepas Pemain (Bebas Transfer)`
+                                        : `Release Player (Free Transfer)`}
+                                    </button>
+                                  );
+                                }
+                                return (
+                                  <div className="rounded-lg border border-rose-500/45 bg-rose-950/35 p-3 text-xs">
+                                    <p className="font-semibold text-rose-200">
+                                      {lang === 'id'
+                                        ? `Konfirmasi pelepasan ${player.name} ke Free Agents?`
+                                        : `Confirm releasing ${player.name} to Free Agents?`}
+                                    </p>
+                                    <p className="mt-1 text-[11px] text-slate-300 font-mono tabular-nums">
+                                      {severance > 0
+                                        ? lang === 'id'
+                                          ? `Pesangon: ${formatIDR(severance, lang)} · Hemat ${formatIDR(player.wageWeekly, lang)}/mgg`
+                                          : `Severance: ${formatIDR(severance, lang)} · Saves ${formatIDR(player.wageWeekly, lang)}/wk`
+                                        : lang === 'id'
+                                        ? `Tanpa pesangon · Hemat ${formatIDR(player.wageWeekly, lang)}/mgg`
+                                        : `No severance fee · Saves ${formatIDR(player.wageWeekly, lang)}/wk`}
+                                    </p>
+                                    <div className="mt-2.5 flex items-center gap-2">
+                                      <button
+                                        type="button"
+                                        onClick={() => {
+                                          const res = onReleasePlayer(player.id);
+                                          setConfirmReleaseOpen(false);
+                                          setReleaseNotice({
+                                            ok: res.ok,
+                                            text: lang === 'id' ? res.messageId : res.messageEn,
+                                          });
+                                          if (res.ok) onClose();
+                                        }}
+                                        className="min-h-[34px] flex-1 rounded-lg bg-rose-500 px-3 text-xs font-bold text-white hover:bg-rose-400 whitespace-nowrap"
+                                      >
+                                        {lang === 'id' ? 'Ya, Lepas Gratis' : 'Confirm Release'}
+                                      </button>
+                                      <button
+                                        type="button"
+                                        onClick={() => setConfirmReleaseOpen(false)}
+                                        className="min-h-[34px] rounded-lg border border-slate-700 bg-[#0A1222] px-3 text-xs font-semibold text-slate-300 hover:border-slate-500 whitespace-nowrap"
+                                      >
+                                        {lang === 'id' ? 'Batal' : 'Cancel'}
+                                      </button>
+                                    </div>
+                                  </div>
+                                );
+                              })()}
+                              {releaseNotice && (
+                                <p
+                                  className={`mt-2 text-[11px] font-medium ${
+                                    releaseNotice.ok ? 'text-[#10B981]' : 'text-rose-400'
+                                  }`}
+                                >
+                                  {releaseNotice.text}
+                                </p>
+                              )}
+                            </div>
+                          )}
                         </div>
 
                         {otcResult && (

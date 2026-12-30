@@ -34,6 +34,7 @@ import { getLeagueMeta } from '../data/globalLeagues';
 import { CUP_ROUND_LABELS, getCupDisplayName } from '../engine/cupEngine';
 import { validateClubLineupFIFA } from '../engine/fmEngine';
 import { buildAutoFixUnavailableXI } from '../engine/worldGenerator';
+import { getPositionSuitability } from '../data/formations';
 import {
   buildEmergencyAutoLineup,
   getEmergencyAcademyCallUps,
@@ -222,6 +223,84 @@ export const PreMatchBriefing: React.FC<PreMatchBriefingProps> = ({
         : 'Starting XI auto-fixed successfully!',
     );
     window.setTimeout(() => setFixAppliedMsg(null), 3200);
+  };
+
+  const tiredStarters = useMemo(() => {
+    const slots = userClub?.tactics?.slots ?? [];
+    return slots
+      .map((s) => (s.playerId ? { slot: s, player: career.players[s.playerId] } : null))
+      .filter(
+        (x): x is { slot: (typeof slots)[number]; player: Player } =>
+          Boolean(x && x.player) &&
+          x!.player.injuryDays === 0 &&
+          (x!.player.suspendedMatches ?? 0) === 0 &&
+          !x!.player.onInternationalDuty &&
+          x!.player.fitness < 78,
+      )
+      .sort((a, b) => a.player.fitness - b.player.fitness);
+  }, [userClub, career.players]);
+
+  const handleAutoRotateTiredXI = () => {
+    if (!onUpdateTactics || !userClub || tiredStarters.length === 0) return;
+    const nextSlots = userClub.tactics.slots.map((s) => ({ ...s }));
+    const xiSet = new Set(nextSlots.map((s) => s.playerId).filter(Boolean) as string[]);
+    const isForeignPlayer = (p: Player) => p.nationality !== userClub.country;
+    let foreignCount = nextSlots.reduce((cnt, s) => {
+      const p = s.playerId ? career.players[s.playerId] : null;
+      return cnt + (p && isForeignPlayer(p) ? 1 : 0);
+    }, 0);
+
+    const pool = Object.values(career.players).filter(
+      (p) =>
+        p.clubId === userClub.id &&
+        !p.isAcademy &&
+        !(p.isLoanedOut && p.loanedFromClubId === userClub.id) &&
+        !xiSet.has(p.id) &&
+        p.injuryDays === 0 &&
+        (p.suspendedMatches ?? 0) === 0 &&
+        !p.onInternationalDuty &&
+        p.fitness >= 80,
+    );
+
+    const usedIds = new Set<string>();
+    let swapped = 0;
+
+    for (const { slot, player: starter } of tiredStarters) {
+      let best: Player | null = null;
+      let bestScore = -1;
+      for (const cand of pool) {
+        if (usedIds.has(cand.id)) continue;
+        if (slot.position === 'GK' && cand.position !== 'GK') continue;
+        if (slot.position !== 'GK' && cand.position === 'GK') continue;
+        const deltaForeign = (isForeignPlayer(cand) ? 1 : 0) - (isForeignPlayer(starter) ? 1 : 0);
+        if (foreignCount + deltaForeign > lineupValidation.maxForeignInXI) continue;
+        const suit = getPositionSuitability(cand.position, cand.secondaryPositions, slot.position);
+        const score = suit * 50 + cand.fitness * 0.4 + cand.ca * 0.35;
+        if (score > bestScore) {
+          bestScore = score;
+          best = cand;
+        }
+      }
+      if (best) {
+        usedIds.add(best.id);
+        foreignCount += (isForeignPlayer(best) ? 1 : 0) - (isForeignPlayer(starter) ? 1 : 0);
+        const targetIdx = nextSlots.findIndex((s) => s.slotIndex === slot.slotIndex);
+        if (targetIdx >= 0) {
+          nextSlots[targetIdx] = { ...nextSlots[targetIdx], playerId: best.id };
+          swapped++;
+        }
+      }
+    }
+
+    if (swapped > 0) {
+      onUpdateTactics({ ...userClub.tactics, slots: nextSlots });
+      setFixAppliedMsg(
+        lang === 'id'
+          ? `${swapped} pemain kelelahan (<78%) dirotasi otomatis dengan pemain segar!`
+          : `${swapped} tired starter(s) (<78%) rotated automatically for fresh legs!`,
+      );
+      window.setTimeout(() => setFixAppliedMsg(null), 3200);
+    }
   };
 
   const handleEnterMatch = () => {
@@ -684,6 +763,37 @@ export const PreMatchBriefing: React.FC<PreMatchBriefingProps> = ({
       {fixAppliedMsg && (
         <div className="shrink-0 rounded border border-emerald-500/40 bg-emerald-950/50 px-2.5 py-1 text-center text-[11px] font-semibold text-emerald-200">
           {fixAppliedMsg}
+        </div>
+      )}
+
+      {/* Pre-Match Fitness & Fatigue Warning with 1-Tap Auto-Rotate */}
+      {!kickoffBlocked && tiredStarters.length > 0 && (
+        <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 rounded-lg border border-amber-500/45 bg-amber-950/35 px-3 py-2 text-xs">
+          <div className="flex min-w-0 items-center gap-2 text-amber-200">
+            <AlertTriangle className="h-3.5 w-3.5 shrink-0 text-amber-400" />
+            <span className="truncate">
+              <strong>
+                {lang === 'id'
+                  ? `Peringatan Kebugaran (${tiredStarters.length} starter <78%):`
+                  : `Fitness Warning (${tiredStarters.length} starter(s) <78%):`}
+              </strong>{' '}
+              {tiredStarters
+                .slice(0, 3)
+                .map((x) => `${x.player.name} (${Math.round(x.player.fitness)}%)`)
+                .join(', ')}
+              {tiredStarters.length > 3 ? ` +${tiredStarters.length - 3}` : ''}
+            </span>
+          </div>
+          {onUpdateTactics && (
+            <button
+              type="button"
+              onClick={handleAutoRotateTiredXI}
+              className="inline-flex h-7 shrink-0 items-center gap-1 rounded border border-amber-400/60 bg-amber-500/20 px-2.5 font-display text-[10px] font-bold tracking-wider text-amber-100 transition-colors hover:bg-amber-500/35 whitespace-nowrap"
+            >
+              <Wand2 className="h-3 w-3" />
+              <span>{lang === 'id' ? 'Rotasi Otomatis XI' : 'Auto-Fix Fitness'}</span>
+            </button>
+          )}
         </div>
       )}
 

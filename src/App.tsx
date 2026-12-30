@@ -99,6 +99,7 @@ import {
   enforceSeniorSquadCapForClub,
   evaluateBreakoutAgentContractDemands,
   getIconicPositionalNumber,
+  isPlayerForeignForClub,
   purgeCompetingOffersForPlayer,
   recallLoanedOutPlayer,
   sendOwnPlayerOutOnLoan,
@@ -193,9 +194,13 @@ import type { PressCompletionPayload } from './components/PressConferenceModal';
 import { CalendarProcessingModal } from './components/CalendarProcessingModal';
 import type { DatabaseManagerTab } from './components/DatabaseManagerModal';
 import { getActiveNewCareerPackId, loadDatabasePack } from './services/databasePackStore';
-import { applyDatabasePackToCareer } from './engine/realDatabaseEngine';
+import {
+  applyDatabasePackToCareer,
+  reconcileExistingCareerWith2027Pack,
+} from './engine/realDatabaseEngine';
 import {
   BUILT_IN_REAL_PACK_ID,
+  BUILT_IN_REAL_PACK_VERSION,
   loadBuiltInRealPlayersPack,
 } from './data/builtInRealPackMeta';
 import type { NewCareerDatabaseMode } from './types/database';
@@ -809,6 +814,39 @@ export default function App() {
           if (shouldResave) {
             // Re-save migrated/cleaned save in background so future loads remain instant
             void saveCareerToIndexedDB(readyCareer);
+          }
+          // Non-destructively reconcile existing saves with the built-in 2027.01.01 transfer pack
+          if (readyCareer.lastBuiltInDbVersion !== BUILT_IN_REAL_PACK_VERSION) {
+            void loadBuiltInRealPlayersPack()
+              .then((pack) => {
+                if (!pack) return;
+                const rec = reconcileExistingCareerWith2027Pack(readyCareer, pack);
+                if (rec.changed) {
+                  setCareer((prev) => {
+                    if (!prev || prev.id !== readyCareer.id) return prev;
+                    const updated = reconcileExistingCareerWith2027Pack(prev, pack);
+                    if (updated.changed) {
+                      void saveCareerToIndexedDB(updated.career);
+                      showToast(
+                        lang === 'id'
+                          ? `Update Transfer 2027 diterapkan: +${updated.summary.added} pemain, ${updated.summary.moved} pindah klub, ${updated.summary.removed} pensiun/keluar liga.`
+                          : `2027 transfer data synced: +${updated.summary.added} added, ${updated.summary.moved} moved, ${updated.summary.removed} retired/removed.`,
+                      );
+                    }
+                    return updated.career;
+                  });
+                } else {
+                  setCareer((prev) =>
+                    prev && prev.id === readyCareer.id
+                      ? { ...prev, lastBuiltInDbVersion: pack.version }
+                      : prev,
+                  );
+                  void saveCareerToIndexedDB(rec.career);
+                }
+              })
+              .catch(() => {
+                // Silent fallback if pack chunk cannot load offline
+              });
           }
         } else {
           showToast(
@@ -2359,10 +2397,28 @@ export default function App() {
   };
 
   const handleToggleTransferList = (playerId: string) => {
+    const targetCheck = career?.players[playerId];
+    if (!targetCheck || targetCheck.clubId !== career?.userClubId) return;
+    if (targetCheck.loanedFromClubId) {
+      showToast(
+        lang === 'id'
+          ? `${targetCheck.name} adalah pemain pinjaman dan tidak bisa masuk daftar jual.`
+          : `${targetCheck.name} is on loan at your club and cannot be transfer-listed.`,
+      );
+      return;
+    }
+    if (targetCheck.isLoanedOut) {
+      showToast(
+        lang === 'id'
+          ? `${targetCheck.name} sedang dipinjamkan keluar. Panggil kembali dulu sebelum menjual.`
+          : `${targetCheck.name} is currently loaned out. Recall him first before transfer-listing.`,
+      );
+      return;
+    }
+    const nextListed = !targetCheck.transferListed;
     updateCareer((prev) => {
       const target = prev.players[playerId];
       if (!target) return prev;
-      const nextListed = !target.transferListed;
       const next = fastCloneCareer(prev);
       next.players[playerId].transferListed = nextListed;
       if (nextListed && target.clubId === next.userClubId) {
@@ -2371,13 +2427,32 @@ export default function App() {
       }
       return next;
     });
+    showToast(
+      nextListed
+        ? lang === 'id'
+          ? `${targetCheck.name} dimasukkan ke daftar jual.`
+          : `${targetCheck.name} added to the transfer list.`
+        : lang === 'id'
+        ? `${targetCheck.name} dihapus dari daftar jual.`
+        : `${targetCheck.name} removed from the transfer list.`,
+    );
   };
 
   const handleToggleLoanList = (playerId: string) => {
+    const targetCheck = career?.players[playerId];
+    if (!targetCheck || targetCheck.clubId !== career?.userClubId) return;
+    if (targetCheck.loanedFromClubId || targetCheck.isLoanedOut) {
+      showToast(
+        lang === 'id'
+          ? `${targetCheck.name} sedang terikat status pinjaman aktif.`
+          : `${targetCheck.name} is already tied to an active loan.`,
+      );
+      return;
+    }
+    const nextLoanListed = !targetCheck.loanListed;
     updateCareer((prev) => {
       const current = prev.players[playerId];
       if (!current) return prev;
-      const nextLoanListed = !current.loanListed;
       const nextConcerns = nextLoanListed
         ? (prev.playerConcerns ?? []).map((c) =>
             c.playerId === playerId && c.category === 'PLAYING_TIME' && !c.resolved
@@ -2397,6 +2472,132 @@ export default function App() {
         playerConcerns: nextConcerns,
       };
     });
+    showToast(
+      nextLoanListed
+        ? lang === 'id'
+          ? `${targetCheck.name} dimasukkan ke daftar pinjaman.`
+          : `${targetCheck.name} added to the loan list.`
+        : lang === 'id'
+        ? `${targetCheck.name} dihapus dari daftar pinjaman.`
+        : `${targetCheck.name} removed from the loan list.`,
+    );
+  };
+
+  const handleReleasePlayer = (
+    playerId: string,
+  ): { ok: boolean; messageId: string; messageEn: string } => {
+    if (!career) {
+      return { ok: false, messageId: 'Karier tidak aktif.', messageEn: 'No active career.' };
+    }
+    const target = career.players[playerId];
+    const userClub = career.clubs[career.userClubId];
+    if (!target || !userClub || target.clubId !== userClub.id) {
+      return {
+        ok: false,
+        messageId: 'Pemain bukan anggota skuad klub Anda.',
+        messageEn: 'Player is not a member of your squad.',
+      };
+    }
+    if (target.loanedFromClubId || target.isLoanedOut || target.activeLoanId) {
+      return {
+        ok: false,
+        messageId: 'Pemain pinjaman tidak bisa dilepas sebagai bebas transfer.',
+        messageEn: 'Loaned players cannot be released on a free transfer.',
+      };
+    }
+    const seniorCount = Object.values(career.players).filter(
+      (p) => p.clubId === userClub.id && !p.isAcademy && !p.isTrialist,
+    ).length;
+    if (seniorCount <= 12) {
+      return {
+        ok: false,
+        messageId: 'Minimal 12 pemain senior harus dipertahankan di skuad.',
+        messageEn: 'You must keep at least 12 senior players in your squad.',
+      };
+    }
+    const remainingYrs = Math.max(0, Math.min(4, target.contractYears || 0));
+    const severance =
+      remainingYrs > 0 ? Math.round(target.wageWeekly * 52 * remainingYrs * 0.35) : 0;
+
+    updateCareer((prev) => {
+      const next = fastCloneCareer(prev);
+      const p = next.players[playerId];
+      const club = next.clubs[next.userClubId];
+      if (!p || !club) return prev;
+
+      if (severance > 0) {
+        club.finances.balance = safeSignedMoney(club.finances.balance - severance);
+        club.finances.ledger.unshift({
+          id: `led_rel_${p.id}_${Date.now()}`,
+          date: next.currentDate,
+          category: 'TransferOut',
+          descriptionId: `Pesangon pemutusan kontrak ${p.name}`,
+          descriptionEn: `Mutual termination severance for ${p.name}`,
+          amount: -severance,
+        });
+        if (club.finances.ledger.length > 60) club.finances.ledger.length = 60;
+        sanitizeClubFinances(club);
+      }
+
+      if (club.tactics) {
+        club.tactics.slots = club.tactics.slots.map((sl) =>
+          sl.playerId === p.id ? { ...sl, playerId: null } : sl,
+        );
+        club.tactics.benchIds = (club.tactics.benchIds ?? []).filter((id) => id !== p.id);
+        const syncedSlots = syncActiveTacticsToSlots(club, club.tactics);
+        club.tacticSlots = syncedSlots.tacticSlots;
+        club.activeTacticSlot = syncedSlots.activeTacticSlot;
+      }
+      if (Array.isArray(club.registeredPlayerIds)) {
+        club.registeredPlayerIds = club.registeredPlayerIds.filter((id) => id !== p.id);
+      }
+      if (club.captainOrder) {
+        club.captainOrder = club.captainOrder.filter((id) => id !== p.id);
+      }
+
+      applyTeamLeaderDeparturePenalty(next, p, 'SOLD');
+      purgeCompetingOffersForPlayer(next, p.id);
+
+      p.clubId = null;
+      p.shirtNumber = 0;
+      p.contractYears = 0;
+      p.releaseClause = 0;
+      p.transferListed = false;
+      p.loanListed = false;
+      p.isLoanedOut = false;
+      p.loanedFromClubId = null;
+      p.activeLoanId = null;
+      p.transferLockedUntilWindowEnd = false;
+      p.morale = Math.max(45, p.morale - 15);
+      p.isForeign = false;
+
+      next.transferFeed.unshift({
+        id: `tf_rel_${p.id}_${Date.now()}`,
+        date: next.currentDate,
+        type: 'FreeTransfer',
+        playerId: p.id,
+        playerName: p.name,
+        playerPosition: p.position,
+        fromClubName: club.name,
+        toClubName: 'Free Agent',
+        fee: 0,
+        noteId: `${club.name} melepas ${p.name} secara bebas transfer.`,
+        noteEn: `${club.name} released ${p.name} on a free transfer.`,
+      });
+      if (next.transferFeed.length > 100) next.transferFeed.length = 100;
+      return next;
+    });
+
+    const msgId =
+      severance > 0
+        ? `${target.name} dilepas ke pasar bebas transfer (pesangon dipotong).`
+        : `${target.name} dilepas ke pasar bebas transfer tanpa biaya pesangon.`;
+    const msgEn =
+      severance > 0
+        ? `${target.name} released to Free Agents (mutual termination severance paid).`
+        : `${target.name} released to Free Agents with no severance fee.`;
+    showToast(lang === 'id' ? msgId : msgEn);
+    return { ok: true, messageId: msgId, messageEn: msgEn };
   };
 
   const handleTidySeniorSquad = (): TidySeniorSquadResult => {
@@ -2559,6 +2760,10 @@ export default function App() {
       const safeAgentFee = safeNonNegMoney(agentFee);
       const safeInstallmentTotal = safeNonNegMoney(installmentTotal);
       const safeFee = safeNonNegMoney(fee);
+
+      if (safeUpfrontFee > userClub.finances.transferBudget) {
+        return prev;
+      }
 
       if (sellerClub) {
         sellerClub.finances.balance = safeSignedMoney(sellerClub.finances.balance + safeUpfrontFee);
@@ -2758,12 +2963,29 @@ export default function App() {
           );
           swapP.transferListed = false;
           swapP.loanListed = false;
+          swapP.transferLockedUntilWindowEnd = true;
+          swapP.isForeign = isPlayerForeignForClub(swapP, sellerClub);
           swapP.morale = 75;
-          // Clean user club tactics references to swapped-out player
+          applyTeamLeaderDeparturePenalty(next, swapP, 'SOLD');
+          purgeCompetingOffersForPlayer(next, swapP.id);
+          // Clean user club tactics, bench, and registration references to swapped-out player
           userClub.tactics.slots = userClub.tactics.slots.map((sl) =>
             sl.playerId === swapP.id ? { ...sl, playerId: null } : sl,
           );
           userClub.tactics.benchIds = userClub.tactics.benchIds.filter((id) => id !== swapP.id);
+          const syncedAfterSwap = syncActiveTacticsToSlots(userClub, userClub.tactics);
+          userClub.tacticSlots = syncedAfterSwap.tacticSlots;
+          userClub.activeTacticSlot = syncedAfterSwap.activeTacticSlot;
+          if (Array.isArray(userClub.registeredPlayerIds)) {
+            userClub.registeredPlayerIds = userClub.registeredPlayerIds.filter((id) => id !== swapP.id);
+          }
+          if (
+            Array.isArray(sellerClub.registeredPlayerIds) &&
+            !sellerClub.registeredPlayerIds.includes(swapP.id) &&
+            sellerClub.registeredPlayerIds.length < 25
+          ) {
+            sellerClub.registeredPlayerIds = [...sellerClub.registeredPlayerIds, swapP.id];
+          }
           // Also remove from shortlist if present
           next.shortlistIds = next.shortlistIds.filter((id) => id !== swapP.id);
         }
@@ -4666,6 +4888,7 @@ export default function App() {
             onUpdatePrimaryTrainingFocus={handleUpdatePrimaryTrainingFocus}
             onToggleTransferList={handleToggleTransferList}
             onToggleLoanList={handleToggleLoanList}
+            onReleasePlayer={handleReleasePlayer}
             onPromoteAcademy={handlePromoteAcademy}
             onInspectClub={(clubId) => {
               setInspectedPlayerId(null);

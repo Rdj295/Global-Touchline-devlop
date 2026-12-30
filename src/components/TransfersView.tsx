@@ -36,6 +36,7 @@ import {
   canExecutePlayerDeal,
   deduplicateActiveLoans,
   evaluatePlayerWillingness,
+  isBosmanSixMonthEligible,
   isPlayerEligibleForDirectLoan,
   TransferInterestLevel,
 } from '../engine/transferEngine';
@@ -133,7 +134,7 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
     });
   }, [career.activeLoans, career.players, career.userClubId]);
 
-  const [tab, setTab] = useState<'MARKET' | 'BOSMAN' | 'INCOMING' | 'LOANS_CLAUSES' | 'FREE_AGENTS' | 'FREE' | 'SHORTLIST' | 'FEED'>('MARKET');
+  const [tab, setTab] = useState<'MARKET' | 'BOSMAN' | 'INCOMING' | 'LOANS_CLAUSES' | 'FREE_AGENTS' | 'SHORTLIST' | 'FEED'>('MARKET');
   const [actionFeedback, setActionFeedback] = useState<{ ok: boolean; text: string } | null>(null);
   const [loanOutPlayerId, setLoanOutPlayerId] = useState<string>('');
   const [loanOutDestClubId, setLoanOutDestClubId] = useState<string>('');
@@ -145,12 +146,14 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
   const [onlyListed, setOnlyListed] = useState(false);
   const [onlyRealistic, setOnlyRealistic] = useState(false);
   const [onlyRealFreeAgents, setOnlyRealFreeAgents] = useState(false);
+  const [includeLoanListed, setIncludeLoanListed] = useState(false);
+  const [onlyAsean, setOnlyAsean] = useState(false);
   const [visibleLimit, setVisibleLimit] = useState(40);
   const deferredSearch = useDeferredValue(search);
 
   useEffect(() => {
     setVisibleLimit(40);
-  }, [tab, deferredSearch, leagueFilter, posFilter, onlyListed, onlyRealistic, onlyRealFreeAgents]);
+  }, [tab, deferredSearch, leagueFilter, posFilter, onlyListed, onlyRealistic, onlyRealFreeAgents, includeLoanListed, onlyAsean]);
 
   const userClub = career.clubs[career.userClubId];
   const { idClubCount, asiaClubCount } = useMemo(() => {
@@ -201,11 +204,32 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
       const entry = indexedPool[i];
       const { p } = entry;
       if (tab === 'BOSMAN' && (p.clubId === null || p.contractYears > 1)) continue;
-      if (tab === 'FREE_AGENTS' && p.clubId !== null) continue;
-      if (tab === 'FREE' && p.clubId !== null && !p.loanListed) continue;
+      if (tab === 'FREE_AGENTS') {
+        if (includeLoanListed) {
+          if (p.clubId !== null && !p.loanListed) continue;
+        } else if (p.clubId !== null) {
+          continue;
+        }
+      }
       if (tab === 'SHORTLIST' && !shortlistSet.has(p.id)) continue;
       if (tab === 'MARKET' && p.clubId === null) continue;
       if (onlyRealFreeAgents && !(p.clubId === null && p.isRealDatabasePlayer)) continue;
+      if (onlyAsean) {
+        const nat = (p.nationality || '').toLowerCase();
+        const isAsean =
+          nat.includes('indonesia') ||
+          nat.includes('thailand') ||
+          nat.includes('malaysia') ||
+          nat.includes('vietnam') ||
+          nat.includes('singapore') ||
+          nat.includes('philippines') ||
+          nat.includes('myanmar') ||
+          nat.includes('cambodia') ||
+          nat.includes('brunei') ||
+          nat.includes('laos') ||
+          nat.includes('timor');
+        if (!isAsean) continue;
+      }
       if (tab !== 'FREE_AGENTS' && onlyListed && !p.transferListed && !p.loanListed) continue;
       if (posFilter !== 'ALL' && entry.posCat !== posFilter) continue;
       if (leagueFilter !== 'ALL' && tab === 'MARKET') {
@@ -270,6 +294,8 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
     onlyListed,
     onlyRealistic,
     onlyRealFreeAgents,
+    includeLoanListed,
+    onlyAsean,
   ]);
 
   const realFreeAgentCount = useMemo(() => {
@@ -445,7 +471,6 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
                     ? `Bebas Transfer${realFreeAgentCount > 0 ? ` (${realFreeAgentCount})` : ''}`
                     : `Free Agents${realFreeAgentCount > 0 ? ` (${realFreeAgentCount})` : ''}`,
                 ],
-                ['FREE', lang === 'id' ? 'Bebas & Pinjaman' : 'Free & Loans'],
                 ['SHORTLIST', `Shortlist (${career.shortlistIds.length})`],
                 ['FEED', lang === 'id' ? 'Aktivitas Live' : 'Live Feed'],
               ] as const
@@ -454,7 +479,10 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
                 key={id}
                 onClick={() => {
                   setTab(id);
-                  if (id !== 'FREE_AGENTS' && id !== 'FREE') setOnlyRealFreeAgents(false);
+                  if (id !== 'FREE_AGENTS') {
+                    setOnlyRealFreeAgents(false);
+                    setIncludeLoanListed(false);
+                  }
                 }}
                 className={`gt-pressable relative shrink-0 whitespace-nowrap rounded-md px-2.5 py-1 text-xs font-semibold ${
                   tab === id
@@ -578,20 +606,44 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
                 <option value="MID">MID</option>
                 <option value="FWD">FWD</option>
               </select>
-              {(tab === 'FREE_AGENTS' || tab === 'FREE') && realFreeAgentCount > 0 && (
-                <button
-                  onClick={() => setOnlyRealFreeAgents((v) => !v)}
-                  className={`gt-pressable h-[36px] whitespace-nowrap rounded-lg border px-3 font-medium ${
-                    onlyRealFreeAgents
-                      ? 'border-amber-400/70 bg-amber-500/15 text-amber-300'
-                      : 'border-slate-800 bg-[#070D1A] text-slate-300 hover:border-slate-700 hover:text-white'
-                  }`}
-                >
-                  {lang === 'id'
-                    ? `Bintang Bebas Asli (${realFreeAgentCount})`
-                    : `Real Free Agents (${realFreeAgentCount})`}
-                </button>
+              {tab === 'FREE_AGENTS' && (
+                <>
+                  {realFreeAgentCount > 0 && (
+                    <button
+                      onClick={() => setOnlyRealFreeAgents((v) => !v)}
+                      className={`gt-pressable h-[36px] whitespace-nowrap rounded-lg border px-3 font-medium ${
+                        onlyRealFreeAgents
+                          ? 'border-amber-400/70 bg-amber-500/15 text-amber-300'
+                          : 'border-slate-800 bg-[#070D1A] text-slate-300 hover:border-slate-700 hover:text-white'
+                      }`}
+                    >
+                      {lang === 'id'
+                        ? `Bintang Bebas Asli (${realFreeAgentCount})`
+                        : `Real Free Agents (${realFreeAgentCount})`}
+                    </button>
+                  )}
+                  <button
+                    onClick={() => setIncludeLoanListed((v) => !v)}
+                    className={`gt-pressable h-[36px] whitespace-nowrap rounded-lg border px-3 font-medium ${
+                      includeLoanListed
+                        ? 'border-[#38BDF8] bg-[#38BDF8]/15 text-[#38BDF8]'
+                        : 'border-slate-800 bg-[#070D1A] text-slate-300 hover:border-slate-700 hover:text-white'
+                    }`}
+                  >
+                    {lang === 'id' ? '+ Daftar Pinjam' : '+ Loan-Listed'}
+                  </button>
+                </>
               )}
+              <button
+                onClick={() => setOnlyAsean((v) => !v)}
+                className={`gt-pressable h-[36px] whitespace-nowrap rounded-lg border px-3 font-medium ${
+                  onlyAsean
+                    ? 'border-emerald-400/70 bg-emerald-500/15 text-emerald-300'
+                    : 'border-slate-800 bg-[#070D1A] text-slate-300 hover:border-slate-700 hover:text-white'
+                }`}
+              >
+                ASEAN
+              </button>
               {tab === 'MARKET' && (
                 <button
                   onClick={() => setOnlyListed(!onlyListed)}
@@ -1334,24 +1386,37 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
                     >
                       <Star className="h-4 w-4" />
                     </button>
-                    {p.clubId && p.contractYears <= 1 && onSignBosman && (
-                      <button
-                        type="button"
-                        disabled={preContractIds.has(p.id)}
-                        onClick={() => {
-                          const res = onSignBosman(p.id);
-                          setActionFeedback({
-                            ok: res.ok,
-                            text: lang === 'id' ? res.messageId : res.messageEn,
-                          });
-                        }}
-                        className="gt-pressable inline-flex min-h-[38px] items-center rounded-lg border border-amber-400/50 bg-amber-500/15 px-3 text-xs font-semibold text-amber-300 disabled:opacity-45"
-                      >
-                        {preContractIds.has(p.id)
-                          ? lang === 'id' ? 'Sepakat' : 'Agreed'
-                          : lang === 'id' ? 'Bosman' : 'Pre-Contract'}
-                      </button>
-                    )}
+                    {p.clubId && p.contractYears <= 1 && onSignBosman && (() => {
+                      const alreadyAgreed = preContractIds.has(p.id);
+                      const eligibleNow = isBosmanSixMonthEligible(p, career);
+                      return (
+                        <button
+                          type="button"
+                          disabled={alreadyAgreed || !eligibleNow}
+                          title={
+                            !eligibleNow && !alreadyAgreed
+                              ? lang === 'id'
+                                ? 'Pra-kontrak Bosman dibuka mulai bursa Januari (sisa ≤ 6 bulan).'
+                                : 'Bosman pre-contract opens in January (≤ 6 months left).'
+                              : undefined
+                          }
+                          onClick={() => {
+                            const res = onSignBosman(p.id);
+                            setActionFeedback({
+                              ok: res.ok,
+                              text: lang === 'id' ? res.messageId : res.messageEn,
+                            });
+                          }}
+                          className="gt-pressable inline-flex min-h-[38px] items-center rounded-lg border border-amber-400/50 bg-amber-500/15 px-3 text-xs font-semibold text-amber-300 disabled:opacity-45"
+                        >
+                          {alreadyAgreed
+                            ? lang === 'id' ? 'Sepakat' : 'Agreed'
+                            : !eligibleNow
+                            ? lang === 'id' ? 'Buka Jan' : 'Opens Jan'
+                            : lang === 'id' ? 'Bosman' : 'Pre-Contract'}
+                        </button>
+                      );
+                    })()}
                     {p.clubId && p.releaseClause > 0 && onTriggerReleaseClause && (
                       <button
                         type="button"
@@ -1602,28 +1667,43 @@ export const TransfersView: React.FC<TransfersViewProps> = ({
                           >
                             <Star className="h-3.5 w-3.5" />
                           </button>
-                          {p.clubId && p.contractYears <= 1 && onSignBosman && (
-                            <button
-                              type="button"
-                              disabled={preContractIds.has(p.id)}
-                              onClick={() => {
-                                const res = onSignBosman(p.id);
-                                setActionFeedback({
-                                  ok: res.ok,
-                                  text: lang === 'id' ? res.messageId : res.messageEn,
-                                });
-                              }}
-                              className="gt-pressable inline-flex h-[30px] items-center gap-1 whitespace-nowrap rounded-md border border-amber-400/50 bg-amber-500/15 px-2.5 text-[11px] font-semibold text-amber-300 hover:bg-amber-500/25 disabled:opacity-45"
-                            >
-                              {preContractIds.has(p.id)
-                                ? lang === 'id'
-                                  ? 'Sepakat'
-                                  : 'Agreed'
-                                : lang === 'id'
-                                ? 'Bosman'
-                                : 'Pre-Contract'}
-                            </button>
-                          )}
+                          {p.clubId && p.contractYears <= 1 && onSignBosman && (() => {
+                            const alreadyAgreed = preContractIds.has(p.id);
+                            const eligibleNow = isBosmanSixMonthEligible(p, career);
+                            return (
+                              <button
+                                type="button"
+                                disabled={alreadyAgreed || !eligibleNow}
+                                title={
+                                  !eligibleNow && !alreadyAgreed
+                                    ? lang === 'id'
+                                      ? 'Pra-kontrak Bosman dibuka mulai bursa Januari (sisa ≤ 6 bulan).'
+                                      : 'Bosman pre-contract opens in January (≤ 6 months left).'
+                                    : undefined
+                                }
+                                onClick={() => {
+                                  const res = onSignBosman(p.id);
+                                  setActionFeedback({
+                                    ok: res.ok,
+                                    text: lang === 'id' ? res.messageId : res.messageEn,
+                                  });
+                                }}
+                                className="gt-pressable inline-flex h-[30px] items-center gap-1 whitespace-nowrap rounded-md border border-amber-400/50 bg-amber-500/15 px-2.5 text-[11px] font-semibold text-amber-300 hover:bg-amber-500/25 disabled:opacity-45"
+                              >
+                                {alreadyAgreed
+                                  ? lang === 'id'
+                                    ? 'Sepakat'
+                                    : 'Agreed'
+                                  : !eligibleNow
+                                  ? lang === 'id'
+                                    ? 'Buka Jan'
+                                    : 'Opens Jan'
+                                  : lang === 'id'
+                                  ? 'Bosman'
+                                  : 'Pre-Contract'}
+                              </button>
+                            );
+                          })()}
                           {p.clubId && p.releaseClause > 0 && onTriggerReleaseClause && (
                             <button
                               type="button"

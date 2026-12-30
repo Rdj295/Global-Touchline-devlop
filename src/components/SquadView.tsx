@@ -60,6 +60,7 @@ import { SquadAgePotentialScatter, TacticalRadarChart, RadarAxisItem } from './V
 import { ContractRenewalProposal, ContractRenewalResult } from '../engine/playerProfileEngine';
 import { getExpiringContractPlayers } from '../engine/recruitmentOverhaulEngine';
 import { BatchRenewalDrawer } from './recruitment/BatchRenewalDrawer';
+import { SquadMoraleRotationPanel } from './squad/SquadMoraleRotationPanel';
 
 interface SquadViewProps {
   career: CareerState;
@@ -478,6 +479,18 @@ export const SquadView: React.FC<SquadViewProps> = ({
           })}
         </div>
       </div>
+
+      {/* Squad Morale, Promises & Rotation Planner Strip */}
+      {squadTab === 'SENIOR' && (
+        <SquadMoraleRotationPanel
+          career={career}
+          lang={lang}
+          seniorPlayers={seniorPlayersAll}
+          onInspectPlayer={onInspectPlayer}
+          onOpenDynamicsTab={() => setSquadTab('DYNAMICS')}
+          onRotateSwaps={onApplyBestXI}
+        />
+      )}
 
       {/* Filter Bar (Only on Squad Table View) */}
       {squadTab === 'SENIOR' && (

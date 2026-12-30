@@ -2022,6 +2022,7 @@ export interface CareerState {
   // Garuda Touchline 2.0 / 2.1 Extensions
   schemaVersion?: number; // 2 for v2.0+ clean schema
   databaseVersion?: number; // 3 for 155-club expanded & deduplicated 2026/27 world
+  lastBuiltInDbVersion?: string; // Tracks last reconciled built-in real-player pack version (e.g. '2027.01.01')
   cups?: Record<CupCompetitionId, CupTournament>;
   managerCareer?: ManagerCareerRecord;
   preContracts?: PreContractAgreement[];

@@ -1162,6 +1162,103 @@ export const DevelopmentView: React.FC<DevelopmentViewProps> = ({
             </div>
           </div>
 
+          {/* Wonderkid Promotion Spotlight Cards */}
+          {youthPlayers.length > 0 && (() => {
+            const spotlight = [...youthPlayers]
+              .sort((a, b) => (b.dynamicPa * 1.15 + b.ca * 0.4 - b.age * 1.2) - (a.dynamicPa * 1.15 + a.ca * 0.4 - a.age * 1.2))
+              .slice(0, 3);
+            const focusLabel = (p: Player) => {
+              const focus = p.trainingFocus;
+              if (focus && focus !== 'Balanced') return focus;
+              if (p.position === 'GK') return lang === 'id' ? 'Refleks & Distribusi' : 'Reflexes & Dist.';
+              if (p.position === 'CB') return lang === 'id' ? 'Duel Udara & Posisi' : 'Aerial & Positioning';
+              if (p.position === 'LB' || p.position === 'RB') return lang === 'id' ? 'Stamina & Umpan Silang' : 'Stamina & Crossing';
+              if (p.position === 'DM' || p.position === 'CM') return lang === 'id' ? 'Umpan & Keputusan' : 'Passing & Decisions';
+              return lang === 'id' ? 'Finishing & Akselerasi' : 'Finishing & Pace';
+            };
+            return (
+              <div className="border-b border-slate-800 bg-[#0A1324] px-4 py-3">
+                <div className="mb-2 flex items-center justify-between gap-2">
+                  <div className="flex items-center gap-1.5 font-display text-[11px] font-bold uppercase tracking-wider text-amber-300">
+                    <Sparkles className="h-3.5 w-3.5" />
+                    <span>
+                      {lang === 'id' ? 'Kandidat Promosi Wonderkid & Fokus Latihan' : 'Wonderkid Promotion Cards & Training Focus'}
+                    </span>
+                  </div>
+                  <span className="font-mono text-[10px] text-slate-400">
+                    {lang === 'id' ? 'Top 3 potensi akademi' : 'Top 3 academy prospects'}
+                  </span>
+                </div>
+                <div className="grid grid-cols-1 gap-2.5 md:grid-cols-3">
+                  {spotlight.map((p) => {
+                    const scout = getPlayerScoutView(p, career);
+                    const potRange = scout.paMin === scout.paMax ? `${scout.paMin}` : `${scout.paMin}-${scout.paMax}`;
+                    const readiness = getReadinessMeta(p, lang);
+                    const wkTier = getWonderkidTier(p);
+                    const headroom = Math.max(0, p.dynamicPa - p.ca);
+                    return (
+                      <div
+                        key={`wk_${p.id}`}
+                        onClick={() => onInspectPlayer(p)}
+                        className="flex cursor-pointer flex-col justify-between gap-2 rounded-lg border border-slate-800 bg-[#0E182D] p-2.5 transition-colors hover:border-[#38BDF8]/60"
+                      >
+                        <div className="flex items-start justify-between gap-2">
+                          <div className="min-w-0">
+                            <div className="flex items-center gap-1.5">
+                              <span className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[9.5px] font-bold text-slate-200">
+                                {p.position}
+                              </span>
+                              <span className="truncate font-display text-xs font-bold text-white">
+                                {p.name}
+                              </span>
+                            </div>
+                            <div className="mt-1 flex flex-wrap items-center gap-1.5 text-[10px] text-slate-400">
+                              <span className="font-mono tabular-nums">{p.age} {lang === 'id' ? 'th' : 'y'}</span>
+                              <span>·</span>
+                              <span className="font-mono text-slate-200 tabular-nums">
+                                CA {p.ca} → <strong className="text-[#38BDF8]">PA {potRange}</strong>
+                              </span>
+                              {headroom >= 18 && (
+                                <span className="font-mono text-emerald-300 tabular-nums">+{headroom}</span>
+                              )}
+                            </div>
+                          </div>
+                          {wkTier.tier !== 'NONE' && (
+                            <span className={`shrink-0 rounded border px-1 py-0.5 text-[9px] font-bold ${wkTier.badgeClass}`}>
+                              {lang === 'id' ? wkTier.labelId : wkTier.labelEn}
+                            </span>
+                          )}
+                        </div>
+                        <div className="flex items-center justify-between gap-2 pt-0.5">
+                          <div className="min-w-0">
+                            <div className="truncate text-[10px] text-slate-400">
+                              {lang === 'id' ? 'Fokus:' : 'Focus:'}{' '}
+                              <span className="font-medium text-slate-200">{focusLabel(p)}</span>
+                            </div>
+                            <span className={`mt-1 inline-block rounded border px-1.5 py-0.5 text-[9.5px] font-semibold leading-none ${readiness.cls}`}>
+                              {readiness.label}
+                            </span>
+                          </div>
+                          <button
+                            type="button"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              onPromoteAcademy(p.id);
+                            }}
+                            className="gt-pressable inline-flex h-7 shrink-0 items-center gap-1 rounded border border-emerald-500/50 bg-emerald-500/15 px-2 font-display text-[10px] font-bold tracking-wider text-emerald-300 transition-colors hover:bg-emerald-500 hover:text-slate-950 whitespace-nowrap"
+                          >
+                            <ArrowUpRight className="h-3 w-3" />
+                            <span>{lang === 'id' ? 'Promosi' : 'Promote'}</span>
+                          </button>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            );
+          })()}
+
           {/* Youth Table */}
           <div className="w-full overflow-x-auto">
             <table className="w-full min-w-[660px] border-collapse text-xs">

@@ -464,11 +464,26 @@ export const TransferNegotiationModal: React.FC<TransferNegotiationModalProps> =
   };
 
   const handleSubmitContract = () => {
-    const bonusBonus = (goalBonus + cleanSheetBonus + appearanceFee) * 0.8;
-    const totalValueScore = offerWage + (signingBonus + agentFee) / (Math.max(1, contractYears) * 28) + bonusBonus;
     const roleDiscount =
       squadRole === 'StarPlayer' ? 0.92 : squadRole === 'ImportantPlayer' ? 0.96 : squadRole === 'ImpactSub' ? 1.08 : 1.0;
     const needed = expectedWage * roleDiscount;
+    // Cap match-bonus substitution at 18% so inflated bonuses cannot replace guaranteed weekly wages
+    const rawBonusCredit = (goalBonus + cleanSheetBonus + appearanceFee) * 0.35;
+    const cappedBonusCredit = Math.min(rawBonusCredit, needed * 0.18);
+    const signingCredit = (signingBonus + agentFee) / (Math.max(1, contractYears) * 32);
+    const totalValueScore = offerWage + signingCredit + cappedBonusCredit;
+
+    const upfrontContractCost = signingBonus + agentFee;
+    const availableFunds = Math.max(0, userClub.finances.balance) + Math.max(0, userClub.finances.transferBudget - agreedUpfront);
+    if (upfrontContractCost > 0 && upfrontContractCost > availableFunds) {
+      setAgentLog((prev) => [
+        isId
+          ? `Dana klub tidak cukup untuk bonus tanda tangan + fee agen (${formatIDR(upfrontContractCost, lang)}).`
+          : `Insufficient club funds for signing bonus + agent fee (${formatIDR(upfrontContractCost, lang)}).`,
+        ...prev,
+      ]);
+      return;
+    }
 
     if (totalValueScore >= needed * 0.95) {
       onCompleteTransfer({
@@ -503,8 +518,8 @@ export const TransferNegotiationModal: React.FC<TransferNegotiationModalProps> =
     }
     setAgentLog((prev) => [
       isId
-        ? `Agen meminta paket lebih dekat ke ${formatIDR(Math.round(needed), lang)}/mgg (atau naikkan peran skuad & bonus).`
-        : `Agent wants a package closer to ${formatIDR(Math.round(needed), lang)}/wk (or higher role & bonuses).`,
+        ? `Agen meminta gaji pokok lebih dekat ke ${formatIDR(Math.round(needed), lang)}/mgg (bonus laga dibatasi maks. 18% dari nilai gaji).`
+        : `Agent wants base wage closer to ${formatIDR(Math.round(needed), lang)}/wk (match bonuses capped at 18% of wage value).`,
       ...prev,
     ]);
     if (nextPat <= 0) setStep('COLLAPSED');

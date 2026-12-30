@@ -407,6 +407,14 @@ export function signBosmanPreContract(
       messageEn: 'Bosman pre-contracts only unlock with ≤ 6 months remaining (January window onward in the final contract year).',
     };
   }
+  if (player.isLoanedOut || Boolean(player.activeLoanId) || Boolean(player.loanedFromClubId)) {
+    return {
+      career,
+      ok: false,
+      messageId: `${player.name} sedang dalam status pinjaman aktif dan tidak bisa dinegosiasi Bosman.`,
+      messageEn: `${player.name} is currently under an active loan deal and cannot sign a Bosman pre-contract yet.`,
+    };
+  }
   const existing = career.preContracts ?? [];
   if (existing.some((pc) => pc.playerId === playerId)) {
     return {
@@ -428,6 +436,21 @@ export function signBosmanPreContract(
   }
 
   const agreedWage = Math.round(player.wageWeekly * Math.max(1.12, willingness.wageMultiplier));
+  const currentWages = Object.values(career.players)
+    .filter((p) => p.clubId === userClub.id && !p.isTrialist)
+    .reduce((sum, p) => sum + p.wageWeekly, 0);
+  const committedBosmanWages = existing
+    .filter((pc) => pc.toClubId === userClub.id)
+    .reduce((sum, pc) => sum + pc.wageWeekly, 0);
+  const remainingWageRoom = userClub.finances.wageBudgetWeekly - currentWages - committedBosmanWages;
+  if (agreedWage > Math.max(remainingWageRoom, userClub.finances.wageBudgetWeekly * 0.12)) {
+    return {
+      career,
+      ok: false,
+      messageId: `Anggaran gaji tidak cukup untuk komitmen Bosman ${player.name} (perlu ruang gaji lebih besar).`,
+      messageEn: `Insufficient wage room for ${player.name}'s Bosman pre-contract (free up weekly wages first).`,
+    };
+  }
   const newAgreement: PreContractAgreement = {
     id: `bosman_${player.id}_s${career.season + 1}`,
     playerId: player.id,

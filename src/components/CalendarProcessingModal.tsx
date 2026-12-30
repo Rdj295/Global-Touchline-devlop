@@ -182,8 +182,8 @@ export const CalendarProcessingModal: React.FC<CalendarProcessingModalProps> = (
             return;
           }
 
-          // Lightweight UI update per day so the 7-day strip, progress bar, and Stop button remain smooth
-          if (!cancelled && runningRef.current) {
+          // Batch intermediate UI updates (every 2nd day or final step) to keep skipping snappy
+          if (!cancelled && runningRef.current && (iter % 2 === 1 || iter === maxSteps - 1)) {
             setWorkingCareer(next);
             setDaysAdvanced(daysRef.current);
           }
@@ -251,6 +251,29 @@ export const CalendarProcessingModal: React.FC<CalendarProcessingModalProps> = (
   }, [nextFixture, workingCareer]);
 
   const userClub = workingCareer.clubs?.[workingCareer.userClubId];
+
+  const recentMatchweekResults = useMemo(() => {
+    if (!userClub) return [];
+    const fixtures = workingCareer.fixtures ?? [];
+    const isGlobal = Boolean(workingCareer.isGlobalWorld && userClub.worldLeagueId);
+    return fixtures
+      .filter((f) => {
+        if (!f.played || typeof f.homeGoals !== 'number' || typeof f.awayGoals !== 'number') return false;
+        if (isGlobal) return f.worldLeagueId === userClub.worldLeagueId;
+        return f.tier === userClub.tier;
+      })
+      .sort((a, b) => b.date.localeCompare(a.date) || b.week - a.week)
+      .slice(0, 4);
+  }, [workingCareer.fixtures, workingCareer.isGlobalWorld, userClub]);
+
+  const squadReadiness = useMemo(() => {
+    const players = Object.values(workingCareer.players ?? {}).filter(
+      (p) => p.clubId === workingCareer.userClubId && !p.isAcademy,
+    );
+    const unavailable = players.filter((p) => p.injuryDays > 0 || (p.suspendedMatches ?? 0) > 0).length;
+    const lowFitness = players.filter((p) => p.injuryDays === 0 && p.fitness < 78).length;
+    return { unavailable, lowFitness };
+  }, [workingCareer.players, workingCareer.userClubId]);
 
   // Build 7-day calendar strip centered on currentDate (-2 .. +4)
   const stripDays = useMemo(() => {
@@ -449,6 +472,64 @@ export const CalendarProcessingModal: React.FC<CalendarProcessingModalProps> = (
                   ? `Laga Tandang di ${opponentClub.stadium} — siap bertanding.`
                   : `Away fixture at ${opponentClub.stadium} — ready for kickoff.`}
               </p>
+              {(squadReadiness.unavailable > 0 || squadReadiness.lowFitness > 0) && (
+                <div className="mt-2.5 flex items-center justify-center gap-3 border-t border-[#10B981]/20 pt-2 text-[10px] font-medium">
+                  {squadReadiness.unavailable > 0 && (
+                    <span className="text-rose-300">
+                      {squadReadiness.unavailable}{' '}
+                      {lang === 'id' ? 'cedera/skorsing' : 'injured/suspended'}
+                    </span>
+                  )}
+                  {squadReadiness.lowFitness > 0 && (
+                    <span className="text-amber-300">
+                      {squadReadiness.lowFitness}{' '}
+                      {lang === 'id' ? 'kebugaran <78%' : 'fitness <78%'}
+                    </span>
+                  )}
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* Compact Matchweek Results Summary */}
+          {!isRunning && recentMatchweekResults.length > 0 && (
+            <div className="rounded-xl border border-slate-800 bg-[#0A1222] p-3">
+              <div className="mb-2 flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                <span>{lang === 'id' ? 'Hasil Pekan Terakhir' : 'Matchweek Summary'}</span>
+                <span className="font-mono tabular-nums text-slate-500">
+                  {lang === 'id' ? `Pekan ${recentMatchweekResults[0].week}` : `MW ${recentMatchweekResults[0].week}`}
+                </span>
+              </div>
+              <div className="divide-y divide-slate-800/60">
+                {recentMatchweekResults.map((fix) => {
+                  const home = workingCareer.clubs?.[fix.homeClubId];
+                  const away = workingCareer.clubs?.[fix.awayClubId];
+                  if (!home || !away) return null;
+                  const involvesUser =
+                    fix.homeClubId === workingCareer.userClubId ||
+                    fix.awayClubId === workingCareer.userClubId;
+                  return (
+                    <div
+                      key={fix.id}
+                      className={`grid grid-cols-[1fr_auto_1fr] items-center gap-2 py-1.5 text-[11px] ${
+                        involvesUser ? 'text-white font-semibold' : 'text-slate-300'
+                      }`}
+                    >
+                      <span className="truncate text-right">{home.shortName}</span>
+                      <span
+                        className={`rounded border px-1.5 py-0.5 font-mono text-[10px] font-bold tabular-nums ${
+                          involvesUser
+                            ? 'border-[#10B981]/50 bg-[#10B981]/15 text-[#34D399]'
+                            : 'border-slate-700 bg-[#0E172A] text-slate-200'
+                        }`}
+                      >
+                        {fix.homeGoals}-{fix.awayGoals}
+                      </span>
+                      <span className="truncate text-left">{away.shortName}</span>
+                    </div>
+                  );
+                })}
+              </div>
             </div>
           )}
 

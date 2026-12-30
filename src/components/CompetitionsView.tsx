@@ -26,6 +26,7 @@ import { ClubBadge } from './ClubBadge';
 import { LeagueLogo, NationFlag } from './MediaVisuals';
 import { CompetitionAwardsPanel } from './CompetitionAwardsPanel';
 import { RivalryTrackerPanel } from './RivalryTrackerPanel';
+import { TitleRaceTracker } from './competitions/TitleRaceTracker';
 
 interface CompetitionsViewProps {
   career: CareerState;
@@ -743,6 +744,17 @@ export const CompetitionsView: React.FC<CompetitionsViewProps> = ({
       <div className="flex flex-col gap-4">
         {/* 1. FULL STANDINGS TABLE (KLASEMEN) */}
         {selectionKind === 'LEAGUE' && subTab === 'TABLE' && (
+          <>
+          {standingsRows.length >= 2 && (
+            <TitleRaceTracker
+              standingsRows={standingsRows}
+              leagueFixtures={leagueFixtures}
+              clubs={career.clubs}
+              userClubId={career.userClubId}
+              lang={lang}
+              onInspectClub={onInspectClub}
+            />
+          )}
           <section className="flex flex-col overflow-hidden rounded-xl border border-slate-800/90 bg-[#0E172A]">
             {standingsRows.length === 0 ? (
               <div className="flex items-center justify-center p-8 text-xs text-slate-400">
@@ -923,6 +935,7 @@ export const CompetitionsView: React.FC<CompetitionsViewProps> = ({
               </>
             )}
           </section>
+          </>
         )}
 
         {/* 2. RESULTS & FIXTURES (HASIL) */}

@@ -1546,6 +1546,7 @@ export async function applyDatabasePackToCareer(
       ...career,
       clubs: nextClubs,
       players: nextPlayers,
+      lastBuiltInDbVersion: pack.isBuiltIn ? pack.version : career.lastBuiltInDbVersion,
     },
     summary: {
       clubsUpdated,
@@ -1573,6 +1574,243 @@ export function rebuildClubTacticsSafe(career: CareerState, clubId: string): Car
         tactics: buildAutoTactics(club.tactics.formation, squad),
       },
     },
+  };
+}
+
+/**
+ * Retired players and moves outside the 28 active leagues cleaned up by the 2027.01.01 pack.
+ * Normalized lowercase ASCII names without diacritics.
+ */
+const RETIRED_OR_OUT_OF_LEAGUE_2027 = new Set<string>([
+  'ivan rakitic',
+  'dries mertens',
+  'oscar',
+  'keylor navas',
+  'james rodriguez',
+  'mohamed salah',
+]);
+
+/**
+ * Non-destructive one-time reconciliation that brings existing saved careers up to the
+ * built-in 2027.01.01 real-world transfer pack without modifying players at the user's club
+ * or players involved in user-initiated transfer deals.
+ */
+export function reconcileExistingCareerWith2027Pack(
+  career: CareerState,
+  pack: DatabasePack,
+): {
+  career: CareerState;
+  changed: boolean;
+  summary: { moved: number; added: number; removed: number };
+} {
+  if (career.lastBuiltInDbVersion === pack.version) {
+    return { career, changed: false, summary: { moved: 0, added: 0, removed: 0 } };
+  }
+
+  const userClub = career.clubs[career.userClubId];
+  const userClubName = userClub?.name ?? '';
+  const protectedPlayerIds = new Set<string>();
+  const protectedNames = new Set<string>();
+
+  // Protect anyone currently at the user's club
+  for (const p of Object.values(career.players)) {
+    if (p.clubId === career.userClubId || p.loanedFromClubId === career.userClubId) {
+      protectedPlayerIds.add(p.id);
+      protectedNames.add(normalizeMediaTarget(p.name));
+    }
+  }
+  // Protect players involved in any user transfer feed activity or active pre-contract / loan
+  for (const ev of career.transferFeed ?? []) {
+    if (
+      userClubName &&
+      (ev.toClubName === userClubName || ev.fromClubName === userClubName)
+    ) {
+      if (ev.playerId) protectedPlayerIds.add(ev.playerId);
+      if (ev.playerName) protectedNames.add(normalizeMediaTarget(ev.playerName));
+    }
+  }
+  for (const pc of career.preContracts ?? []) {
+    protectedPlayerIds.add(pc.playerId);
+    protectedNames.add(normalizeMediaTarget(pc.playerName));
+  }
+  for (const al of career.activeLoans ?? []) {
+    if (al.status === 'ACTIVE') {
+      protectedPlayerIds.add(al.playerId);
+    }
+  }
+
+  const nextClubs: Record<string, Club> = { ...career.clubs };
+  const nextPlayers: Record<string, Player> = { ...career.players };
+  const dirtyClubIds = new Set<string>();
+  let moved = 0;
+  let added = 0;
+  let removed = 0;
+
+  // Index existing players by normalized name
+  const existingByNorm = new Map<string, Player[]>();
+  const rebuildIndex = () => {
+    existingByNorm.clear();
+    for (const p of Object.values(nextPlayers)) {
+      if (p.isAcademy) continue;
+      const key = normalizeMediaTarget(p.name);
+      const list = existingByNorm.get(key) ?? [];
+      list.push(p);
+      existingByNorm.set(key, list);
+    }
+  };
+  rebuildIndex();
+
+  const clearClubRefs = (clubId: string, playerId: string) => {
+    const c = nextClubs[clubId];
+    if (!c) return;
+    let touched = false;
+    if (c.tactics.slots.some((s) => s.playerId === playerId)) {
+      c.tactics = {
+        ...c.tactics,
+        slots: c.tactics.slots.map((s) => (s.playerId === playerId ? { ...s, playerId: null } : s)),
+      };
+      touched = true;
+    }
+    if (c.tactics.benchIds?.includes(playerId)) {
+      c.tactics = {
+        ...c.tactics,
+        benchIds: c.tactics.benchIds.filter((id) => id !== playerId),
+      };
+      touched = true;
+    }
+    if (Array.isArray(c.registeredPlayerIds) && c.registeredPlayerIds.includes(playerId)) {
+      c.registeredPlayerIds = c.registeredPlayerIds.filter((id) => id !== playerId);
+    }
+    if (touched) dirtyClubIds.add(clubId);
+  };
+
+  // 1. Remove confirmed retired / out-of-league players (only if unprotected & AI-owned/FA)
+  for (const [id, p] of Object.entries(nextPlayers)) {
+    if (protectedPlayerIds.has(id)) continue;
+    const norm = normalizeMediaTarget(p.name);
+    if (protectedNames.has(norm)) continue;
+    if (RETIRED_OR_OUT_OF_LEAGUE_2027.has(norm)) {
+      if (p.clubId) clearClubRefs(p.clubId, id);
+      delete nextPlayers[id];
+      removed += 1;
+    }
+  }
+  // Clean up legacy duplicate short-name "Coutinho" free agent if "Philippe Coutinho" exists
+  const coutinhoHits = Object.values(nextPlayers).filter(
+    (p) => normalizeMediaTarget(p.name) === 'coutinho' && p.clubId === null && !protectedPlayerIds.has(p.id),
+  );
+  const fullCoutinhoExists = Object.values(nextPlayers).some(
+    (p) => normalizeMediaTarget(p.name) === 'philippe coutinho',
+  );
+  if (fullCoutinhoExists) {
+    for (const dup of coutinhoHits) {
+      delete nextPlayers[dup.id];
+      removed += 1;
+    }
+  }
+  rebuildIndex();
+
+  // Track used shirt numbers per club
+  const usedNumbersByClub = new Map<string, Set<number>>();
+  const getUsedNumbers = (clubId: string): Set<number> => {
+    let set = usedNumbersByClub.get(clubId);
+    if (!set) {
+      set = new Set<number>();
+      for (const p of Object.values(nextPlayers)) {
+        if (p.clubId === clubId && p.shirtNumber > 0) set.add(p.shirtNumber);
+      }
+      usedNumbersByClub.set(clubId, set);
+    }
+    return set;
+  };
+
+  // 2. Reconcile verified pack players: add missing club players / FAs & correct AI club placements
+  const aliases = pack.clubAliases ?? {};
+  for (const entry of pack.players) {
+    const norm = normalizeMediaTarget(entry.name);
+    if (!norm || protectedNames.has(norm)) continue;
+    const isFa = isFreeAgentEntry(entry);
+    const existingList = existingByNorm.get(norm) ?? [];
+
+    if (isFa) {
+      if (existingList.length === 0) {
+        const fa = materializeFreeAgentPlayer(entry, career.season);
+        nextPlayers[fa.id] = fa;
+        existingByNorm.set(norm, [fa]);
+        added += 1;
+      }
+      continue;
+    }
+
+    const destClubId =
+      entry.clubId && nextClubs[entry.clubId]
+        ? entry.clubId
+        : matchClubToSeed(entry.clubId ?? '', entry.clubName ?? '', aliases).clubId;
+    if (!destClubId || !nextClubs[destClubId]) continue;
+    if (destClubId === career.userClubId) continue;
+
+    if (existingList.length === 0) {
+      const destClub = nextClubs[destClubId];
+      const created = materializeNewPlayer(entry, destClub, getUsedNumbers(destClubId), career.season);
+      nextPlayers[created.id] = created;
+      existingByNorm.set(norm, [created]);
+      dirtyClubIds.add(destClubId);
+      added += 1;
+    } else if (existingList.length === 1) {
+      // Only auto-move unambiguous unique-name players currently at AI clubs or Free Agents
+      const existing = existingList[0];
+      if (
+        !protectedPlayerIds.has(existing.id) &&
+        existing.clubId !== destClubId &&
+        existing.clubId !== career.userClubId &&
+        existing.isRealDatabasePlayer
+      ) {
+        const oldClubId = existing.clubId;
+        if (oldClubId) {
+          const oldClubCount = Object.values(nextPlayers).filter(
+            (p) => p.clubId === oldClubId && !p.isAcademy,
+          ).length;
+          if (oldClubCount <= 11) continue; // Keep every AI club >= 11 players
+          clearClubRefs(oldClubId, existing.id);
+        }
+        const destClub = nextClubs[destClubId];
+        existing.clubId = destClubId;
+        existing.shirtNumber = pickUniqueShirtNumber(getUsedNumbers(destClubId), entry.shirtNumber || existing.shirtNumber);
+        existing.contractYears = Math.max(1, existing.contractYears || 2);
+        existing.isForeign =
+          existing.nationality.toLowerCase() !== getLeagueNationLabel(destClub).toLowerCase();
+        existing.transferListed = false;
+        existing.loanListed = false;
+        dirtyClubIds.add(destClubId);
+        moved += 1;
+      }
+    }
+  }
+
+  // Rebuild tactics safely for touched AI clubs
+  for (const clubId of dirtyClubIds) {
+    if (clubId === career.userClubId) continue;
+    const club = nextClubs[clubId];
+    if (!club) continue;
+    const squad = Object.values(nextPlayers).filter((p) => p.clubId === clubId && !p.isLoanedOut && !p.isAcademy);
+    if (squad.length >= 11) {
+      nextClubs[clubId] = {
+        ...club,
+        tactics: buildAutoTactics(club.tactics.formation, squad),
+      };
+    }
+  }
+
+  const changed = moved > 0 || added > 0 || removed > 0;
+  return {
+    career: {
+      ...career,
+      clubs: nextClubs,
+      players: nextPlayers,
+      lastBuiltInDbVersion: pack.version,
+    },
+    changed,
+    summary: { moved, added, removed },
   };
 }
 

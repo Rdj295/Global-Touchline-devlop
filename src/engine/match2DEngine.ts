@@ -2731,416 +2731,493 @@ export class Match2DEngine {
     return true;
   }
 
-  private evaluateAssistantAndAutoSub(forceMedicalCheck = false) {
+  public runAutoSubPass(options?: { forceEnableForSkip?: boolean; isHalfTime?: boolean }): number {
+    return this.evaluateAssistantAndAutoSub(true, options);
+  }
+
+  private evaluateAssistantAndAutoSub(
+    forceMedicalCheck = false,
+    options?: { forceEnableForSkip?: boolean; isHalfTime?: boolean },
+  ): number {
+    const isHalfTime = Boolean(options?.isHalfTime || this.phase === 'HALF_TIME');
+    const forceEnableForSkip = Boolean(options?.forceEnableForSkip);
     const min = this.getMinute();
     const side = this.userSide;
-    const subsUsed = side === 'home' ? this.homeSubsUsed : this.awaySubsUsed;
     const benchIds = side === 'home' ? this.homeBenchIds : this.awayBenchIds;
-    const maxSubs = this.getMaxSubs();
-    if (subsUsed >= maxSubs || benchIds.length === 0) return;
+    const maxSubs = this.getMaxSubs(side);
+    const maxWindows = this.getMaxSubWindows();
+    if (benchIds.length === 0) return 0;
 
     const cfg: AutoSubConfig = { ...DEFAULT_AUTO_SUB_CONFIG, ...this.autoSubConfig };
-    const allTeamPlayers = this.simPlayers.filter((p) => p.side === side && !p.redCard);
-    const hasActiveInjury = allTeamPlayers.some(
+    const effectiveEnabled = cfg.enabled || forceEnableForSkip;
+    const allTeamPlayersInit = this.simPlayers.filter((p) => p.side === side && !p.redCard);
+    const hasActiveInjury = allTeamPlayersInit.some(
       (p) => p.injurySeverity === 'SEVERE' || p.injurySeverity === 'KNOCK',
     );
-    if (!forceMedicalCheck && !hasActiveInjury && (min < 25 || min - this.lastAssistantEvalMinute < 2)) return;
-    if (!forceMedicalCheck && min >= 25 && min - this.lastAssistantEvalMinute >= 2) {
+    if (
+      !forceMedicalCheck &&
+      !isHalfTime &&
+      !hasActiveInjury &&
+      (min < 25 || min - this.lastAssistantEvalMinute < 2)
+    ) {
+      return 0;
+    }
+    if (!forceMedicalCheck && !isHalfTime && min >= 25 && min - this.lastAssistantEvalMinute >= 2) {
       this.lastAssistantEvalMinute = min;
     }
 
-    const teamPlayers = allTeamPlayers.filter((p) => p.position !== 'GK');
-    const maxAllowedSubs = Math.min(maxSubs, this.fixture.isPreSeason ? Math.max(cfg.maxAutoSubs, 6) : cfg.maxAutoSubs);
-    const canAutoSubAny = cfg.enabled && subsUsed < maxAllowedSubs;
-    const reserveSlotActive = Boolean(cfg.preserveSubWindowForLate) && min < 75 && maxAllowedSubs >= 2;
-    const canAutoSubNonUrgent = canAutoSubAny && (!reserveSlotActive || subsUsed < maxAllowedSubs - 1);
+    const attemptedOutIds = new Set<string>();
+    const attemptedAdviceKeys = new Set<string>();
+    let madeCount = 0;
 
-    const userGoals = side === 'home' ? this.homeGoals : this.awayGoals;
-    const oppGoals = side === 'home' ? this.awayGoals : this.homeGoals;
-    const scoreDiff = userGoals - oppGoals;
-    const youthMaxAge = cfg.youthMaxAge ?? 21;
+    // Batch up to 3 eligible auto-subs in one window pass so auto-sub can use all 5 subs within 3 FIFA windows!
+    const maxBatch = effectiveEnabled ? 3 : 1;
+    for (let batchIdx = 0; batchIdx < maxBatch; batchIdx++) {
+      const subsUsed = side === 'home' ? this.homeSubsUsed : this.awaySubsUsed;
+      const windowsUsed = side === 'home' ? this.homeSubWindowsUsed : this.awaySubWindowsUsed;
+      const lastWinMin = side === 'home' ? this.homeLastSubWindowMinute : this.awayLastSubWindowMinute;
+      const isInPlay = this.phase === 'FIRST_HALF' || this.phase === 'SECOND_HALF';
+      const sameWindow = Math.abs(min - lastWinMin) <= 1;
+      const hasRegularWindow = !isInPlay || sameWindow || windowsUsed < maxWindows;
+      const canConcussionNow = this.canMakeConcussionSub(side);
 
-    const handleRecommendation = (
-      triggerKey: string,
-      trigger: AssistantAdvice['trigger'],
-      priority: 'high' | 'medium',
-      outP: SimPlayer,
-      inP: Player,
-      headlineId: string,
-      headlineEn: string,
-      detailId: string,
-      detailEn: string,
-      ruleEnabled: boolean,
-      suggestedMentality?: Mentality,
-      isUrgentEmergency = false,
-    ): boolean => {
-      if (this.dismissedAdviceKeys.has(triggerKey)) return false;
-      if (this.assistantAdvice.some((a) => `${a.trigger}:${a.outPlayerId ?? 'team'}` === triggerKey)) return false;
+      if ((subsUsed >= maxSubs || !hasRegularWindow) && !canConcussionNow) break;
+      const curBenchIds = side === 'home' ? this.homeBenchIds : this.awayBenchIds;
+      if (curBenchIds.length === 0) break;
 
-      const allowAutoNow = isUrgentEmergency ? canAutoSubAny : canAutoSubNonUrgent;
-      if (allowAutoNow && ruleEnabled) {
-        const ok = this.makeSubstitution(side, outP.id, inP.id);
-        if (ok) {
-          if (inP.age <= youthMaxAge) {
-            this.userYouthSubsMade += 1;
-          }
-          if (suggestedMentality) {
-            const t = side === 'home' ? this.homeTactics : this.awayTactics;
-            t.teamInstructions.mentality = suggestedMentality;
-            this.updateSideTactics(side, t);
-          }
-          this.dismissedAdviceKeys.add(triggerKey);
-          this.pushEvent({
-            type: 'Tactic',
-            clubId: side === 'home' ? this.homeClub.id : this.awayClub.id,
-            textId: `Auto-Sub Asisten (${headlineId}): ${inP.name} masuk menggantikan ${outP.name}.`,
-            textEn: `Assistant Auto-Sub (${headlineEn}): ${inP.name} replaces ${outP.name}.`,
-          });
-          return true;
-        }
-      }
-
-      this.assistantAdvice.unshift({
-        id: `adv_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
-        minute: min,
-        trigger,
-        priority,
-        headlineId,
-        headlineEn,
-        detailId,
-        detailEn,
-        outPlayerId: outP.id,
-        inPlayerId: inP.id,
-        suggestedMentality,
-      });
-      if (this.assistantAdvice.length > 3) this.assistantAdvice.length = 3;
-      return true;
-    };
-
-    // 0. PRIORITY #1 — Urgent Medical / Injury Trigger (active from minute 1, bypasses slot reserve)
-    const injuredPlayer = [...allTeamPlayers]
-      .filter((p) => p.injurySeverity === 'SEVERE' || p.injurySeverity === 'KNOCK')
-      .sort((a, b) => {
-        const sevA = a.injurySeverity === 'SEVERE' ? 0 : 1;
-        const sevB = b.injurySeverity === 'SEVERE' ? 0 : 1;
-        if (sevA !== sevB) return sevA - sevB;
-        return a.injuryHealth - b.injuryHealth;
-      })[0];
-
-    if (injuredPlayer) {
-      const replacement = this.pickBestBenchReplacement(
-        side,
-        injuredPlayer.position,
-        undefined,
-        injuredPlayer.position === 'GK',
+      const allTeamPlayers = this.simPlayers.filter((p) => p.side === side && !p.redCard);
+      const teamPlayers = allTeamPlayers.filter((p) => p.position !== 'GK' && !attemptedOutIds.has(p.id));
+      const maxAllowedSubs = Math.min(
+        maxSubs,
+        this.fixture.isPreSeason ? Math.max(cfg.maxAutoSubs, 6) : cfg.maxAutoSubs,
       );
-      if (replacement) {
-        const isSevere = injuredPlayer.injurySeverity === 'SEVERE';
-        const lblId = injuredPlayer.injuryLabelId ?? (isSevere ? 'Cedera Serius' : 'Benturan');
-        const lblEn = injuredPlayer.injuryLabelEn ?? (isSevere ? 'Severe Injury' : 'Knock');
-        const key = `INJURY:${injuredPlayer.id}:${injuredPlayer.injurySeverity}`;
-        const autoEligible = (cfg.subOnInjury ?? true) && (isSevere || injuredPlayer.injuryHealth < 46);
-        const handled = handleRecommendation(
-          key,
-          'INJURY',
-          'high',
-          injuredPlayer,
-          replacement,
-          isSevere
-            ? `Darurat Medis · ${lblId} (${Math.round(injuredPlayer.injuryHealth)}%)`
-            : `Cedera Ringan · ${lblId} (${Math.round(injuredPlayer.injuryHealth)}%)`,
-          isSevere
-            ? `Urgent Injury · ${lblEn} (${Math.round(injuredPlayer.injuryHealth)}%)`
-            : `Knock Alert · ${lblEn} (${Math.round(injuredPlayer.injuryHealth)}%)`,
-          isSevere
-            ? `${injuredPlayer.name} mengalami ${lblId.toLowerCase()} (kecepatan -30%). Segera ganti dengan ${replacement.name}.`
-            : `${injuredPlayer.name} menahan ${lblId.toLowerCase()} (kondisi ${Math.round(injuredPlayer.injuryHealth)}%). Pertimbangkan ganti dengan ${replacement.name}.`,
-          isSevere
-            ? `${injuredPlayer.name} picked up a ${lblEn.toLowerCase()} (-30% pace). Substitute immediately with ${replacement.name}.`
-            : `${injuredPlayer.name} is carrying a ${lblEn.toLowerCase()} (${Math.round(injuredPlayer.injuryHealth)}% health). Consider bringing on ${replacement.name}.`,
-          autoEligible,
-          undefined,
-          true,
-        );
-        if (handled) return;
-      }
-    }
+      const canAutoSubRegular = effectiveEnabled && subsUsed < maxAllowedSubs && hasRegularWindow;
+      const reserveSlotActive =
+        Boolean(cfg.preserveSubWindowForLate) && !isHalfTime && min < 75 && maxAllowedSubs >= 2;
+      const canAutoSubNonUrgent = canAutoSubRegular && (!reserveSlotActive || subsUsed < maxAllowedSubs - 1);
 
-    if (min < 25) return;
+      const userGoals = side === 'home' ? this.homeGoals : this.awayGoals;
+      const oppGoals = side === 'home' ? this.awayGoals : this.homeGoals;
+      const scoreDiff = userGoals - oppGoals;
+      const youthMaxAge = cfg.youthMaxAge ?? 21;
 
-    // 1. Red Card Risk: Yellow carded defender/DM or tackleHarder player
-    const tactics = side === 'home' ? this.homeTactics : this.awayTactics;
-    const activePhil = getPhilosophyById(tactics.activePhilosophyId ?? 'positional_modern');
-    const philTagId = activePhil ? ` (${activePhil.nameId})` : '';
-    const philTagEn = activePhil ? ` (${activePhil.nameEn})` : '';
+      const handleRecommendation = (
+        triggerKey: string,
+        trigger: AssistantAdvice['trigger'],
+        priority: 'high' | 'medium',
+        outP: SimPlayer,
+        inP: Player,
+        headlineId: string,
+        headlineEn: string,
+        detailId: string,
+        detailEn: string,
+        ruleEnabled: boolean,
+        suggestedMentality?: Mentality,
+        isUrgentEmergency = false,
+      ): 'SUBBED' | 'ADVICED' | 'SKIP' => {
+        if (this.dismissedAdviceKeys.has(triggerKey) || attemptedAdviceKeys.has(triggerKey)) return 'SKIP';
 
-    const yellowMin = cfg.preset === 'PROTECT_LEAD' ? 40 : 46;
-    const yellowRisk = teamPlayers.find(
-      (p) =>
-        p.yellowCard &&
-        (p.instructions.tackleHarder ||
-          tactics.teamInstructions.getStuckIn ||
-          p.position === 'CB' ||
-          p.position === 'DM' ||
-          cfg.preset === 'PROTECT_LEAD') &&
-        min >= yellowMin,
-    );
-    if (yellowRisk) {
-      const replacement = this.pickBestBenchReplacement(side, yellowRisk.position, undefined, false, {
-        preferDefensiveSolidity: cfg.preset === 'PROTECT_LEAD',
-      });
-      if (replacement) {
-        const handled = handleRecommendation(
-          `YELLOW_CARD:${yellowRisk.id}`,
-          'YELLOW_CARD',
-          'high',
-          yellowRisk,
-          replacement,
-          'Risiko Kartu Merah',
-          'Red Card Risk',
-          `${yellowRisk.name} sudah mengantongi kartu kuning dan rawan kartu kedua${philTagId}. Ganti dengan ${replacement.name}?`,
-          `${yellowRisk.name} is on a yellow card and risks a dismissal${philTagEn}. Replace with ${replacement.name}?`,
-          cfg.protectYellowCard,
-          undefined,
-          true,
-        );
-        if (handled) return;
-      }
-    }
+        const concussionAllowed =
+          outP.injurySeverity === 'SEVERE' && this.canMakeConcussionSub(side, outP.id);
+        const allowAutoNow =
+          (isUrgentEmergency ? canAutoSubRegular || (effectiveEnabled && concussionAllowed) : canAutoSubNonUrgent) &&
+          ruleEnabled;
 
-    // 2. Fatigue Trigger: Stamina drops below threshold (< 65% from min 58+, philosophy-aware urgency for Pressing styles)
-    const philPressFatigueBonus = activePhil?.category === 'Pressing' ? 4 : 0;
-    const baseFatigueFloor = min >= 58 ? Math.max(65, cfg.fatigueThreshold) : cfg.fatigueThreshold;
-    const tiredThreshold = Math.min(76, baseFatigueFloor + philPressFatigueBonus);
-    const tiredPlayer = [...teamPlayers]
-      .filter((p) => p.stamina < tiredThreshold)
-      .sort((a, b) => a.stamina - b.stamina)[0];
-    if (tiredPlayer) {
-      const preferYouthHere = Boolean(cfg.preferYouthOnFatigue) && scoreDiff >= 0;
-      const replacement = this.pickBestBenchReplacement(side, tiredPlayer.position, undefined, false, {
-        preferYouthMaxAge: preferYouthHere ? youthMaxAge : undefined,
-      });
-      if (replacement) {
-        const youthTag = replacement.age <= youthMaxAge ? ` (U-${youthMaxAge})` : '';
-        const philReasonId =
-          activePhil?.category === 'Pressing'
-            ? 'agar intensitas pressing tetap terjaga'
-            : activePhil?.category === 'Possession'
-            ? 'agar sirkulasi umpan tetap tajam'
-            : 'untuk mencegah risiko cedera otot';
-        const philReasonEn =
-          activePhil?.category === 'Pressing'
-            ? 'to sustain high-press intensity'
-            : activePhil?.category === 'Possession'
-            ? 'to keep passing circulation crisp'
-            : 'to prevent muscle strain risk';
-        const handled = handleRecommendation(
-          `FATIGUE:${tiredPlayer.id}`,
-          'FATIGUE',
-          tiredPlayer.stamina < tiredThreshold - 8 ? 'high' : 'medium',
-          tiredPlayer,
-          replacement,
-          `Kelelahan (${Math.round(tiredPlayer.stamina)}%)`,
-          `Fatigue Alert (${Math.round(tiredPlayer.stamina)}%)`,
-          `Stamina ${tiredPlayer.name} turun ke ${Math.round(tiredPlayer.stamina)}%. Masukkan ${replacement.name}${youthTag} ${philReasonId}.`,
-          `${tiredPlayer.name}'s stamina is down to ${Math.round(tiredPlayer.stamina)}%. Bring on ${replacement.name}${youthTag} ${philReasonEn}.`,
-          cfg.subOnFatigue,
-        );
-        if (handled) return;
-      }
-    }
-
-    // 3. Scoreline Adaptation (anchored to Manager's Coaching Philosophy)
-    const chaseMin = cfg.chaseGoalMinute ?? 65;
-    const lockMin = cfg.lockLeadMinute ?? 76;
-    const shouldChase =
-      (min >= chaseMin && scoreDiff < 0) ||
-      (cfg.preset === 'CHASE_GOALS' && scoreDiff === 0 && min >= Math.min(78, chaseMin + 10));
-
-    if (shouldChase && !this.dismissedAdviceKeys.has('SCORELINE:chase')) {
-      const subOut = [...teamPlayers]
-        .filter((p) => p.position === 'DM' || p.position === 'CM' || p.position === 'LB' || p.position === 'RB')
-        .sort((a, b) => a.stamina - b.stamina)[0];
-      const attackerIn = this.pickBestBenchReplacement(side, 'ST', 'FWD', false, {
-        preferAttackingImpact: true,
-      });
-      if (subOut && attackerIn) {
-        const nextMentality: Mentality | undefined =
-          activePhil?.category === 'Transition'
-            ? tactics.teamInstructions.mentality !== 'Positive'
-              ? 'Positive'
-              : undefined
-            : tactics.teamInstructions.mentality !== 'Attacking'
-            ? 'Attacking'
-            : undefined;
-        const handled = handleRecommendation(
-          'SCORELINE:chase',
-          'SCORELINE',
-          'high',
-          subOut,
-          attackerIn,
-          `Kejar Gol${philTagId}`,
-          `Chase Goal${philTagEn}`,
-          `Butuh gol di menit ${min}'${philTagId}. Masukkan ${attackerIn.name} ganti ${subOut.name}${nextMentality ? ` & naikkan mentalitas ${nextMentality}` : ''}.`,
-          `Chasing a goal at ${min}'${philTagEn}. Bring on ${attackerIn.name} for ${subOut.name}${nextMentality ? ` & switch to ${nextMentality}` : ''}.`,
-          cfg.adaptToScoreline,
-          nextMentality,
-          true,
-        );
-        if (handled) return;
-      }
-    } else if (min >= lockMin && scoreDiff === 1 && !this.dismissedAdviceKeys.has('SCORELINE:protect')) {
-      const subOut = [...teamPlayers]
-        .filter((p) => p.position === 'AM' || p.position === 'LW' || p.position === 'RW' || p.position === 'ST')
-        .sort((a, b) => a.stamina - b.stamina)[0];
-      const defIn = this.pickBestBenchReplacement(side, 'DM', 'DEF', false, {
-        preferDefensiveSolidity: true,
-      });
-      if (subOut && defIn) {
-        const nextMentality: Mentality | undefined =
-          activePhil?.category === 'Possession'
-            ? tactics.teamInstructions.mentality !== 'Balanced'
-              ? 'Balanced'
-              : undefined
-            : tactics.teamInstructions.mentality !== 'Defensive' &&
-              tactics.teamInstructions.mentality !== 'Very Defensive'
-            ? 'Defensive'
-            : undefined;
-        const handled = handleRecommendation(
-          'SCORELINE:protect',
-          'SCORELINE',
-          'medium',
-          subOut,
-          defIn,
-          `Amankan Keunggulan${philTagId}`,
-          `Protect Lead${philTagEn}`,
-          `Unggul tipis di menit ${min}'${philTagId}. Masukkan ${defIn.name} ganti ${subOut.name} untuk jaga struktur tim.`,
-          `Protecting a slim lead at ${min}'${philTagEn}. Bring on ${defIn.name} for ${subOut.name} to keep structural control.`,
-          cfg.adaptToScoreline,
-          nextMentality,
-          true,
-        );
-        if (handled) return;
-      }
-    }
-
-    // 4. Youth Development Policy (Give match minutes to U-21 / U-23 bench prospects)
-    const youthPolicy = cfg.youthPolicy ?? 'OFF';
-    const youthMinTarget = cfg.youthTriggerMinute ?? 70;
-    const youthQuota = cfg.youthMinSubs ?? 1;
-    const youthWindowMet =
-      youthPolicy === 'COMFORTABLE_LEAD'
-        ? min >= youthMinTarget && scoreDiff >= 2
-        : youthPolicy === 'ALWAYS_AFTER_MIN'
-        ? (min >= youthMinTarget && scoreDiff >= 1) ||
-          (min >= Math.min(82, youthMinTarget + 8) && scoreDiff >= 0)
-        : false;
-
-    if (youthWindowMet && this.userYouthSubsMade < youthQuota) {
-      // Find the best available youth prospect on the bench
-      const youthBench = benchIds
-        .map((id) => this.allPlayers[id])
-        .filter((p): p is Player => Boolean(p) && p.position !== 'GK' && p.age <= youthMaxAge && p.injuryDays === 0)
-        .sort((a, b) => b.dynamicPa + b.ca * 0.4 - (a.dynamicPa + a.ca * 0.4));
-
-      const prospect = youthBench[0];
-      if (prospect) {
-        // Pick the best senior/tired outfielder in a matching or adjacent position (avoid subbing out another youth)
-        const candidatesOut = [...teamPlayers]
-          .filter((sp) => {
-            const meta = this.allPlayers[sp.id];
-            return !meta || meta.age > youthMaxAge;
-          })
-          .sort((a, b) => {
-            const suitA = getPositionSuitability(prospect.position, prospect.secondaryPositions, a.position);
-            const suitB = getPositionSuitability(prospect.position, prospect.secondaryPositions, b.position);
-            const scoreA = suitA * 55 + (100 - a.stamina) * 0.7;
-            const scoreB = suitB * 55 + (100 - b.stamina) * 0.7;
-            return scoreB - scoreA;
-          });
-        const outTarget = candidatesOut[0];
-        if (outTarget) {
-          const handled = handleRecommendation(
-            `YOUTH_DEV:${prospect.id}`,
-            'YOUTH_DEV',
-            'medium',
-            outTarget,
-            prospect,
-            `Menit Pemain Muda (U-${youthMaxAge})`,
-            `Youth Minutes (U-${youthMaxAge})`,
-            `Beri jam terbang untuk talenta muda ${prospect.name} (${prospect.age} th · PA ${prospect.dynamicPa}) menggantikan ${outTarget.name}.`,
-            `Give match experience to ${prospect.name} (age ${prospect.age} · PA ${prospect.dynamicPa}) in place of ${outTarget.name}.`,
-            true,
-          );
-          if (handled) return;
+        if (allowAutoNow) {
+          attemptedOutIds.add(outP.id);
+          attemptedAdviceKeys.add(triggerKey);
+          const ok = this.makeSubstitution(side, outP.id, inP.id, concussionAllowed);
+          if (ok) {
+            madeCount += 1;
+            if (inP.age <= youthMaxAge) {
+              this.userYouthSubsMade += 1;
+            }
+            if (suggestedMentality) {
+              const t = side === 'home' ? this.homeTactics : this.awayTactics;
+              t.teamInstructions.mentality = suggestedMentality;
+              this.updateSideTactics(side, t);
+            }
+            this.dismissedAdviceKeys.add(triggerKey);
+            this.pushEvent({
+              type: 'Tactic',
+              clubId: side === 'home' ? this.homeClub.id : this.awayClub.id,
+              textId: `Auto-Sub Asisten (${headlineId}): ${inP.name} masuk menggantikan ${outP.name}.`,
+              textEn: `Assistant Auto-Sub (${headlineEn}): ${inP.name} replaces ${outP.name}.`,
+            });
+            return 'SUBBED';
+          }
+          // MakeSubstitution failed (e.g., no window left); continue checking others instead of stalling
+          return 'SKIP';
         }
-      }
-    }
 
-    // 5. Rest Key Star / Veteran Players when comfortably ahead (>= 2 goals)
-    const restStarMin = cfg.preset === 'HEAVY_ROTATION' ? 62 : 66;
-    if (cfg.protectStarPlayers && scoreDiff >= 2 && min >= restStarMin) {
-      const starToRest = [...teamPlayers]
-        .filter((sp) => {
-          const meta = this.allPlayers[sp.id];
-          if (!meta) return false;
-          return sp.stamina < 80 && (meta.ca >= 68 || meta.age >= 30);
-        })
+        // Only push advice card when we didn't already show one for this exact trigger & player
+        if (
+          !this.assistantAdvice.some((a) => a.trigger === trigger && a.outPlayerId === outP.id)
+        ) {
+          this.assistantAdvice.unshift({
+            id: `adv_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
+            minute: min,
+            trigger,
+            priority,
+            headlineId,
+            headlineEn,
+            detailId,
+            detailEn,
+            outPlayerId: outP.id,
+            inPlayerId: inP.id,
+            suggestedMentality,
+          });
+          if (this.assistantAdvice.length > 3) this.assistantAdvice.length = 3;
+        }
+        attemptedAdviceKeys.add(triggerKey);
+        return 'ADVICED';
+      };
+
+      let stepResult: 'SUBBED' | 'ADVICED' | 'SKIP' = 'SKIP';
+
+      // 0. PRIORITY #1 — Urgent Medical / Injury Trigger (active from minute 1, bypasses slot reserve)
+      const injuredPlayer = [...allTeamPlayers]
+        .filter(
+          (p) =>
+            !attemptedOutIds.has(p.id) &&
+            (p.injurySeverity === 'SEVERE' || p.injurySeverity === 'KNOCK'),
+        )
         .sort((a, b) => {
-          const caA = this.allPlayers[a.id]?.ca ?? 60;
-          const caB = this.allPlayers[b.id]?.ca ?? 60;
-          return caB + (100 - b.stamina) * 0.5 - (caA + (100 - a.stamina) * 0.5);
+          const sevA = a.injurySeverity === 'SEVERE' ? 0 : 1;
+          const sevB = b.injurySeverity === 'SEVERE' ? 0 : 1;
+          if (sevA !== sevB) return sevA - sevB;
+          return a.injuryHealth - b.injuryHealth;
         })[0];
 
-      if (starToRest) {
-        const replacement = this.pickBestBenchReplacement(side, starToRest.position, undefined, false, {
-          preferYouthMaxAge: cfg.preferYouthOnFatigue ? youthMaxAge : undefined,
-        });
+      if (injuredPlayer) {
+        const replacement = this.pickBestBenchReplacement(
+          side,
+          injuredPlayer.position,
+          undefined,
+          injuredPlayer.position === 'GK',
+        );
         if (replacement) {
-          const handled = handleRecommendation(
-            `REST_STAR:${starToRest.id}`,
-            'REST_STAR',
-            'medium',
-            starToRest,
+          const isSevere = injuredPlayer.injurySeverity === 'SEVERE';
+          const lblId = injuredPlayer.injuryLabelId ?? (isSevere ? 'Cedera Serius' : 'Benturan');
+          const lblEn = injuredPlayer.injuryLabelEn ?? (isSevere ? 'Severe Injury' : 'Knock');
+          const key = `INJURY:${injuredPlayer.id}:${injuredPlayer.injurySeverity}`;
+          const autoEligible =
+            (cfg.subOnInjury ?? true) && (isSevere || isHalfTime || injuredPlayer.injuryHealth < 52);
+          stepResult = handleRecommendation(
+            key,
+            'INJURY',
+            'high',
+            injuredPlayer,
             replacement,
-            'Istirahatkan Pemain Inti',
-            'Rest Key Player',
-            `Tim unggul nyaman (+${scoreDiff}). Istirahatkan ${starToRest.name} (${Math.round(starToRest.stamina)}% stamina) dan masukkan ${replacement.name}.`,
-            `Comfortable +${scoreDiff} lead. Rest ${starToRest.name} (${Math.round(starToRest.stamina)}% stamina) and bring on ${replacement.name}.`,
+            isSevere
+              ? `Darurat Medis · ${lblId} (${Math.round(injuredPlayer.injuryHealth)}%)`
+              : `Cedera Ringan · ${lblId} (${Math.round(injuredPlayer.injuryHealth)}%)`,
+            isSevere
+              ? `Urgent Injury · ${lblEn} (${Math.round(injuredPlayer.injuryHealth)}%)`
+              : `Knock Alert · ${lblEn} (${Math.round(injuredPlayer.injuryHealth)}%)`,
+            isSevere
+              ? `${injuredPlayer.name} mengalami ${lblId.toLowerCase()} (kecepatan -30%). Segera ganti dengan ${replacement.name}.`
+              : `${injuredPlayer.name} menahan ${lblId.toLowerCase()} (kondisi ${Math.round(injuredPlayer.injuryHealth)}%). Pertimbangkan ganti dengan ${replacement.name}.`,
+            isSevere
+              ? `${injuredPlayer.name} picked up a ${lblEn.toLowerCase()} (-30% pace). Substitute immediately with ${replacement.name}.`
+              : `${injuredPlayer.name} is carrying a ${lblEn.toLowerCase()} (${Math.round(injuredPlayer.injuryHealth)}% health). Consider bringing on ${replacement.name}.`,
+            autoEligible,
+            undefined,
             true,
           );
-          if (handled) return;
+          if (stepResult === 'SUBBED') continue;
+          if (!effectiveEnabled && stepResult === 'ADVICED') return madeCount;
         }
       }
-    }
 
-    // 6. Poor Performance Trigger (Minute >= 55 or 50 under CHASE_GOALS)
-    const poorMin = cfg.preset === 'CHASE_GOALS' ? 50 : 55;
-    const ratingCut = this.assistantTacticalRating >= 75 ? 6.1 : 5.9;
-    if (min >= poorMin) {
-      const struggling = [...teamPlayers]
-        .filter((p) => p.rating < ratingCut && p.minutesPlayed >= 35)
-        .sort((a, b) => a.rating - b.rating)[0];
-      if (struggling) {
-        const replacement = this.pickBestBenchReplacement(side, struggling.position, undefined, false, {
-          preferAttackingImpact: cfg.preset === 'CHASE_GOALS',
+      if (!isHalfTime && min < 25) break;
+
+      // 1. Red Card Risk: Yellow carded defender/DM or tackleHarder player
+      const tactics = side === 'home' ? this.homeTactics : this.awayTactics;
+      const activePhil = getPhilosophyById(tactics.activePhilosophyId ?? 'positional_modern');
+      const philTagId = activePhil ? ` (${activePhil.nameId})` : '';
+      const philTagEn = activePhil ? ` (${activePhil.nameEn})` : '';
+
+      const yellowMin = cfg.preset === 'PROTECT_LEAD' ? 40 : 45;
+      const yellowRisk = teamPlayers.find(
+        (p) =>
+          p.yellowCard &&
+          (p.instructions.tackleHarder ||
+            tactics.teamInstructions.getStuckIn ||
+            p.position === 'CB' ||
+            p.position === 'DM' ||
+            cfg.preset === 'PROTECT_LEAD') &&
+          (isHalfTime || min >= yellowMin),
+      );
+      if (yellowRisk) {
+        const replacement = this.pickBestBenchReplacement(side, yellowRisk.position, undefined, false, {
+          preferDefensiveSolidity: cfg.preset === 'PROTECT_LEAD',
         });
         if (replacement) {
-          handleRecommendation(
-            `POOR_RATING:${struggling.id}`,
-            'POOR_RATING',
-            'medium',
-            struggling,
+          stepResult = handleRecommendation(
+            `YELLOW_CARD:${yellowRisk.id}`,
+            'YELLOW_CARD',
+            'high',
+            yellowRisk,
             replacement,
-            `Performa Menurun (${struggling.rating.toFixed(1)})`,
-            `Underperforming (${struggling.rating.toFixed(1)})`,
-            `${struggling.name} tampil di bawah standar (rating ${struggling.rating.toFixed(1)}). Pertimbangkan ${replacement.name}.`,
-            `${struggling.name} is struggling (rating ${struggling.rating.toFixed(1)}). Consider bringing on ${replacement.name}.`,
-            cfg.subPoorPerformance,
+            'Risiko Kartu Merah',
+            'Red Card Risk',
+            `${yellowRisk.name} sudah mengantongi kartu kuning dan rawan kartu kedua${philTagId}. Ganti dengan ${replacement.name}?`,
+            `${yellowRisk.name} is on a yellow card and risks a dismissal${philTagEn}. Replace with ${replacement.name}?`,
+            cfg.protectYellowCard,
+            undefined,
+            true,
           );
+          if (stepResult === 'SUBBED') continue;
+          if (!effectiveEnabled && stepResult === 'ADVICED') return madeCount;
         }
       }
+
+      // 2. Fatigue Trigger: respect configured fatigueThreshold (gentle +2 urgency for Pressing from min 65+, +4 at free HT)
+      const philPressFatigueBonus = activePhil?.category === 'Pressing' && min >= 65 ? 2 : 0;
+      const htFatigueGrace = isHalfTime ? 4 : 0;
+      const tiredThreshold = Math.min(76, cfg.fatigueThreshold + philPressFatigueBonus + htFatigueGrace);
+      const tiredPlayer = [...teamPlayers]
+        .filter((p) => p.stamina < tiredThreshold)
+        .sort((a, b) => a.stamina - b.stamina)[0];
+      if (tiredPlayer) {
+        const preferYouthHere = Boolean(cfg.preferYouthOnFatigue) && scoreDiff >= 0;
+        const replacement = this.pickBestBenchReplacement(side, tiredPlayer.position, undefined, false, {
+          preferYouthMaxAge: preferYouthHere ? youthMaxAge : undefined,
+        });
+        if (replacement) {
+          const youthTag = replacement.age <= youthMaxAge ? ` (U-${youthMaxAge})` : '';
+          const philReasonId =
+            activePhil?.category === 'Pressing'
+              ? 'agar intensitas pressing tetap terjaga'
+              : activePhil?.category === 'Possession'
+              ? 'agar sirkulasi umpan tetap tajam'
+              : 'untuk mencegah risiko cedera otot';
+          const philReasonEn =
+            activePhil?.category === 'Pressing'
+              ? 'to sustain high-press intensity'
+              : activePhil?.category === 'Possession'
+              ? 'to keep passing circulation crisp'
+              : 'to prevent muscle strain risk';
+          stepResult = handleRecommendation(
+            `FATIGUE:${tiredPlayer.id}`,
+            'FATIGUE',
+            tiredPlayer.stamina < tiredThreshold - 8 ? 'high' : 'medium',
+            tiredPlayer,
+            replacement,
+            `Kelelahan (${Math.round(tiredPlayer.stamina)}%)`,
+            `Fatigue Alert (${Math.round(tiredPlayer.stamina)}%)`,
+            `Stamina ${tiredPlayer.name} turun ke ${Math.round(tiredPlayer.stamina)}%. Masukkan ${replacement.name}${youthTag} ${philReasonId}.`,
+            `${tiredPlayer.name}'s stamina is down to ${Math.round(tiredPlayer.stamina)}%. Bring on ${replacement.name}${youthTag} ${philReasonEn}.`,
+            cfg.subOnFatigue,
+          );
+          if (stepResult === 'SUBBED') continue;
+          if (!effectiveEnabled && stepResult === 'ADVICED') return madeCount;
+        }
+      }
+
+      // 3. Scoreline Adaptation (anchored to Manager's Coaching Philosophy)
+      const chaseMin = cfg.chaseGoalMinute ?? 65;
+      const lockMin = cfg.lockLeadMinute ?? 76;
+      const shouldChase =
+        !isHalfTime &&
+        ((min >= chaseMin && scoreDiff < 0) ||
+          (cfg.preset === 'CHASE_GOALS' && scoreDiff === 0 && min >= Math.min(78, chaseMin + 10)));
+
+      if (shouldChase && !this.dismissedAdviceKeys.has('SCORELINE:chase')) {
+        const subOut = [...teamPlayers]
+          .filter((p) => p.position === 'DM' || p.position === 'CM' || p.position === 'LB' || p.position === 'RB')
+          .sort((a, b) => a.stamina - b.stamina)[0];
+        const attackerIn = this.pickBestBenchReplacement(side, 'ST', 'FWD', false, {
+          preferAttackingImpact: true,
+        });
+        if (subOut && attackerIn) {
+          const nextMentality: Mentality | undefined =
+            activePhil?.category === 'Transition'
+              ? tactics.teamInstructions.mentality !== 'Positive'
+                ? 'Positive'
+                : undefined
+              : tactics.teamInstructions.mentality !== 'Attacking'
+              ? 'Attacking'
+              : undefined;
+          stepResult = handleRecommendation(
+            'SCORELINE:chase',
+            'SCORELINE',
+            'high',
+            subOut,
+            attackerIn,
+            `Kejar Gol${philTagId}`,
+            `Chase Goal${philTagEn}`,
+            `Butuh gol di menit ${min}'${philTagId}. Masukkan ${attackerIn.name} ganti ${subOut.name}${nextMentality ? ` & naikkan mentalitas ${nextMentality}` : ''}.`,
+            `Chasing a goal at ${min}'${philTagEn}. Bring on ${attackerIn.name} for ${subOut.name}${nextMentality ? ` & switch to ${nextMentality}` : ''}.`,
+            cfg.adaptToScoreline,
+            nextMentality,
+            true,
+          );
+          if (stepResult === 'SUBBED') continue;
+          if (!effectiveEnabled && stepResult === 'ADVICED') return madeCount;
+        }
+      } else if (!isHalfTime && min >= lockMin && scoreDiff === 1 && !this.dismissedAdviceKeys.has('SCORELINE:protect')) {
+        const subOut = [...teamPlayers]
+          .filter((p) => p.position === 'AM' || p.position === 'LW' || p.position === 'RW' || p.position === 'ST')
+          .sort((a, b) => a.stamina - b.stamina)[0];
+        const defIn = this.pickBestBenchReplacement(side, 'DM', 'DEF', false, {
+          preferDefensiveSolidity: true,
+        });
+        if (subOut && defIn) {
+          const nextMentality: Mentality | undefined =
+            activePhil?.category === 'Possession'
+              ? tactics.teamInstructions.mentality !== 'Balanced'
+                ? 'Balanced'
+                : undefined
+              : tactics.teamInstructions.mentality !== 'Defensive' &&
+                tactics.teamInstructions.mentality !== 'Very Defensive'
+              ? 'Defensive'
+              : undefined;
+          stepResult = handleRecommendation(
+            'SCORELINE:protect',
+            'SCORELINE',
+            'medium',
+            subOut,
+            defIn,
+            `Amankan Keunggulan${philTagId}`,
+            `Protect Lead${philTagEn}`,
+            `Unggul tipis di menit ${min}'${philTagId}. Masukkan ${defIn.name} ganti ${subOut.name} untuk jaga struktur tim.`,
+            `Protecting a slim lead at ${min}'${philTagEn}. Bring on ${defIn.name} for ${subOut.name} to keep structural control.`,
+            cfg.adaptToScoreline,
+            nextMentality,
+            true,
+          );
+          if (stepResult === 'SUBBED') continue;
+          if (!effectiveEnabled && stepResult === 'ADVICED') return madeCount;
+        }
+      }
+
+      // 4. Youth Development Policy (Give match minutes to U-21 / U-23 bench prospects)
+      const youthPolicy = cfg.youthPolicy ?? 'OFF';
+      const youthMinTarget = cfg.youthTriggerMinute ?? 70;
+      const youthQuota = cfg.youthMinSubs ?? 1;
+      const youthWindowMet =
+        !isHalfTime &&
+        (youthPolicy === 'COMFORTABLE_LEAD'
+          ? min >= youthMinTarget && scoreDiff >= 2
+          : youthPolicy === 'ALWAYS_AFTER_MIN'
+          ? (min >= youthMinTarget && scoreDiff >= 1) ||
+            (min >= Math.min(82, youthMinTarget + 8) && scoreDiff >= 0)
+          : false);
+
+      if (youthWindowMet && this.userYouthSubsMade < youthQuota) {
+        const youthBench = curBenchIds
+          .map((id) => this.allPlayers[id])
+          .filter((p): p is Player => Boolean(p) && p.position !== 'GK' && p.age <= youthMaxAge && p.injuryDays === 0)
+          .sort((a, b) => b.dynamicPa + b.ca * 0.4 - (a.dynamicPa + a.ca * 0.4));
+
+        const prospect = youthBench[0];
+        if (prospect) {
+          const candidatesOut = [...teamPlayers]
+            .filter((sp) => {
+              const meta = this.allPlayers[sp.id];
+              return !meta || meta.age > youthMaxAge;
+            })
+            .sort((a, b) => {
+              const suitA = getPositionSuitability(prospect.position, prospect.secondaryPositions, a.position);
+              const suitB = getPositionSuitability(prospect.position, prospect.secondaryPositions, b.position);
+              const scoreA = suitA * 55 + (100 - a.stamina) * 0.7;
+              const scoreB = suitB * 55 + (100 - b.stamina) * 0.7;
+              return scoreB - scoreA;
+            });
+          const outTarget = candidatesOut[0];
+          if (outTarget) {
+            stepResult = handleRecommendation(
+              `YOUTH_DEV:${prospect.id}`,
+              'YOUTH_DEV',
+              'medium',
+              outTarget,
+              prospect,
+              `Menit Pemain Muda (U-${youthMaxAge})`,
+              `Youth Minutes (U-${youthMaxAge})`,
+              `Beri jam terbang untuk talenta muda ${prospect.name} (${prospect.age} th · PA ${prospect.dynamicPa}) menggantikan ${outTarget.name}.`,
+              `Give match experience to ${prospect.name} (age ${prospect.age} · PA ${prospect.dynamicPa}) in place of ${outTarget.name}.`,
+              true,
+            );
+            if (stepResult === 'SUBBED') continue;
+            if (!effectiveEnabled && stepResult === 'ADVICED') return madeCount;
+          }
+        }
+      }
+
+      // 5. Rest Key Star / Veteran Players when comfortably ahead (>= 2 goals)
+      const restStarMin = cfg.preset === 'HEAVY_ROTATION' ? 62 : 66;
+      if (!isHalfTime && cfg.protectStarPlayers && scoreDiff >= 2 && min >= restStarMin) {
+        const starToRest = [...teamPlayers]
+          .filter((sp) => {
+            const meta = this.allPlayers[sp.id];
+            if (!meta) return false;
+            return sp.stamina < 82 && (meta.ca >= 68 || meta.age >= 30);
+          })
+          .sort((a, b) => {
+            const caA = this.allPlayers[a.id]?.ca ?? 60;
+            const caB = this.allPlayers[b.id]?.ca ?? 60;
+            return caB + (100 - b.stamina) * 0.5 - (caA + (100 - a.stamina) * 0.5);
+          })[0];
+
+        if (starToRest) {
+          const replacement = this.pickBestBenchReplacement(side, starToRest.position, undefined, false, {
+            preferYouthMaxAge: cfg.preferYouthOnFatigue ? youthMaxAge : undefined,
+          });
+          if (replacement) {
+            stepResult = handleRecommendation(
+              `REST_STAR:${starToRest.id}`,
+              'REST_STAR',
+              'medium',
+              starToRest,
+              replacement,
+              'Istirahatkan Pemain Inti',
+              'Rest Key Player',
+              `Tim unggul nyaman (+${scoreDiff}). Istirahatkan ${starToRest.name} (${Math.round(starToRest.stamina)}% stamina) dan masukkan ${replacement.name}.`,
+              `Comfortable +${scoreDiff} lead. Rest ${starToRest.name} (${Math.round(starToRest.stamina)}% stamina) and bring on ${replacement.name}.`,
+              true,
+            );
+            if (stepResult === 'SUBBED') continue;
+            if (!effectiveEnabled && stepResult === 'ADVICED') return madeCount;
+          }
+        }
+      }
+
+      // 6. Poor Performance Trigger (HT if awful <5.8, otherwise Minute >= 55 or 50 under CHASE_GOALS)
+      const poorMin = cfg.preset === 'CHASE_GOALS' ? 50 : 55;
+      const ratingCut = isHalfTime ? 5.8 : this.assistantTacticalRating >= 75 ? 6.1 : 5.9;
+      if (isHalfTime || min >= poorMin) {
+        const struggling = [...teamPlayers]
+          .filter((p) => p.rating < ratingCut && p.minutesPlayed >= (isHalfTime ? 30 : 35))
+          .sort((a, b) => a.rating - b.rating)[0];
+        if (struggling) {
+          const replacement = this.pickBestBenchReplacement(side, struggling.position, undefined, false, {
+            preferAttackingImpact: cfg.preset === 'CHASE_GOALS',
+          });
+          if (replacement) {
+            stepResult = handleRecommendation(
+              `POOR_RATING:${struggling.id}`,
+              'POOR_RATING',
+              'medium',
+              struggling,
+              replacement,
+              `Performa Menurun (${struggling.rating.toFixed(1)})`,
+              `Underperforming (${struggling.rating.toFixed(1)})`,
+              `${struggling.name} tampil di bawah standar (rating ${struggling.rating.toFixed(1)}). Pertimbangkan ${replacement.name}.`,
+              `${struggling.name} is struggling (rating ${struggling.rating.toFixed(1)}). Consider bringing on ${replacement.name}.`,
+              cfg.subPoorPerformance,
+            );
+            if (stepResult === 'SUBBED') continue;
+          }
+        }
+      }
+
+      // Nothing else eligible in this pass
+      break;
     }
+
+    return madeCount;
   }
 
   private getMinute(): number {
@@ -3892,17 +3969,23 @@ export class Match2DEngine {
         timer: nextSeverity === 'SEVERE' ? 30 : 12,
       };
       this.highlightHoldTimer = Math.max(this.highlightHoldTimer, 2.4);
-      // In fast-track / instant-result mode, enforce mandatory sub or 10-man withdrawal immediately
-      // so a severely injured player can NEVER finish 90 minutes normally.
-      if (nextSeverity === 'SEVERE' && this.currentStepFastTrack) {
+      // In fast-track / instant-result mode OR when user Auto-Sub Injury Protection is ON,
+      // substitute severely injured players immediately (fallback to 10-man withdrawal only in fast-track).
+      const autoSubSevereAllowed =
+        victim.side !== this.userSide
+          ? this.currentStepFastTrack
+          : this.currentStepFastTrack ||
+            (this.autoSubConfig.enabled && (this.autoSubConfig.subOnInjury ?? true));
+      if (nextSeverity === 'SEVERE' && autoSubSevereAllowed) {
         const rep = this.pickBestBenchReplacement(
           victim.side,
           victim.position,
           undefined,
           victim.position === 'GK',
         );
-        const subOk = rep ? this.makeSubstitution(victim.side, victim.id, rep.id) : false;
-        if (!subOk) {
+        const useConc = this.canMakeConcussionSub(victim.side, victim.id);
+        const subOk = rep ? this.makeSubstitution(victim.side, victim.id, rep.id, useConc) : false;
+        if (!subOk && this.currentStepFastTrack) {
           this.withdrawInjuredPlayer(victim.side, victim.id);
         }
       } else if (nextSeverity !== 'SEVERE') {
@@ -5438,70 +5521,72 @@ export class Match2DEngine {
         });
       }
 
-      // Smart 5-scenario AI substitutions (min 55–85): Injury, Fatigue <65% (58+), Yellow-Card Risk, Poor Rating <5.9 (60+), Scoreline & Philosophy Shift (65–82)
-      const currentAiSubs = aiSide === 'home' ? this.homeSubsUsed : this.awaySubsUsed;
-      if (currentAiSubs < aiMaxSubs && aiBench.length > 0 && min >= 55 && min <= 88) {
-        const onPitchOutfield = this.simPlayers.filter(
-          (p) => p.side === aiSide && !p.redCard && p.position !== 'GK',
-        );
-        const aiPhil = getPhilosophyById(aiTactics.activePhilosophyId ?? 'positional_modern');
-        // Scenario 1: In-Match Injury / Knock
-        const injuredAi = onPitchOutfield.find(
-          (p) => p.injurySeverity === 'SEVERE' || p.injurySeverity === 'KNOCK',
-        );
-        // Scenario 3: Yellow-Card Red-Risk Prevention (booked defender/DM/aggressive player)
-        const bookedRisk =
-          min >= 56
-            ? onPitchOutfield.find(
-                (p) =>
-                  p.yellowCard &&
-                  (p.instructions.tackleHarder ||
-                    aiTactics.teamInstructions.getStuckIn ||
-                    p.position === 'CB' ||
-                    p.position === 'DM' ||
-                    p.position === 'LB' ||
-                    p.position === 'RB') &&
-                  p.stamina < 80,
-              )
-            : undefined;
-        // Scenario 2: Fatigue < 65% (min 58+, slightly earlier for Pressing philosophies)
-        const aiFatigueCut = aiPhil?.category === 'Pressing' ? 68 : 65;
-        const tired = [...onPitchOutfield].sort((a, b) => a.stamina - b.stamina)[0];
-        const fatigueTarget =
-          min >= 58 && tired && tired.stamina < aiFatigueCut ? tired : undefined;
-        // Scenario 4: Poor Match Rating < 5.9 (min 60+)
-        const poorRatingTarget =
-          min >= 60
-            ? [...onPitchOutfield]
-                .filter((p) => p.rating < 5.9 && p.minutesPlayed >= 35)
-                .sort((a, b) => a.rating - b.rating)[0]
-            : undefined;
-        // Scenario 5: Scoreline & Philosophy Tactical Shifts (min 65–82)
-        const chasingTarget =
-          aiScoreDiff < 0 && min >= 65 && min <= 82
-            ? [...onPitchOutfield]
-                .filter((p) => p.stamina < 76 || p.position === 'DM' || p.position === 'CM')
-                .sort((a, b) => a.stamina - b.stamina)[0]
-            : undefined;
-        const protectingTarget =
-          aiScoreDiff >= 1 && min >= 68 && min <= 84
-            ? [...onPitchOutfield]
-                .filter((p) => p.stamina < 74 || p.position === 'ST' || p.position === 'LW' || p.position === 'RW' || p.position === 'AM')
-                .sort((a, b) => a.stamina - b.stamina)[0]
-            : undefined;
-        const lateFreshLegs =
-          tired && min >= 68 && tired.stamina < 75 ? tired : undefined;
+      // Smart 5-scenario AI substitutions (min 55–88): batch up to 2 subs inside the same FIFA window!
+      if (aiBench.length > 0 && min >= 55 && min <= 88) {
+        for (let aiBatch = 0; aiBatch < 2; aiBatch++) {
+          const currentAiSubs = aiSide === 'home' ? this.homeSubsUsed : this.awaySubsUsed;
+          if (currentAiSubs >= aiMaxSubs || aiBench.length === 0) break;
+          const onPitchOutfield = this.simPlayers.filter(
+            (p) => p.side === aiSide && !p.redCard && p.position !== 'GK',
+          );
+          const aiPhil = getPhilosophyById(aiTactics.activePhilosophyId ?? 'positional_modern');
+          // Scenario 1: In-Match Injury / Knock
+          const injuredAi = onPitchOutfield.find(
+            (p) => p.injurySeverity === 'SEVERE' || p.injurySeverity === 'KNOCK',
+          );
+          // Scenario 3: Yellow-Card Red-Risk Prevention (booked defender/DM/aggressive player)
+          const bookedRisk =
+            min >= 56
+              ? onPitchOutfield.find(
+                  (p) =>
+                    p.yellowCard &&
+                    (p.instructions.tackleHarder ||
+                      aiTactics.teamInstructions.getStuckIn ||
+                      p.position === 'CB' ||
+                      p.position === 'DM' ||
+                      p.position === 'LB' ||
+                      p.position === 'RB') &&
+                    p.stamina < 80,
+                )
+              : undefined;
+          // Scenario 2: Fatigue < 65% (min 58+, slightly earlier for Pressing philosophies)
+          const aiFatigueCut = aiPhil?.category === 'Pressing' ? 68 : 65;
+          const tired = [...onPitchOutfield].sort((a, b) => a.stamina - b.stamina)[0];
+          const fatigueTarget =
+            min >= 58 && tired && tired.stamina < aiFatigueCut ? tired : undefined;
+          // Scenario 4: Poor Match Rating < 5.9 (min 60+)
+          const poorRatingTarget =
+            min >= 60
+              ? [...onPitchOutfield]
+                  .filter((p) => p.rating < 5.9 && p.minutesPlayed >= 35)
+                  .sort((a, b) => a.rating - b.rating)[0]
+              : undefined;
+          // Scenario 5: Scoreline & Philosophy Tactical Shifts (min 65–82)
+          const chasingTarget =
+            aiScoreDiff < 0 && min >= 65 && min <= 82
+              ? [...onPitchOutfield]
+                  .filter((p) => p.stamina < 76 || p.position === 'DM' || p.position === 'CM')
+                  .sort((a, b) => a.stamina - b.stamina)[0]
+              : undefined;
+          const protectingTarget =
+            aiScoreDiff >= 1 && min >= 68 && min <= 84
+              ? [...onPitchOutfield]
+                  .filter((p) => p.stamina < 74 || p.position === 'ST' || p.position === 'LW' || p.position === 'RW' || p.position === 'AM')
+                  .sort((a, b) => a.stamina - b.stamina)[0]
+              : undefined;
+          const lateFreshLegs =
+            tired && min >= 68 && tired.stamina < 75 ? tired : undefined;
 
-        const subOut =
-          injuredAi ??
-          bookedRisk ??
-          fatigueTarget ??
-          poorRatingTarget ??
-          chasingTarget ??
-          protectingTarget ??
-          lateFreshLegs;
+          const subOut =
+            injuredAi ??
+            bookedRisk ??
+            fatigueTarget ??
+            poorRatingTarget ??
+            chasingTarget ??
+            protectingTarget ??
+            lateFreshLegs;
 
-        if (subOut) {
+          if (!subOut) break;
           const desiredPos =
             aiScoreDiff < 0 && min >= 65 && (subOut.position === 'DM' || subOut.position === 'CM')
               ? aiPhil?.category === 'Transition'
@@ -5517,9 +5602,9 @@ export class Match2DEngine {
               preferAttackingImpact: aiScoreDiff < 0 && min >= 65,
               preferDefensiveSolidity: aiScoreDiff >= 1 && min >= 68,
             }) ?? this.pickBestBenchReplacement(aiSide, subOut.position);
-          if (rep) {
-            this.makeSubstitution(aiSide, subOut.id, rep.id);
-          }
+          if (!rep) break;
+          const ok = this.makeSubstitution(aiSide, subOut.id, rep.id);
+          if (!ok) break;
         }
       }
     }
@@ -6084,7 +6169,8 @@ export class Match2DEngine {
       const staminaResist = clamp(1.24 - p.staminaAttr * 0.022, 0.78, 1.18);
       const workRateMult = clamp(1.04 - (p.workRate - 10) * 0.004, 0.96, 1.08);
       const speedNorm = clamp(speedNow / 9.5, 0, 1);
-      const baseDrainPerMatchSec = 0.0038 + speedNorm * 0.0042;
+      // Calibrated so a fit 90-minute starter ends around 68–82% (high-press 60–74%) matching quick-sim balance
+      const baseDrainPerMatchSec = 0.0024 + speedNorm * 0.0026;
       const sideSynergy = p.side === 'home' ? this.homeSynergy : this.awaySynergy;
       const shadowStrikerSave =
         p.role === 'Shadow Striker' && sideSynergy ? sideSynergy.shadowStrikerStaminaSaveMult : 1.0;
@@ -6103,7 +6189,7 @@ export class Match2DEngine {
         weatherStaminaMult *
         shadowStrikerSave *
         deepAmMisfitDrain;
-      const staminaFloor = p.injurySeverity === 'SEVERE' ? 30 : 40;
+      const staminaFloor = p.injurySeverity === 'SEVERE' ? 35 : 52;
       p.stamina = clamp(p.stamina - drainRate * matchDt, staminaFloor, 100);
     }
 
@@ -6264,8 +6350,26 @@ export class Match2DEngine {
       let tx = p.x + (goalDx / gDist) * 7.8;
       let ty = p.y + (goalDy / gDist) * 4.8;
 
-      const inFinalThirdStrikeZone = gDist < 23 && Math.abs(p.y - PITCH_H / 2) < 20;
-      if (inFinalThirdStrikeZone && (p.position === 'ST' || p.position === 'AM' || p.position === 'LW' || p.position === 'RW')) {
+      const inFinalThirdStrikeZone = gDist < 28 && Math.abs(p.y - PITCH_H / 2) < 20;
+      const oppGoalLineDist = (oppPlayer: SimPlayer) => Math.abs(oppPlayer.x - attackGoalX);
+      const myGoalLineDist = Math.abs(p.x - attackGoalX);
+      const defendersAheadInLane =
+        inFinalThirdStrikeZone && (p.position === 'ST' || p.position === 'AM' || p.position === 'LW' || p.position === 'RW')
+          ? this.simPlayers.filter(
+              (o) =>
+                o.side === oppSide &&
+                !o.redCard &&
+                o.position !== 'GK' &&
+                oppGoalLineDist(o) <= myGoalLineDist + 0.8 &&
+                pointToSegmentDist(o.x, o.y, p.x, p.y, attackGoalX, PITCH_H / 2) < 6.5,
+            ).length
+          : 99;
+      const isCleanBreakaway = defendersAheadInLane === 0 && gDist < 32 && Math.abs(p.y - PITCH_H / 2) < 18;
+      if (isCleanBreakaway) {
+        // Clean 1v1 vs GK: sprint directly toward the goal mouth instead of veering wide
+        tx = p.x + (goalDx / gDist) * 9.5;
+        ty = p.y + (goalDy / gDist) * 9.5;
+      } else if (inFinalThirdStrikeZone && (p.position === 'ST' || p.position === 'AM' || p.position === 'LW' || p.position === 'RW')) {
         // Attackers near/inside the box ALWAYS drive directly toward the open shooting lane on goal
         tx = p.x + (goalDx / gDist) * 8.5;
         ty = p.y + (PITCH_H / 2 - p.y) * 0.42;
@@ -6283,9 +6387,10 @@ export class Match2DEngine {
         tx += dir * 4;
       }
 
-      // Evade nearest approaching defender smoothly — inside strike zone, evade INWARD toward goal rather than wide!
+      // Evade nearest approaching defender smoothly — skip evading when defender is already beaten behind us in a breakaway!
       const opp = this.findNearestOutfield(oppSide, p.x, p.y);
-      if (opp && dist(p.x, p.y, opp.x, opp.y) < 7.5) {
+      const oppIsGoalSide = opp ? oppGoalLineDist(opp) <= myGoalLineDist + 1.0 : false;
+      if (!isCleanBreakaway && opp && dist(p.x, p.y, opp.x, opp.y) < 7.5 && oppIsGoalSide) {
         if (inFinalThirdStrikeZone) {
           const towardCenterSign = p.y < PITCH_H / 2 ? 1 : -1;
           ty += towardCenterSign * 2.2;
@@ -8219,45 +8324,92 @@ export class Match2DEngine {
         : 26.0;
     const tightBylineAngle =
       Math.abs(carrier.x - attackGoalX) < 8.0 && Math.abs(carrier.y - PITCH_H / 2) > 13.0;
-    if (carrier.position !== 'GK' && distToGoal < maxShotRange && !tightBylineAngle) {
+    const isAttackerPos =
+      carrier.position === 'ST' ||
+      carrier.position === 'AM' ||
+      carrier.position === 'LW' ||
+      carrier.position === 'RW' ||
+      carrier.role === 'Inside Forward' ||
+      carrier.role === 'Shadow Striker' ||
+      carrier.role === 'Raumdeuter';
+    const carrierGoalLineDist = Math.abs(carrier.x - attackGoalX);
+    const defendersBetweenAndGoal =
+      carrier.position !== 'GK' && distToGoal < 33 && !tightBylineAngle
+        ? this.simPlayers.filter((o) => {
+            if (o.side !== oppSide || o.redCard || o.position === 'GK') return false;
+            const oGoalLineDist = Math.abs(o.x - attackGoalX);
+            if (oGoalLineDist > carrierGoalLineDist + 0.8) return false;
+            return pointToSegmentDist(o.x, o.y, carrier.x, carrier.y, attackGoalX, PITCH_H / 2) < 6.5;
+          }).length
+        : 99;
+    const isClean1v1VsGk =
+      isAttackerPos &&
+      !tightBylineAngle &&
+      distToGoal < 32 &&
+      Math.abs(carrier.y - PITCH_H / 2) < 18 &&
+      defendersBetweenAndGoal === 0;
+    const is1v1VsLastDef =
+      isAttackerPos &&
+      !tightBylineAngle &&
+      distToGoal < 28 &&
+      Math.abs(carrier.y - PITCH_H / 2) < 17 &&
+      defendersBetweenAndGoal <= 1;
+
+    // Clean 1v1 breakaway outside finishing distance: ALWAYS drive forward straight at the keeper
+    // instead of shooting wildly from far out or recycling backward/sideways!
+    if (isClean1v1VsGk && distToGoal >= 16.0) {
+      const oppGkNow = this.getDefendingGoalkeeper(oppSide);
+      const gkRushingOut = oppGkNow ? Math.abs(oppGkNow.x - attackGoalX) > 7.5 : false;
+      const chasingClose = nearestDefDist < 2.9;
+      if ((gkRushingOut && distToGoal < 21.5) || (chasingClose && distToGoal < 19.5)) {
+        this.executeShot(carrier, distToGoal, nearestDefDist);
+        return;
+      }
+      carrier.actionCooldown = 0.16;
+      return;
+    }
+
+    if (carrier.position !== 'GK' && (distToGoal < maxShotRange || isClean1v1VsGk) && !tightBylineAngle) {
       const oppGkNow = this.getDefendingGoalkeeper(oppSide);
       const gkLateralOffset = oppGkNow ? Math.abs(oppGkNow.y - PITCH_H / 2) : 4.5;
       const gkOffLine = oppGkNow ? Math.abs(oppGkNow.x - attackGoalX) > 6.5 : true;
       const isOpenGoal = distToGoal < 18.5 && (gkLateralOffset > 3.6 || (gkOffLine && distToGoal < 15.5));
-      const isClear1v1OrUnmarked = distToGoal < 15.5 && Math.abs(carrier.y - PITCH_H / 2) < 13.5 && nearestDefDist >= 2.3;
+      const isClear1v1OrUnmarked =
+        (isClean1v1VsGk && distToGoal < 16.5) ||
+        (distToGoal < 15.5 && Math.abs(carrier.y - PITCH_H / 2) < 13.5 && (nearestDefDist >= 2.3 || defendersBetweenAndGoal === 0));
 
-      // Only pass across instead of shooting if a teammate is completely unmarked inside 10m with a wider open net!
+      // Only pass across instead of shooting from a wide box angle to a clearly unmarked teammate closer to the open net!
       let squareTapIn: SimPlayer | null = null;
-      if (!isOpenGoal && distToGoal > 7.5 && Math.abs(carrier.y - PITCH_H / 2) > 4.5) {
+      if (!isOpenGoal && !isClean1v1VsGk && distToGoal > 8.5 && Math.abs(carrier.y - PITCH_H / 2) > 7.0) {
         const boxMates = this.simPlayers.filter(
           (tm) =>
             tm.side === carrier.side &&
             tm.id !== carrier.id &&
             !tm.redCard &&
             tm.position !== 'GK' &&
-            Math.abs(tm.x - attackGoalX) < 11.5 &&
-            Math.abs(tm.y - PITCH_H / 2) < 6.5 &&
+            Math.abs(tm.x - attackGoalX) < 10.5 &&
+            Math.abs(tm.y - PITCH_H / 2) < 6.0 &&
             dist(carrier.x, carrier.y, tm.x, tm.y) > 4.5 &&
-            dist(carrier.x, carrier.y, tm.x, tm.y) < 16,
+            dist(carrier.x, carrier.y, tm.x, tm.y) < 15,
         );
         for (const bm of boxMates) {
           const bmOpp = this.findNearestOutfield(oppSide, bm.x, bm.y);
           const bmSpace = bmOpp ? dist(bm.x, bm.y, bmOpp.x, bmOpp.y) : 10;
           const laneR = this.computePassingLaneRisk(carrier.x, carrier.y, bm.x, bm.y, oppSide);
-          if (bmSpace > 3.6 && laneR < 2.2 && dist(bm.x, bm.y, attackGoalX, PITCH_H / 2) < distToGoal - 2.0) {
+          if (bmSpace > 3.8 && laneR < 2.0 && dist(bm.x, bm.y, attackGoalX, PITCH_H / 2) < distToGoal - 2.5) {
             squareTapIn = bm;
             break;
           }
         }
       }
 
-      if (squareTapIn && Math.random() < 0.42) {
+      if (squareTapIn && Math.random() < 0.28) {
         this.executePass(carrier, squareTapIn, stats, 'SHORT');
         return;
       }
 
-      // Clinical Box Striker Override: NEVER pass away a clear open goal or unmarked 1v1 inside the box!
-      if (isOpenGoal || (isClear1v1OrUnmarked && distToGoal < 14.5)) {
+      // Clinical Box Striker Override: NEVER pass away a clear open goal or 1v1 inside the box!
+      if (isOpenGoal || (isClear1v1OrUnmarked && distToGoal < 16.5)) {
         this.executeShot(carrier, distToGoal, nearestDefDist);
         return;
       }
@@ -8271,19 +8423,20 @@ export class Match2DEngine {
           : 0;
       const strikerInstinct =
         carrier.position === 'ST' || carrier.role === 'Inside Forward' || carrier.role === 'Shadow Striker'
-          ? 0.16
+          ? 0.18
           : 0;
       const shootPropensity =
-        (distToGoal < 15.0 ? 0.92 : distToGoal < 19.5 ? 0.72 : 0.22) +
+        (distToGoal < 15.5 ? 0.94 : distToGoal < 19.5 ? 0.74 : 0.22) +
         strikerInstinct +
-        (isClear1v1OrUnmarked ? 0.20 : 0) +
+        (isClear1v1OrUnmarked ? 0.22 : 0) +
+        (is1v1VsLastDef && distToGoal < 18.5 ? 0.16 : 0) +
         (carrier.instructions.shootMore ? 0.16 : 0) +
         (hasLongShotsTrait ? 0.14 : 0) +
         rb.shootBonus * 0.22 +
         philShotMod -
         anglePenalty * 0.26;
 
-      if (Math.random() < clamp(shootPropensity, 0.08, 0.96)) {
+      if (Math.random() < clamp(shootPropensity, 0.08, 0.98)) {
         this.executeShot(carrier, distToGoal, nearestDefDist);
         return;
       }
@@ -8329,7 +8482,9 @@ export class Match2DEngine {
       0.04,
       0.58,
     );
-    if (carrier.position !== 'GK' && !inDangerZone && Math.random() < dribbleChance) {
+    // Allow 1v1 attackers even inside 20.5m to take on the last defender or carry toward goal instead of passing backward!
+    const effectiveDribbleChance = is1v1VsLastDef ? Math.max(dribbleChance, 0.68) : dribbleChance;
+    if (carrier.position !== 'GK' && (!inDangerZone || is1v1VsLastDef) && Math.random() < effectiveDribbleChance) {
       if (nearestDef && nearestDefDist < 6.2) {
         carrier.dribblesAttempted++;
         const atkDuel = carrier.dribbling * 0.48 + carrier.agility * 0.28 + carrier.pace * 0.24;
@@ -8378,8 +8533,8 @@ export class Match2DEngine {
           return;
         }
       }
-      if (!underPressure || carrier.feintTimer > 0) {
-        carrier.actionCooldown = 0.26;
+      if (!underPressure || carrier.feintTimer > 0 || is1v1VsLastDef) {
+        carrier.actionCooldown = is1v1VsLastDef ? 0.22 : 0.26;
         return;
       }
     }
@@ -8486,8 +8641,14 @@ export class Match2DEngine {
         if (this.ball.prevTouchPlayerId === tm.id && !underPressure && forwardGain < 2) {
           score -= 13;
         }
-        // Inside opponent penalty box: strongly discourage pointless backward passes when facing goal
-        if (distToGoal < 19 && forwardGain < -3.5 && nearbyOpps < 2) {
+        // Inside final third: strongly discourage backward/sideways resets for strikers & 1v1 attackers
+        if (is1v1VsLastDef && !carrierNearByline) {
+          if (forwardGain < -1.5) score -= 55;
+          else if (forwardGain < 2.0) score -= 36;
+        } else if (isAttackerPos && distToGoal < 25 && !carrierNearByline) {
+          if (forwardGain < -2.0) score -= 28;
+          else if (forwardGain < 1.5 && lateralSpan > 6) score -= 12;
+        } else if (distToGoal < 19 && forwardGain < -3.5 && nearbyOpps < 2) {
           score -= 18;
         }
         // Progressive line-breaking pass bonus when passing cleanly forward through midfield space
@@ -8563,8 +8724,10 @@ export class Match2DEngine {
         passType = forwardGain > 7 ? 'THROUGH' : 'SHORT';
         score += 18 + (carrier.vision - 10) * 0.7;
       }
-      // Patient Build-Up Recycling: if vertical lane is congested, reward calm sideways/triangle reset over forcing turnover
+      // Patient Build-Up Recycling: disabled for attackers in 1v1 or inside 26m so strikers stay direct & aggressive!
       if (
+        !is1v1VsLastDef &&
+        !(isAttackerPos && distToGoal < 26) &&
         (directness === 'Shorter' || philId === 'tiki_taka' || philId === 'positional_modern' || philId === 'positional_play' || philId === 'filanesia') &&
         laneRisk < 1.8 &&
         targetSpace >= 6.0 &&
@@ -8615,8 +8778,12 @@ export class Match2DEngine {
           (carrier.traits.includes('DictatesTempo') ? 5 : 0) +
           (philId === 'positional_play' || philId === 'wing_play' ? 5 : 0);
       }
-      // Support Triangle preference for short/build-up circulation
-      else if (tm.intent === 'SUPPORT_TRIANGLE' || tm.intent === 'DROP_DEEP') {
+      // Support Triangle preference for short/build-up circulation (suppressed when striker is in 1v1 or attacking the box)
+      else if (
+        !is1v1VsLastDef &&
+        !(isAttackerPos && distToGoal < 24) &&
+        (tm.intent === 'SUPPORT_TRIANGLE' || tm.intent === 'DROP_DEEP')
+      ) {
         score +=
           (directness === 'Shorter' || philId === 'tiki_taka' || philId === 'positional_modern' || philId === 'filanesia' ? 9 : 4) +
           (carrier.traits.includes('DictatesTempo') ? 4 : 0);
@@ -8674,6 +8841,21 @@ export class Match2DEngine {
     }
 
     if (bestTarget) {
+      // Final hard guard: never let a striker in a 1v1 dump the ball backward or sideways unless crossing from the byline!
+      const bestForwardGain = (bestTarget.x - carrier.x) * dir;
+      if (
+        is1v1VsLastDef &&
+        !carrierNearByline &&
+        bestPassType !== 'CROSS' &&
+        bestForwardGain < 2.0
+      ) {
+        if (distToGoal < 19.5) {
+          this.executeShot(carrier, distToGoal, nearestDefDist);
+        } else {
+          carrier.actionCooldown = 0.2;
+        }
+        return;
+      }
       if (carrier.position === 'GK') {
         this.backpassHysteresisTimer = 3.2;
       }
@@ -9839,7 +10021,7 @@ export class Match2DEngine {
             0.16,
             0.64,
           );
-          if (Math.random() < smotherProb) {
+          if (!meta.outcomeRecorded && Math.random() < smotherProb) {
             meta.gkEvaluated = true;
             const attStats = attackingRight ? this.homeStats : this.awayStats;
             const shooter = shooterForSmother;
@@ -12750,8 +12932,10 @@ export class Match2DEngine {
   }
 
   private syncDerivedStats() {
+    const cleanDec = (v: number): number => (Number.isFinite(v) ? Number(Math.max(0, v).toFixed(2)) : 0);
     const totalPoss = this.homePossTicks + this.awayPossTicks;
-    this.homeStats.possession = Math.round((this.homePossTicks / totalPoss) * 100);
+    this.homeStats.possession =
+      totalPoss > 0 ? Math.round((this.homePossTicks / totalPoss) * 100) : 50;
     this.awayStats.possession = 100 - this.homeStats.possession;
     this.homeStats.ppda = Number(clamp(this.homeOppPassesInDef / Math.max(1, this.homeDefActions), 4.5, 22).toFixed(1));
     this.awayStats.ppda = Number(clamp(this.awayOppPassesInDef / Math.max(1, this.awayDefActions), 4.5, 22).toFixed(1));
@@ -12763,6 +12947,25 @@ export class Match2DEngine {
       this.awayStats.tacklesWon + this.awayStats.interceptions + this.awayClearances + this.awayStats.fouls;
     this.homeStats.passDistance = { ...this.homePassDist };
     this.awayStats.passDistance = { ...this.awayPassDist };
+    // Sync stat invariants (shots >= shotsOnTarget >= non-OG goals, passesCompleted <= passesAttempted)
+    const homeShotGoals = this.shots.reduce(
+      (acc, s) => (s.clubId === this.homeClub.id && s.outcome === 'Goal' ? acc + 1 : acc),
+      0,
+    );
+    const awayShotGoals = this.shots.reduce(
+      (acc, s) => (s.clubId === this.awayClub.id && s.outcome === 'Goal' ? acc + 1 : acc),
+      0,
+    );
+    this.homeStats.passesAttempted = Math.max(0, this.homeStats.passesAttempted);
+    this.homeStats.passesCompleted = Math.min(Math.max(0, this.homeStats.passesCompleted), this.homeStats.passesAttempted);
+    this.awayStats.passesAttempted = Math.max(0, this.awayStats.passesAttempted);
+    this.awayStats.passesCompleted = Math.min(Math.max(0, this.awayStats.passesCompleted), this.awayStats.passesAttempted);
+    this.homeStats.shotsOnTarget = Math.max(homeShotGoals, Math.max(0, this.homeStats.shotsOnTarget));
+    this.homeStats.shots = Math.max(this.homeStats.shotsOnTarget, Math.max(0, this.homeStats.shots));
+    this.awayStats.shotsOnTarget = Math.max(awayShotGoals, Math.max(0, this.awayStats.shotsOnTarget));
+    this.awayStats.shots = Math.max(this.awayStats.shotsOnTarget, Math.max(0, this.awayStats.shots));
+    this.homeStats.xG = cleanDec(this.homeStats.xG);
+    this.awayStats.xG = cleanDec(this.awayStats.xG);
     // Sync Tactical Intelligence v2 Event-Tracked Metrics
     this.homeStats.eventTelemetryVersion = 2;
     this.awayStats.eventTelemetryVersion = 2;
@@ -12787,21 +12990,29 @@ export class Match2DEngine {
     this.awayStats.pressAttempts = this.awayPressAttempts;
     this.awayStats.pressRegains = this.awayPressRegains;
     this.homeStats.transitionShots = this.homeTransitionShots;
-    this.homeStats.transitionXG = this.homeTransitionXG;
+    this.homeStats.transitionXG = cleanDec(this.homeTransitionXG);
     this.awayStats.transitionShots = this.awayTransitionShots;
-    this.awayStats.transitionXG = this.awayTransitionXG;
+    this.awayStats.transitionXG = cleanDec(this.awayTransitionXG);
     this.homeStats.setPieceShots = this.homeSetPieceShots;
-    this.homeStats.setPieceXG = this.homeSetPieceXG;
+    this.homeStats.setPieceXG = cleanDec(this.homeSetPieceXG);
     this.awayStats.setPieceShots = this.awaySetPieceShots;
-    this.awayStats.setPieceXG = this.awaySetPieceXG;
+    this.awayStats.setPieceXG = cleanDec(this.awaySetPieceXG);
     const hZoneSum = this.homePossZoneTicks.def + this.homePossZoneTicks.mid + this.homePossZoneTicks.att;
-    const hDefPct = Math.round((this.homePossZoneTicks.def / hZoneSum) * 100);
-    const hMidPct = Math.round((this.homePossZoneTicks.mid / hZoneSum) * 100);
-    this.homeStats.possessionZones = { def: hDefPct, mid: hMidPct, att: Math.max(0, 100 - hDefPct - hMidPct) };
+    if (hZoneSum > 0) {
+      const hDefPct = Math.round((this.homePossZoneTicks.def / hZoneSum) * 100);
+      const hMidPct = Math.round((this.homePossZoneTicks.mid / hZoneSum) * 100);
+      this.homeStats.possessionZones = { def: hDefPct, mid: hMidPct, att: Math.max(0, 100 - hDefPct - hMidPct) };
+    } else {
+      this.homeStats.possessionZones = { def: 33, mid: 34, att: 33 };
+    }
     const aZoneSum = this.awayPossZoneTicks.def + this.awayPossZoneTicks.mid + this.awayPossZoneTicks.att;
-    const aDefPct = Math.round((this.awayPossZoneTicks.def / aZoneSum) * 100);
-    const aMidPct = Math.round((this.awayPossZoneTicks.mid / aZoneSum) * 100);
-    this.awayStats.possessionZones = { def: aDefPct, mid: aMidPct, att: Math.max(0, 100 - aDefPct - aMidPct) };
+    if (aZoneSum > 0) {
+      const aDefPct = Math.round((this.awayPossZoneTicks.def / aZoneSum) * 100);
+      const aMidPct = Math.round((this.awayPossZoneTicks.mid / aZoneSum) * 100);
+      this.awayStats.possessionZones = { def: aDefPct, mid: aMidPct, att: Math.max(0, 100 - aDefPct - aMidPct) };
+    } else {
+      this.awayStats.possessionZones = { def: 33, mid: 34, att: 33 };
+    }
   }
 
   /** Lightweight direct getter for live 2D heatmap overlay (zero MatchRecord allocation per frame). */
@@ -13002,6 +13213,18 @@ export class Match2DEngine {
           }
         : undefined;
       const actualSamples = p.posSamples;
+      const safeGoals = Math.max(0, p.goals);
+      const safePassesAttempted = Math.max(0, p.passesAttempted);
+      const safePassesCompleted = Math.min(Math.max(0, p.passesCompleted), safePassesAttempted);
+      const safeDribblesAttempted = Math.max(0, p.dribblesAttempted);
+      const safeDribblesCompleted = Math.min(Math.max(0, p.dribblesCompleted), safeDribblesAttempted);
+      const safeShotsOnTarget = Math.max(safeGoals, Math.max(0, p.shotsOnTarget));
+      const safeShots = Math.max(safeShotsOnTarget, Math.max(0, p.shots));
+      const safeXG = Number.isFinite(p.xG) ? Number(Math.max(0, p.xG).toFixed(2)) : 0;
+      const safeXA = Number.isFinite(p.xA) ? Number(Math.max(0, p.xA).toFixed(2)) : 0;
+      const safeNpxG = Number.isFinite(p.npxG)
+        ? Number(Math.min(safeXG, Math.max(0, p.npxG)).toFixed(2))
+        : 0;
       return {
         playerId: p.id,
         clubId: p.clubId,
@@ -13009,21 +13232,21 @@ export class Match2DEngine {
         position: p.position,
         shirtNumber: p.shirtNumber,
         rating: Number(clamp(p.rating, 4.5, 10.0).toFixed(1)),
-        goals: p.goals,
-        assists: p.assists,
-        shots: p.shots,
-        passesCompleted: p.passesCompleted,
-        passesAttempted: p.passesAttempted,
-        tacklesWon: p.tacklesWon,
-        xG: p.xG,
-        xA: p.xA,
-        npxG: p.npxG,
-        shotsOnTarget: p.shotsOnTarget,
-        dribblesCompleted: p.dribblesCompleted,
-        dribblesAttempted: p.dribblesAttempted,
-        chancesCreated: p.chancesCreated,
-        openPlayKeyPasses: p.openPlayKeyPasses,
-        keyTackles: p.keyTackles,
+        goals: safeGoals,
+        assists: Math.max(0, p.assists),
+        shots: safeShots,
+        passesCompleted: safePassesCompleted,
+        passesAttempted: safePassesAttempted,
+        tacklesWon: Math.max(0, p.tacklesWon),
+        xG: safeXG,
+        xA: safeXA,
+        npxG: safeNpxG,
+        shotsOnTarget: safeShotsOnTarget,
+        dribblesCompleted: safeDribblesCompleted,
+        dribblesAttempted: safeDribblesAttempted,
+        chancesCreated: Math.max(0, p.chancesCreated),
+        openPlayKeyPasses: Math.max(0, p.openPlayKeyPasses),
+        keyTackles: Math.max(0, p.keyTackles),
         interceptions: p.interceptions,
         foulsCommitted: p.foulsCommitted,
         heatGrid: p.heatGrid.map((row) => [...row]),

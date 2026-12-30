@@ -97,6 +97,16 @@ function getDomeHighlightSprite(radius: number): HTMLCanvasElement | null {
   return c;
 }
 
+function getColorLuminance(hex: string | undefined): number {
+  if (!hex || !/^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(hex.trim())) return 60;
+  const raw = hex.trim().slice(1);
+  const full = raw.length === 3 ? raw.split('').map((c) => c + c).join('') : raw;
+  const r = parseInt(full.slice(0, 2), 16);
+  const g = parseInt(full.slice(2, 4), 16);
+  const b = parseInt(full.slice(4, 6), 16);
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
 export function hitTestPitchPlayer(
   canvas: HTMLCanvasElement | null,
   clientX: number,
@@ -443,31 +453,53 @@ export function drawPitchCanvas(
   ctx.fillStyle = '#050C17';
   ctx.fillRect(0, 0, W, H);
 
-  // Frame-rate independent Broadcast Camera Transform (identically silky at 30Hz, 60Hz, and 120Hz!)
-  const camPosAlpha = 1 - Math.exp(-5.6 * safeDt);
-  const camZoomAlpha = 1 - Math.exp(-4.8 * safeDt);
-  const camResetAlpha = 1 - Math.exp(-7.5 * safeDt);
+  // Frame-rate independent Broadcast Camera Transform (silky damped motion + calm goal-kick transitions)
+  const isGoalKick = engine.activeRestart?.kind === 'GOAL_KICK';
+  const isThrowIn = engine.activeRestart?.kind === 'THROW_IN';
+  const isSetPiece = Boolean(
+    engine.pendingPenalty || engine.activeFreeKick || engine.activeCornerKick || view.ball.shotInFlight || view.isReplay,
+  );
+  const camPosAlpha = 1 - Math.exp(-(isGoalKick ? 3.2 : isThrowIn ? 3.8 : 4.6) * safeDt);
+  const camZoomAlpha = 1 - Math.exp(-(isGoalKick ? 3.0 : 3.6) * safeDt);
+  const camResetAlpha = 1 - Math.exp(-5.4 * safeDt);
 
   let activeZoom = 1;
   let focusNormX = 0.5;
   let focusNormY = 0.5;
   if (cameraMode !== 'TACTICAL_WIDE' && !engine.activeVarReview) {
-    const bxNorm = clamp((padX + (view.ball.x / PITCH_W) * fieldW) / W, 0.08, 0.92);
-    const byNorm = clamp((padY + (view.ball.y / PITCH_H) * fieldH) / H, 0.1, 0.9);
+    const ballVx = view.isReplay ? 0 : engine.ball.vx;
+    const ballVy = view.isReplay ? 0 : engine.ball.vy;
+    const ballSpeed = Math.hypot(ballVx, ballVy);
+    // Subtle predictive look-ahead along ball flight; zeroed out on stationary dead balls to prevent wobble
+    const leadScale = !isGoalKick && !isThrowIn && ballSpeed > 2.2 ? clamp((ballSpeed - 2.0) * 0.012, 0, 0.24) : 0;
+    const goalKickLookAheadX = isGoalKick
+      ? (engine.activeRestart?.side === 'home' ? 14 : -14)
+      : 0;
+    const aimWorldX = clamp(view.ball.x + ballVx * leadScale + goalKickLookAheadX, 4, PITCH_W - 4);
+    const aimWorldY = isGoalKick
+      ? lerp(view.ball.y, PITCH_H / 2, 0.35)
+      : clamp(view.ball.y + ballVy * leadScale, 3, PITCH_H - 3);
+
+    const bxNorm = clamp((padX + (aimWorldX / PITCH_W) * fieldW) / W, 0.08, 0.92);
+    const byNorm = clamp((padY + (aimWorldY / PITCH_H) * fieldH) / H, 0.1, 0.9);
     const inFinalThird = view.ball.x < 28 || view.ball.x > PITCH_W - 28;
-    const isSetPiece = Boolean(
-      engine.pendingPenalty || engine.activeFreeKick || engine.activeCornerKick || view.ball.shotInFlight || view.isReplay,
-    );
-    const targetZoom =
-      cameraMode === 'DIRECTOR_ZOOM'
-        ? isSetPiece
-          ? 1.44
-          : 1.32
-        : isSetPiece
-        ? 1.26
-        : inFinalThird
+    const targetZoom = isGoalKick
+      ? cameraMode === 'DIRECTOR_ZOOM'
+        ? 1.14
+        : 1.04
+      : isThrowIn
+      ? cameraMode === 'DIRECTOR_ZOOM'
         ? 1.18
-        : 1.06;
+        : 1.06
+      : cameraMode === 'DIRECTOR_ZOOM'
+      ? isSetPiece
+        ? 1.38
+        : 1.26
+      : isSetPiece
+      ? 1.22
+      : inFinalThird
+      ? 1.15
+      : 1.05;
 
     const maxOffsetX = Math.max(0, 0.5 - 0.5 / targetZoom);
     const maxOffsetY = Math.max(0, 0.5 - 0.5 / targetZoom);
@@ -476,8 +508,13 @@ export function drawPitchCanvas(
 
     if (cameraState) {
       cameraState.zoom = lerp(cameraState.zoom, targetZoom, camZoomAlpha);
-      cameraState.cx = lerp(cameraState.cx, targetCx, camPosAlpha);
-      cameraState.cy = lerp(cameraState.cy, targetCy, camPosAlpha);
+      const posDeadzone = isGoalKick ? 0.002 : 0.0012;
+      if (Math.abs(targetCx - cameraState.cx) > posDeadzone) {
+        cameraState.cx = lerp(cameraState.cx, targetCx, camPosAlpha);
+      }
+      if (Math.abs(targetCy - cameraState.cy) > posDeadzone) {
+        cameraState.cy = lerp(cameraState.cy, targetCy, camPosAlpha);
+      }
       const curMaxX = Math.max(0, 0.5 - 0.5 / cameraState.zoom);
       const curMaxY = Math.max(0, 0.5 - 0.5 / cameraState.zoom);
       cameraState.cx = clamp(cameraState.cx, 0.5 - curMaxX, 0.5 + curMaxX);
@@ -494,6 +531,7 @@ export function drawPitchCanvas(
     cameraState.zoom = lerp(cameraState.zoom, 1, camResetAlpha);
     cameraState.cx = lerp(cameraState.cx, 0.5, camResetAlpha);
     cameraState.cy = lerp(cameraState.cy, 0.5, camResetAlpha);
+    if (Math.abs(cameraState.zoom - 1) < 0.001) cameraState.zoom = 1;
     activeZoom = cameraState.zoom;
     focusNormX = cameraState.cx;
     focusNormY = cameraState.cy;
@@ -908,7 +946,7 @@ function drawCachedPitchSurface(
 ): void {
   // Ensure turf pattern texture kicks off async load if not yet ready
   getTurfGrassPattern(ctx);
-  const cacheKey = `${W}x${H}|${engine.weather}|${cachedTurfLoaded ? 1 : 0}`;
+  const cacheKey = `${W}x${H}|${engine.weather}|${cachedTurfLoaded ? 1 : 0}|v2`;
   if (!staticPitchCanvas || staticPitchKey !== cacheKey) {
     if (typeof document !== 'undefined') {
       const off = staticPitchCanvas ?? document.createElement('canvas');
@@ -918,20 +956,20 @@ function drawCachedPitchSurface(
       if (octx) {
         octx.clearRect(0, 0, W, H);
         drawPitchSurfaceAndLines(octx, engine, padX, padY, fieldW, fieldH, toX, toY);
-        // Subtle broadcast floodlight illumination vignette across the turf
+        // Broadcast floodlight focus vignette: bright central turf, crisp darkened touchline surround
         const lightGrad = octx.createRadialGradient(
           padX + fieldW * 0.5,
           padY + fieldH * 0.48,
-          fieldH * 0.18,
+          fieldH * 0.2,
           padX + fieldW * 0.5,
           padY + fieldH * 0.5,
-          fieldW * 0.62,
+          fieldW * 0.64,
         );
-        lightGrad.addColorStop(0, 'rgba(255, 255, 255, 0.055)');
-        lightGrad.addColorStop(0.65, 'rgba(255, 255, 255, 0)');
-        lightGrad.addColorStop(1, 'rgba(2, 6, 23, 0.22)');
+        lightGrad.addColorStop(0, 'rgba(255, 255, 255, 0.075)');
+        lightGrad.addColorStop(0.58, 'rgba(255, 255, 255, 0.01)');
+        lightGrad.addColorStop(1, 'rgba(2, 6, 23, 0.32)');
         octx.fillStyle = lightGrad;
-        octx.fillRect(padX, padY, fieldW, fieldH);
+        octx.fillRect(0, 0, W, H);
         staticPitchCanvas = off;
         staticPitchKey = cacheKey;
       }
@@ -954,34 +992,38 @@ function drawPitchSurfaceAndLines(
   toX: (mx: number) => number,
   toY: (my: number) => number,
 ): void {
-  // Authentic Football Manager PC 2D Classic mowed emerald grass stripes + natural turf texture
+  // Authentic Broadcast Classic mowed emerald grass stripes + sharper contrast & natural turf wear
   const stripes = 18;
   const stripeW = fieldW / stripes;
-  let cLight = '#236C37';
-  let cDark = '#1E5E30';
+  let cLight = '#26753C';
+  let cDark = '#1C5B2E';
   if (engine.weather === 'CLEAR_DAY') {
-    cLight = '#2F7E3F';
-    cDark = '#276F36';
+    cLight = '#328644';
+    cDark = '#256B34';
   } else if (engine.weather === 'TROPICAL_RAIN') {
-    cLight = '#1B562E';
-    cDark = '#164926';
+    cLight = '#1E5D32';
+    cDark = '#154725';
   } else if (engine.weather === 'HUMID_DUSK') {
-    cLight = '#2A6B34';
-    cDark = '#235B2B';
+    cLight = '#2C7037';
+    cDark = '#21562A';
   } else if (engine.weather === 'HEAVY_WIND') {
-    cLight = '#25673A';
-    cDark = '#1E5831';
+    cLight = '#286E3E';
+    cDark = '#1D552F';
   }
+
+  // Deep stadium turf surround outside chalk lines
+  ctx.fillStyle = '#0d2b1a';
+  ctx.fillRect(0, 0, padX * 2 + fieldW, padY * 2 + fieldH);
 
   for (let i = 0; i < stripes; i++) {
     ctx.fillStyle = i % 2 === 0 ? cLight : cDark;
     ctx.fillRect(padX + i * stripeW, padY, stripeW + 0.6, fieldH);
   }
 
-  // Subtle horizontal cross-mow sheen (classic FM24/FM26 stadium lawn grid)
+  // Subtle horizontal cross-mow sheen (classic broadcast lawn grid)
   const hBands = 10;
   const hBandH = fieldH / hBands;
-  ctx.fillStyle = 'rgba(255, 255, 255, 0.028)';
+  ctx.fillStyle = 'rgba(255, 255, 255, 0.036)';
   for (let r = 0; r < hBands; r += 2) {
     ctx.fillRect(padX, padY + r * hBandH, fieldW, hBandH);
   }
@@ -990,20 +1032,24 @@ function drawPitchSurfaceAndLines(
   const turfPattern = getTurfGrassPattern(ctx);
   if (turfPattern) {
     ctx.save();
-    ctx.globalAlpha = engine.weather === 'CLEAR_DAY' ? 0.22 : 0.17;
+    ctx.globalAlpha = engine.weather === 'CLEAR_DAY' ? 0.25 : 0.2;
     ctx.globalCompositeOperation = 'overlay';
     ctx.fillStyle = turfPattern;
     ctx.fillRect(padX, padY, fieldW, fieldH);
     ctx.restore();
   }
 
-  // Subtle realistic goalkeeper 6-yard box turf wear
+  // Subtle realistic goalkeeper 6-yard box, penalty spot & center-spot turf wear
   ctx.save();
-  const wearAlpha = engine.weather === 'TROPICAL_RAIN' ? 0.14 : 0.08;
-  ctx.fillStyle = `rgba(120, 95, 58, ${wearAlpha})`;
+  const wearAlpha = engine.weather === 'TROPICAL_RAIN' ? 0.16 : 0.09;
+  ctx.fillStyle = `rgba(116, 92, 54, ${wearAlpha})`;
   ctx.beginPath();
-  ctx.ellipse(toX(2.8), toY(PITCH_H / 2), 14, 22, 0, 0, Math.PI * 2);
-  ctx.ellipse(toX(PITCH_W - 2.8), toY(PITCH_H / 2), 14, 22, 0, 0, Math.PI * 2);
+  ctx.ellipse(toX(2.8), toY(PITCH_H / 2), 16, 26, 0, 0, Math.PI * 2);
+  ctx.ellipse(toX(PITCH_W - 2.8), toY(PITCH_H / 2), 16, 26, 0, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.fillStyle = `rgba(116, 92, 54, ${(wearAlpha * 0.55).toFixed(3)})`;
+  ctx.beginPath();
+  ctx.ellipse(toX(PITCH_W / 2), toY(PITCH_H / 2), 14, 14, 0, 0, Math.PI * 2);
   ctx.fill();
   ctx.restore();
 
@@ -1040,9 +1086,15 @@ function drawPitchSurfaceAndLines(
     ctx.restore();
   }
 
-  // Crisp High-Contrast White FIFA Pitch Chalk Markings (authentic FM PC clarity)
-  ctx.strokeStyle = 'rgba(255, 255, 255, 0.86)';
-  ctx.lineWidth = 1.9;
+  // Crisp High-Contrast White FIFA Pitch Chalk Markings with subtle embedded grass border
+  ctx.save();
+  ctx.strokeStyle = 'rgba(2, 6, 23, 0.24)';
+  ctx.lineWidth = 3.2;
+  ctx.strokeRect(padX, padY, fieldW, fieldH);
+  ctx.restore();
+
+  ctx.strokeStyle = 'rgba(255, 255, 255, 0.9)';
+  ctx.lineWidth = 2.0;
   ctx.strokeRect(padX, padY, fieldW, fieldH);
 
   // Halfway line
@@ -2286,11 +2338,16 @@ function drawPlayersFM2D(
     const drawPx = px + feintShiftX + Math.cos(p.facing) * leanPx + perpFacingX * strideSway;
     const drawPy = py - jumpLiftPx + Math.sin(p.facing) * leanPx + perpFacingY * strideSway;
 
-    // Soft contact ground shadow (anchored cleanly on turf)
-    const shadowScale = 1 - jumpArc * 0.3;
-    ctx.fillStyle = `rgba(0, 0, 0, ${(0.38 - jumpArc * 0.14).toFixed(2)})`;
+    // Dual-layer grounded oval contact shadow (soft ambient + crisp core, scaled by jump height)
+    const shadowScale = 1 - jumpArc * 0.34;
+    const shadowAlpha = Math.max(0.14, 0.42 - jumpArc * 0.18);
+    ctx.fillStyle = `rgba(2, 6, 23, ${(shadowAlpha * 0.55).toFixed(2)})`;
     ctx.beginPath();
-    ctx.ellipse(px + 1.4, py + 6.4, discR * 0.96 * shadowScale, discR * 0.48 * shadowScale, 0, 0, Math.PI * 2);
+    ctx.ellipse(px + 2.0, py + 7.1, discR * 1.12 * shadowScale, discR * 0.56 * shadowScale, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = `rgba(2, 6, 23, ${shadowAlpha.toFixed(2)})`;
+    ctx.beginPath();
+    ctx.ellipse(px + 1.4, py + 6.4, discR * 0.88 * shadowScale, discR * 0.42 * shadowScale, 0, 0, Math.PI * 2);
     ctx.fill();
 
     // Opposition Instruction Target Reticle (subtle tactical marker ONLY on targeted rival stars)
@@ -2513,17 +2570,24 @@ function drawPlayersFM2D(
       ctx.drawImage(domeSprite, -domeSprite.width / 2, -domeSprite.height / 2);
     }
 
-    // Outer crisp dark border + inner club secondary collar ring (razor sharp on green turf!)
-    ctx.strokeStyle = 'rgba(7, 13, 26, 0.88)';
-    ctx.lineWidth = 2.5;
+    // Outer crisp dark border + inner club secondary collar ring + top specular arc (razor sharp on green turf!)
+    ctx.strokeStyle = 'rgba(7, 13, 26, 0.9)';
+    ctx.lineWidth = 2.6;
     ctx.beginPath();
     ctx.arc(0, 0, discR, 0, Math.PI * 2);
     ctx.stroke();
 
     ctx.strokeStyle = stroke;
-    ctx.lineWidth = 1.65;
+    ctx.lineWidth = p.position === 'GK' ? 2.0 : 1.75;
     ctx.beginPath();
-    ctx.arc(0, 0, discR - 0.9, 0, Math.PI * 2);
+    ctx.arc(0, 0, discR - 0.95, 0, Math.PI * 2);
+    ctx.stroke();
+
+    // Subtle jersey collar V-notch behind facing arrow for dimensional kit look
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.24)';
+    ctx.lineWidth = 1.1;
+    ctx.beginPath();
+    ctx.arc(0, 0, discR - 2.3, -Math.PI * 0.68, Math.PI * 0.68);
     ctx.stroke();
     ctx.restore();
 
@@ -2605,15 +2669,16 @@ function drawPlayersFM2D(
       ctx.restore();
     }
 
-    // Crisp High-Contrast Centered Jersey Number (1-99)
+    // Crisp Luminance-Aware Centered Jersey Number (always legible on white, yellow, or dark kits!)
+    const isLightKit = getColorLuminance(fill) > 165;
     const numFontPx = Math.round(Math.max(8.5, Math.min(11, discR * 0.92)));
     ctx.font = `800 ${numFontPx}px "JetBrains Mono", monospace`;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     ctx.lineWidth = 2.2;
-    ctx.strokeStyle = 'rgba(7, 13, 26, 0.82)';
+    ctx.strokeStyle = isLightKit ? 'rgba(255, 255, 255, 0.62)' : 'rgba(7, 13, 26, 0.86)';
     ctx.strokeText(String(p.shirtNumber), drawPx, drawPy + 0.5);
-    ctx.fillStyle = '#FFFFFF';
+    ctx.fillStyle = isLightKit ? '#0F172A' : '#FFFFFF';
     ctx.fillText(String(p.shirtNumber), drawPx, drawPy + 0.5);
 
     // Compact Non-Overlapping Surname Tag (max 10 chars) for active, targeted, celebrating, set-piece taker, injured, or nearby players
@@ -2781,41 +2846,70 @@ function drawSoccerBall3D(
 ): void {
   const b = view.ball;
 
-  // 1. Flavor-Styled Tapered Motion Trail Ribbon when ball is travelling fast or lofted
+  // 1. Velocity- & Flavor-Styled Dual-Pass Tapered Comet Trail Ribbon when ball is travelling unowned
   if (b.trail.length > 2 && !b.ownerId) {
     const flavor = b.shotFlavor;
+    const isShot = b.shotInFlight;
     ctx.save();
     ctx.lineCap = 'round';
     for (let i = 1; i < b.trail.length; i++) {
       const p0 = b.trail[i - 1];
       const p1 = b.trail[i];
       const frac = i / b.trail.length;
+      const eased = frac * frac;
       const lift0 = Math.min(28, p0.z * 3.8);
       const lift1 = Math.min(28, p1.z * 3.8);
-      const isShot = b.shotInFlight;
+      const x0 = toX(p0.x);
+      const y0 = toY(p0.y) - lift0;
+      const x1 = toX(p1.x);
+      const y1 = toY(p1.y) - lift1;
+
+      let outerRgb = '255, 255, 255';
+      let outerAlpha = eased * 0.34;
+      let outerW = frac * 4.2;
       if (isShot && flavor === 'FINESSE_CURVE') {
-        ctx.strokeStyle = `rgba(52, 211, 153, ${(frac * 0.54).toFixed(2)})`;
+        outerRgb = '52, 211, 153';
+        outerAlpha = eased * 0.58;
+        outerW = frac * 6.0;
       } else if (isShot && flavor === 'POWER_LONG') {
-        ctx.strokeStyle = `rgba(251, 146, 60, ${(frac * 0.62).toFixed(2)})`;
+        outerRgb = '251, 146, 60';
+        outerAlpha = eased * 0.68;
+        outerW = frac * 7.4;
       } else if (isShot && flavor === 'CHIP_LOB') {
-        ctx.strokeStyle = `rgba(125, 211, 252, ${(frac * 0.48).toFixed(2)})`;
+        outerRgb = '125, 211, 252';
+        outerAlpha = eased * 0.52;
+        outerW = frac * 5.4;
       } else if (isShot && flavor === 'HEADER') {
-        ctx.strokeStyle = `rgba(253, 224, 71, ${(frac * 0.56).toFixed(2)})`;
+        outerRgb = '253, 224, 71';
+        outerAlpha = eased * 0.58;
+        outerW = frac * 6.0;
       } else if (isShot) {
-        ctx.strokeStyle = `rgba(250, 204, 21, ${(frac * 0.46).toFixed(2)})`;
+        outerRgb = '250, 204, 21';
+        outerAlpha = eased * 0.54;
+        outerW = frac * 6.2;
       } else if (p1.z > 1.2) {
-        ctx.strokeStyle = `rgba(186, 230, 253, ${(frac * 0.36).toFixed(2)})`;
-      } else {
-        ctx.strokeStyle = `rgba(255, 255, 255, ${(frac * 0.28).toFixed(2)})`;
+        outerRgb = '186, 230, 253';
+        outerAlpha = eased * 0.42;
+        outerW = frac * 4.8;
       }
-      ctx.lineWidth = Math.max(
-        1,
-        frac * (isShot ? (flavor === 'POWER_LONG' ? 6.4 : 5.2) : 3.8),
-      );
+
+      // Outer tinted glow pass
+      ctx.strokeStyle = `rgba(${outerRgb}, ${outerAlpha.toFixed(2)})`;
+      ctx.lineWidth = Math.max(1.0, outerW);
       ctx.beginPath();
-      ctx.moveTo(toX(p0.x), toY(p0.y) - lift0);
-      ctx.lineTo(toX(p1.x), toY(p1.y) - lift1);
+      ctx.moveTo(x0, y0);
+      ctx.lineTo(x1, y1);
       ctx.stroke();
+
+      // Crisp bright inner core ribbon on leading half for razor-clean speed read
+      if (frac > 0.38) {
+        ctx.strokeStyle = `rgba(255, 255, 255, ${(eased * (isShot ? 0.64 : 0.34)).toFixed(2)})`;
+        ctx.lineWidth = Math.max(0.8, outerW * 0.38);
+        ctx.beginPath();
+        ctx.moveTo(x0, y0);
+        ctx.lineTo(x1, y1);
+        ctx.stroke();
+      }
     }
     ctx.restore();
   }
@@ -2828,16 +2922,21 @@ function drawSoccerBall3D(
   const lift = isCradledInHands ? 2.6 : Math.min(30, b.z * 3.9);
   const ballR = isCradledInHands ? baseBallR * 0.92 : baseBallR + Math.min(2.4, b.z * 0.32);
 
-  // 2. Crisp Contact Ground Shadow (compact when cradled in GK hands; shrinks & softens as ball climbs)
-  const heightFade = isCradledInHands ? 0.55 : clamp(1 - b.z * 0.085, 0.28, 0.94);
-  const shadowRx = isCradledInHands ? baseBallR * 0.82 : Math.max(2.3, baseBallR * 1.05 - b.z * 0.22);
-  const shadowRy = isCradledInHands ? baseBallR * 0.48 : Math.max(1.4, baseBallR * 0.62 - b.z * 0.13);
-  const shadowOffsetX = isCradledInHands ? 1.2 : 1.6 + b.z * 0.85;
-  const shadowOffsetY = isCradledInHands ? 3.2 : 2.3 + b.z * 0.42;
+  // 2. Dual-Layer Height-Reactive Contact Ground Shadow
+  const heightFade = isCradledInHands ? 0.56 : clamp(1 - b.z * 0.085, 0.25, 0.95);
+  const shadowRx = isCradledInHands ? baseBallR * 0.84 : Math.max(2.2, baseBallR * 1.12 - b.z * 0.2);
+  const shadowRy = isCradledInHands ? baseBallR * 0.48 : Math.max(1.3, baseBallR * 0.66 - b.z * 0.12);
+  const shadowOffsetX = isCradledInHands ? 1.2 : 1.7 + b.z * 0.88;
+  const shadowOffsetY = isCradledInHands ? 3.2 : 2.4 + b.z * 0.45;
 
-  ctx.fillStyle = `rgba(0, 0, 0, ${(0.64 * heightFade).toFixed(2)})`;
+  ctx.fillStyle = `rgba(2, 6, 23, ${(0.34 * heightFade).toFixed(2)})`;
   ctx.beginPath();
-  ctx.ellipse(bx + shadowOffsetX, by + shadowOffsetY, shadowRx, shadowRy, 0, 0, Math.PI * 2);
+  ctx.ellipse(bx + shadowOffsetX, by + shadowOffsetY, shadowRx * 1.32, shadowRy * 1.32, 0, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.fillStyle = `rgba(0, 0, 0, ${(0.62 * heightFade).toFixed(2)})`;
+  ctx.beginPath();
+  ctx.ellipse(bx + shadowOffsetX, by + shadowOffsetY, shadowRx * 0.88, shadowRy * 0.88, 0, 0, Math.PI * 2);
   ctx.fill();
 
   // 3. Classic Football Sphere with Spinning Seams

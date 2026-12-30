@@ -915,10 +915,10 @@ export function applyMatchAndAdvanceWeek(career: CareerState, matchRecord: Match
         const pl = target.players[pr.playerId];
         if (!pl) return;
         if (typeof pr.endingStamina === 'number' && Number.isFinite(pr.endingStamina)) {
-          pl.fitness = clamp(Math.round(pr.endingStamina), 42, 99);
+          pl.fitness = clamp(Math.round(pr.endingStamina), 56, 99);
         } else {
-          const staminaDrainFallback = Math.round(25 - (pl.attributes?.stamina ?? 11) * 0.52);
-          pl.fitness = clamp((pl.fitness ?? 85) - staminaDrainFallback, 55, 98);
+          const staminaDrainFallback = Math.round(22 - (pl.attributes?.stamina ?? 11) * 0.45);
+          pl.fitness = clamp((pl.fitness ?? 85) - staminaDrainFallback, 58, 98);
         }
       });
     }
@@ -1094,15 +1094,15 @@ export function applyMatchAndAdvanceWeek(career: CareerState, matchRecord: Match
       p.position === 'LB' ||
       p.position === 'RB' ||
       p.position === 'DM';
-    if (conceded === 0 && (p.position === 'GK' || p.position === 'CB')) {
+    if (conceded === 0 && (p.position === 'GK' || p.position === 'CB') && (pr.minutesPlayed ?? 90) >= 45) {
       p.seasonStats.cleanSheets += 1;
     }
     // Use real calibrated 2D match ending stamina when available
     if (typeof pr.endingStamina === 'number' && Number.isFinite(pr.endingStamina)) {
-      p.fitness = clamp(Math.round(pr.endingStamina), 42, 99);
+      p.fitness = clamp(Math.round(pr.endingStamina), 56, 99);
     } else {
-      const staminaDrainFallback = Math.round(25 - p.attributes.stamina * 0.52);
-      p.fitness = clamp(p.fitness - staminaDrainFallback, 55, 98);
+      const staminaDrainFallback = Math.round(22 - p.attributes.stamina * 0.45);
+      p.fitness = clamp(p.fitness - staminaDrainFallback, 58, 98);
     }
     p.sharpness = clamp(p.sharpness + 6, 52, 100);
     const won = isHome ? matchRecord.homeGoals > matchRecord.awayGoals : matchRecord.awayGoals > matchRecord.homeGoals;
@@ -1621,7 +1621,7 @@ export function buildClubMedicalContextMap(
       3,
     );
     const facilityFitBonus = trainFacilityLvl >= 14 ? 2 : trainFacilityLvl >= 8 ? 1 : 0;
-    const baseRestDayGain = clamp(6 + Math.round((staffFitBonus + facilityFitBonus) * 0.6), 6, 9);
+    const baseRestDayGain = clamp(9 + Math.round((staffFitBonus + facilityFitBonus) * 0.6), 9, 12);
 
     map.set(club.id, {
       clubId: club.id,
@@ -1656,8 +1656,8 @@ export function computeAIDailyFitnessRecovery(
   const restDays = options?.restDaysSinceLastMatch ?? 5;
   const staffFitBonus = ctx?.staffFitBonus ?? 1;
   const baseGain = fromPostMatch
-    ? 2 + (staffFitBonus >= 3 ? 1 : 0)
-    : (ctx?.baseRestDayGain ?? 7);
+    ? 4 + (staffFitBonus >= 2 ? 1 : 0) + (staffFitBonus >= 3 ? 1 : 0)
+    : (ctx?.baseRestDayGain ?? 10);
 
   const naturalFitness =
     (player as Player & { naturalFitness?: number }).naturalFitness ??
@@ -1668,7 +1668,7 @@ export function computeAIDailyFitnessRecovery(
   let gain = baseGain;
   if (!fromPostMatch) {
     if (age >= 33) gain -= 1;
-    else if (age <= 23 && curFitness < 75) gain += 1;
+    else if (age <= 23 && curFitness < 80) gain += 1;
 
     if (restDays <= 2) gain -= 1;
     if (naturalFitness <= 7) gain -= 1;
@@ -1678,8 +1678,8 @@ export function computeAIDailyFitnessRecovery(
     gain = Math.round(gain * 1.15);
   }
 
-  const maxGain = fromPostMatch ? 3 : 10;
-  const minGain = fromPostMatch ? 2 : 3;
+  const maxGain = fromPostMatch ? 6 : 12;
+  const minGain = fromPostMatch ? 4 : 6;
   const bounded = clamp(gain, minGain, maxGain);
   return Math.min(bounded, Math.max(0, 100 - curFitness));
 }
@@ -1934,8 +1934,8 @@ export function advanceCalendarDay(career: CareerState, fromPostMatch = false): 
     3,
   );
   const facilityFitBonus = trainFacilityLvl >= 14 ? 2 : trainFacilityLvl >= 8 ? 1 : 0;
-  // Balanced rest day recovers +6% to +9% (post-match +2% to +3%) so congestion creates realistic squad rotation
-  const userRestDayGain = clamp(6 + Math.round((staffFitBonus + facilityFitBonus) * 0.6), 6, 9);
+  // Realistic rest day recovers +9% to +12% (post-match +4% to +6%) so 3-4 day rest reaches match sharpness
+  const userRestDayGain = clamp(9 + Math.round((staffFitBonus + facilityFitBonus) * 0.6), 9, 12);
 
   const userCaptainProfile = getCaptainLeadershipProfile(userClub, next.players);
 
@@ -2079,7 +2079,7 @@ export function advanceCalendarDay(career: CareerState, fromPostMatch = false): 
       let dailyFitGain: number;
       if (isUser) {
         dailyFitGain = fromPostMatch
-          ? 2 + (staffFitBonus >= 3 ? 1 : 0)
+          ? 4 + (staffFitBonus >= 2 ? 1 : 0) + (staffFitBonus >= 3 ? 1 : 0)
           : userRestDayGain;
         if (!fromPostMatch) {
           if ((p.restDaysRemaining ?? 0) > 0) {
@@ -2785,7 +2785,11 @@ function runMondayWeeklyCycle(next: CareerState): void {
     const staffTrainMult = isUserPlayer ? userStaffBonuses.trainingGrowthMult * planGrowthMult : 1.0;
 
     if (isUserPlayer && (p.injuryDays ?? 0) === 0) {
-      p.fitness = clamp((p.fitness ?? 85) + trainingImpact.weeklyFitnessDelta, 50, 100);
+      const safeWeeklyFitDelta =
+        (p.fitness ?? 85) < 72 && p.individualIntensity !== 'Double'
+          ? Math.max(0, trainingImpact.weeklyFitnessDelta)
+          : trainingImpact.weeklyFitnessDelta;
+      p.fitness = clamp((p.fitness ?? 85) + safeWeeklyFitDelta, 55, 100);
       p.sharpness = clamp(
         (p.sharpness ?? 75) + (trainingImpact.sharpnessScore >= 65 ? 3 : trainingImpact.sharpnessScore >= 40 ? 1 : -1),
         48,
@@ -4008,7 +4012,18 @@ export function startNextSeason(career: CareerState): CareerState {
       const pl = next.players[pc.playerId];
       const toClub = next.clubs[pc.toClubId];
       if (pl && toClub) {
-        const fromClubName = pl.clubId ? next.clubs[pl.clubId]?.name ?? 'Free Agent' : 'Free Agent';
+        const oldClubId = pl.clubId;
+        const fromClub = oldClubId ? next.clubs[oldClubId] : undefined;
+        const fromClubName = fromClub?.name ?? 'Free Agent';
+        if (fromClub && oldClubId !== pc.toClubId) {
+          fromClub.tactics.slots = fromClub.tactics.slots.map((sl) =>
+            sl.playerId === pl.id ? { ...sl, playerId: null } : sl,
+          );
+          fromClub.tactics.benchIds = (fromClub.tactics.benchIds ?? []).filter((id) => id !== pl.id);
+          if (Array.isArray(fromClub.registeredPlayerIds)) {
+            fromClub.registeredPlayerIds = fromClub.registeredPlayerIds.filter((id) => id !== pl.id);
+          }
+        }
         pl.clubId = pc.toClubId;
         pl.shirtNumber = assignUniqueShirtNumber(next.players, pc.toClubId, pl.position, pl.shirtNumber, pl.id);
         pl.isForeign = isPlayerForeignForClub(pl, toClub);
@@ -4019,7 +4034,19 @@ export function startNextSeason(career: CareerState): CareerState {
         pl.isLoanedOut = false;
         pl.loanedFromClubId = null;
         pl.activeLoanId = null;
+        pl.transferLockedUntilWindowEnd = true;
         pl.morale = Math.min(100, pl.morale + 10);
+        purgeCompetingOffersForPlayer(next, pl.id);
+        if (
+          Array.isArray(toClub.registeredPlayerIds) &&
+          !toClub.registeredPlayerIds.includes(pl.id) &&
+          toClub.registeredPlayerIds.length < 25
+        ) {
+          toClub.registeredPlayerIds = [...toClub.registeredPlayerIds, pl.id];
+        }
+        if (pc.toClubId === next.userClubId) {
+          next.shortlistIds = (next.shortlistIds ?? []).filter((id) => id !== pl.id);
+        }
         next.transferFeed.unshift({
           id: `tf_bosman_arrive_${pc.id}`,
           date: newStartDate,
