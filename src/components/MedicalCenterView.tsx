@@ -959,6 +959,9 @@ export const MedicalCenterView: React.FC<MedicalCenterViewProps> = ({
                       onClick={() =>
                         onUpdateAutoSub({
                           ...userClub.autoSub,
+                          enabled: !(userClub.autoSub.subOnInjury ?? true)
+                            ? true
+                            : userClub.autoSub.enabled,
                           subOnInjury: !(userClub.autoSub.subOnInjury ?? true),
                         })
                       }

@@ -2742,7 +2742,10 @@ export class Match2DEngine {
     const cfg: AutoSubConfig = { ...DEFAULT_AUTO_SUB_CONFIG, ...this.autoSubConfig };
     const allTeamPlayers = this.simPlayers.filter((p) => p.side === side && !p.redCard);
     const hasActiveInjury = allTeamPlayers.some(
-      (p) => p.injurySeverity === 'SEVERE' || p.injurySeverity === 'KNOCK',
+      (p) =>
+        p.injurySeverity === 'SEVERE' ||
+        p.injurySeverity === 'KNOCK' ||
+        p.injurySeverity === 'NIGGLE',
     );
     if (!forceMedicalCheck && !hasActiveInjury && (min < 25 || min - this.lastAssistantEvalMinute < 2)) return;
     if (!forceMedicalCheck && min >= 25 && min - this.lastAssistantEvalMinute >= 2) {
@@ -2819,10 +2822,17 @@ export class Match2DEngine {
 
     // 0. PRIORITY #1 — Urgent Medical / Injury Trigger (active from minute 1, bypasses slot reserve)
     const injuredPlayer = [...allTeamPlayers]
-      .filter((p) => p.injurySeverity === 'SEVERE' || p.injurySeverity === 'KNOCK')
+      .filter(
+        (p) =>
+          p.injurySeverity === 'SEVERE' ||
+          p.injurySeverity === 'KNOCK' ||
+          p.injurySeverity === 'NIGGLE',
+      )
       .sort((a, b) => {
-        const sevA = a.injurySeverity === 'SEVERE' ? 0 : 1;
-        const sevB = b.injurySeverity === 'SEVERE' ? 0 : 1;
+        const rank = (severity: PlayerInjurySeverity) =>
+          severity === 'SEVERE' ? 0 : severity === 'KNOCK' ? 1 : 2;
+        const sevA = rank(a.injurySeverity);
+        const sevB = rank(b.injurySeverity);
         if (sevA !== sevB) return sevA - sevB;
         return a.injuryHealth - b.injuryHealth;
       })[0];
@@ -2836,10 +2846,19 @@ export class Match2DEngine {
       );
       if (replacement) {
         const isSevere = injuredPlayer.injurySeverity === 'SEVERE';
-        const lblId = injuredPlayer.injuryLabelId ?? (isSevere ? 'Cedera Serius' : 'Benturan');
-        const lblEn = injuredPlayer.injuryLabelEn ?? (isSevere ? 'Severe Injury' : 'Knock');
+        const isNiggle = injuredPlayer.injurySeverity === 'NIGGLE';
+        const lblId =
+          injuredPlayer.injuryLabelId ??
+          (isSevere ? 'Cedera Serius' : isNiggle ? 'Ketegangan Otot Ringan' : 'Benturan');
+        const lblEn =
+          injuredPlayer.injuryLabelEn ??
+          (isSevere ? 'Severe Injury' : isNiggle ? 'Pre-Match Niggle' : 'Knock');
         const key = `INJURY:${injuredPlayer.id}:${injuredPlayer.injurySeverity}`;
-        const autoEligible = (cfg.subOnInjury ?? true) && (isSevere || injuredPlayer.injuryHealth < 46);
+        const autoEligible =
+          (cfg.subOnInjury ?? true) &&
+          (isSevere ||
+            (injuredPlayer.injurySeverity === 'KNOCK' && injuredPlayer.injuryHealth < 46) ||
+            (isNiggle && injuredPlayer.injuryHealth < 58));
         const handled = handleRecommendation(
           key,
           'INJURY',
@@ -3892,17 +3911,33 @@ export class Match2DEngine {
         timer: nextSeverity === 'SEVERE' ? 30 : 12,
       };
       this.highlightHoldTimer = Math.max(this.highlightHoldTimer, 2.4);
-      // In fast-track / instant-result mode, enforce mandatory sub or 10-man withdrawal immediately
-      // so a severely injured player can NEVER finish 90 minutes normally.
-      if (nextSeverity === 'SEVERE' && this.currentStepFastTrack) {
+      // Severe injuries immediately execute the configured live auto-sub. Fast-track/instant
+      // results remain mandatory: substitute or withdraw so the injured player cannot stay on.
+      if (
+        nextSeverity === 'SEVERE' &&
+        (this.currentStepFastTrack ||
+          (this.autoSubConfig.enabled && (this.autoSubConfig.subOnInjury ?? true)))
+      ) {
         const rep = this.pickBestBenchReplacement(
           victim.side,
           victim.position,
           undefined,
           victim.position === 'GK',
         );
-        const subOk = rep ? this.makeSubstitution(victim.side, victim.id, rep.id) : false;
-        if (!subOk) {
+        let subOk = false;
+        if (rep) {
+          subOk = this.makeSubstitution(victim.side, victim.id, rep.id, false);
+          if (!subOk && this.canMakeConcussionSub(victim.side, victim.id)) {
+            subOk = this.makeSubstitution(victim.side, victim.id, rep.id, true);
+          }
+          if (subOk) {
+            const youthMaxAge = this.autoSubConfig.youthMaxAge ?? 21;
+            if (rep.age <= youthMaxAge) {
+              this.userYouthSubsMade += 1;
+            }
+          }
+        }
+        if (!subOk && this.currentStepFastTrack) {
           this.withdrawInjuredPlayer(victim.side, victim.id);
         }
       } else if (nextSeverity !== 'SEVERE') {
