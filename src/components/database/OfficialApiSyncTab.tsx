@@ -10,6 +10,7 @@ import {
 import { GLOBAL_NATIONS, getClubsForLeague, getLeagueMeta } from '../../data/globalLeagues';
 import { OFFICIAL_LEAGUE_MAPPINGS } from '../../data/officialLeagueMappings';
 import { matchClubToSeed } from '../../engine/realDatabaseEngine';
+import { buildApiUrl } from '../../services/apiClient';
 import {
   bulkUpsertMediaAssets,
   normalizeMediaTarget,
@@ -63,7 +64,7 @@ export const OfficialApiSyncTab: React.FC<OfficialApiSyncTabProps> = ({
   const fetchProviders = async () => {
     setLoadingProviders(true);
     try {
-      const resp = await fetch('/api/database/providers');
+      const resp = await fetch(buildApiUrl('/api/database/providers'));
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
       const json = (await resp.json()) as { providers: OfficialProviderStatus[] };
       setProviders(json.providers ?? []);
@@ -106,7 +107,9 @@ export const OfficialApiSyncTab: React.FC<OfficialApiSyncTabProps> = ({
       setProgress({ current: 0, total: 1, label: leagueMeta.name });
 
       const teamsResp = await fetch(
-        `/api/database/teams?provider=${encodeURIComponent(provider)}&leagueId=${encodeURIComponent(selectedLeagueId)}&season=${seasonYear}`,
+        buildApiUrl(
+          `/api/database/teams?provider=${encodeURIComponent(provider)}&leagueId=${encodeURIComponent(selectedLeagueId)}&season=${seasonYear}`,
+        ),
       );
       const teamsData = (await teamsResp.json()) as {
         error?: string;
@@ -184,7 +187,9 @@ export const OfficialApiSyncTab: React.FC<OfficialApiSyncTabProps> = ({
 
         // Fetch squad for this club
         const squadResp = await fetch(
-          `/api/database/squad?provider=${encodeURIComponent(provider)}&teamExternalId=${encodeURIComponent(t.externalId)}`,
+          buildApiUrl(
+            `/api/database/squad?provider=${encodeURIComponent(provider)}&teamExternalId=${encodeURIComponent(t.externalId)}`,
+          ),
         );
         if (squadResp.status === 429) {
           setLogs((prev) => [

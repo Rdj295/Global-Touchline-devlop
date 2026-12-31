@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { buildApiUrl } from '../services/apiClient';
 import {
   X,
   Sparkles,
@@ -134,67 +135,16 @@ interface PlayerModalProps {
   onCreatePlayerPromise?: (playerId: string, type: PlayerPromiseType) => void;
 }
 
-type PlayerProfileTab = 'OVERVIEW' | 'STATS' | 'TACTICS' | 'CONTRACT' | 'MEDICAL_TALK';
-
-const TRAINING_OPTIONS: TrainingFocus[] = [
-  'Balanced',
-  'Finishing & Composure',
-  'Playmaking & Vision',
-  'Defensive Positioning',
-  'Pace & Stamina',
-  'Ball Control & Dribbling',
-  'Goalkeeping Reflexes',
-];
-
-const SQUAD_ROLE_OPTIONS: SquadRole[] = [
-  'StarPlayer',
-  'ImportantPlayer',
-  'RegularStarter',
-  'SquadPlayer',
-  'ImpactSub',
-  'Prospect',
-];
-
-const TALK_TOPICS: Array<{ id: PlayerTalkTopic; labelId: string; labelEn: string }> = [
-  { id: 'PRAISE_FORM', labelId: 'Puji Performa Laga Terakhir', labelEn: 'Praise Recent Form' },
-  { id: 'PRAISE_TRAINING', labelId: 'Puji Komitmen Latihan', labelEn: 'Praise Training Attitude' },
-  { id: 'CRITICIZE_FORM', labelId: 'Peringatkan Penurunan Performa', labelEn: 'Warn About Poor Form' },
-  { id: 'DISCUSS_PLAYTIME', labelId: 'Bahas Peran & Menit Bermain', labelEn: 'Discuss Playing Time' },
-  { id: 'WARN_CONDUCT', labelId: 'Tegur Disiplin Kartu', labelEn: 'Address Card Discipline' },
-  { id: 'DISCUSS_TRANSFER', labelId: 'Bahas Masa Depan & Transfer', labelEn: 'Discuss Transfer & Future' },
-];
-
-const TALK_TONES: Array<{ id: InteractionTone; labelId: string; labelEn: string }> = [
-  { id: 'Calm', labelId: 'Tenang', labelEn: 'Calm' },
-  { id: 'Passionate', labelId: 'Berapi-api', labelEn: 'Passionate' },
-  { id: 'Assertive', labelId: 'Tegas', labelEn: 'Assertive' },
-  { id: 'Cautious', labelId: 'Hati-hati', labelEn: 'Cautious' },
-];
-
-function attrTone(v: number): string {
-  if (v >= 16) return 'text-[#10B981] font-semibold';
-  if (v >= 13) return 'text-[#38BDF8] font-medium';
-  if (v >= 9) return 'text-[#E2E8F0]';
-  return 'text-slate-400';
-}
-
-function buildSparklinePath(values: number[], width: number, height: number, pad = 6): string {
-  if (values.length === 0) return '';
-  if (values.length === 1) {
-    const y = (height / 2).toFixed(1);
-    return `M ${pad},${y} L ${(width - pad).toFixed(1)},${y}`;
-  }
-  const minV = Math.min(...values);
-  const maxV = Math.max(...values);
-  const span = Math.max(1, maxV - minV);
-  return values
-    .map((v, i) => {
-      const x = pad + (i / (values.length - 1)) * (width - pad * 2);
-      const y = height - pad - ((v - minV) / span) * (height - pad * 2);
-      return `${i === 0 ? 'M' : 'L'} ${x.toFixed(1)},${y.toFixed(1)}`;
-    })
-    .join(' ');
-}
+import {
+  PlayerProfileTab,
+  SQUAD_ROLE_OPTIONS,
+  TALK_TONES,
+  TALK_TOPICS,
+  TRAINING_OPTIONS,
+  attrTone,
+  buildSparklinePath,
+} from './player/playerModalHelpers';
+import { PlayerStatsTab } from './player/PlayerStatsTab';
 
 export const PlayerModal: React.FC<PlayerModalProps> = ({
   player,
@@ -417,7 +367,7 @@ export const PlayerModal: React.FC<PlayerModalProps> = ({
     setLoadingDossier(true);
     setDossierError(null);
     try {
-      const res = await fetch('/api/scout/dossier', {
+      const res = await fetch(buildApiUrl('/api/scout/dossier'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -617,14 +567,22 @@ export const PlayerModal: React.FC<PlayerModalProps> = ({
               {player.position}
             </span>
           </div>
-          <button
-            type="button"
-            onClick={onClose}
-            aria-label={lang === 'id' ? 'Tutup profil pemain' : 'Close player profile'}
-            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-slate-700/80 bg-[#0A1222] text-slate-200 hover:border-slate-500 hover:text-white"
-          >
-            <X className="h-4 w-4" />
-          </button>
+          <div className="flex shrink-0 items-center gap-1.5">
+            <span className="rounded border border-emerald-500/40 bg-emerald-500/15 px-1.5 py-0.5 font-mono text-[10px] font-bold text-emerald-300 tabular-nums">
+              {scoutView.caText}
+            </span>
+            <span className="font-mono text-[10px] font-semibold text-amber-200 tabular-nums">
+              {player.clubId ? formatIDR(player.marketValue, lang) : lang === 'id' ? 'Gratis' : 'Free'}
+            </span>
+            <button
+              type="button"
+              onClick={onClose}
+              aria-label={lang === 'id' ? 'Tutup profil pemain' : 'Close player profile'}
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-slate-700/80 bg-[#0A1222] text-slate-200 hover:border-slate-500 hover:text-white"
+            >
+              <X className="h-4 w-4" />
+            </button>
+          </div>
         </div>
 
         {/* SINGLE UNIFIED SCROLL CONTAINER (Bio header + actions + tabs + content scroll cleanly on mobile) */}
@@ -1421,212 +1379,16 @@ export const PlayerModal: React.FC<PlayerModalProps> = ({
 
             {/* ======================== TAB 2: FULL STATS & CAREER HISTORY ======================== */}
             {activeTab === 'STATS' && (
-              <div className="space-y-4">
-                {/* Current Season KPI Row */}
-                <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4 lg:grid-cols-8">
-                  {[
-                    { lbl: lang === 'id' ? 'Penampilan' : 'Apps', val: String(player.seasonStats.apps), cls: 'text-white' },
-                    { lbl: lang === 'id' ? 'Gol' : 'Goals', val: String(player.seasonStats.goals), cls: 'text-[#10B981]' },
-                    { lbl: 'Assist', val: String(player.seasonStats.assists), cls: 'text-[#38BDF8]' },
-                    { lbl: lang === 'id' ? 'Rating' : 'Avg Rat', val: avgRating, cls: 'text-amber-300' },
-                    { lbl: 'xG / xA', val: `${player.seasonStats.xG.toFixed(1)} / ${player.seasonStats.xA.toFixed(1)}`, cls: 'text-slate-200' },
-                    { lbl: 'MOTM', val: String(player.seasonStats.motmCount), cls: 'text-amber-400' },
-                    { lbl: lang === 'id' ? 'Kartu K/M' : 'Y / R', val: `${player.seasonStats.yellowCards} / ${player.seasonStats.redCards}`, cls: 'text-slate-300' },
-                    {
-                      lbl: player.position === 'GK' || player.position === 'CB' ? (lang === 'id' ? 'Nirbobol' : 'Clean Sh.') : (lang === 'id' ? 'Tekel' : 'Tackles'),
-                      val: String(player.position === 'GK' || player.position === 'CB' ? player.seasonStats.cleanSheets : player.seasonStats.tacklesWon),
-                      cls: 'text-slate-200',
-                    },
-                  ].map((m) => (
-                    <div key={m.lbl} className="rounded-lg border border-slate-800 bg-[#0A1222] px-3 py-2.5">
-                      <div className="text-[11px] text-slate-400">{m.lbl}</div>
-                      <div className={`mt-0.5 font-mono text-base font-bold tabular-nums ${m.cls}`}>{m.val}</div>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Youth / Loan Season Stats if applicable */}
-                {(player.youthSeasonStats && player.youthSeasonStats.apps > 0) || player.loanSeasonStats ? (
-                  <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                    {player.youthSeasonStats && player.youthSeasonStats.apps > 0 && (
-                      <div className="rounded-xl border border-slate-800 bg-[#0A1222] p-3.5 text-xs">
-                        <div className="font-display font-bold text-[#38BDF8]">
-                          {lang === 'id' ? 'Statistik Liga Akademi Musim Ini' : 'Academy League Stats This Season'}
-                        </div>
-                        <div className="mt-2 flex flex-wrap gap-4 font-mono tabular-nums text-slate-200">
-                          <span>{player.youthSeasonStats.apps} {lang === 'id' ? 'Laga' : 'Apps'}</span>
-                          <span>{player.youthSeasonStats.goals} {lang === 'id' ? 'Gol' : 'Goals'}</span>
-                          <span>{player.youthSeasonStats.assists} Assists</span>
-                          <span>
-                            Avg{' '}
-                            {player.youthSeasonStats.ratingCount > 0
-                              ? (player.youthSeasonStats.ratingSum / player.youthSeasonStats.ratingCount).toFixed(2)
-                              : '—'}
-                          </span>
-                        </div>
-                      </div>
-                    )}
-                    {player.loanSeasonStats && (
-                      <div className="rounded-xl border border-slate-800 bg-[#0A1222] p-3.5 text-xs">
-                        <div className="font-display font-bold text-[#10B981]">
-                          {lang === 'id' ? 'Masa Pinjaman Aktif' : 'Active Loan Spell'} · {player.loanSeasonStats.clubName}
-                        </div>
-                        <div className="mt-2 flex flex-wrap gap-4 font-mono tabular-nums text-slate-200">
-                          <span>{player.loanSeasonStats.leagueLabel}</span>
-                          <span>{player.loanSeasonStats.apps} {lang === 'id' ? 'Laga' : 'Apps'}</span>
-                          <span>{player.loanSeasonStats.goals}G / {player.loanSeasonStats.assists}A</span>
-                          <span>Avg {player.loanSeasonStats.avgRating.toFixed(2)}</span>
-                        </div>
-                      </div>
-                    )}
-                  </div>
-                ) : null}
-
-                {/* Full Career History Table */}
-                <div className="overflow-hidden rounded-xl border border-slate-800 bg-[#0A1222]">
-                  <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 px-4 py-2.5">
-                    <div>
-                      <h3 className="font-display text-xs font-bold uppercase tracking-wider text-slate-200">
-                        {lang === 'id' ? 'Riwayat Karir per Musim' : 'Season-by-Season Career History'}
-                      </h3>
-                      {!club && lastClubInfo && (
-                        <div className="mt-0.5 text-[11px] text-slate-400">
-                          {lang === 'id' ? 'Status: Bebas Transfer' : 'Status: Free Agent'} ·{' '}
-                          {lang === 'id' ? 'Klub Terakhir:' : 'Last Club:'}{' '}
-                          <span className="font-medium text-slate-200">
-                            {lastClubInfo.clubName} ({lastClubInfo.leagueLabel})
-                          </span>
-                        </div>
-                      )}
-                    </div>
-                    <div className="flex flex-wrap items-center gap-2">
-                      {player.profileVerified === 'full' ? (
-                        <span className="rounded border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-emerald-300">
-                          {lang === 'id' ? 'Data Asli Terverifikasi' : 'Verified Real Data'}
-                        </span>
-                      ) : player.profileVerified === 'bio_only' ? (
-                        <span className="rounded border border-sky-500/30 bg-sky-500/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-sky-300">
-                          {lang === 'id' ? 'Bio & Role Terverifikasi' : 'Bio & Role Verified'}
-                        </span>
-                      ) : player.isRealDatabasePlayer ? (
-                        <span className="rounded border border-slate-700 bg-slate-800/70 px-2 py-0.5 text-[10px] font-medium text-slate-300">
-                          {lang === 'id' ? 'Riwayat bertahap' : 'History pending batch'}
-                        </span>
-                      ) : null}
-                      <span className="font-mono text-[11px] text-slate-400 tabular-nums">
-                        {combinedCareerRows.length} {lang === 'id' ? 'musim tercatat' : 'seasons logged'}
-                      </span>
-                    </div>
-                  </div>
-                  <div className="overflow-x-auto">
-                    <table className="w-full min-w-[540px] text-xs">
-                      <thead className="bg-[#070D1A] text-slate-400">
-                        <tr className="border-b border-slate-800">
-                          <th className="px-4 py-2 text-left font-medium">{lang === 'id' ? 'Musim' : 'Season'}</th>
-                          <th className="px-3 py-2 text-left font-medium">{lang === 'id' ? 'Klub' : 'Club'}</th>
-                          <th className="px-3 py-2 text-left font-medium">{lang === 'id' ? 'Kompetisi' : 'League'}</th>
-                          <th className="px-3 py-2 text-right font-medium">{lang === 'id' ? 'Laga' : 'Apps'}</th>
-                          <th className="px-3 py-2 text-right font-medium">{lang === 'id' ? 'Gol' : 'Goals'}</th>
-                          <th className="px-3 py-2 text-right font-medium">Ast</th>
-                          <th className="px-3 py-2 text-right font-medium">MOTM</th>
-                          <th className="px-4 py-2 text-right font-medium">Avg Rat</th>
-                        </tr>
-                      </thead>
-                      <tbody className="divide-y divide-slate-800/60">
-                        {combinedCareerRows.map((row, idx) => (
-                          <tr key={`${row.season}-${idx}`} className={row.isCurrent ? 'bg-[#10B981]/5' : ''}>
-                            <td className="px-4 py-2 font-mono font-semibold text-slate-200 tabular-nums">{row.seasonLabel}</td>
-                            <td className="px-3 py-2 font-medium text-white">{row.clubName}</td>
-                            <td className="px-3 py-2 text-slate-400">{row.leagueLabel}</td>
-                            <td className="px-3 py-2 text-right font-mono text-slate-200 tabular-nums">{row.apps}</td>
-                            <td className="px-3 py-2 text-right font-mono font-semibold text-[#10B981] tabular-nums">{row.goals}</td>
-                            <td className="px-3 py-2 text-right font-mono text-[#38BDF8] tabular-nums">{row.assists}</td>
-                            <td className="px-3 py-2 text-right font-mono text-amber-300 tabular-nums">{row.motmCount ?? 0}</td>
-                            <td className="px-4 py-2 text-right font-mono font-semibold text-white tabular-nums">
-                              {row.avgRating > 0 ? row.avgRating.toFixed(2) : '—'}
-                            </td>
-                          </tr>
-                        ))}
-                      </tbody>
-                      <tfoot className="border-t border-slate-700 bg-[#070D1A] font-semibold">
-                        <tr>
-                          <td colSpan={3} className="px-4 py-2.5 text-slate-300">
-                            {lang === 'id' ? 'Total Karir Tercatat' : 'Recorded Career Totals'}
-                          </td>
-                          <td className="px-3 py-2.5 text-right font-mono text-white tabular-nums">{careerTotals.apps}</td>
-                          <td className="px-3 py-2.5 text-right font-mono text-[#10B981] tabular-nums">{careerTotals.goals}</td>
-                          <td className="px-3 py-2.5 text-right font-mono text-[#38BDF8] tabular-nums">{careerTotals.assists}</td>
-                          <td className="px-3 py-2.5 text-right font-mono text-amber-300 tabular-nums">{careerTotals.motm}</td>
-                          <td className="px-4 py-2.5 text-right font-mono text-white tabular-nums">{careerTotals.weightedRat}</td>
-                        </tr>
-                      </tfoot>
-                    </table>
-                  </div>
-                </div>
-
-                {/* Honours & Awards */}
-                <div className="rounded-xl border border-slate-800 bg-[#0A1222] p-4">
-                  <div className="flex items-center justify-between">
-                    <h3 className="flex items-center gap-1.5 font-display text-xs font-bold uppercase tracking-wider text-amber-300">
-                      <Trophy className="h-3.5 w-3.5" />
-                      {lang === 'id' ? 'Penghargaan & Prestasi Individu' : 'Individual Honours & Milestones'}
-                    </h3>
-                    <span className="font-mono text-xs text-slate-400 tabular-nums">
-                      MOTM: {player.careerMotmCount ?? player.seasonStats.motmCount} · POTW: {player.careerPotwCount ?? player.seasonStats.potwCount}
-                    </span>
-                  </div>
-                  {(player.careerHonors ?? []).length > 0 ? (
-                    <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
-                      {(player.careerHonors ?? []).map((h, i) => {
-                        const awardNameMap: Record<string, { id: string; en: string }> = {
-                          BALLON_DOR: { id: "Ballon d'Or", en: "Ballon d'Or" },
-                          FIFA_THE_BEST: { id: 'FIFA The Best', en: 'FIFA The Best' },
-                          YASHIN_TROPHY: { id: 'Yashin Trophy', en: 'Yashin Trophy' },
-                          GOLDEN_BOY: { id: 'Kopa Trophy (U-21)', en: 'Kopa Trophy (U-21)' },
-                          PUSKAS_AWARD: { id: 'FIFA Puskás Award', en: 'FIFA Puskás Award' },
-                          UEFA_BEST_PLAYER: { id: 'UEFA Best Player', en: 'UEFA Best Player' },
-                          AFC_BEST_PLAYER: { id: 'AFC Best Player', en: 'AFC Best Player' },
-                          CONMEBOL_BEST_PLAYER: { id: 'CONMEBOL Best Player', en: 'CONMEBOL Best Player' },
-                          TEAM_OF_THE_SEASON: { id: 'Tim Terbaik Musim Ini', en: 'Team of the Season' },
-                          POTY: { id: 'Pemain Terbaik Musim Ini', en: 'Player of the Season' },
-                          YOUNG_PLAYER: { id: 'Pemain Muda Terbaik', en: 'Young Player of the Season' },
-                          POTM: { id: 'Pemain Terbaik Bulanan', en: 'Player of the Month' },
-                          POTW: { id: 'Pemain Terbaik Mingguan', en: 'Player of the Week' },
-                          GOLDEN_BOOT: { id: 'Sepatu Emas', en: 'Golden Boot' },
-                          GOLDEN_GLOVE: { id: 'Sarung Tangan Emas', en: 'Golden Glove' },
-                          PLAYMAKER: { id: 'Playmaker Terbaik', en: 'Playmaker of the Season' },
-                          CUP_MVP: { id: 'Pemain Terbaik Piala', en: 'Cup MVP' },
-                          CUP_TOP_SCORER: { id: 'Top Skor Piala', en: 'Cup Top Scorer' },
-                          MOTM: { id: 'Man of the Match', en: 'Man of the Match' },
-                        };
-                        const prettyKind =
-                          (lang === 'id' ? h.customTitleId : h.customTitleEn) ??
-                          awardNameMap[h.kind]?.[lang] ??
-                          h.kind.replace(/_/g, ' ');
-                        return (
-                          <div key={`${h.season}-${i}`} className="flex items-center justify-between rounded-lg border border-slate-800 bg-[#070D1A] px-3 py-2 text-xs">
-                            <div className="min-w-0 pr-2">
-                              <div className="truncate font-semibold text-white">
-                                {prettyKind} · {lang === 'id' ? h.periodLabelId : h.periodLabelEn}
-                              </div>
-                              <div className="truncate text-[11px] text-slate-400">
-                                {getCompetitionLabel(h.competitionId, lang, false, career)} · {lang === 'id' ? h.statSummaryId : h.statSummaryEn}
-                              </div>
-                            </div>
-                            <span className="shrink-0 font-mono text-xs font-bold tabular-nums text-amber-300">S{h.season}</span>
-                          </div>
-                        );
-                      })}
-                    </div>
-                  ) : (
-                    <p className="mt-2 text-xs text-slate-400">
-                      {lang === 'id'
-                        ? 'Belum ada trofi penghargaan individu musim penuh yang tercatat.'
-                        : 'No major end-of-season individual awards recorded yet.'}
-                    </p>
-                  )}
-                </div>
-              </div>
+              <PlayerStatsTab
+                player={player}
+                club={club}
+                career={career}
+                lang={lang}
+                avgRating={avgRating}
+                lastClubInfo={lastClubInfo}
+                combinedCareerRows={combinedCareerRows}
+                careerTotals={careerTotals}
+              />
             )}
 
             {/* ======================== TAB 3: TACTICAL ROLE FIT & PROGRESSION ======================== */}
@@ -2834,6 +2596,90 @@ export const PlayerModal: React.FC<PlayerModalProps> = ({
             )}
           </SubTabPanel>
           </div>
+        </div>
+
+        {/* STICKY MOBILE BOTTOM QUICK ACTIONS BAR (360-430px Portrait APK Ergonomics) */}
+        <div className="flex shrink-0 items-center gap-2 border-t border-slate-800 bg-[#0A1222]/95 px-3 pt-2 pb-[max(0.625rem,env(safe-area-inset-bottom))] backdrop-blur-md sm:hidden">
+          {isOwned ? (
+            <>
+              <button
+                type="button"
+                onClick={() => setActiveTab('CONTRACT')}
+                className={`min-h-[42px] flex-1 rounded-lg border px-2 text-xs font-bold transition-colors ${
+                  activeTab === 'CONTRACT'
+                    ? 'border-emerald-500/60 bg-emerald-500/20 text-emerald-200'
+                    : 'border-slate-700 bg-[#0E172A] text-slate-200'
+                }`}
+              >
+                {lang === 'id' ? 'Kontrak' : 'Contract'}
+              </button>
+              <button
+                type="button"
+                onClick={() => setActiveTab('MEDICAL_TALK')}
+                className={`min-h-[42px] flex-1 rounded-lg border px-2 text-xs font-bold transition-colors ${
+                  activeTab === 'MEDICAL_TALK'
+                    ? 'border-sky-500/60 bg-sky-500/20 text-sky-200'
+                    : 'border-slate-700 bg-[#0E172A] text-slate-200'
+                }`}
+              >
+                {lang === 'id' ? 'Interaksi' : 'Talk'}
+              </button>
+              <button
+                type="button"
+                onClick={() => onToggleTransferList(player.id)}
+                className={`min-h-[42px] flex-1 rounded-lg border px-2 text-xs font-bold transition-colors ${
+                  player.transferListed
+                    ? 'border-amber-500/60 bg-amber-500/20 text-amber-200'
+                    : 'border-slate-700 bg-[#0E172A] text-slate-200'
+                }`}
+              >
+                {player.transferListed
+                  ? lang === 'id'
+                    ? 'Di Daftar'
+                    : 'Listed'
+                  : lang === 'id'
+                  ? 'Jual'
+                  : 'List'}
+              </button>
+            </>
+          ) : (
+            <>
+              <button
+                type="button"
+                onClick={() => onStartNegotiation(player)}
+                className="min-h-[42px] flex-1 rounded-lg bg-emerald-600 px-3 text-xs font-bold text-white active:bg-emerald-500"
+              >
+                {player.clubId
+                  ? lang === 'id'
+                    ? 'Tawar Pemain'
+                    : 'Make Offer'
+                  : lang === 'id'
+                  ? 'Rekrut Gratis'
+                  : 'Sign Free'}
+              </button>
+              <button
+                type="button"
+                onClick={() => onToggleShortlist(player.id)}
+                aria-label={isShortlisted ? 'Remove from shortlist' : 'Add to shortlist'}
+                className={`flex h-[42px] w-[42px] shrink-0 items-center justify-center rounded-lg border ${
+                  isShortlisted
+                    ? 'border-amber-500/60 bg-amber-500/15 text-amber-300'
+                    : 'border-slate-700 bg-[#0E172A] text-slate-300'
+                }`}
+              >
+                <Star className={`h-4 w-4 ${isShortlisted ? 'fill-amber-400' : ''}`} />
+              </button>
+              {onComparePlayer && (
+                <button
+                  type="button"
+                  onClick={() => onComparePlayer(player.id)}
+                  className="min-h-[42px] shrink-0 rounded-lg border border-sky-500/40 bg-sky-500/15 px-3 text-xs font-bold text-sky-200"
+                >
+                  {lang === 'id' ? 'Banding' : 'Compare'}
+                </button>
+              )}
+            </>
+          )}
         </div>
       </motion.div>
     </ViewportModalPortal>

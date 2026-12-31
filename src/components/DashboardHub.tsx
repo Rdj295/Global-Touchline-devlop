@@ -33,6 +33,11 @@ import { ActionableInboxPane } from './ActionableInboxPane';
 import { DashboardFeaturedMediaCard } from './media/DashboardFeaturedMediaCard';
 import { PlayerModalTab } from '../hooks/useFocusTarget';
 import {
+  computeClubRecentForm,
+  FormDotsStrip,
+  LeagueGapSummaryStrip,
+} from './competitions/tableBadges';
+import {
   AssistantCoachInsightCard,
   ClubOverviewCard,
   FinancialOverviewCard,
@@ -397,6 +402,14 @@ export const DashboardHub: React.FC<DashboardHubProps> = ({
             </tbody>
           </table>
         ) : (
+          <>
+          <LeagueGapSummaryStrip
+            table={table}
+            userClubId={userClub.id}
+            topSpots={userLeagueMeta?.continentalTopSpots ?? 1}
+            relegationSpots={userLeagueMeta?.directRelegation ?? 3}
+            lang={lang}
+          />
           <table className="w-full table-fixed border-collapse text-xs">
             <thead className="bg-[#0B1528]">
               <tr className="border-b border-slate-800 text-[10px] font-bold uppercase tracking-wider text-slate-400">
@@ -450,6 +463,7 @@ export const DashboardHub: React.FC<DashboardHubProps> = ({
                         >
                           {entry.club.name}
                         </span>
+                        <FormDotsStrip form={computeClubRecentForm(career, entry.clubId, 5)} lang={lang} />
                       </button>
                     </td>
                     <td className="px-1 py-1.5 text-center font-mono text-[11px] text-slate-300 tabular-nums">
@@ -466,6 +480,7 @@ export const DashboardHub: React.FC<DashboardHubProps> = ({
               })}
             </tbody>
           </table>
+          </>
         )}
       </div>
     </section>

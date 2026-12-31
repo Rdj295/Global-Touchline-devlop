@@ -1,9 +1,9 @@
-import posterTransferRumorImg from '../assets/images/poster_transfer_rumor_1798535283130.jpg';
-import posterBigMatchImg from '../assets/images/poster_big_match_1798535282004.jpg';
-import posterMatchTacticsImg from '../assets/images/poster_match_tactics_1798535284688.jpg';
-import posterPressQuoteImg from '../assets/images/poster_press_quote_1798535284763.jpg';
-import posterLeagueHeadlineImg from '../assets/images/poster_league_headline_1798535283595.jpg';
-import posterAsianIndonesiaImg from '../assets/images/poster_asian_indonesia_1798535283858.jpg';
+import posterTransferRumorImg from '../assets/images/poster_transfer_rumor_1798535283130.webp';
+import posterBigMatchImg from '../assets/images/poster_big_match_1798535282004.webp';
+import posterMatchTacticsImg from '../assets/images/poster_match_tactics_1798535284688.webp';
+import posterPressQuoteImg from '../assets/images/poster_press_quote_1798535284763.webp';
+import posterLeagueHeadlineImg from '../assets/images/poster_league_headline_1798535283595.webp';
+import posterAsianIndonesiaImg from '../assets/images/poster_asian_indonesia_1798535283858.webp';
 
 import type { CareerState, Language, NewsArticle, NewsCategory } from '../types/game';
 

@@ -1,27 +1,35 @@
 import type { DatabasePack, DatabasePackMeta } from '../types/database';
 
-export const BUILT_IN_REAL_PACK_ID = 'builtin_gt_2026_27';
-export const BUILT_IN_REAL_PACK_DATE = '2026-12-30';
-export const BUILT_IN_REAL_PACK_VERSION = '2027.01.01';
+import {
+  BUILT_IN_REAL_PACK_DATE,
+  BUILT_IN_REAL_PACK_ID,
+  BUILT_IN_REAL_PACK_VERSION,
+} from './builtInRealPackConstants';
+
+export {
+  BUILT_IN_REAL_PACK_DATE,
+  BUILT_IN_REAL_PACK_ID,
+  BUILT_IN_REAL_PACK_VERSION,
+};
 
 export const BUILT_IN_REAL_PACK_META: DatabasePackMeta = {
   id: BUILT_IN_REAL_PACK_ID,
-  name: 'Global Touchline Real DB (2026/27 · Jan 2027)',
+  name: 'Global Touchline Real DB (2026/27 · Des 2026)',
   description:
-    'Paket pemain asli bawaan penuh untuk 28 liga dunia (508 klub: seluruh klub minimal 11 pemain + 2.224 profil bintang/wonderkid terverifikasi) & 46 pemain bebas transfer asli, terverifikasi per Update Transfer Januari 2027.',
+    'Paket pemain asli bawaan penuh untuk 29 liga dunia (508 klub: seluruh klub minimal 11 pemain + piramida promosi/degradasi 2026/27 untuk 9 liga utama) & 45 pemain bebas transfer asli, terverifikasi per Desember 2026.',
   version: BUILT_IN_REAL_PACK_VERSION,
   updatedAt: `${BUILT_IN_REAL_PACK_DATE}T12:00:00.000Z`,
-  transferWindowLabel: 'Musim 2026/27 · Update Jan 2027 · 508 Klub',
+  transferWindowLabel: 'Musim 2026/27 · Audit Des 2026 · 508 Klub',
   isBuiltIn: true,
   sources: ['CUSTOM_FILE'],
-  playerCount: 6800,
+  playerCount: 6807,
   clubCount: 508,
-  leagueCount: 28,
+  leagueCount: 29,
   photoCount: 0,
   clubLogoCount: 0,
-  verifiedPlayerCount: 2224,
-  fullHistoryCount: 655,
-  freeAgentCount: 46,
+  verifiedPlayerCount: 2172,
+  fullHistoryCount: 610,
+  freeAgentCount: 45,
 };
 
 let cachedPack: DatabasePack | null = null;

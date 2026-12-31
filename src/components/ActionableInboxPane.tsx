@@ -266,6 +266,7 @@ export const ActionableInboxPane: React.FC<ActionableInboxPaneProps> = ({
 }) => {
   const [paneMode, setPaneMode] = useState<'INBOX' | 'MEDIA'>(initialMode);
   const [filter, setFilter] = useState<InboxCategoryChip>('ALL');
+  const [urgentOnly, setUrgentOnly] = useState<boolean>(false);
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [selectedId, setSelectedId] = useState<string | null>(career.inbox[0]?.id ?? null);
   const [completedAdviceIds, setCompletedAdviceIds] = useState<Record<string, boolean>>({});
@@ -372,19 +373,34 @@ export const ActionableInboxPane: React.FC<ActionableInboxPaneProps> = ({
     return counts;
   }, [uniqueInbox]);
 
+  const handleMarkAllRead = () => {
+    for (const m of uniqueInbox) {
+      if (!m.read) onMarkInboxRead(m.id);
+    }
+  };
+
   const filteredMessages = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return uniqueInbox
       .slice(0, 80)
       .filter((m) => {
         if (filter !== 'ALL' && classifyMessageBucket(m) !== filter) return false;
+        if (
+          urgentOnly &&
+          !(
+            (m.isTask && !m.taskDone) ||
+            (!m.read && (m.category === 'Board' || m.category === 'Medical' || m.category === 'Transfer'))
+          )
+        ) {
+          return false;
+        }
         if (!q) return true;
         const title = (lang === 'id' ? m.titleId : m.titleEn).toLowerCase();
         const body = (lang === 'id' ? m.bodyId : m.bodyEn).toLowerCase();
         const sender = (m.senderName ?? m.mediaStory?.outlet ?? m.category).toLowerCase();
         return title.includes(q) || body.includes(q) || sender.includes(q);
       });
-  }, [uniqueInbox, filter, searchQuery, lang]);
+  }, [uniqueInbox, filter, urgentOnly, searchQuery, lang]);
 
   // Date-grouped message list for clean scanning
   const dateGroupedMessages = useMemo(() => {
@@ -576,6 +592,32 @@ export const ActionableInboxPane: React.FC<ActionableInboxPaneProps> = ({
                 );
               })}
             </div>
+
+            {/* Quick Mobile Triage Bar: Urgent-Only + Mark All Read */}
+            <div className="mt-1.5 flex items-center justify-between gap-1.5">
+              <button
+                type="button"
+                onClick={() => setUrgentOnly((v) => !v)}
+                className={`inline-flex min-h-[34px] items-center gap-1 rounded-md border px-2.5 text-[11px] font-semibold transition-colors whitespace-nowrap ${
+                  urgentOnly
+                    ? 'border-amber-500/60 bg-amber-500/15 text-amber-200'
+                    : 'border-slate-700/80 bg-[#070E1C] text-slate-300 hover:border-slate-500'
+                }`}
+              >
+                <span>{lang === 'id' ? 'Hanya Mendesak' : 'Urgent Only'}</span>
+              </button>
+              {unreadByBucket.ALL > 0 && (
+                <button
+                  type="button"
+                  onClick={handleMarkAllRead}
+                  className="inline-flex min-h-[34px] items-center gap-1 rounded-md border border-sky-500/40 bg-sky-500/10 px-2.5 text-[11px] font-semibold text-sky-200 transition-colors hover:bg-sky-500/20 whitespace-nowrap"
+                >
+                  <span>
+                    {lang === 'id' ? `Tandai Dibaca (${unreadByBucket.ALL})` : `Mark All Read (${unreadByBucket.ALL})`}
+                  </span>
+                </button>
+              )}
+            </div>
           </div>
 
           {/* Date-Grouped Message List */}
@@ -609,10 +651,10 @@ export const ActionableInboxPane: React.FC<ActionableInboxPaneProps> = ({
                             key={msg.id}
                             type="button"
                             onClick={() => handleSelectMessage(msg)}
-                            className={`flex w-full flex-col gap-0.5 px-2.5 py-2 text-left transition-colors ${
+                            className={`flex min-h-[48px] w-full flex-col justify-center gap-0.5 px-3 py-2.5 text-left transition-colors ${
                               selected
                                 ? 'bg-[#1d63dc]/22 text-white ring-1 ring-inset ring-[#1d63dc]/60'
-                                : 'bg-transparent text-slate-300 hover:bg-[#13203A]/70'
+                                : 'bg-transparent text-slate-300 active:bg-[#13203A] hover:bg-[#13203A]/70'
                             }`}
                           >
                             <div className="flex items-center justify-between gap-2 text-[10px]">

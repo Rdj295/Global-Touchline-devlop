@@ -194,12 +194,27 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
   const [maxAge, setMaxAge] = useState<number>(36);
   const [onlyListed, setOnlyListed] = useState(false);
   const [onlyRealistic, setOnlyRealistic] = useState(false);
+  const [onlyAffordable, setOnlyAffordable] = useState(false);
+  const [onlyExpiring1Y, setOnlyExpiring1Y] = useState(false);
+  const [onlyU21, setOnlyU21] = useState(false);
   const [sortBy, setSortBy] = useState<MarketSortKey>('VALUE');
   const [visibleLimit, setVisibleLimit] = useState(32);
 
   useEffect(() => {
     setVisibleLimit(32);
-  }, [marketSegment, deferredSearch, leagueFilter, posFilter, maxAge, onlyListed, onlyRealistic, sortBy]);
+  }, [
+    marketSegment,
+    deferredSearch,
+    leagueFilter,
+    posFilter,
+    maxAge,
+    onlyListed,
+    onlyRealistic,
+    onlyAffordable,
+    onlyExpiring1Y,
+    onlyU21,
+    sortBy,
+  ]);
 
   // Scout sub-view
   const [scoutSubTab, setScoutSubTab] = useState<'REPORTS' | 'SHORTLIST' | 'FOCUSES' | 'NETWORK'>(
@@ -298,6 +313,11 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
       if (posFilter !== 'ALL' && getPositionCategory(p.position) !== posFilter) continue;
       if (p.age > maxAge) continue;
       if (onlyListed && !p.transferListed && !p.loanListed) continue;
+      if (onlyAffordable && p.clubId && p.marketValue > Math.max(0, userClub.finances.transferBudget)) {
+        continue;
+      }
+      if (onlyExpiring1Y && (p.contractYears ?? 0) > 1) continue;
+      if (onlyU21 && p.age > 21) continue;
       if (leagueFilter !== 'ALL') {
         const club = p.clubId ? career.clubs[p.clubId] : null;
         if (!club) continue;
@@ -329,9 +349,12 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
     posFilter,
     maxAge,
     onlyListed,
+    onlyRealistic,
+    onlyAffordable,
+    onlyExpiring1Y,
+    onlyU21,
     leagueFilter,
     deferredSearch,
-    onlyRealistic,
     sortBy,
     clubAvgCa,
   ]);
@@ -792,6 +815,58 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
                   {marketRows.length} {isId ? 'pemain' : 'players'}
                 </span>
               </div>
+
+              {/* Mobile-First One-Tap Quick Filter Chips */}
+              <div className="flex snap-x snap-mandatory items-center gap-1.5 overflow-x-auto pb-0.5">
+                <button
+                  type="button"
+                  onClick={() => setOnlyAffordable((v) => !v)}
+                  className={`min-h-[34px] shrink-0 snap-start rounded-lg border px-2.5 text-[11px] font-semibold transition-colors whitespace-nowrap ${
+                    onlyAffordable
+                      ? 'border-emerald-500/60 bg-emerald-500/15 text-emerald-200'
+                      : 'border-slate-700 bg-[#0A1222] text-slate-300 hover:border-slate-500'
+                  }`}
+                >
+                  {isId ? 'Sesuai Budget' : 'Affordable'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setOnlyExpiring1Y((v) => !v)}
+                  className={`min-h-[34px] shrink-0 snap-start rounded-lg border px-2.5 text-[11px] font-semibold transition-colors whitespace-nowrap ${
+                    onlyExpiring1Y
+                      ? 'border-amber-500/60 bg-amber-500/15 text-amber-200'
+                      : 'border-slate-700 bg-[#0A1222] text-slate-300 hover:border-slate-500'
+                  }`}
+                >
+                  {isId ? 'Kontrak ≤ 1 Thn' : 'Contract ≤ 1Y'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setOnlyU21((v) => !v)}
+                  className={`min-h-[34px] shrink-0 snap-start rounded-lg border px-2.5 text-[11px] font-semibold transition-colors whitespace-nowrap ${
+                    onlyU21
+                      ? 'border-sky-500/60 bg-sky-500/15 text-sky-200'
+                      : 'border-slate-700 bg-[#0A1222] text-slate-300 hover:border-slate-500'
+                  }`}
+                >
+                  {isId ? 'Prospek U-21' : 'U-21 Talent'}
+                </button>
+                {(onlyAffordable || onlyExpiring1Y || onlyU21 || onlyListed || onlyRealistic) && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setOnlyAffordable(false);
+                      setOnlyExpiring1Y(false);
+                      setOnlyU21(false);
+                      setOnlyListed(false);
+                      setOnlyRealistic(false);
+                    }}
+                    className="min-h-[34px] shrink-0 snap-start rounded-lg border border-slate-700/80 bg-slate-900 px-2.5 text-[11px] font-medium text-slate-400 hover:text-white whitespace-nowrap"
+                  >
+                    {isId ? 'Reset Filter' : 'Reset'}
+                  </button>
+                )}
+              </div>
             </div>
 
             {/* Results Table (Desktop) / Cards (Mobile) */}
@@ -942,22 +1017,30 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
                   const club = p.clubId ? career.clubs[p.clubId] : null;
                   const scout = getPlayerScoutView(p, career);
                   const isShort = shortlistSet.has(p.id);
+                  const discountMult = p.transferListed ? 0.78 : (p.contractYears ?? 3) <= 1 ? 0.72 : 1;
+                  const estLow = Math.max(0, Math.round(p.marketValue * 0.88 * discountMult));
+                  const estHigh = Math.max(estLow, Math.round(p.marketValue * 1.18 * discountMult));
                   return (
-                    <div key={p.id} className="space-y-2 p-3">
+                    <div key={p.id} className="space-y-2.5 p-3">
                       <div className="flex items-start justify-between gap-2">
                         <div className="min-w-0">
                           <button
                             type="button"
                             onClick={() => onInspectPlayer(p)}
-                            className="truncate text-sm font-bold text-white"
+                            className="truncate text-left text-sm font-bold text-white"
                           >
                             {p.name}
                           </button>
                           <div className="text-[11px] text-slate-400">
                             {club ? club.name : isId ? 'Agen Bebas' : 'Free Agent'} • {p.position} • {p.age}th
+                            {p.clubId && (p.contractYears ?? 0) <= 1 ? (
+                              <span className="ml-1.5 font-semibold text-amber-300">
+                                {isId ? 'Sisa ≤1th' : '≤1Y'}
+                              </span>
+                            ) : null}
                           </div>
                         </div>
-                        <div className="text-right font-mono">
+                        <div className="shrink-0 text-right font-mono">
                           <div className="text-xs font-bold text-amber-200 tabular-nums">
                             {p.clubId ? formatIDR(p.marketValue, lang) : isId ? 'Gratis' : 'Free'}
                           </div>
@@ -966,11 +1049,21 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
                           </div>
                         </div>
                       </div>
-                      <div className="flex items-center gap-1.5">
+                      {p.clubId && (
+                        <div className="flex items-center justify-between rounded-md border border-slate-800/80 bg-[#0A1222] px-2.5 py-1 text-[10.5px]">
+                          <span className="text-slate-400">
+                            {isId ? 'Estimasi Tebus' : 'Est. Fee'}
+                          </span>
+                          <span className="font-mono font-semibold text-emerald-300 tabular-nums">
+                            {formatIDR(estLow, lang)} – {formatIDR(estHigh, lang)}
+                          </span>
+                        </div>
+                      )}
+                      <div className="flex items-center gap-2">
                         <button
                           type="button"
                           onClick={() => onStartNegotiation(p, 'PERMANENT')}
-                          className="flex-1 rounded-lg bg-emerald-600 py-1.5 text-xs font-bold text-white"
+                          className="min-h-[40px] flex-1 rounded-lg bg-emerald-600 text-xs font-bold text-white active:bg-emerald-500"
                         >
                           {p.clubId ? (isId ? 'Tawar' : 'Bid') : isId ? 'Rekrut' : 'Sign'}
                         </button>
@@ -978,7 +1071,7 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
                           <button
                             type="button"
                             onClick={() => onStartNegotiation(p, 'LOAN')}
-                            className="rounded-lg border border-sky-500/40 bg-sky-500/12 px-3 py-1.5 text-xs font-semibold text-sky-200"
+                            className="min-h-[40px] rounded-lg border border-sky-500/40 bg-sky-500/12 px-3.5 text-xs font-semibold text-sky-200 active:bg-sky-500/20"
                           >
                             {isId ? 'Pinjam' : 'Loan'}
                           </button>
@@ -986,7 +1079,8 @@ export const RecruitmentHubView: React.FC<RecruitmentHubViewProps> = ({
                         <button
                           type="button"
                           onClick={() => onToggleShortlist(p.id)}
-                          className={`rounded-lg border p-1.5 ${
+                          aria-label={isShort ? 'Remove from shortlist' : 'Add to shortlist'}
+                          className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border ${
                             isShort ? 'border-amber-500/50 text-amber-300' : 'border-slate-700 text-slate-400'
                           }`}
                         >

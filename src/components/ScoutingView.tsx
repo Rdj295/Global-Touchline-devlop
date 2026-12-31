@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { buildApiUrl } from '../services/apiClient';
 import {
   Sparkles,
   Search,
@@ -324,7 +325,7 @@ export const ScoutingView: React.FC<ScoutingViewProps> = ({
         .filter((p) => p.clubId === userClub.id)
         .reduce((s, p) => s + p.wageWeekly, 0);
 
-      const res = await fetch('/api/scout/search', {
+      const res = await fetch(buildApiUrl('/api/scout/search'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

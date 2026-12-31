@@ -6,3 +6,9 @@ coverage/
 *.log
 .env*
 !.env.example
+dev-dist/
+server.js
+*.tsbuildinfo
+android/app/build/
+android/.gradle/
+android/build/

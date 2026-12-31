@@ -9,7 +9,7 @@ import {
   ProactiveJobOffer,
   WorldManagerTacticalStyle,
 } from '../types/game';
-import { normalizeGlobalNameKey } from '../data/globalNameBanks';
+import { normalizeGlobalNameKey } from '../data/nameHelpers';
 import { ASIAN_LEAGUE_LABELS, TIER_LABELS } from '../i18n/translations';
 import { getLeagueMeta } from '../data/globalLeagues';
 import {

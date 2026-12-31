@@ -27,6 +27,7 @@ import { LeagueLogo, NationFlag } from './MediaVisuals';
 import { CompetitionAwardsPanel } from './CompetitionAwardsPanel';
 import { RivalryTrackerPanel } from './RivalryTrackerPanel';
 import { TitleRaceTracker } from './competitions/TitleRaceTracker';
+import { LeagueGapSummaryStrip } from './competitions/tableBadges';
 
 interface CompetitionsViewProps {
   career: CareerState;
@@ -764,6 +765,13 @@ export const CompetitionsView: React.FC<CompetitionsViewProps> = ({
               </div>
             ) : (
               <>
+              <LeagueGapSummaryStrip
+                table={standingsRows}
+                userClubId={career.userClubId}
+                topSpots={viewedLeagueMeta?.continentalTopSpots ?? 1}
+                relegationSpots={viewedLeagueMeta?.directRelegation ?? 3}
+                lang={lang}
+              />
               <div className="overflow-x-auto overscroll-x-contain">
                 <table className="w-full min-w-[600px] border-collapse text-left text-xs">
                   <thead className="sticky top-0 z-20 bg-[#0A1222] font-display text-[10px] font-bold uppercase tracking-wider text-slate-400">

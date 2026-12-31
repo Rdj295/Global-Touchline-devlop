@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { buildApiUrl } from '../services/apiClient';
 import {
   Sparkles,
   RefreshCw,
@@ -287,7 +288,7 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
     setLoadingAI(true);
     setAiError(null);
     try {
-      const res = await fetch('/api/analytics/match-review', {
+      const res = await fetch(buildApiUrl('/api/analytics/match-review'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -320,7 +321,7 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
     setLoadingTimelineAI(true);
     setTimelineAiError(null);
     try {
-      const res = await fetch('/api/analytics/timeline-notes', {
+      const res = await fetch(buildApiUrl('/api/analytics/timeline-notes'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

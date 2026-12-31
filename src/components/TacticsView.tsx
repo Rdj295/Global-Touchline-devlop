@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { TacticalBoardPitch } from './TacticalBoardPitch';
 import { OppositionMatchupPanel } from './tactics/OppositionMatchupPanel';
+import { TacticsQuickPresetsBar } from './tactics/TacticsQuickPresetsBar';
 import {
   analyzeTacticalSynergiesAndRisks,
   TacticalPhaseView,
@@ -1193,6 +1194,21 @@ export const TacticsView: React.FC<TacticsViewProps> = ({
                 </div>
               );
             })()}
+
+            {/* One-Tap Counter Presets & Low Role-Fit Warnings (Mobile-First) */}
+            <TacticsQuickPresetsBar
+              lang={lang}
+              instructions={tactics.teamInstructions}
+              slots={tactics.slots}
+              players={career.players}
+              onApplyPreset={(patch) =>
+                commitTactics({
+                  ...tactics,
+                  teamInstructions: { ...tactics.teamInstructions, ...patch },
+                })
+              }
+              onSelectSlot={(idx) => setSelectedSlotIdx(idx)}
+            />
 
             {/* Three-Phase Tab Bar */}
             <div className="flex flex-wrap items-center justify-between gap-2">

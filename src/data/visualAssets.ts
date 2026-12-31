@@ -7,28 +7,28 @@ import {
   SquadRole,
 } from '../types/game';
 
-import hubNightStadiumImg from '../assets/images/hub_night_stadium_1795222016952.jpg';
-import heroStadiumNightImg from '../assets/images/hero_stadium_night_1795130596839.jpg';
-import tacticsBoardPitchImg from '../assets/images/tactics_board_pitch_1795222017608.jpg';
-import scoutingWarRoomImg from '../assets/images/scouting_war_room_1795222016794.jpg';
-import careerArenaTunnelImg from '../assets/images/career_arena_tunnel_1795222017060.jpg';
-import titleScreenStadiumImg from '../assets/images/garuda_title_stadium_1795253428475.jpg';
-import fmTurfGrassTextureImg from '../assets/images/fm_turf_grass_texture_1795429736514.jpg';
-import galaCeremonyStageImg from '../assets/images/gala_ceremony_stage_1795429735974.jpg';
-import fmPressConferenceImg from '../assets/images/fm_press_conference_1795181263319.jpg';
-import fmTransferBoardroomImg from '../assets/images/fm_transfer_boardroom_1795181263610.jpg';
-import fmLockerRoomTalkImg from '../assets/images/fm_locker_room_talk_1795181263446.jpg';
-import fmAsianStadiumNightImg from '../assets/images/fm_asian_stadium_night_1795181265169.jpg';
+import hubNightStadiumImg from '../assets/images/hub_night_stadium_1795222016952.webp';
+import heroStadiumNightImg from '../assets/images/hero_stadium_night_1795130596839.webp';
+import tacticsBoardPitchImg from '../assets/images/tactics_board_pitch_1795222017608.webp';
+import scoutingWarRoomImg from '../assets/images/scouting_war_room_1795222016794.webp';
+import careerArenaTunnelImg from '../assets/images/career_arena_tunnel_1795222017060.webp';
+import titleScreenStadiumImg from '../assets/images/garuda_title_stadium_1795253428475.webp';
+import fmTurfGrassTextureImg from '../assets/images/fm_turf_grass_texture_1795429736514.webp';
+import galaCeremonyStageImg from '../assets/images/gala_ceremony_stage_1795429735974.webp';
+import fmPressConferenceImg from '../assets/images/fm_press_conference_1795181263319.webp';
+import fmTransferBoardroomImg from '../assets/images/fm_transfer_boardroom_1795181263610.webp';
+import fmLockerRoomTalkImg from '../assets/images/fm_locker_room_talk_1795181263446.webp';
+import fmAsianStadiumNightImg from '../assets/images/fm_asian_stadium_night_1795181265169.webp';
 
-import bannerTacticsPossessionImg from '../assets/images/banner_tactics_possession_1795152263366.jpg';
-import bannerTacticsPressingImg from '../assets/images/banner_tactics_pressing_1795152262805.jpg';
-import bannerTacticsCounterImg from '../assets/images/banner_tactics_counter_1795152263109.jpg';
-import bannerTacticsNusantaraImg from '../assets/images/banner_tactics_nusantara_1795152263417.jpg';
+import bannerTacticsPossessionImg from '../assets/images/banner_tactics_possession_1795152263366.webp';
+import bannerTacticsPressingImg from '../assets/images/banner_tactics_pressing_1795152262805.webp';
+import bannerTacticsCounterImg from '../assets/images/banner_tactics_counter_1795152263109.webp';
+import bannerTacticsNusantaraImg from '../assets/images/banner_tactics_nusantara_1795152263417.webp';
 
-import coachPortraitTacticianImg from '../assets/images/coach_portrait_tactician_1795152262611.jpg';
-import coachPortraitLegendImg from '../assets/images/coach_portrait_legend_1795152262730.jpg';
-import coachPortraitYouthImg from '../assets/images/coach_portrait_youth_1795152263486.jpg';
-import coachPortraitVeteranImg from '../assets/images/coach_portrait_veteran_1795152263201.jpg';
+import coachPortraitTacticianImg from '../assets/images/coach_portrait_tactician_1795152262611.webp';
+import coachPortraitLegendImg from '../assets/images/coach_portrait_legend_1795152262730.webp';
+import coachPortraitYouthImg from '../assets/images/coach_portrait_youth_1795152263486.webp';
+import coachPortraitVeteranImg from '../assets/images/coach_portrait_veteran_1795152263201.webp';
 
 export const STUDIO_OVERLAY_GRADIENT =
   'linear-gradient(to bottom, rgba(11,17,32,0.72), rgba(11,17,32,0.96))';

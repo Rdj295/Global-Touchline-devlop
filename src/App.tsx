@@ -1,4 +1,4 @@
-import React, { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { User } from 'firebase/auth';
 import { Loader2 } from 'lucide-react';
 import {
@@ -191,7 +191,33 @@ import { CinematicSplashIntro } from './components/CinematicSplashIntro';
 import { AppShell, SaveStatus } from './components/AppShell';
 import { DashboardHub } from './components/DashboardHub';
 import type { PressCompletionPayload } from './components/PressConferenceModal';
-import { CalendarProcessingModal } from './components/CalendarProcessingModal';
+import {
+  ActionableInboxPane,
+  AnalyticsView,
+  BoardView,
+  CalendarProcessingModal,
+  CalendarView,
+  CloudSaveModal,
+  ClubProfileModal,
+  CompetitionsView,
+  DatabaseManagerModal,
+  DevelopmentView,
+  FinancesView,
+  GlobalSearchModal,
+  LazyViewFallback,
+  MatchdayView,
+  MedicalCenterView,
+  NewCareerView,
+  PlayerModal,
+  PressConferenceModal,
+  RecruitmentHubView,
+  ScoutCompareModal,
+  SquadView,
+  StaffView,
+  TacticsView,
+  TransferNegotiationModal,
+  YouthMatchLiveModal,
+} from './components/app/lazyViews';
 import type { DatabaseManagerTab } from './components/DatabaseManagerModal';
 import { getActiveNewCareerPackId, loadDatabasePack } from './services/databasePackStore';
 import {
@@ -205,73 +231,6 @@ import {
 } from './data/builtInRealPackMeta';
 import type { NewCareerDatabaseMode } from './types/database';
 import { ScoutCompareDock } from './components/ScoutCompareModal';
-
-// Lazy-loaded heavy setup views & modals to keep initial boot and dev preview requests minimal
-const NewCareerView = lazy(() =>
-  import('./components/NewCareerView').then((m) => ({ default: m.NewCareerView })),
-);
-const ClubProfileModal = lazy(() =>
-  import('./components/ClubProfileModal').then((m) => ({ default: m.ClubProfileModal })),
-);
-const PressConferenceModal = lazy(() =>
-  import('./components/PressConferenceModal').then((m) => ({ default: m.PressConferenceModal })),
-);
-const TransferNegotiationModal = lazy(() =>
-  import('./components/TransferNegotiationModal').then((m) => ({ default: m.TransferNegotiationModal })),
-);
-const GlobalSearchModal = lazy(() =>
-  import('./components/GlobalSearchModal').then((m) => ({ default: m.GlobalSearchModal })),
-);
-const CloudSaveModal = lazy(() =>
-  import('./components/CloudSaveModal').then((m) => ({ default: m.CloudSaveModal })),
-);
-const DatabaseManagerModal = lazy(() =>
-  import('./components/DatabaseManagerModal').then((m) => ({ default: m.DatabaseManagerModal })),
-);
-const ScoutCompareModal = lazy(() =>
-  import('./components/ScoutCompareModal').then((m) => ({ default: m.ScoutCompareModal })),
-);
-const YouthMatchLiveModal = lazy(() =>
-  import('./components/YouthMatchLiveModal').then((m) => ({ default: m.YouthMatchLiveModal })),
-);
-
-// Code-split heavy views via React.lazy for lightweight initial bundle & fast navigation
-const BoardView = lazy(() => import('./components/BoardView').then((m) => ({ default: m.BoardView })));
-const TacticsView = lazy(() => import('./components/TacticsView').then((m) => ({ default: m.TacticsView })));
-const MedicalCenterView = lazy(() =>
-  import('./components/MedicalCenterView').then((m) => ({ default: m.MedicalCenterView })),
-);
-const MatchdayView = lazy(() => import('./components/MatchdayView').then((m) => ({ default: m.MatchdayView })));
-const AnalyticsView = lazy(() => import('./components/AnalyticsView').then((m) => ({ default: m.AnalyticsView })));
-const RecruitmentHubView = lazy(() =>
-  import('./components/RecruitmentHubView').then((m) => ({ default: m.RecruitmentHubView })),
-);
-const DevelopmentView = lazy(() =>
-  import('./components/DevelopmentView').then((m) => ({ default: m.DevelopmentView })),
-);
-const FinancesView = lazy(() => import('./components/FinancesView').then((m) => ({ default: m.FinancesView })));
-const CompetitionsView = lazy(() =>
-  import('./components/CompetitionsView').then((m) => ({ default: m.CompetitionsView })),
-);
-const StaffView = lazy(() => import('./components/StaffView').then((m) => ({ default: m.StaffView })));
-const ActionableInboxPane = lazy(() =>
-  import('./components/ActionableInboxPane').then((m) => ({ default: m.ActionableInboxPane })),
-);
-const CalendarView = lazy(() =>
-  import('./components/CalendarView').then((m) => ({ default: m.CalendarView })),
-);
-const SquadView = lazy(() =>
-  import('./components/SquadView').then((m) => ({ default: m.SquadView })),
-);
-const PlayerModal = lazy(() =>
-  import('./components/PlayerModal').then((m) => ({ default: m.PlayerModal })),
-);
-
-const LazyViewFallback: React.FC = () => (
-  <div className="flex flex-1 items-center justify-center rounded-xl border border-slate-800 bg-[#0E172A] p-8 text-xs text-slate-400">
-    Loading...
-  </div>
-);
 
 export default function App() {
   const [lang, setLang] = useState<Language>('id');
@@ -815,8 +774,9 @@ export default function App() {
             // Re-save migrated/cleaned save in background so future loads remain instant
             void saveCareerToIndexedDB(readyCareer);
           }
-          // Non-destructively reconcile existing saves with the built-in 2027.01.01 transfer pack
-          if (readyCareer.lastBuiltInDbVersion !== BUILT_IN_REAL_PACK_VERSION) {
+          // Only run legacy reconciliation for older saves with no built-in DB version tag.
+          // Existing 2027.01.01 careers are intentionally left untouched so 2027.01.02 applies to new careers only.
+          if (!readyCareer.lastBuiltInDbVersion) {
             void loadBuiltInRealPlayersPack()
               .then((pack) => {
                 if (!pack) return;
@@ -4964,35 +4924,37 @@ export default function App() {
       )}
 
       {calendarProcessState.open && (
-        <CalendarProcessingModal
-          key="calendar-process-modal"
-          career={career}
-          lang={lang}
-          targetDateISO={calendarProcessState.targetDateISO}
-          onCommitCareer={handleCommitProcessedCareer}
-          onClose={() => {
-            setIsAdvancing(false);
-            setCalendarProcessState({ open: false, targetDateISO: null });
-          }}
-          onError={(err) => {
-            console.error('[AdvanceDay Error]', err);
-            setIsAdvancing(false);
-            setCalendarProcessState({ open: false, targetDateISO: null });
-            showToast(
-              lang === 'id'
-                ? 'Pemrosesan hari dihentikan aman karena kendala data. Progres terakhir tetap tersimpan.'
-                : 'Day processing stopped safely due to a data issue. Your latest progress was preserved.',
-            );
-          }}
-          onGoToMatchday={() => setActiveTab('matchday')}
-          onOpenPressConference={() => setPressModalOpen(true)}
-          onGoToTransfers={() =>
-            handleSelectNavTab(
-              'transfers',
-              career.deadlineDayActive ? 'deadline-day-section' : 'incoming-offers-section',
-            )
-          }
-        />
+        <Suspense fallback={null}>
+          <CalendarProcessingModal
+            key="calendar-process-modal"
+            career={career}
+            lang={lang}
+            targetDateISO={calendarProcessState.targetDateISO}
+            onCommitCareer={handleCommitProcessedCareer}
+            onClose={() => {
+              setIsAdvancing(false);
+              setCalendarProcessState({ open: false, targetDateISO: null });
+            }}
+            onError={(err) => {
+              console.error('[AdvanceDay Error]', err);
+              setIsAdvancing(false);
+              setCalendarProcessState({ open: false, targetDateISO: null });
+              showToast(
+                lang === 'id'
+                  ? 'Pemrosesan hari dihentikan aman karena kendala data. Progres terakhir tetap tersimpan.'
+                  : 'Day processing stopped safely due to a data issue. Your latest progress was preserved.',
+              );
+            }}
+            onGoToMatchday={() => setActiveTab('matchday')}
+            onOpenPressConference={() => setPressModalOpen(true)}
+            onGoToTransfers={() =>
+              handleSelectNavTab(
+                'transfers',
+                career.deadlineDayActive ? 'deadline-day-section' : 'incoming-offers-section',
+              )
+            }
+          />
+        </Suspense>
       )}
 
       {searchModalOpen && (
