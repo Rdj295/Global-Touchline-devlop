@@ -37,6 +37,7 @@ import {
   FormDotsStrip,
   LeagueGapSummaryStrip,
 } from './competitions/tableBadges';
+import { getRegionLeagueBanner } from '../data/mediaChannels';
 import {
   AssistantCoachInsightCard,
   ClubOverviewCard,
@@ -288,10 +289,20 @@ export const DashboardHub: React.FC<DashboardHubProps> = ({
 
   const competitionCard = (
     <section className="flex flex-col overflow-hidden rounded-xl border border-slate-800 bg-[#0E172A]">
-      <div className="flex shrink-0 items-center justify-between gap-2 border-b border-slate-800 bg-[#0A1324] px-3.5 py-2.5">
-        <div className="min-w-0 flex-1">
-          <div className="flex items-center gap-2">
-            <Trophy className="h-3.5 w-3.5 shrink-0 text-[#38BDF8]" />
+      {(() => {
+        const leagueBanner = getRegionLeagueBanner(userClub.nationId, userClub.worldLeagueId);
+        return (
+          <div className="relative flex shrink-0 items-center justify-between gap-2 overflow-hidden border-b border-slate-800 bg-[#0A1324] px-3.5 py-2.5">
+            <img
+              src={leagueBanner.src}
+              alt={lang === 'id' ? leagueBanner.altId : leagueBanner.altEn}
+              loading="lazy"
+              className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-35"
+            />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0A1324]/92 via-[#0A1324]/78 to-[#0A1324]/92" />
+            <div className="relative z-10 min-w-0 flex-1">
+              <div className="flex items-center gap-2">
+                <Trophy className="h-3.5 w-3.5 shrink-0 text-[#38BDF8]" />
             <span className="font-display text-[10.5px] font-extrabold uppercase tracking-wider text-[#38BDF8]">
               {tr(lang, TEXT.dashboard.standings)}
             </span>
@@ -322,19 +333,21 @@ export const DashboardHub: React.FC<DashboardHubProps> = ({
           </button>
         </div>
 
-        <div className="flex shrink-0 items-center gap-2">
-          <span className="font-display text-base font-extrabold leading-none text-white tabular-nums">
-            {lang === 'id' ? `ke-${activeRankDisplay}` : `#${activeRankDisplay}`}
-          </span>
-          <button
-            type="button"
-            onClick={() => onNavigate('competitions')}
-            className="text-[11px] font-semibold text-sky-400 hover:text-sky-300"
-          >
-            {lang === 'id' ? 'Lengkap →' : 'Full →'}
-          </button>
-        </div>
-      </div>
+            <div className="relative z-10 flex shrink-0 items-center gap-2">
+              <span className="font-display text-base font-extrabold leading-none text-white tabular-nums">
+                {lang === 'id' ? `ke-${activeRankDisplay}` : `#${activeRankDisplay}`}
+              </span>
+              <button
+                type="button"
+                onClick={() => onNavigate('competitions')}
+                className="text-[11px] font-semibold text-sky-400 hover:text-sky-300"
+              >
+                {lang === 'id' ? 'Lengkap →' : 'Full →'}
+              </button>
+            </div>
+          </div>
+        );
+      })()}
 
       <div className="overflow-x-auto">
         {showPialaGroupTable && ps ? (

@@ -6,6 +6,7 @@ import { getPhilosophyById } from '../data/philosophies';
 import { getPlayerScoutView } from '../engine/fmEngine';
 import { getSortedStandings, getSortedWorldLeagueStandings } from '../engine/seasonEngine';
 import { getLeagueMeta } from '../data/globalLeagues';
+import { getRealLifeHonorsForClubName } from '../data/realLifeAwardsCatalog';
 import { ClubBadge } from './ClubBadge';
 import { LeagueLogo, NationFlag } from './MediaVisuals';
 import { motion } from 'motion/react';
@@ -335,6 +336,52 @@ export const ClubProfileModal: React.FC<ClubProfileModalProps> = ({
               </div>
             </div>
           </div>
+
+          {/* Pre-2026 Real-Life Club Award Winners */}
+          {(() => {
+            const realClubHonors = getRealLifeHonorsForClubName(club.name);
+            if (realClubHonors.length === 0) return null;
+            return (
+              <div className="mt-4 rounded-lg border border-slate-800 bg-[#0A1222]">
+                <div className="flex items-center justify-between border-b border-slate-800 px-3.5 py-2">
+                  <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-amber-300">
+                    <Trophy className="h-3.5 w-3.5" />
+                    <span>
+                      {lang === 'id'
+                        ? 'Peraih Penghargaan Klub (2020–2025)'
+                        : 'Club Award Winners (2020–2025)'}
+                    </span>
+                  </div>
+                  <span className="font-mono text-[11px] text-slate-400 tabular-nums">
+                    {realClubHonors.length}
+                  </span>
+                </div>
+                <div className="divide-y divide-slate-800/70">
+                  {realClubHonors.map((rh) => (
+                    <div
+                      key={rh.id}
+                      className="flex items-center justify-between gap-3 px-3.5 py-2 text-xs"
+                    >
+                      <div className="min-w-0">
+                        <div className="truncate font-semibold text-white">
+                          {rh.winnerName}{' '}
+                          <span className="font-normal text-slate-400">
+                            · {lang === 'id' ? rh.awardTitleId : rh.awardTitleEn}
+                          </span>
+                        </div>
+                        <div className="truncate text-[11px] text-slate-400">
+                          {rh.seasonLabel} · {lang === 'id' ? rh.statNoteId : rh.statNoteEn}
+                        </div>
+                      </div>
+                      <span className="shrink-0 font-mono text-xs font-bold tabular-nums text-amber-300">
+                        {rh.year}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            );
+          })()}
 
           {/* Squad List honoring Scouting Fog-of-War */}
           <div className="mt-5">

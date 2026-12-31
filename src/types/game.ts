@@ -2528,6 +2528,13 @@ export type PlayerAwardKind =
   | 'YASHIN_TROPHY'
   | 'FIFA_THE_BEST'
   | 'BALLON_DOR'
+  | 'GERD_MULLER'
+  | 'JOHAN_CRUYFF'
+  | 'EUROPEAN_GOLDEN_SHOE'
+  | 'KOPA_TROPHY'
+  | 'GOLDEN_BOY_TUTTOSPORT'
+  | 'FIFPRO_WORLD_XI'
+  | 'UCL_POTY'
   | 'PUSKAS_AWARD'
   | 'UEFA_BEST_PLAYER'
   | 'AFC_BEST_PLAYER'
@@ -2567,6 +2574,19 @@ export interface AwardNomineeEntry {
   points?: number;
   statSummaryId: string;
   statSummaryEn: string;
+  goldenShoeMultiplier?: number;
+  goldenShoePoints?: number;
+  votingBreakdown?: {
+    journalistsPts: number;
+    coachesPts: number;
+    captainsPts: number;
+    totalPts: number;
+    voteSharePct: number;
+    individualComponent: number;
+    trophyComponent: number;
+    bigMatchComponent: number;
+    consistencyComponent: number;
+  };
 }
 
 export interface MotmAwardRecord {

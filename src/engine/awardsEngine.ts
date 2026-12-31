@@ -2845,3 +2845,5 @@ export function computeLiveCupRace(
   const recentMotms = awards.motmLog.filter((m) => m.competitionId === cupCompId).slice(0, 8);
   return { liveMvp, liveScorers, recentMotms };
 }
+
+export * from './realLifeAwardsEngine';

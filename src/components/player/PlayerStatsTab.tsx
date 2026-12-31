@@ -2,6 +2,7 @@ import React from 'react';
 import { Trophy } from 'lucide-react';
 import type { CareerState, Club, Language, Player } from '../../types/game';
 import { getCompetitionLabel } from '../../engine/awardsEngine';
+import { getRealLifeHonorsForPlayerName } from '../../data/realLifeAwardsCatalog';
 
 export interface PlayerCareerRow {
   season: number;
@@ -40,6 +41,13 @@ const AWARD_NAME_MAP: Record<string, { id: string; en: string }> = {
   FIFA_THE_BEST: { id: 'FIFA The Best', en: 'FIFA The Best' },
   YASHIN_TROPHY: { id: 'Yashin Trophy', en: 'Yashin Trophy' },
   GOLDEN_BOY: { id: 'Kopa Trophy (U-21)', en: 'Kopa Trophy (U-21)' },
+  KOPA_TROPHY: { id: 'Kopa Trophy (U-21)', en: 'Kopa Trophy (U-21)' },
+  GOLDEN_BOY_TUTTOSPORT: { id: 'Golden Boy (Tuttosport)', en: 'Golden Boy (Tuttosport)' },
+  GERD_MULLER: { id: 'Gerd Müller Trophy', en: 'Gerd Müller Trophy' },
+  JOHAN_CRUYFF: { id: 'Johan Cruyff Trophy', en: 'Johan Cruyff Trophy' },
+  EUROPEAN_GOLDEN_SHOE: { id: 'European Golden Shoe', en: 'European Golden Shoe' },
+  FIFPRO_WORLD_XI: { id: 'FIFPRO World XI', en: 'FIFPRO World XI' },
+  UCL_POTY: { id: 'UEFA Champions League POTY', en: 'UEFA Champions League POTY' },
   PUSKAS_AWARD: { id: 'FIFA Puskás Award', en: 'FIFA Puskás Award' },
   UEFA_BEST_PLAYER: { id: 'UEFA Best Player', en: 'UEFA Best Player' },
   AFC_BEST_PLAYER: { id: 'AFC Best Player', en: 'AFC Best Player' },
@@ -250,6 +258,42 @@ export const PlayerStatsTab: React.FC<PlayerStatsTabProps> = ({
             : 'No major end-of-season individual awards recorded yet.'}
         </p>
       )}
+
+      {(() => {
+        const realHonors = getRealLifeHonorsForPlayerName(player.name);
+        if (realHonors.length === 0) return null;
+        return (
+          <div className="mt-4 border-t border-slate-800 pt-3.5">
+            <div className="flex items-center justify-between">
+              <h4 className="font-display text-[11px] font-bold uppercase tracking-wider text-amber-300/90">
+                {lang === 'id'
+                  ? 'Prestasi Asli Dunia (2020–2025)'
+                  : 'Real-Life Honors (2020–2025)'}
+              </h4>
+              <span className="font-mono text-[11px] text-slate-400 tabular-nums">
+                {realHonors.length}
+              </span>
+            </div>
+            <div className="mt-2 divide-y divide-slate-800/70 rounded-lg border border-slate-800/80 bg-[#070D1A]">
+              {realHonors.map((rh) => (
+                <div key={rh.id} className="flex items-center justify-between gap-3 px-3 py-2 text-xs">
+                  <div className="min-w-0">
+                    <div className="truncate font-semibold text-white">
+                      {lang === 'id' ? rh.awardTitleId : rh.awardTitleEn}
+                    </div>
+                    <div className="truncate text-[11px] text-slate-400">
+                      {rh.clubName} · {lang === 'id' ? rh.statNoteId : rh.statNoteEn}
+                    </div>
+                  </div>
+                  <span className="shrink-0 font-mono text-xs font-bold tabular-nums text-amber-300">
+                    {rh.year}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+        );
+      })()}
     </div>
   </div>
 );

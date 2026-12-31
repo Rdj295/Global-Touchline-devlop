@@ -1,9 +1,27 @@
 import posterTransferRumorImg from '../assets/images/poster_transfer_rumor_1798535283130.webp';
+import posterTransferSigningImg from '../assets/images/poster_transfer_signing.webp';
+import posterTransferMedicalImg from '../assets/images/poster_transfer_medical.webp';
 import posterBigMatchImg from '../assets/images/poster_big_match_1798535282004.webp';
+import posterBigMatchTunnelImg from '../assets/images/poster_big_match_tunnel.webp';
+import posterDerbyFireworksImg from '../assets/images/poster_derby_fireworks.webp';
 import posterMatchTacticsImg from '../assets/images/poster_match_tactics_1798535284688.webp';
+import posterTacticsAnalystImg from '../assets/images/poster_tactics_analyst.webp';
+import posterTacticsTrainingImg from '../assets/images/poster_tactics_training.webp';
 import posterPressQuoteImg from '../assets/images/poster_press_quote_1798535284763.webp';
+import posterPressMixedzoneImg from '../assets/images/poster_press_mixedzone.webp';
+import posterPressDugoutImg from '../assets/images/poster_press_dugout.webp';
 import posterLeagueHeadlineImg from '../assets/images/poster_league_headline_1798535283595.webp';
+import posterLeagueTrophyImg from '../assets/images/poster_league_trophy.webp';
+import posterLeagueTitleLiftImg from '../assets/images/poster_league_title_lift.webp';
 import posterAsianIndonesiaImg from '../assets/images/poster_asian_indonesia_1798535283858.webp';
+import posterGarudaChoreoImg from '../assets/images/poster_garuda_choreo.webp';
+import posterGarudaJakartaImg from '../assets/images/poster_garuda_jakarta.webp';
+import posterAsiaEastImg from '../assets/images/poster_asia_east.webp';
+import posterAsiaGulfImg from '../assets/images/poster_asia_gulf.webp';
+import posterFifaLineupImg from '../assets/images/poster_fifa_lineup.webp';
+import posterFifaFlaglightsImg from '../assets/images/poster_fifa_flaglights.webp';
+import posterDisciplineMedicalImg from '../assets/images/poster_discipline_medical.webp';
+import posterDisciplineRefereeImg from '../assets/images/poster_discipline_referee.webp';
 
 import type { CareerState, Language, NewsArticle, NewsCategory } from '../types/game';
 
@@ -51,14 +69,193 @@ export interface EnrichedMediaStory {
   isSynthesized?: boolean;
 }
 
+export interface PosterAsset {
+  src: string;
+  altId: string;
+  altEn: string;
+  objectClass?: string;
+}
+
 export const MEDIA_POSTERS = {
+  // Original 6 (keys preserved for backward compatibility)
   transfer: posterTransferRumorImg,
   bigMatch: posterBigMatchImg,
   tactics: posterMatchTacticsImg,
   press: posterPressQuoteImg,
   league: posterLeagueHeadlineImg,
   asia: posterAsianIndonesiaImg,
+  // 18 New cinematic dark WebP posters (24 total)
+  transferSigning: posterTransferSigningImg,
+  transferMedical: posterTransferMedicalImg,
+  bigMatchTunnel: posterBigMatchTunnelImg,
+  derbyFireworks: posterDerbyFireworksImg,
+  tacticsAnalyst: posterTacticsAnalystImg,
+  tacticsTraining: posterTacticsTrainingImg,
+  pressMixedzone: posterPressMixedzoneImg,
+  pressDugout: posterPressDugoutImg,
+  leagueTrophy: posterLeagueTrophyImg,
+  leagueTitleLift: posterLeagueTitleLiftImg,
+  garudaChoreo: posterGarudaChoreoImg,
+  garudaJakarta: posterGarudaJakartaImg,
+  asiaEast: posterAsiaEastImg,
+  asiaGulf: posterAsiaGulfImg,
+  fifaLineup: posterFifaLineupImg,
+  fifaFlaglights: posterFifaFlaglightsImg,
+  disciplineMedical: posterDisciplineMedicalImg,
+  disciplineReferee: posterDisciplineRefereeImg,
 } as const;
+
+export const MEDIA_POSTER_POOLS: Record<NewsCategory, PosterAsset[]> = {
+  TRANSFER_RUMOR: [
+    {
+      src: posterTransferRumorImg,
+      altId: 'Ruang negosiasi transfer malam hari di atas stadion',
+      altEn: 'Transfer negotiation boardroom overlooking a night stadium',
+    },
+    {
+      src: posterTransferSigningImg,
+      altId: 'Pena dan map kontrak di meja direksi menghadap stadion malam',
+      altEn: 'Contract signing folder and fountain pen overlooking a night stadium',
+    },
+    {
+      src: posterTransferMedicalImg,
+      altId: 'Jet pribadi dan mobil eksekutif tiba malam hari jelang tes medis',
+      altEn: 'Private jet arrival on a rainy night tarmac ahead of a club deal',
+    },
+  ],
+  BIG_MATCH: [
+    {
+      src: posterBigMatchImg,
+      altId: 'Atmosfer stadion malam menjelang laga besar',
+      altEn: 'Packed night stadium atmosphere ahead of a big fixture',
+    },
+    {
+      src: posterBigMatchTunnelImg,
+      altId: 'Pemain bersiap keluar dari lorong stadion menuju lapangan malam',
+      altEn: 'Players lined up inside a glowing stadium tunnel before walkout',
+    },
+    {
+      src: posterDerbyFireworksImg,
+      altId: 'Kepulan asap dan suar rivalitas derby di stadion malam',
+      altEn: 'Dramatic derby flares and smoke glowing over a packed night arena',
+    },
+  ],
+  MATCH_TACTICS: [
+    {
+      src: posterMatchTacticsImg,
+      altId: 'Ilustrasi jalur umpan taktik di lapangan hijau malam',
+      altEn: 'Overhead football pitch with tactical passing lanes at night',
+    },
+    {
+      src: posterTacticsAnalystImg,
+      altId: 'Ruang analisis video taktik gelap menghadap stadion',
+      altEn: 'Tactical video analysis room overlooking a floodlit pitch',
+    },
+    {
+      src: posterTacticsTrainingImg,
+      altId: 'Sesi latihan taktik malam di bawah guyuran hujan dan lampu sorot',
+      altEn: 'Evening rain training drill under floodlights with agility cones',
+    },
+  ],
+  PRESS_QUOTE: [
+    {
+      src: posterPressQuoteImg,
+      altId: 'Suasana konferensi pers dengan mikrofon dan kamera',
+      altEn: 'Post-match press conference microphones and camera flashes',
+      objectClass: 'object-right',
+    },
+    {
+      src: posterPressMixedzoneImg,
+      altId: 'Koridor mixed zone dengan barisan mikrofon dan kamera siaran',
+      altEn: 'Mixed zone broadcast microphones and camera lenses at night',
+    },
+    {
+      src: posterPressDugoutImg,
+      altId: 'Siluet pelatih di pinggir lapangan saat hujan malam',
+      altEn: 'Coach silhouette standing in a rain-drenched dugout technical area',
+    },
+  ],
+  LEAGUE_HEADLINE: [
+    {
+      src: posterLeagueHeadlineImg,
+      altId: 'Trofi kejuaraan di bawah sorot lampu stadion',
+      altEn: 'Championship trophy under stadium floodlights and confetti',
+    },
+    {
+      src: posterLeagueTrophyImg,
+      altId: 'Trofi liga berkilau di atas podium gelap tersorot lampu panggung',
+      altEn: 'Silver and gold championship trophy under a dramatic spotlight',
+    },
+    {
+      src: posterLeagueTitleLiftImg,
+      altId: 'Hujan konfeti emas di atas lapangan stadion penuh penonton',
+      altEn: 'Golden confetti raining over a glowing night pitch after a title win',
+    },
+  ],
+  GARUDA_2026: [
+    {
+      src: posterAsianIndonesiaImg,
+      altId: 'Stadion malam merah putih penuh suporter',
+      altEn: 'Packed Southeast Asian night stadium lit in red and white',
+    },
+    {
+      src: posterGarudaChoreoImg,
+      altId: 'Koreografi mozaik merah putih megah di tribun stadion malam',
+      altEn: 'Massive red-and-white stadium mosaic choreography under mist',
+    },
+    {
+      src: posterGarudaJakartaImg,
+      altId: 'Stadion kubah bercahaya merah putih di tengah langit malam kota',
+      altEn: 'Domed Southeast Asian stadium lit red-white in a night skyline',
+    },
+  ],
+  ASIAN_MARKET: [
+    {
+      src: posterAsiaEastImg,
+      altId: 'Stadion megah Asia Timur bercahaya biru cyan di malam hari',
+      altEn: 'Futuristic East Asian mega stadium glowing cyan at night',
+    },
+    {
+      src: posterAsiaGulfImg,
+      altId: 'Stadion gurun modern bercahaya emas dan indigo saat senja',
+      altEn: 'Sculpted golden desert football arena glowing at dusk',
+    },
+    {
+      src: posterGarudaJakartaImg,
+      altId: 'Atmosfer sepakbola malam Asia Tenggara',
+      altEn: 'Illuminated Southeast Asian stadium surrounded by city lights',
+    },
+  ],
+  FIFA_BREAK: [
+    {
+      src: posterFifaLineupImg,
+      altId: 'Barisan tim nasional bersiap di bawah lampu sorot berkabut',
+      altEn: 'National team players lined up shoulder to shoulder under mist',
+    },
+    {
+      src: posterFifaFlaglightsImg,
+      altId: 'Bola resmi di titik tengah lapangan tersorot dua lampu stadion',
+      altEn: 'Match ball on the wet center spot lit by twin floodlight beams',
+    },
+    {
+      src: posterBigMatchTunnelImg,
+      altId: 'Lorong stadion menjelang kick-off laga internasional',
+      altEn: 'Stadium tunnel anticipation ahead of an international fixture',
+    },
+  ],
+  DISCIPLINE: [
+    {
+      src: posterDisciplineMedicalImg,
+      altId: 'Ruang pemulihan medis modern menghadap lapangan hujan',
+      altEn: 'Dark sports recovery clinic overlooking a rain-misted pitch',
+    },
+    {
+      src: posterDisciplineRefereeImg,
+      altId: 'Peluit wasit dan kartu merah di atas rumput basah stadion malam',
+      altEn: 'Referee whistle and crimson card on wet night stadium turf',
+    },
+  ],
+};
 
 export const MEDIA_CHANNELS: MediaChannelProfile[] = [
   // Renowned Transfer Insiders
@@ -399,19 +596,83 @@ export function getRealJournalistPair(
 }
 
 /**
- * Returns real media channel options for News & Press filtering.
+ * Returns a deterministic region-appropriate cinematic banner for DashboardHub & CompetitionsView.
  */
-export function getPosterForCategory(category: NewsCategory): {
+export function getRegionLeagueBanner(nationId?: string, worldLeagueId?: string): PosterAsset {
+  const key = (worldLeagueId ?? nationId ?? '').toUpperCase();
+  if (key.startsWith('IDN')) {
+    return hashSeed(key) % 2 === 0
+      ? MEDIA_POSTER_POOLS.GARUDA_2026[2]
+      : MEDIA_POSTER_POOLS.GARUDA_2026[1];
+  }
+  if (key.startsWith('KSA') || key.startsWith('QAT') || key.startsWith('UAE')) {
+    return MEDIA_POSTER_POOLS.ASIAN_MARKET[1];
+  }
+  if (key.startsWith('JPN') || key.startsWith('KOR') || key.startsWith('CHN') || key.startsWith('AUS')) {
+    return MEDIA_POSTER_POOLS.ASIAN_MARKET[0];
+  }
+  if (key.startsWith('BRA') || key.startsWith('ARG')) {
+    return MEDIA_POSTER_POOLS.BIG_MATCH[2];
+  }
+  const euPool = [
+    MEDIA_POSTER_POOLS.LEAGUE_HEADLINE[1],
+    MEDIA_POSTER_POOLS.BIG_MATCH[1],
+    MEDIA_POSTER_POOLS.LEAGUE_HEADLINE[2],
+    MEDIA_POSTER_POOLS.BIG_MATCH[0],
+  ];
+  return euPool[hashSeed(key || 'EU') % euPool.length];
+}
+
+/**
+ * Returns real media poster for a category, optionally rotating deterministically via seedKey.
+ */
+export function getPosterForCategory(
+  category: NewsCategory,
+  seedKey?: string,
+): {
   posterSrc: string;
   objectClass: string;
   fallbackGradient: string;
 } {
   const meta = CATEGORY_META[category] ?? CATEGORY_META.LEAGUE_HEADLINE;
+  const pool = MEDIA_POSTER_POOLS[category] ?? MEDIA_POSTER_POOLS.LEAGUE_HEADLINE;
+  const picked = seedKey ? pool[hashSeed(seedKey) % pool.length] : pool[0];
   return {
-    posterSrc: meta.posterSrc,
-    objectClass: meta.objectClass,
+    posterSrc: picked?.src ?? meta.posterSrc,
+    objectClass: picked?.objectClass ?? meta.objectClass,
     fallbackGradient: meta.fallbackGradient,
   };
+}
+
+/**
+ * Selects a deterministic, context-aware poster for any news article using keyword cues
+ * (derby, academy/youth, medical/injury, card/suspension, awards/trophy) plus pool rotation.
+ */
+export function resolvePosterForArticle(article: NewsArticle): PosterAsset {
+  const text = `${article.titleId ?? ''} ${article.titleEn ?? ''} ${article.summaryId ?? ''} ${article.summaryEn ?? ''}`.toLowerCase();
+  const seed = article.id || article.titleEn || article.date || 'default';
+  const h = hashSeed(seed);
+
+  if (/(akademi|academy|u-19|u19|youth|wonderkid|prospek muda|bintang muda)/.test(text)) {
+    return MEDIA_POSTER_POOLS.MATCH_TACTICS[2];
+  }
+  if (/(derby|klasik|rival|panas|big match)/.test(text) && article.category !== 'TRANSFER_RUMOR') {
+    return h % 2 === 0 ? MEDIA_POSTER_POOLS.BIG_MATCH[2] : MEDIA_POSTER_POOLS.BIG_MATCH[1];
+  }
+  if (/(ballon|gala|award|penghargaan|trofi|trophy|juara|champion)/.test(text)) {
+    return h % 2 === 0
+      ? MEDIA_POSTER_POOLS.LEAGUE_HEADLINE[1]
+      : MEDIA_POSTER_POOLS.LEAGUE_HEADLINE[2];
+  }
+  if (/(cedera|injury|rehab|medis|hamstring|pemulihan)/.test(text)) {
+    return MEDIA_POSTER_POOLS.DISCIPLINE[0];
+  }
+  if (/(kartu merah|red card|skors|suspend|larangan|wasit|referee)/.test(text)) {
+    return MEDIA_POSTER_POOLS.DISCIPLINE[1];
+  }
+
+  const pool = MEDIA_POSTER_POOLS[article.category] ?? MEDIA_POSTER_POOLS.LEAGUE_HEADLINE;
+  return pool[h % pool.length];
 }
 
 /**
@@ -724,16 +985,17 @@ export function buildEnrichedMediaFeed(
   return realArticles.map((article) => {
     const { channel, journalist } = resolveMediaChannelForArticle(article);
     const meta = CATEGORY_META[article.category] ?? CATEGORY_META.LEAGUE_HEADLINE;
+    const poster = resolvePosterForArticle(article);
     const rumorTag = resolveRumorTag(article, channel);
     return {
       id: article.id,
       article,
       channel,
       journalist,
-      posterSrc: meta.posterSrc,
-      posterAltId: meta.posterAltId,
-      posterAltEn: meta.posterAltEn,
-      posterObjectClass: meta.objectClass,
+      posterSrc: poster.src,
+      posterAltId: poster.altId,
+      posterAltEn: poster.altEn,
+      posterObjectClass: poster.objectClass ?? meta.objectClass,
       posterFallbackGradient: meta.fallbackGradient,
       categoryLabelId: meta.labelId,
       categoryLabelEn: meta.labelEn,

@@ -28,6 +28,7 @@ import { CompetitionAwardsPanel } from './CompetitionAwardsPanel';
 import { RivalryTrackerPanel } from './RivalryTrackerPanel';
 import { TitleRaceTracker } from './competitions/TitleRaceTracker';
 import { LeagueGapSummaryStrip } from './competitions/tableBadges';
+import { getRegionLeagueBanner } from '../data/mediaChannels';
 
 interface CompetitionsViewProps {
   career: CareerState;
@@ -765,6 +766,31 @@ export const CompetitionsView: React.FC<CompetitionsViewProps> = ({
               </div>
             ) : (
               <>
+              {(() => {
+                const regionBanner = getRegionLeagueBanner(
+                  viewedLeagueMeta?.nationId,
+                  viewedLeagueMeta?.id,
+                );
+                return (
+                  <div className="relative flex h-14 items-end overflow-hidden border-b border-slate-800/80 bg-[#0A1222] px-3 py-2 sm:h-16">
+                    <img
+                      src={regionBanner.src}
+                      alt={lang === 'id' ? regionBanner.altId : regionBanner.altEn}
+                      loading="lazy"
+                      className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-45"
+                    />
+                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#070D1A]/90 via-[#070D1A]/60 to-[#070D1A]/85" />
+                    <div className="relative z-10 flex w-full items-center justify-between gap-2">
+                      <span className="truncate font-display text-xs font-extrabold uppercase tracking-wider text-white drop-shadow">
+                        {viewedLeagueMeta?.name ?? (lang === 'id' ? 'Klasemen Liga' : 'League Standings')}
+                      </span>
+                      <span className="shrink-0 font-mono text-[10px] font-semibold text-sky-300 tabular-nums">
+                        {standingsRows.length} {lang === 'id' ? 'Klub' : 'Clubs'}
+                      </span>
+                    </div>
+                  </div>
+                );
+              })()}
               <LeagueGapSummaryStrip
                 table={standingsRows}
                 userClubId={career.userClubId}

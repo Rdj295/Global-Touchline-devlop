@@ -19,6 +19,7 @@ import {
   resolveNationIdForCompetition,
 } from '../engine/awardsEngine';
 import { ClubBadge } from './ClubBadge';
+import { RealLifeAwardsHub } from './competitions/RealLifeAwardsHub';
 
 interface CompetitionAwardsPanelProps {
   career: CareerState;
@@ -1000,6 +1001,14 @@ export const CompetitionAwardsPanel: React.FC<CompetitionAwardsPanelProps> = ({
           </div>
         </div>
       )}
+
+      {/* REAL-LIFE GLOBAL GALA, TOP 10 VOTING, HALL OF FAME 2020–2025 & FIFPRO XI */}
+      <RealLifeAwardsHub
+        career={career}
+        lang={lang}
+        onInspectPlayer={onInspectPlayer}
+        onInspectClub={onInspectClub}
+      />
     </div>
   );
 };
