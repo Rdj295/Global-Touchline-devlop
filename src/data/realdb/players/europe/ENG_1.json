@@ -1,0 +1,3792 @@
+[
+  {
+    "clubId": "eng_mci",
+    "clubName": "Manchester City",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Ederson",
+        "GK",
+        33,
+        "Brazil",
+        86,
+        86,
+        28,
+        31
+      ],
+      [
+        "Stefan Ortega",
+        "GK",
+        34,
+        "Germany",
+        79,
+        79,
+        8,
+        18
+      ],
+      [
+        "Rúben Dias",
+        "CB",
+        29,
+        "Portugal",
+        89,
+        89,
+        75,
+        3
+      ],
+      [
+        "Joško Gvardiol",
+        "LB",
+        24,
+        "Croatia",
+        87,
+        90,
+        78,
+        24
+      ],
+      [
+        "John Stones",
+        "CB",
+        32,
+        "England",
+        84,
+        84,
+        28,
+        5
+      ],
+      [
+        "Manuel Akanji",
+        "CB",
+        31,
+        "Switzerland",
+        83,
+        83,
+        30,
+        25
+      ],
+      [
+        "Nathan Aké",
+        "CB",
+        31,
+        "Netherlands",
+        82,
+        82,
+        26,
+        6
+      ],
+      [
+        "Rico Lewis",
+        "RB",
+        22,
+        "England",
+        80,
+        87,
+        42,
+        82
+      ],
+      [
+        "Matheus Nunes",
+        "RB",
+        28,
+        "Portugal",
+        80,
+        82,
+        32,
+        27
+      ],
+      [
+        "Rodri",
+        "DM",
+        30,
+        "Spain",
+        92,
+        92,
+        105,
+        16
+      ],
+      [
+        "Enzo Fernández",
+        "CM",
+        25,
+        "Argentina",
+        87,
+        90,
+        125,
+        8
+      ],
+      [
+        "Elliot Anderson",
+        "CM",
+        24,
+        "England",
+        83,
+        88,
+        95,
+        22
+      ],
+      [
+        "Ayyoub Bouaddi",
+        "DM",
+        19,
+        "France",
+        78,
+        89,
+        72,
+        28
+      ],
+      [
+        "Mateo Kovačić",
+        "CM",
+        32,
+        "Croatia",
+        82,
+        82,
+        24,
+        23
+      ],
+      [
+        "Nico González",
+        "DM",
+        24,
+        "Spain",
+        81,
+        86,
+        48,
+        14
+      ],
+      [
+        "Bernardo Silva",
+        "AM",
+        32,
+        "Portugal",
+        86,
+        86,
+        45,
+        20
+      ],
+      [
+        "Phil Foden",
+        "AM",
+        26,
+        "England",
+        89,
+        91,
+        120,
+        47
+      ],
+      [
+        "Jérémy Doku",
+        "LW",
+        24,
+        "Belgium",
+        83,
+        88,
+        62,
+        11
+      ],
+      [
+        "Iliman Ndiaye",
+        "LW",
+        26,
+        "Senegal",
+        82,
+        84,
+        48,
+        17
+      ],
+      [
+        "Erling Haaland",
+        "ST",
+        26,
+        "Norway",
+        93,
+        95,
+        185,
+        9
+      ],
+      [
+        "Gianluigi Donnarumma",
+        "GK",
+        27,
+        "Italy",
+        87,
+        89,
+        45,
+        25
+      ],
+      [
+        "Rayan Cherki",
+        "AM",
+        23,
+        "France",
+        82,
+        89,
+        48,
+        10
+      ],
+      [
+        "Antoine Semenyo",
+        "RW",
+        26,
+        "Ghana",
+        82,
+        85,
+        46,
+        1
+      ],
+      [
+        "Rayan Aït-Nouri",
+        "LB",
+        25,
+        "Algeria",
+        81,
+        85,
+        38,
+        21
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_ars",
+    "clubName": "Arsenal",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "David Raya",
+        "GK",
+        31,
+        "Spain",
+        86,
+        86,
+        40,
+        22
+      ],
+      [
+        "Neto",
+        "GK",
+        37,
+        "Brazil",
+        76,
+        76,
+        2.5,
+        32
+      ],
+      [
+        "William Saliba",
+        "CB",
+        25,
+        "France",
+        89,
+        92,
+        95,
+        2
+      ],
+      [
+        "Gabriel Magalhães",
+        "CB",
+        29,
+        "Brazil",
+        88,
+        88,
+        72,
+        6
+      ],
+      [
+        "Ezri Konsa",
+        "CB",
+        29,
+        "England",
+        83,
+        84,
+        42,
+        4
+      ],
+      [
+        "Ben White",
+        "RB",
+        29,
+        "England",
+        84,
+        85,
+        48,
+        3
+      ],
+      [
+        "Jurriën Timber",
+        "RB",
+        25,
+        "Netherlands",
+        84,
+        88,
+        55,
+        12
+      ],
+      [
+        "Riccardo Calafiori",
+        "LB",
+        24,
+        "Italy",
+        82,
+        88,
+        50,
+        33
+      ],
+      [
+        "Myles Lewis-Skelly",
+        "LB",
+        20,
+        "England",
+        79,
+        89,
+        45,
+        49
+      ],
+      [
+        "Martín Zubimendi",
+        "DM",
+        27,
+        "Spain",
+        86,
+        87,
+        70,
+        36
+      ],
+      [
+        "Bruno Guimarães",
+        "CM",
+        29,
+        "Brazil",
+        87,
+        87,
+        85,
+        39
+      ],
+      [
+        "Declan Rice",
+        "DM",
+        27,
+        "England",
+        89,
+        90,
+        110,
+        41
+      ],
+      [
+        "Mikel Merino",
+        "CM",
+        30,
+        "Spain",
+        82,
+        82,
+        34,
+        23
+      ],
+      [
+        "Martin Ødegaard",
+        "AM",
+        28,
+        "Norway",
+        89,
+        90,
+        100,
+        8
+      ],
+      [
+        "Eberechi Eze",
+        "AM",
+        28,
+        "England",
+        85,
+        86,
+        65,
+        10
+      ],
+      [
+        "Ethan Nwaneri",
+        "AM",
+        19,
+        "England",
+        78,
+        90,
+        52,
+        53
+      ],
+      [
+        "Bukayo Saka",
+        "RW",
+        25,
+        "England",
+        90,
+        93,
+        140,
+        7
+      ],
+      [
+        "Leandro Trossard",
+        "LW",
+        32,
+        "Belgium",
+        82,
+        82,
+        22,
+        19
+      ],
+      [
+        "Kai Havertz",
+        "ST",
+        27,
+        "Germany",
+        84,
+        86,
+        65,
+        29
+      ],
+      [
+        "Viktor Gyökeres",
+        "ST",
+        28,
+        "Sweden",
+        87,
+        88,
+        85,
+        14
+      ],
+      [
+        "Noni Madueke",
+        "RW",
+        24,
+        "England",
+        81,
+        86,
+        45,
+        20
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_liv",
+    "clubName": "Liverpool",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Alisson Becker",
+        "GK",
+        34,
+        "Brazil",
+        88,
+        88,
+        25,
+        1
+      ],
+      [
+        "Giorgi Mamardashvili",
+        "GK",
+        26,
+        "Georgia",
+        82,
+        87,
+        40,
+        25
+      ],
+      [
+        "Virgil van Dijk",
+        "CB",
+        35,
+        "Netherlands",
+        88,
+        88,
+        22,
+        4
+      ],
+      [
+        "Joe Gomez",
+        "CB",
+        29,
+        "England",
+        80,
+        80,
+        24,
+        2
+      ],
+      [
+        "Jarell Quansah",
+        "CB",
+        23,
+        "England",
+        78,
+        85,
+        28,
+        78
+      ],
+      [
+        "Conor Bradley",
+        "RB",
+        23,
+        "Northern Ireland",
+        80,
+        86,
+        35,
+        84
+      ],
+      [
+        "Kostas Tsimikas",
+        "LB",
+        30,
+        "Greece",
+        78,
+        78,
+        16,
+        21
+      ],
+      [
+        "Milos Kerkez",
+        "LB",
+        23,
+        "Hungary",
+        81,
+        87,
+        45,
+        6
+      ],
+      [
+        "Ryan Gravenberch",
+        "DM",
+        24,
+        "Netherlands",
+        85,
+        89,
+        75,
+        38
+      ],
+      [
+        "Alexis Mac Allister",
+        "CM",
+        28,
+        "Argentina",
+        86,
+        87,
+        80,
+        10
+      ],
+      [
+        "Dominik Szoboszlai",
+        "CM",
+        26,
+        "Hungary",
+        84,
+        87,
+        72,
+        8
+      ],
+      [
+        "Curtis Jones",
+        "CM",
+        25,
+        "England",
+        81,
+        85,
+        42,
+        17
+      ],
+      [
+        "Wataru Endo",
+        "DM",
+        33,
+        "Japan",
+        78,
+        78,
+        8,
+        3
+      ],
+      [
+        "Florian Wirtz",
+        "AM",
+        23,
+        "Germany",
+        90,
+        94,
+        145,
+        7
+      ],
+      [
+        "Harvey Elliott",
+        "AM",
+        23,
+        "England",
+        80,
+        86,
+        40,
+        19
+      ],
+      [
+        "Bradley Barcola",
+        "LW",
+        24,
+        "France",
+        86,
+        90,
+        105,
+        29
+      ],
+      [
+        "Cody Gakpo",
+        "LW",
+        27,
+        "Netherlands",
+        83,
+        85,
+        58,
+        18
+      ],
+      [
+        "Alexander Isak",
+        "ST",
+        27,
+        "Sweden",
+        88,
+        90,
+        110,
+        9
+      ],
+      [
+        "Jeremie Frimpong",
+        "RB",
+        26,
+        "Netherlands",
+        84,
+        87,
+        50,
+        30
+      ],
+      [
+        "Hugo Ekitiké",
+        "ST",
+        24,
+        "France",
+        82,
+        88,
+        55,
+        22
+      ],
+      [
+        "Federico Chiesa",
+        "RW",
+        29,
+        "Italy",
+        79,
+        79,
+        18,
+        14
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_che",
+    "clubName": "Chelsea",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Emiliano Martínez",
+        "GK",
+        34,
+        "Argentina",
+        86,
+        86,
+        28,
+        1
+      ],
+      [
+        "Filip Jörgensen",
+        "GK",
+        24,
+        "Denmark",
+        78,
+        84,
+        22,
+        12
+      ],
+      [
+        "Levi Colwill",
+        "CB",
+        23,
+        "England",
+        83,
+        88,
+        58,
+        6
+      ],
+      [
+        "Maxence Lacroix",
+        "CB",
+        26,
+        "France",
+        82,
+        85,
+        42,
+        5
+      ],
+      [
+        "Wesley Fofana",
+        "CB",
+        26,
+        "France",
+        81,
+        85,
+        40,
+        29
+      ],
+      [
+        "Reece James",
+        "RB",
+        27,
+        "England",
+        84,
+        86,
+        45,
+        24
+      ],
+      [
+        "Malo Gusto",
+        "RB",
+        23,
+        "France",
+        81,
+        86,
+        38,
+        27
+      ],
+      [
+        "Marco Palestra",
+        "RB",
+        21,
+        "Italy",
+        79,
+        88,
+        55,
+        2
+      ],
+      [
+        "Marc Cucurella",
+        "LB",
+        28,
+        "Spain",
+        83,
+        84,
+        42,
+        3
+      ],
+      [
+        "Moisés Caicedo",
+        "DM",
+        25,
+        "Ecuador",
+        87,
+        90,
+        95,
+        25
+      ],
+      [
+        "Roméo Lavia",
+        "DM",
+        22,
+        "Belgium",
+        80,
+        88,
+        45,
+        45
+      ],
+      [
+        "Kiernan Dewsbury-Hall",
+        "CM",
+        28,
+        "England",
+        78,
+        79,
+        24,
+        22
+      ],
+      [
+        "Cole Palmer",
+        "AM",
+        24,
+        "England",
+        89,
+        92,
+        130,
+        10
+      ],
+      [
+        "Morgan Rogers",
+        "AM",
+        24,
+        "England",
+        85,
+        89,
+        105,
+        19
+      ],
+      [
+        "Pedro Neto",
+        "RW",
+        26,
+        "Portugal",
+        82,
+        85,
+        52,
+        7
+      ],
+      [
+        "Geovany Quenda",
+        "RW",
+        19,
+        "Portugal",
+        79,
+        90,
+        52,
+        17
+      ],
+      [
+        "Estêvão",
+        "RW",
+        19,
+        "Brazil",
+        78,
+        92,
+        60,
+        41
+      ],
+      [
+        "Emanuel Emegha",
+        "ST",
+        23,
+        "Netherlands",
+        79,
+        85,
+        34,
+        9
+      ],
+      [
+        "Danny Welbeck",
+        "ST",
+        36,
+        "England",
+        76,
+        76,
+        4,
+        18
+      ],
+      [
+        "João Pedro",
+        "ST",
+        25,
+        "Brazil",
+        82,
+        86,
+        52,
+        20
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_mun",
+    "clubName": "Manchester United",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "André Onana",
+        "GK",
+        30,
+        "Cameroon",
+        82,
+        82,
+        26,
+        24
+      ],
+      [
+        "Altay Bayındır",
+        "GK",
+        28,
+        "Turkey",
+        76,
+        78,
+        10,
+        1
+      ],
+      [
+        "Lisandro Martínez",
+        "CB",
+        28,
+        "Argentina",
+        84,
+        85,
+        48,
+        6
+      ],
+      [
+        "Matthijs de Ligt",
+        "CB",
+        27,
+        "Netherlands",
+        84,
+        86,
+        48,
+        4
+      ],
+      [
+        "Leny Yoro",
+        "CB",
+        21,
+        "France",
+        80,
+        89,
+        55,
+        15
+      ],
+      [
+        "Harry Maguire",
+        "CB",
+        33,
+        "England",
+        79,
+        79,
+        14,
+        5
+      ],
+      [
+        "Diogo Dalot",
+        "RB",
+        27,
+        "Portugal",
+        81,
+        83,
+        36,
+        20
+      ],
+      [
+        "Noussair Mazraoui",
+        "RB",
+        29,
+        "Morocco",
+        81,
+        82,
+        32,
+        3
+      ],
+      [
+        "Patrick Dorgu",
+        "LB",
+        22,
+        "Denmark",
+        79,
+        87,
+        38,
+        13
+      ],
+      [
+        "Luke Shaw",
+        "LB",
+        31,
+        "England",
+        80,
+        80,
+        18,
+        23
+      ],
+      [
+        "Manuel Ugarte",
+        "DM",
+        25,
+        "Uruguay",
+        81,
+        85,
+        45,
+        25
+      ],
+      [
+        "Carlos Baleba",
+        "DM",
+        22,
+        "Cameroon",
+        83,
+        89,
+        75,
+        22
+      ],
+      [
+        "Andrey Santos",
+        "CM",
+        22,
+        "Brazil",
+        81,
+        88,
+        55,
+        18
+      ],
+      [
+        "Youri Tielemans",
+        "CM",
+        29,
+        "Belgium",
+        82,
+        83,
+        38,
+        14
+      ],
+      [
+        "Kobbie Mainoo",
+        "CM",
+        21,
+        "England",
+        82,
+        89,
+        62,
+        37
+      ],
+      [
+        "Bruno Fernandes",
+        "AM",
+        32,
+        "Portugal",
+        87,
+        87,
+        50,
+        8
+      ],
+      [
+        "Mason Mount",
+        "AM",
+        27,
+        "England",
+        80,
+        82,
+        30,
+        7
+      ],
+      [
+        "Amad Diallo",
+        "RW",
+        24,
+        "Ivory Coast",
+        82,
+        87,
+        48,
+        16
+      ],
+      [
+        "Marcus Rashford",
+        "LW",
+        29,
+        "England",
+        82,
+        83,
+        45,
+        10
+      ],
+      [
+        "Joshua Zirkzee",
+        "ST",
+        25,
+        "Netherlands",
+        80,
+        85,
+        38,
+        11
+      ],
+      [
+        "Bryan Mbeumo",
+        "RW",
+        27,
+        "Cameroon",
+        83,
+        85,
+        60,
+        19
+      ],
+      [
+        "Matheus Cunha",
+        "AM",
+        27,
+        "Brazil",
+        83,
+        85,
+        62,
+        10
+      ],
+      [
+        "Benjamin Šeško",
+        "ST",
+        23,
+        "Slovenia",
+        83,
+        90,
+        70,
+        30
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_tot",
+    "clubName": "Tottenham Hotspur",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Antonín Kinský",
+        "GK",
+        23,
+        "Czechia",
+        77,
+        84,
+        18,
+        31
+      ],
+      [
+        "Brandon Austin",
+        "GK",
+        27,
+        "England",
+        71,
+        73,
+        2,
+        40
+      ],
+      [
+        "Micky van de Ven",
+        "CB",
+        25,
+        "Netherlands",
+        84,
+        88,
+        62,
+        37
+      ],
+      [
+        "Jan Paul van Hecke",
+        "CB",
+        26,
+        "Netherlands",
+        82,
+        85,
+        52,
+        6
+      ],
+      [
+        "Tosin Adarabioyo",
+        "CB",
+        29,
+        "England",
+        80,
+        81,
+        22,
+        4
+      ],
+      [
+        "Marcos Senesi",
+        "CB",
+        29,
+        "Argentina",
+        80,
+        81,
+        24,
+        5
+      ],
+      [
+        "Pedro Porro",
+        "RB",
+        27,
+        "Spain",
+        83,
+        85,
+        48,
+        23
+      ],
+      [
+        "Destiny Udogie",
+        "LB",
+        24,
+        "Italy",
+        82,
+        87,
+        50,
+        13
+      ],
+      [
+        "Andy Robertson",
+        "LB",
+        32,
+        "Scotland",
+        82,
+        82,
+        18,
+        3
+      ],
+      [
+        "Sandro Tonali",
+        "CM",
+        26,
+        "Italy",
+        86,
+        89,
+        88,
+        8
+      ],
+      [
+        "Rodrigo Bentancur",
+        "CM",
+        29,
+        "Uruguay",
+        81,
+        82,
+        32,
+        30
+      ],
+      [
+        "Lucas Bergvall",
+        "CM",
+        20,
+        "Sweden",
+        78,
+        88,
+        36,
+        15
+      ],
+      [
+        "Archie Gray",
+        "DM",
+        20,
+        "England",
+        78,
+        88,
+        40,
+        14
+      ],
+      [
+        "Mateus Fernandes",
+        "CM",
+        22,
+        "Portugal",
+        81,
+        87,
+        62,
+        18
+      ],
+      [
+        "James Maddison",
+        "AM",
+        30,
+        "England",
+        84,
+        84,
+        42,
+        10
+      ],
+      [
+        "Dejan Kulusevski",
+        "RW",
+        26,
+        "Sweden",
+        84,
+        86,
+        60,
+        21
+      ],
+      [
+        "Sávio",
+        "RW",
+        22,
+        "Brazil",
+        84,
+        89,
+        80,
+        26
+      ],
+      [
+        "Mykhailo Mudryk",
+        "LW",
+        25,
+        "Ukraine",
+        79,
+        84,
+        34,
+        11
+      ],
+      [
+        "Brennan Johnson",
+        "RW",
+        25,
+        "Wales",
+        81,
+        85,
+        46,
+        22
+      ],
+      [
+        "Omar Marmoush",
+        "ST",
+        27,
+        "Egypt",
+        84,
+        86,
+        70,
+        7
+      ],
+      [
+        "Dominic Solanke",
+        "ST",
+        29,
+        "England",
+        82,
+        82,
+        42,
+        19
+      ],
+      [
+        "Xavi Simons",
+        "AM",
+        23,
+        "Netherlands",
+        85,
+        92,
+        82,
+        1
+      ],
+      [
+        "Mohammed Kudus",
+        "RW",
+        26,
+        "Ghana",
+        84,
+        87,
+        58,
+        20
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_new",
+    "clubName": "Newcastle United",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Lukas Hornicek",
+        "GK",
+        24,
+        "Czechia",
+        79,
+        86,
+        26,
+        1
+      ],
+      [
+        "Nick Pope",
+        "GK",
+        34,
+        "England",
+        81,
+        81,
+        14,
+        22
+      ],
+      [
+        "Sven Botman",
+        "CB",
+        26,
+        "Netherlands",
+        83,
+        87,
+        50,
+        4
+      ],
+      [
+        "Fabian Schär",
+        "CB",
+        35,
+        "Switzerland",
+        80,
+        80,
+        8,
+        5
+      ],
+      [
+        "Dan Burn",
+        "CB",
+        34,
+        "England",
+        78,
+        78,
+        8,
+        33
+      ],
+      [
+        "Tino Livramento",
+        "RB",
+        24,
+        "England",
+        82,
+        87,
+        48,
+        21
+      ],
+      [
+        "Kieran Trippier",
+        "RB",
+        36,
+        "England",
+        79,
+        79,
+        5,
+        2
+      ],
+      [
+        "Lewis Hall",
+        "LB",
+        22,
+        "England",
+        80,
+        87,
+        42,
+        20
+      ],
+      [
+        "Joelinton",
+        "CM",
+        30,
+        "Brazil",
+        82,
+        82,
+        36,
+        7
+      ],
+      [
+        "Joe Willock",
+        "CM",
+        27,
+        "England",
+        79,
+        81,
+        24,
+        28
+      ],
+      [
+        "Sean Longstaff",
+        "CM",
+        29,
+        "England",
+        77,
+        78,
+        16,
+        36
+      ],
+      [
+        "Lewis Miley",
+        "CM",
+        20,
+        "England",
+        76,
+        86,
+        28,
+        67
+      ],
+      [
+        "Harvey Barnes",
+        "LW",
+        29,
+        "England",
+        81,
+        81,
+        32,
+        11
+      ],
+      [
+        "Jacob Murphy",
+        "RW",
+        31,
+        "England",
+        77,
+        77,
+        12,
+        23
+      ],
+      [
+        "Miguel Almirón",
+        "RW",
+        32,
+        "Paraguay",
+        76,
+        76,
+        10,
+        24
+      ],
+      [
+        "Matias Fernandez-Pardo",
+        "LW",
+        21,
+        "Belgium",
+        78,
+        87,
+        34,
+        17
+      ],
+      [
+        "Callum Wilson",
+        "ST",
+        34,
+        "England",
+        77,
+        77,
+        6,
+        9
+      ],
+      [
+        "William Osula",
+        "ST",
+        23,
+        "Denmark",
+        75,
+        83,
+        18,
+        18
+      ],
+      [
+        "Anthony Elanga",
+        "RW",
+        24,
+        "Sweden",
+        80,
+        85,
+        36,
+        3
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_avl",
+    "clubName": "Aston Villa",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Zion Suzuki",
+        "GK",
+        24,
+        "Japan",
+        80,
+        86,
+        30,
+        1
+      ],
+      [
+        "Robin Olsen",
+        "GK",
+        36,
+        "Sweden",
+        74,
+        74,
+        1.5,
+        25
+      ],
+      [
+        "Pau Torres",
+        "CB",
+        29,
+        "Spain",
+        83,
+        84,
+        42,
+        14
+      ],
+      [
+        "Taylor Harwood-Bellis",
+        "CB",
+        24,
+        "England",
+        79,
+        85,
+        28,
+        5
+      ],
+      [
+        "Tyrone Mings",
+        "CB",
+        33,
+        "England",
+        79,
+        79,
+        10,
+        4
+      ],
+      [
+        "Matty Cash",
+        "RB",
+        29,
+        "Poland",
+        80,
+        80,
+        24,
+        2
+      ],
+      [
+        "Aaron Wan-Bissaka",
+        "RB",
+        29,
+        "DR Congo",
+        80,
+        80,
+        22,
+        29
+      ],
+      [
+        "Lucas Digne",
+        "LB",
+        33,
+        "France",
+        80,
+        80,
+        12,
+        12
+      ],
+      [
+        "Matteo Ruggeri",
+        "LB",
+        24,
+        "Italy",
+        79,
+        84,
+        24,
+        3
+      ],
+      [
+        "Boubacar Kamara",
+        "DM",
+        27,
+        "France",
+        83,
+        85,
+        42,
+        44
+      ],
+      [
+        "Amadou Onana",
+        "DM",
+        25,
+        "Belgium",
+        82,
+        86,
+        48,
+        24
+      ],
+      [
+        "Leon Goretzka",
+        "CM",
+        31,
+        "Germany",
+        82,
+        82,
+        20,
+        8
+      ],
+      [
+        "João Gomes",
+        "CM",
+        25,
+        "Brazil",
+        82,
+        86,
+        40,
+        6
+      ],
+      [
+        "John McGinn",
+        "CM",
+        32,
+        "Scotland",
+        81,
+        81,
+        22,
+        7
+      ],
+      [
+        "Johan Manzambi",
+        "AM",
+        21,
+        "Switzerland",
+        78,
+        87,
+        45,
+        10
+      ],
+      [
+        "Jacob Ramsey",
+        "AM",
+        25,
+        "England",
+        80,
+        84,
+        36,
+        41
+      ],
+      [
+        "Leon Bailey",
+        "RW",
+        29,
+        "Jamaica",
+        81,
+        82,
+        30,
+        31
+      ],
+      [
+        "Alejandro Garnacho",
+        "LW",
+        22,
+        "Argentina",
+        81,
+        87,
+        50,
+        17
+      ],
+      [
+        "Nicolas Jackson",
+        "ST",
+        25,
+        "Senegal",
+        82,
+        86,
+        52,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_bha",
+    "clubName": "Brighton & Hove Albion",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Bart Verbruggen",
+        "GK",
+        24,
+        "Netherlands",
+        81,
+        87,
+        36,
+        1
+      ],
+      [
+        "Jason Steele",
+        "GK",
+        36,
+        "England",
+        74,
+        74,
+        1.5,
+        23
+      ],
+      [
+        "Lewis Dunk",
+        "CB",
+        35,
+        "England",
+        80,
+        80,
+        8,
+        5
+      ],
+      [
+        "Pascal Struijk",
+        "CB",
+        27,
+        "Netherlands",
+        79,
+        82,
+        24,
+        4
+      ],
+      [
+        "Luka Vuskovic",
+        "CB",
+        19,
+        "Croatia",
+        77,
+        88,
+        46,
+        3
+      ],
+      [
+        "Igor Julio",
+        "CB",
+        28,
+        "Brazil",
+        78,
+        79,
+        18,
+        6
+      ],
+      [
+        "Pervis Estupiñán",
+        "LB",
+        28,
+        "Ecuador",
+        81,
+        82,
+        32,
+        30
+      ],
+      [
+        "Ferdi Kadıoğlu",
+        "LB",
+        27,
+        "Turkey",
+        81,
+        83,
+        32,
+        24
+      ],
+      [
+        "Tariq Lamptey",
+        "RB",
+        26,
+        "Ghana",
+        77,
+        80,
+        16,
+        2
+      ],
+      [
+        "Mats Wieffer",
+        "DM",
+        27,
+        "Netherlands",
+        80,
+        83,
+        28,
+        27
+      ],
+      [
+        "Jack Hinshelwood",
+        "CM",
+        21,
+        "England",
+        78,
+        86,
+        28,
+        41
+      ],
+      [
+        "Yasin Ayari",
+        "CM",
+        23,
+        "Sweden",
+        77,
+        83,
+        22,
+        26
+      ],
+      [
+        "Matt O’Riley",
+        "CM",
+        26,
+        "Denmark",
+        80,
+        83,
+        28,
+        33
+      ],
+      [
+        "Kaoru Mitoma",
+        "LW",
+        29,
+        "Japan",
+        83,
+        83,
+        42,
+        22
+      ],
+      [
+        "Yankuba Minteh",
+        "RW",
+        22,
+        "Gambia",
+        79,
+        87,
+        38,
+        17
+      ],
+      [
+        "Simon Adingra",
+        "LW",
+        24,
+        "Ivory Coast",
+        79,
+        84,
+        30,
+        11
+      ],
+      [
+        "Femi Azeez",
+        "RW",
+        25,
+        "England",
+        76,
+        80,
+        18,
+        19
+      ],
+      [
+        "Georginio Rutter",
+        "AM",
+        24,
+        "France",
+        80,
+        85,
+        36,
+        14
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_ful",
+    "clubName": "Fulham",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Bernd Leno",
+        "GK",
+        34,
+        "Germany",
+        81,
+        81,
+        14,
+        1
+      ],
+      [
+        "Steven Benda",
+        "GK",
+        28,
+        "Germany",
+        71,
+        73,
+        2,
+        23
+      ],
+      [
+        "Joachim Andersen",
+        "CB",
+        30,
+        "Denmark",
+        80,
+        81,
+        26,
+        5
+      ],
+      [
+        "Calvin Bassey",
+        "CB",
+        26,
+        "Nigeria",
+        79,
+        83,
+        26,
+        3
+      ],
+      [
+        "Issa Diop",
+        "CB",
+        29,
+        "France",
+        77,
+        78,
+        15,
+        31
+      ],
+      [
+        "Kenny Tete",
+        "RB",
+        31,
+        "Netherlands",
+        78,
+        78,
+        14,
+        2
+      ],
+      [
+        "Timothy Castagne",
+        "RB",
+        31,
+        "Belgium",
+        78,
+        78,
+        15,
+        21
+      ],
+      [
+        "Antonee Robinson",
+        "LB",
+        29,
+        "USA",
+        82,
+        83,
+        35,
+        33
+      ],
+      [
+        "Ryan Sessegnon",
+        "LB",
+        26,
+        "England",
+        75,
+        79,
+        12,
+        30
+      ],
+      [
+        "Sander Berge",
+        "DM",
+        28,
+        "Norway",
+        80,
+        81,
+        26,
+        16
+      ],
+      [
+        "Saša Lukić",
+        "CM",
+        30,
+        "Serbia",
+        78,
+        79,
+        16,
+        20
+      ],
+      [
+        "Tom Cairney",
+        "CM",
+        35,
+        "Scotland",
+        75,
+        75,
+        2,
+        10
+      ],
+      [
+        "Emile Smith Rowe",
+        "AM",
+        26,
+        "England",
+        80,
+        83,
+        32,
+        32
+      ],
+      [
+        "Harrison Reed",
+        "DM",
+        31,
+        "England",
+        76,
+        76,
+        10,
+        6
+      ],
+      [
+        "Alex Iwobi",
+        "LW",
+        30,
+        "Nigeria",
+        80,
+        80,
+        26,
+        17
+      ],
+      [
+        "Harry Wilson",
+        "RW",
+        29,
+        "Wales",
+        78,
+        79,
+        18,
+        8
+      ],
+      [
+        "Adama Traoré",
+        "RW",
+        30,
+        "Spain",
+        77,
+        77,
+        12,
+        11
+      ],
+      [
+        "Rodrigo Muniz",
+        "ST",
+        25,
+        "Brazil",
+        78,
+        83,
+        25,
+        9
+      ],
+      [
+        "Raúl Jiménez",
+        "ST",
+        35,
+        "Mexico",
+        76,
+        76,
+        4,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_bre",
+    "clubName": "Brentford",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Mark Flekken",
+        "GK",
+        33,
+        "Netherlands",
+        79,
+        79,
+        12,
+        1
+      ],
+      [
+        "Hákon Rafn Valdimarsson",
+        "GK",
+        25,
+        "Iceland",
+        73,
+        79,
+        5,
+        12
+      ],
+      [
+        "Nathan Collins",
+        "CB",
+        25,
+        "Ireland",
+        80,
+        84,
+        30,
+        22
+      ],
+      [
+        "Sepp van den Berg",
+        "CB",
+        25,
+        "Netherlands",
+        78,
+        83,
+        26,
+        4
+      ],
+      [
+        "Ethan Pinnock",
+        "CB",
+        33,
+        "Jamaica",
+        78,
+        78,
+        8,
+        5
+      ],
+      [
+        "Kristoffer Ajer",
+        "CB",
+        28,
+        "Norway",
+        77,
+        78,
+        16,
+        20
+      ],
+      [
+        "El Hadji Malick Diouf",
+        "LB",
+        21,
+        "Senegal",
+        78,
+        86,
+        28,
+        3
+      ],
+      [
+        "Rico Henry",
+        "LB",
+        29,
+        "England",
+        79,
+        80,
+        20,
+        2
+      ],
+      [
+        "Aaron Hickey",
+        "RB",
+        24,
+        "Scotland",
+        77,
+        83,
+        20,
+        23
+      ],
+      [
+        "Christian Nørgaard",
+        "DM",
+        32,
+        "Denmark",
+        80,
+        80,
+        14,
+        6
+      ],
+      [
+        "Vitaly Janelt",
+        "CM",
+        28,
+        "Germany",
+        79,
+        80,
+        22,
+        27
+      ],
+      [
+        "Mathias Jensen",
+        "CM",
+        30,
+        "Denmark",
+        78,
+        78,
+        16,
+        8
+      ],
+      [
+        "Mikkel Damsgaard",
+        "AM",
+        26,
+        "Denmark",
+        80,
+        84,
+        32,
+        24
+      ],
+      [
+        "Yehor Yarmoliuk",
+        "CM",
+        22,
+        "Ukraine",
+        75,
+        83,
+        16,
+        18
+      ],
+      [
+        "Fábio Carvalho",
+        "AM",
+        24,
+        "Portugal",
+        77,
+        83,
+        20,
+        14
+      ],
+      [
+        "Kevin Schade",
+        "LW",
+        25,
+        "Germany",
+        78,
+        83,
+        24,
+        7
+      ],
+      [
+        "Yoane Wissa",
+        "ST",
+        30,
+        "DR Congo",
+        81,
+        81,
+        30,
+        11
+      ],
+      [
+        "Igor Thiago",
+        "ST",
+        25,
+        "Brazil",
+        78,
+        83,
+        26,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_cry",
+    "clubName": "Crystal Palace",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Dean Henderson",
+        "GK",
+        29,
+        "England",
+        80,
+        81,
+        22,
+        1
+      ],
+      [
+        "Matt Turner",
+        "GK",
+        32,
+        "USA",
+        74,
+        74,
+        5,
+        30
+      ],
+      [
+        "Marc Guéhi",
+        "CB",
+        26,
+        "England",
+        83,
+        86,
+        52,
+        6
+      ],
+      [
+        "Chadi Riad",
+        "CB",
+        23,
+        "Morocco",
+        76,
+        83,
+        16,
+        34
+      ],
+      [
+        "Chris Richards",
+        "CB",
+        26,
+        "USA",
+        77,
+        80,
+        16,
+        26
+      ],
+      [
+        "Daniel Muñoz",
+        "RB",
+        30,
+        "Colombia",
+        80,
+        80,
+        24,
+        12
+      ],
+      [
+        "Tyrick Mitchell",
+        "LB",
+        27,
+        "England",
+        79,
+        81,
+        25,
+        3
+      ],
+      [
+        "Nathaniel Clyne",
+        "RB",
+        35,
+        "England",
+        72,
+        72,
+        1.5,
+        17
+      ],
+      [
+        "Adam Wharton",
+        "DM",
+        22,
+        "England",
+        82,
+        89,
+        60,
+        20
+      ],
+      [
+        "Cheick Doucouré",
+        "DM",
+        26,
+        "Mali",
+        80,
+        83,
+        30,
+        28
+      ],
+      [
+        "Jefferson Lerma",
+        "DM",
+        32,
+        "Colombia",
+        78,
+        78,
+        12,
+        8
+      ],
+      [
+        "Will Hughes",
+        "CM",
+        31,
+        "England",
+        76,
+        76,
+        10,
+        19
+      ],
+      [
+        "Daichi Kamada",
+        "AM",
+        30,
+        "Japan",
+        78,
+        78,
+        16,
+        18
+      ],
+      [
+        "Justin Devenny",
+        "CM",
+        23,
+        "Northern Ireland",
+        73,
+        80,
+        8,
+        55
+      ],
+      [
+        "Ismaïla Sarr",
+        "RW",
+        28,
+        "Senegal",
+        79,
+        80,
+        24,
+        7
+      ],
+      [
+        "Romain Esse",
+        "RW",
+        21,
+        "England",
+        74,
+        84,
+        18,
+        21
+      ],
+      [
+        "Matheus França",
+        "AM",
+        22,
+        "Brazil",
+        74,
+        83,
+        16,
+        11
+      ],
+      [
+        "Jean-Philippe Mateta",
+        "ST",
+        29,
+        "France",
+        81,
+        81,
+        30,
+        14
+      ],
+      [
+        "Eddie Nketiah",
+        "ST",
+        27,
+        "England",
+        78,
+        80,
+        24,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_nfo",
+    "clubName": "Nottingham Forest",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Matz Sels",
+        "GK",
+        34,
+        "Belgium",
+        80,
+        80,
+        12,
+        26
+      ],
+      [
+        "Aaron Bott",
+        "GK",
+        23,
+        "England",
+        66,
+        74,
+        0.5,
+        33
+      ],
+      [
+        "Murillo",
+        "CB",
+        24,
+        "Brazil",
+        83,
+        88,
+        56,
+        5
+      ],
+      [
+        "Nikola Milenković",
+        "CB",
+        29,
+        "Serbia",
+        81,
+        82,
+        30,
+        31
+      ],
+      [
+        "Morato",
+        "CB",
+        25,
+        "Brazil",
+        77,
+        81,
+        18,
+        4
+      ],
+      [
+        "Ola Aina",
+        "RB",
+        30,
+        "Nigeria",
+        79,
+        80,
+        20,
+        34
+      ],
+      [
+        "Neco Williams",
+        "RB",
+        25,
+        "Wales",
+        78,
+        82,
+        20,
+        7
+      ],
+      [
+        "Álex Moreno",
+        "LB",
+        33,
+        "Spain",
+        77,
+        77,
+        8,
+        19
+      ],
+      [
+        "Harry Toffolo",
+        "LB",
+        31,
+        "England",
+        74,
+        74,
+        5,
+        15
+      ],
+      [
+        "Ibrahim Sangaré",
+        "DM",
+        29,
+        "Ivory Coast",
+        79,
+        80,
+        22,
+        6
+      ],
+      [
+        "Ryan Yates",
+        "CM",
+        29,
+        "England",
+        77,
+        77,
+        15,
+        22
+      ],
+      [
+        "Nicolás Domínguez",
+        "CM",
+        28,
+        "Argentina",
+        78,
+        79,
+        20,
+        16
+      ],
+      [
+        "Danilo",
+        "DM",
+        25,
+        "Brazil",
+        78,
+        84,
+        24,
+        28
+      ],
+      [
+        "Morgan Gibbs-White",
+        "AM",
+        26,
+        "England",
+        83,
+        86,
+        52,
+        10
+      ],
+      [
+        "Callum Hudson-Odoi",
+        "LW",
+        26,
+        "England",
+        80,
+        82,
+        28,
+        14
+      ],
+      [
+        "Jota Silva",
+        "LW",
+        27,
+        "Portugal",
+        76,
+        78,
+        14,
+        20
+      ],
+      [
+        "Chris Wood",
+        "ST",
+        35,
+        "New Zealand",
+        79,
+        79,
+        8,
+        11
+      ],
+      [
+        "Taiwo Awoniyi",
+        "ST",
+        29,
+        "Nigeria",
+        77,
+        78,
+        18,
+        9
+      ],
+      [
+        "Liam Delap",
+        "ST",
+        23,
+        "England",
+        79,
+        86,
+        36,
+        1
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_bou",
+    "clubName": "AFC Bournemouth",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Michele Di Gregorio",
+        "GK",
+        29,
+        "Italy",
+        82,
+        83,
+        30,
+        1
+      ],
+      [
+        "Mark Travers",
+        "GK",
+        27,
+        "Ireland",
+        74,
+        77,
+        6,
+        42
+      ],
+      [
+        "António Silva",
+        "CB",
+        23,
+        "Portugal",
+        82,
+        88,
+        38,
+        6
+      ],
+      [
+        "Illia Zabarnyi",
+        "CB",
+        24,
+        "Ukraine",
+        82,
+        87,
+        45,
+        27
+      ],
+      [
+        "Juanlu Sánchez",
+        "RB",
+        23,
+        "Spain",
+        78,
+        85,
+        22,
+        15
+      ],
+      [
+        "Adam Smith",
+        "RB",
+        35,
+        "England",
+        73,
+        73,
+        2,
+        16
+      ],
+      [
+        "Julio Soler",
+        "LB",
+        21,
+        "Argentina",
+        74,
+        83,
+        12,
+        3
+      ],
+      [
+        "Ryan Christie",
+        "CM",
+        31,
+        "Scotland",
+        79,
+        79,
+        18,
+        10
+      ],
+      [
+        "Tyler Adams",
+        "DM",
+        27,
+        "USA",
+        80,
+        82,
+        28,
+        12
+      ],
+      [
+        "Lewis Cook",
+        "CM",
+        29,
+        "England",
+        79,
+        79,
+        20,
+        4
+      ],
+      [
+        "Alex Scott",
+        "CM",
+        23,
+        "England",
+        79,
+        86,
+        32,
+        8
+      ],
+      [
+        "Justin Kluivert",
+        "AM",
+        27,
+        "Netherlands",
+        80,
+        82,
+        32,
+        19
+      ],
+      [
+        "Marcus Tavernier",
+        "AM",
+        27,
+        "England",
+        79,
+        80,
+        24,
+        17
+      ],
+      [
+        "Dango Ouattara",
+        "LW",
+        24,
+        "Burkina Faso",
+        78,
+        83,
+        26,
+        11
+      ],
+      [
+        "David Brooks",
+        "RW",
+        29,
+        "Wales",
+        76,
+        76,
+        10,
+        7
+      ],
+      [
+        "Evanilson",
+        "ST",
+        27,
+        "Brazil",
+        81,
+        83,
+        38,
+        9
+      ],
+      [
+        "Álvaro Rodríguez",
+        "ST",
+        22,
+        "Uruguay",
+        78,
+        85,
+        30,
+        18
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_eve",
+    "clubName": "Everton",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Jordan Pickford",
+        "GK",
+        32,
+        "England",
+        83,
+        83,
+        26,
+        1
+      ],
+      [
+        "João Virgínia",
+        "GK",
+        27,
+        "Portugal",
+        71,
+        74,
+        2,
+        12
+      ],
+      [
+        "Jarrad Branthwaite",
+        "CB",
+        24,
+        "England",
+        82,
+        88,
+        52,
+        32
+      ],
+      [
+        "James Tarkowski",
+        "CB",
+        34,
+        "England",
+        79,
+        79,
+        8,
+        6
+      ],
+      [
+        "Jake O’Brien",
+        "CB",
+        25,
+        "Ireland",
+        77,
+        82,
+        18,
+        15
+      ],
+      [
+        "Michael Keane",
+        "CB",
+        33,
+        "England",
+        75,
+        75,
+        4,
+        5
+      ],
+      [
+        "Vitalii Mykolenko",
+        "LB",
+        27,
+        "Ukraine",
+        79,
+        81,
+        24,
+        19
+      ],
+      [
+        "Nathan Patterson",
+        "RB",
+        25,
+        "Scotland",
+        75,
+        81,
+        14,
+        2
+      ],
+      [
+        "Séamus Coleman",
+        "RB",
+        38,
+        "Ireland",
+        71,
+        71,
+        1,
+        23
+      ],
+      [
+        "Idrissa Gueye",
+        "DM",
+        37,
+        "Senegal",
+        76,
+        76,
+        2.5,
+        27
+      ],
+      [
+        "James Garner",
+        "CM",
+        25,
+        "England",
+        78,
+        82,
+        22,
+        37
+      ],
+      [
+        "Abdoulaye Doucouré",
+        "CM",
+        33,
+        "Mali",
+        76,
+        76,
+        6,
+        16
+      ],
+      [
+        "Orel Mangala",
+        "DM",
+        28,
+        "Belgium",
+        77,
+        78,
+        18,
+        8
+      ],
+      [
+        "Tim Iroegbunam",
+        "CM",
+        23,
+        "England",
+        74,
+        82,
+        14,
+        42
+      ],
+      [
+        "Dwight McNeil",
+        "LW",
+        27,
+        "England",
+        79,
+        80,
+        26,
+        7
+      ],
+      [
+        "Carlos Alcaraz",
+        "AM",
+        24,
+        "Argentina",
+        77,
+        83,
+        20,
+        24
+      ],
+      [
+        "Jesper Lindstrøm",
+        "RW",
+        26,
+        "Denmark",
+        76,
+        79,
+        16,
+        29
+      ],
+      [
+        "Beto",
+        "ST",
+        28,
+        "Guinea-Bissau",
+        77,
+        78,
+        18,
+        14
+      ],
+      [
+        "Dominic Calvert-Lewin",
+        "ST",
+        29,
+        "England",
+        78,
+        78,
+        18,
+        9
+      ],
+      [
+        "Jack Grealish",
+        "LW",
+        31,
+        "England",
+        78,
+        78,
+        16,
+        10
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_ips",
+    "clubName": "Ipswich Town",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Arijanet Muric",
+        "GK",
+        28,
+        "Kosovo",
+        75,
+        78,
+        10,
+        1
+      ],
+      [
+        "Alex Palmer",
+        "GK",
+        30,
+        "England",
+        74,
+        75,
+        6,
+        31
+      ],
+      [
+        "Jacob Greaves",
+        "CB",
+        26,
+        "England",
+        76,
+        81,
+        16,
+        24
+      ],
+      [
+        "Dara O’Shea",
+        "CB",
+        27,
+        "Ireland",
+        76,
+        79,
+        14,
+        26
+      ],
+      [
+        "Luke Woolfenden",
+        "CB",
+        28,
+        "England",
+        73,
+        75,
+        7,
+        6
+      ],
+      [
+        "Cameron Burgess",
+        "CB",
+        31,
+        "Australia",
+        73,
+        73,
+        4,
+        15
+      ],
+      [
+        "Leif Davis",
+        "LB",
+        27,
+        "England",
+        77,
+        80,
+        20,
+        3
+      ],
+      [
+        "Ben Johnson",
+        "RB",
+        26,
+        "England",
+        74,
+        78,
+        10,
+        18
+      ],
+      [
+        "Axel Tuanzebe",
+        "RB",
+        29,
+        "DR Congo",
+        74,
+        75,
+        8,
+        40
+      ],
+      [
+        "Sam Morsy",
+        "DM",
+        35,
+        "Egypt",
+        74,
+        74,
+        2.5,
+        5
+      ],
+      [
+        "Jens Cajuste",
+        "CM",
+        27,
+        "Sweden",
+        76,
+        79,
+        14,
+        12
+      ],
+      [
+        "Kalvin Phillips",
+        "DM",
+        31,
+        "England",
+        76,
+        76,
+        12,
+        8
+      ],
+      [
+        "Jack Taylor",
+        "CM",
+        28,
+        "Ireland",
+        73,
+        75,
+        6,
+        14
+      ],
+      [
+        "Omari Hutchinson",
+        "AM",
+        23,
+        "England",
+        78,
+        85,
+        28,
+        20
+      ],
+      [
+        "Julio Enciso",
+        "AM",
+        22,
+        "Paraguay",
+        77,
+        86,
+        26,
+        9
+      ],
+      [
+        "Jack Clarke",
+        "LW",
+        26,
+        "England",
+        76,
+        80,
+        18,
+        47
+      ],
+      [
+        "Sammie Szmodics",
+        "AM",
+        31,
+        "Ireland",
+        75,
+        75,
+        9,
+        23
+      ],
+      [
+        "George Hirst",
+        "ST",
+        27,
+        "Scotland",
+        73,
+        76,
+        6,
+        27
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_lee",
+    "clubName": "Leeds United",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Illan Meslier",
+        "GK",
+        26,
+        "France",
+        75,
+        79,
+        14,
+        1
+      ],
+      [
+        "Jayden Bogle",
+        "RB",
+        26,
+        "England",
+        73,
+        76,
+        9,
+        2
+      ],
+      [
+        "Joe Rodon",
+        "CB",
+        28,
+        "Wales",
+        75,
+        76,
+        12,
+        6
+      ],
+      [
+        "Max Wöber",
+        "CB",
+        28,
+        "Austria",
+        73,
+        75,
+        8,
+        39
+      ],
+      [
+        "Junior Firpo",
+        "LB",
+        30,
+        "Dominican Republic",
+        73,
+        74,
+        6,
+        3
+      ],
+      [
+        "Ethan Ampadu",
+        "DM",
+        26,
+        "Wales",
+        76,
+        79,
+        16,
+        4
+      ],
+      [
+        "Ao Tanaka",
+        "CM",
+        28,
+        "Japan",
+        75,
+        77,
+        11,
+        22
+      ],
+      [
+        "Ilia Gruev",
+        "DM",
+        26,
+        "Bulgaria",
+        72,
+        76,
+        7,
+        44
+      ],
+      [
+        "Daniel James",
+        "RW",
+        29,
+        "Wales",
+        75,
+        76,
+        12,
+        7
+      ],
+      [
+        "Wilfried Gnonto",
+        "LW",
+        23,
+        "Italy",
+        75,
+        82,
+        18,
+        29
+      ],
+      [
+        "Joel Piroe",
+        "ST",
+        27,
+        "Netherlands",
+        75,
+        77,
+        14,
+        10
+      ],
+      [
+        "Mateo Joseph",
+        "ST",
+        23,
+        "Spain",
+        71,
+        79,
+        8,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_sun",
+    "clubName": "Sunderland",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Anthony Patterson",
+        "GK",
+        26,
+        "England",
+        72,
+        77,
+        7,
+        1
+      ],
+      [
+        "Trai Hume",
+        "RB",
+        24,
+        "Northern Ireland",
+        72,
+        78,
+        8,
+        32
+      ],
+      [
+        "Daniel Ballard",
+        "CB",
+        27,
+        "Northern Ireland",
+        73,
+        76,
+        8,
+        5
+      ],
+      [
+        "Luke O'Nien",
+        "CB",
+        32,
+        "England",
+        71,
+        71,
+        3,
+        13
+      ],
+      [
+        "Dennis Cirkin",
+        "LB",
+        24,
+        "England",
+        71,
+        77,
+        6,
+        3
+      ],
+      [
+        "Dan Neil",
+        "DM",
+        25,
+        "England",
+        73,
+        79,
+        10,
+        24
+      ],
+      [
+        "Chris Rigg",
+        "AM",
+        19,
+        "England",
+        70,
+        84,
+        10,
+        11
+      ],
+      [
+        "Patrick Roberts",
+        "RW",
+        29,
+        "England",
+        72,
+        73,
+        5,
+        10
+      ],
+      [
+        "Romaine Mundle",
+        "LW",
+        23,
+        "England",
+        70,
+        77,
+        6,
+        14
+      ],
+      [
+        "Wilson Isidor",
+        "ST",
+        26,
+        "France",
+        72,
+        76,
+        8,
+        18
+      ],
+      [
+        "Enzo Le Fée",
+        "CM",
+        26,
+        "France",
+        76,
+        80,
+        14,
+        28
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_cov",
+    "clubName": "Coventry City",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Oliver Dovin",
+        "GK",
+        24,
+        "Sweden",
+        69,
+        76,
+        4,
+        1
+      ],
+      [
+        "Milan van Ewijk",
+        "RB",
+        26,
+        "Netherlands",
+        72,
+        76,
+        7,
+        27
+      ],
+      [
+        "Bobby Thomas",
+        "CB",
+        25,
+        "England",
+        70,
+        74,
+        4.5,
+        4
+      ],
+      [
+        "Liam Kitching",
+        "CB",
+        27,
+        "England",
+        69,
+        72,
+        3.5,
+        15
+      ],
+      [
+        "Jay Dasilva",
+        "LB",
+        28,
+        "Wales",
+        69,
+        70,
+        2.8,
+        3
+      ],
+      [
+        "Ben Sheaf",
+        "DM",
+        28,
+        "England",
+        73,
+        75,
+        8,
+        14
+      ],
+      [
+        "Josh Eccles",
+        "CM",
+        26,
+        "England",
+        70,
+        74,
+        4.5,
+        28
+      ],
+      [
+        "Jack Rudoni",
+        "AM",
+        25,
+        "England",
+        72,
+        77,
+        8,
+        5
+      ],
+      [
+        "Tatsuhiro Sakamoto",
+        "RW",
+        30,
+        "Japan",
+        71,
+        71,
+        3.8,
+        7
+      ],
+      [
+        "Haji Wright",
+        "LW",
+        28,
+        "United States",
+        73,
+        75,
+        9,
+        11
+      ],
+      [
+        "Ellis Simms",
+        "ST",
+        25,
+        "England",
+        72,
+        76,
+        7,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "eng_hul",
+    "clubName": "Hull City",
+    "leagueId": "ENG_1",
+    "nationId": "ENG",
+    "players": [
+      [
+        "Ivor Pandur",
+        "GK",
+        26,
+        "Croatia",
+        69,
+        74,
+        3.5,
+        1
+      ],
+      [
+        "Lewie Coyle",
+        "RB",
+        31,
+        "England",
+        68,
+        68,
+        1.8,
+        2
+      ],
+      [
+        "Alfie Jones",
+        "CB",
+        29,
+        "England",
+        69,
+        71,
+        3,
+        5
+      ],
+      [
+        "Charlie Hughes",
+        "CB",
+        23,
+        "England",
+        69,
+        78,
+        5,
+        4
+      ],
+      [
+        "Ryan Giles",
+        "LB",
+        26,
+        "England",
+        69,
+        73,
+        3.5,
+        3
+      ],
+      [
+        "Gustavo Puerta",
+        "DM",
+        23,
+        "Colombia",
+        68,
+        76,
+        4,
+        19
+      ],
+      [
+        "Regan Slater",
+        "CM",
+        27,
+        "England",
+        68,
+        71,
+        2.8,
+        27
+      ],
+      [
+        "Kasey Palmer",
+        "AM",
+        30,
+        "Jamaica",
+        69,
+        69,
+        2.5,
+        45
+      ],
+      [
+        "Mohamed Belloumi",
+        "RW",
+        24,
+        "Algeria",
+        71,
+        79,
+        7.5,
+        33
+      ],
+      [
+        "Liam Millar",
+        "LW",
+        27,
+        "Canada",
+        69,
+        72,
+        3.5,
+        7
+      ],
+      [
+        "Chris Bedia",
+        "ST",
+        30,
+        "Ivory Coast",
+        68,
+        68,
+        2.2,
+        9
+      ]
+    ]
+  }
+]

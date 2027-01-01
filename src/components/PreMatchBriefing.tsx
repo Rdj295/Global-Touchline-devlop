@@ -56,6 +56,12 @@ import {
 import { ClubBadge } from './ClubBadge';
 import { TeamTalkModal } from './TeamTalkModal';
 import { OppositionMatchupPanel } from './tactics/OppositionMatchupPanel';
+import { QuickPickPresetMenu } from './tactics/QuickPickPresetMenu';
+import {
+  QuickPickPresetId,
+  QuickPickStats,
+  pickLineupByPreset,
+} from '../engine/tacticalDepthEngine';
 
 export interface PreMatchTalkPayload {
   moraleDelta: number;
@@ -81,6 +87,16 @@ interface PreMatchBriefingProps {
   onInspectClub?: (clubId: string) => void;
   onExecuteStaffBriefing?: (action: StaffBriefingAction) => void;
   onDismissStaffBriefing?: (actionId: string) => void;
+  onTeamTalkSocialReaction?: (payload: {
+    context: 'PRE_MATCH' | 'HALF_TIME';
+    moraleDelta: number;
+    focusDelta: number;
+    branchLabelId?: string;
+    branchLabelEn?: string;
+    positiveCount?: number;
+    negativeCount?: number;
+    oppName?: string;
+  }) => void;
 }
 
 type BriefingStep = 'COMPETITION' | 'HOME_TEAM' | 'AWAY_TEAM' | 'HEAD_TO_HEAD';
@@ -115,6 +131,7 @@ export const PreMatchBriefing: React.FC<PreMatchBriefingProps> = ({
   onInspectClub,
   onExecuteStaffBriefing,
   onDismissStaffBriefing,
+  onTeamTalkSocialReaction,
 }) => {
   const [step, setStep] = useState<BriefingStep>('COMPETITION');
   const [duelPreset, setDuelPreset] = useState<DuelPreset>('ST_VS_CB');
@@ -202,6 +219,94 @@ export const PreMatchBriefing: React.FC<PreMatchBriefingProps> = ({
       }),
     [userClub, career.players, lineupValidation.maxForeignInXI, fixture.id],
   );
+
+  const [quickPickUndo, setQuickPickUndo] = useState<TacticsConfig | null>(null);
+  const [lastQuickPick, setLastQuickPick] = useState<{
+    mode: QuickPickPresetId;
+    stats: QuickPickStats;
+  } | null>(null);
+
+  const handleQuickPickPreset = (mode: QuickPickPresetId) => {
+    if (!onUpdateTactics) return;
+    setQuickPickUndo(userClub.tactics);
+    const eligiblePool = Object.values(career.players).filter(
+      (p) =>
+        p.clubId === userClub.id &&
+        !(p.isLoanedOut && p.loanedFromClubId === userClub.id) &&
+        !p.isGreyTrialist &&
+        (mode === 'YOUTH' || !p.isAcademy || Boolean(p.isEmergencyCallUp)),
+    );
+
+    if (emergencyPlan.needsStartingXICallUp && mode !== 'YOUTH') {
+      const emg = buildEmergencyAutoLineup(userClub, career.players, {
+        mode: 'BEST_XI',
+        formation: userClub.tactics.formation,
+        maxForeignXI: lineupValidation.maxForeignInXI,
+        seedHint: fixture.id,
+      });
+      const prevIds = new Set(userClub.tactics.slots.map((s) => s.playerId).filter(Boolean) as string[]);
+      const nextPlayers = emg.nextTactics.slots
+        .map((s) => (s.playerId ? career.players[s.playerId] : undefined))
+        .filter((p): p is Player => Boolean(p));
+      const nextIds = new Set(nextPlayers.map((p) => p.id));
+      let changesCount = 0;
+      for (const id of nextIds) if (!prevIds.has(id)) changesCount++;
+      const n = Math.max(1, nextPlayers.length);
+      onUpdateTactics(
+        {
+          ...userClub.tactics,
+          slots: emg.nextTactics.slots,
+          benchIds: emg.nextTactics.benchIds,
+        },
+        emg.calledUpPlayers,
+      );
+      setLastQuickPick({
+        mode,
+        stats: {
+          changesCount,
+          avgCa: Math.round(nextPlayers.reduce((s, p) => s + p.ca, 0) / n),
+          avgAge: Number((nextPlayers.reduce((s, p) => s + p.age, 0) / n).toFixed(1)),
+          avgFitness: Math.round(nextPlayers.reduce((s, p) => s + (p.fitness ?? 85), 0) / n),
+          u21Count: nextPlayers.filter((p) => p.age <= 21).length,
+          foreignCount: nextPlayers.filter((p) => p.isForeign && !p.isAcademy && !p.isEmergencyCallUp).length,
+          usedAcademyCount: nextPlayers.filter((p) => p.isAcademy).length,
+        },
+      });
+      return;
+    }
+
+    const result = pickLineupByPreset(
+      mode,
+      userClub.tactics.formation,
+      userClub.tactics.slots,
+      eligiblePool,
+      lineupValidation.maxForeignInXI,
+      9,
+    );
+    const promotedAcademy =
+      mode === 'YOUTH'
+        ? result.slots
+            .map((s) => (s.playerId ? career.players[s.playerId] : undefined))
+            .filter((p): p is Player => Boolean(p && p.isAcademy && !p.isEmergencyCallUp && !p.fastTrackSenior))
+            .map((p) => ({ ...p, isEmergencyCallUp: true }))
+        : [];
+    onUpdateTactics(
+      {
+        ...userClub.tactics,
+        slots: result.slots,
+        benchIds: result.benchIds,
+      },
+      promotedAcademy.length > 0 ? promotedAcademy : undefined,
+    );
+    setLastQuickPick({ mode, stats: result.stats });
+  };
+
+  const handleUndoQuickPick = () => {
+    if (!onUpdateTactics || !quickPickUndo) return;
+    onUpdateTactics(quickPickUndo);
+    setQuickPickUndo(null);
+    setLastQuickPick(null);
+  };
 
   const handleAutoFixLineup = () => {
     if (!onUpdateTactics) return;
@@ -925,6 +1030,15 @@ export const PreMatchBriefing: React.FC<PreMatchBriefingProps> = ({
                   <Sliders className="h-3.5 w-3.5" />
                   <span>{lang === 'id' ? 'Atur Taktik' : 'Tactics'}</span>
                 </button>
+                {onUpdateTactics && (
+                  <QuickPickPresetMenu
+                    lang={lang}
+                    compact
+                    onSelectPreset={handleQuickPickPreset}
+                    lastApplied={lastQuickPick}
+                    onUndo={handleUndoQuickPick}
+                  />
+                )}
               </div>
               <button
                 type="button"
@@ -1321,6 +1435,25 @@ export const PreMatchBriefing: React.FC<PreMatchBriefingProps> = ({
                       })
                   : undefined
               }
+              onApplyCounterPlan={
+                onUpdateTactics
+                  ? (instructionPatch, preset) => {
+                      onUpdateTactics({
+                        ...userClub.tactics,
+                        teamInstructions: {
+                          ...userClub.tactics.teamInstructions,
+                          ...instructionPatch,
+                        },
+                      });
+                      if (onUpdateOppositionInstructions && Object.keys(preset).length > 0) {
+                        onUpdateOppositionInstructions({
+                          ...oppositionInstructions,
+                          ...preset,
+                        });
+                      }
+                    }
+                  : undefined
+              }
             />
           )}
         </div>
@@ -1340,6 +1473,16 @@ export const PreMatchBriefing: React.FC<PreMatchBriefingProps> = ({
               focusDelta: res.focusDelta,
               summaryId: res.summaryId,
               summaryEn: res.summaryEn,
+            });
+            onTeamTalkSocialReaction?.({
+              context: 'PRE_MATCH',
+              moraleDelta: res.moraleDelta,
+              focusDelta: res.focusDelta,
+              branchLabelId: res.branchLabelId,
+              branchLabelEn: res.branchLabelEn,
+              positiveCount: res.positiveCount,
+              negativeCount: res.negativeCount,
+              oppName: oppClub?.shortName,
             });
             setTeamTalkOpen(false);
           }}

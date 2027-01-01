@@ -16,19 +16,30 @@ import {
   analyzeTacticalSynergiesAndRisks,
   TacticalPhaseView,
 } from '../engine/tacticsEngine';
+import { buildOppositionMatchupReport } from '../engine/matchdayInsightEngine';
 import {
   FM_ATMOSPHERE_BANNERS,
   PHILOSOPHY_BANNERS,
   STUDIO_OVERLAY_GRADIENT,
 } from '../data/visualAssets';
 import {
+  ALL_FORMATION_IDS,
+  FORMATION_GROUPS,
   FORMATIONS,
   ROLES_BY_POSITION,
   calculateRoleFit,
   normalizeTactics,
 } from '../data/formations';
 import { buildAutoFixUnavailableXI, buildAutoTactics } from '../engine/worldGenerator';
-import { buildBalancedBenchIds, pickBestXIWithRoleFit } from '../engine/tacticsEngine';
+import { buildBalancedBenchIds } from '../engine/tacticsEngine';
+import {
+  QuickPickPresetId,
+  QuickPickStats,
+  pickLineupByPreset,
+  suggestLongThrowTaker,
+} from '../engine/tacticalDepthEngine';
+import { QuickPickPresetMenu } from './tactics/QuickPickPresetMenu';
+import { TacticalImpactStrip } from './tactics/TacticalImpactStrip';
 import {
   buildEmergencyAutoLineup,
   getEmergencyAcademyCallUps,
@@ -77,19 +88,7 @@ interface TacticsViewProps {
   onNavigate?: (tab: ActiveNavTab, focusTarget?: string) => void;
 }
 
-const FORMATION_IDS: FormationId[] = [
-  '4-3-3',
-  '4-2-3-1',
-  '4-4-2',
-  '3-5-2',
-  '3-4-2-1',
-  '4-1-4-1',
-  '5-3-2',
-  '3-2-4-1',
-  '4-2-2-2',
-  '4-3-2-1',
-  '4-4-2 Diamond',
-];
+const FORMATION_IDS: FormationId[] = ALL_FORMATION_IDS;
 
 const MENTALITY_OPTIONS: Array<{ val: Mentality; id: string; en: string }> = [
   { val: 'Very Defensive', id: 'Sangat Bertahan', en: 'Very Def' },
@@ -212,6 +211,10 @@ export const TacticsView: React.FC<TacticsViewProps> = ({
     const oppId = nextFix.homeClubId === club.id ? nextFix.awayClubId : nextFix.homeClubId;
     return career.clubs[oppId] ?? null;
   }, [career.fixtures, career.clubs, club.id]);
+  const nextOppThreatIds = useMemo(() => {
+    if (!nextOppClub) return [];
+    return buildOppositionMatchupReport(club, nextOppClub, career).threats.map((t) => t.player.id);
+  }, [club, nextOppClub, career]);
 
   const [selectedSlotIdx, setSelectedSlotIdx] = useState<number | null>(0);
   const [swapSource, setSwapSource] = useState<
@@ -227,6 +230,11 @@ export const TacticsView: React.FC<TacticsViewProps> = ({
   const [instructionPhase, setInstructionPhase] = useState<InstructionPhaseTab>('IN_POSSESSION');
   const [showTacticalLinks, setShowTacticalLinks] = useState(true);
   const [setPiecesOpen, setSetPiecesOpen] = useState(false);
+  const [quickPickUndo, setQuickPickUndo] = useState<TacticsConfig | null>(null);
+  const [lastQuickPick, setLastQuickPick] = useState<{
+    mode: QuickPickPresetId;
+    stats: QuickPickStats;
+  } | null>(null);
 
   const squad = useMemo(
     () =>
@@ -402,14 +410,33 @@ export const TacticsView: React.FC<TacticsViewProps> = ({
     setSelectedSlotIdx(0);
   };
 
-  const handleAutoPickBestXI = () => {
-    if (emergencyPlan.needsStartingXICallUp) {
+  const handleQuickPickPreset = (mode: QuickPickPresetId) => {
+    setQuickPickUndo(tactics);
+    const allEligibleForPreset =
+      mode === 'YOUTH'
+        ? Object.values(career.players).filter(
+            (p) =>
+              p.clubId === club.id &&
+              !(p.isLoanedOut && p.loanedFromClubId === club.id) &&
+              !p.isGreyTrialist,
+          )
+        : squad;
+
+    if (emergencyPlan.needsStartingXICallUp && mode !== 'YOUTH') {
       const emg = buildEmergencyAutoLineup(club, career.players, {
         mode: 'BEST_XI',
         formation: tactics.formation,
         maxForeignXI: lineupValidation.maxForeignInXI,
         seedHint: `${career.season}_${career.currentWeek}`,
       });
+      const prevIds = new Set(tactics.slots.map((s) => s.playerId).filter(Boolean) as string[]);
+      const nextPlayers = emg.nextTactics.slots
+        .map((s) => (s.playerId ? career.players[s.playerId] : undefined))
+        .filter((p): p is Player => Boolean(p));
+      const nextIds = new Set(nextPlayers.map((p) => p.id));
+      let changesCount = 0;
+      for (const id of nextIds) if (!prevIds.has(id)) changesCount++;
+      const n = Math.max(1, nextPlayers.length);
       commitTactics(
         {
           ...tactics,
@@ -418,21 +445,57 @@ export const TacticsView: React.FC<TacticsViewProps> = ({
         },
         emg.calledUpPlayers,
       );
+      setLastQuickPick({
+        mode,
+        stats: {
+          changesCount,
+          avgCa: Math.round(nextPlayers.reduce((s, p) => s + p.ca, 0) / n),
+          avgAge: Number((nextPlayers.reduce((s, p) => s + p.age, 0) / n).toFixed(1)),
+          avgFitness: Math.round(nextPlayers.reduce((s, p) => s + (p.fitness ?? 85), 0) / n),
+          u21Count: nextPlayers.filter((p) => p.age <= 21).length,
+          foreignCount: nextPlayers.filter((p) => p.isForeign && !p.isAcademy && !p.isEmergencyCallUp).length,
+          usedAcademyCount: nextPlayers.filter((p) => p.isAcademy).length,
+        },
+      });
     } else {
-      const best = pickBestXIWithRoleFit(
+      const result = pickLineupByPreset(
+        mode,
         tactics.formation,
         tactics.slots,
-        squad,
-        tactics.teamInstructions,
+        allEligibleForPreset,
         lineupValidation.maxForeignInXI,
+        9,
       );
-      commitTactics({
-        ...tactics,
-        slots: best.slots,
-        benchIds: best.benchIds,
-      });
+      const promotedAcademy =
+        mode === 'YOUTH'
+          ? result.slots
+              .map((s) => (s.playerId ? career.players[s.playerId] : undefined))
+              .filter((p): p is Player => Boolean(p && p.isAcademy && !p.isEmergencyCallUp && !p.fastTrackSenior))
+              .map((p) => ({ ...p, isEmergencyCallUp: true }))
+          : [];
+      commitTactics(
+        {
+          ...tactics,
+          slots: result.slots,
+          benchIds: result.benchIds,
+        },
+        promotedAcademy.length > 0 ? promotedAcademy : undefined,
+      );
+      setLastQuickPick({ mode, stats: result.stats });
     }
     setSwapSource(null);
+  };
+
+  const handleUndoQuickPick = () => {
+    if (!quickPickUndo) return;
+    commitTactics(quickPickUndo);
+    setQuickPickUndo(null);
+    setLastQuickPick(null);
+    setSwapSource(null);
+  };
+
+  const handleAutoPickBestXI = () => {
+    handleQuickPickPreset('BEST_XI');
   };
 
   const handleEmergencyAcademyCallUpFill = () => {
@@ -727,30 +790,36 @@ export const TacticsView: React.FC<TacticsViewProps> = ({
           </div>
 
           {/* Formation Selector */}
-          <label className="flex items-center gap-2 rounded-lg border border-slate-700 bg-[#0A1222] px-3 py-1.5 text-xs text-slate-300">
+          <label className="flex min-h-[40px] items-center gap-2 rounded-lg border border-slate-700 bg-[#0A1222] px-3 py-1.5 text-xs text-slate-300">
             <span className="text-slate-400">{lang === 'id' ? 'Formasi' : 'Formation'}</span>
             <select
               value={tactics.formation}
               onChange={(e) => handleFormationChange(e.target.value as FormationId)}
               className="bg-transparent font-mono font-semibold text-white outline-none"
             >
-              {FORMATION_IDS.map((fid) => (
-                <option key={fid} value={fid} className="bg-[#0E172A] text-white">
-                  {fid}
-                </option>
+              {FORMATION_GROUPS.map((grp) => (
+                <optgroup
+                  key={grp.key}
+                  label={lang === 'id' ? grp.labelId : grp.labelEn}
+                  className="bg-[#0E172A] text-slate-400"
+                >
+                  {grp.formations.map((fid) => (
+                    <option key={fid} value={fid} className="bg-[#0E172A] text-white">
+                      {fid}
+                    </option>
+                  ))}
+                </optgroup>
               ))}
             </select>
           </label>
 
-          {/* Auto Best XI */}
-          <button
-            type="button"
-            onClick={handleAutoPickBestXI}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-xs font-medium text-slate-200 transition-colors hover:border-emerald-500/50 hover:text-emerald-300 whitespace-nowrap"
-          >
-            <Wand2 className="h-3.5 w-3.5" />
-            {lang === 'id' ? 'Pilih XI Terbaik' : 'Pick Best XI'}
-          </button>
+          {/* 6-Preset Quick Pick Starting XI & Balanced Bench */}
+          <QuickPickPresetMenu
+            lang={lang}
+            onSelectPreset={handleQuickPickPreset}
+            lastApplied={lastQuickPick}
+            onUndo={handleUndoQuickPick}
+          />
 
           {/* Compact Set Pieces Drawer Trigger */}
           <button
@@ -901,6 +970,8 @@ export const TacticsView: React.FC<TacticsViewProps> = ({
               showTacticalLinks={showTacticalLinks}
               onToggleTacticalLinks={() => setShowTacticalLinks((v) => !v)}
               activeTacticalLinks={tacticalLinkSummary.links}
+              oppClub={nextOppClub}
+              oppThreatIds={nextOppThreatIds}
             />
           </section>
 
@@ -1092,6 +1163,27 @@ export const TacticsView: React.FC<TacticsViewProps> = ({
                   }
                 : undefined
             }
+            onApplyCounterPlan={(instructionPatch, preset) => {
+              onUpdateTactics({
+                ...tactics,
+                teamInstructions: {
+                  ...tactics.teamInstructions,
+                  ...instructionPatch,
+                },
+              });
+              if (onUpdateOppositionInstructions && Object.keys(preset).length > 0) {
+                const mapped: OppositionInstructionsMap = {};
+                Object.entries(preset).forEach(([playerId, rule]) => {
+                  mapped[playerId] = {
+                    tightMarking: rule.tightMarking,
+                    triggerPress: rule.triggerPress,
+                    tackling: rule.tackleHarder ? 'Hard' : 'Normal',
+                    showOntoFoot: rule.showOntoFoot ?? 'None',
+                  };
+                });
+                onUpdateOppositionInstructions(mapped);
+              }
+            }}
           />
         </div>
 
@@ -1721,6 +1813,20 @@ export const TacticsView: React.FC<TacticsViewProps> = ({
                 </div>
               </div>
             )}
+
+            {/* Live Match 2D Tactical Impact Strip + Deeper Phase Controls */}
+            <div className="mt-4">
+              <TacticalImpactStrip
+                tactics={tactics}
+                lang={lang}
+                onPatchInstructions={(patch) =>
+                  commitTactics({
+                    ...tactics,
+                    teamInstructions: { ...tactics.teamInstructions, ...patch },
+                  })
+                }
+              />
+            </div>
             </div>
           </section>
 
@@ -2337,6 +2443,108 @@ export const TacticsView: React.FC<TacticsViewProps> = ({
                       className={`rounded-lg border px-3 py-2 text-left text-xs font-medium transition-colors ${
                         defaultSetPieces.cornerDefense === opt.val
                           ? 'border-emerald-500/60 bg-emerald-500/15 text-emerald-300'
+                          : 'border-slate-800 bg-[#0A1222] text-slate-300 hover:border-slate-700'
+                      }`}
+                    >
+                      {lang === 'id' ? opt.id : opt.en}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              {/* Throw-In Routine & Long-Throw Taker */}
+              <div className="space-y-2 border-t border-slate-800 pt-3">
+                <div className="text-xs font-medium text-slate-300">
+                  {lang === 'id' ? 'Skema Lemparan ke Dalam' : 'Throw-In Routine'}
+                </div>
+                <div className="grid grid-cols-2 gap-1.5">
+                  {[
+                    { val: 'SHORT_RECYCLE' as const, id: 'Pendek & Kontrol', en: 'Short Recycle' },
+                    { val: 'LONG_BOX_BOMB' as const, id: 'Lemparan Jauh Kotak', en: 'Long Throw Box' },
+                  ].map((opt) => (
+                    <button
+                      key={opt.val}
+                      type="button"
+                      onClick={() => {
+                        const suggested = suggestLongThrowTaker(squad);
+                        onUpdateSetPieces?.({
+                          ...defaultSetPieces,
+                          throwInRoutine: opt.val,
+                          longThrowTakerId:
+                            opt.val === 'LONG_BOX_BOMB'
+                              ? defaultSetPieces.longThrowTakerId ?? suggested?.id ?? null
+                              : defaultSetPieces.longThrowTakerId ?? null,
+                        });
+                      }}
+                      className={`min-h-[40px] rounded-lg border px-3 py-2 text-xs font-medium transition-colors ${
+                        (defaultSetPieces.throwInRoutine ?? 'SHORT_RECYCLE') === opt.val
+                          ? 'border-cyan-500/60 bg-cyan-500/15 text-cyan-200'
+                          : 'border-slate-800 bg-[#0A1222] text-slate-300 hover:border-slate-700'
+                      }`}
+                    >
+                      {lang === 'id' ? opt.id : opt.en}
+                    </button>
+                  ))}
+                </div>
+
+                {(defaultSetPieces.throwInRoutine ?? 'SHORT_RECYCLE') === 'LONG_BOX_BOMB' && (() => {
+                  const rec = suggestLongThrowTaker(squad);
+                  return (
+                    <label className="block space-y-1 text-xs">
+                      <div className="flex items-center justify-between text-slate-400">
+                        <span>{lang === 'id' ? 'Eksekutor Lemparan Jauh' : 'Long Throw Taker'}</span>
+                        {rec && (
+                          <span className="font-mono text-[10px] text-cyan-300">
+                            {lang === 'id' ? `Saran: ${rec.name}` : `Best: ${rec.name}`}
+                          </span>
+                        )}
+                      </div>
+                      <select
+                        value={defaultSetPieces.longThrowTakerId ?? ''}
+                        onChange={(e) =>
+                          onUpdateSetPieces?.({
+                            ...defaultSetPieces,
+                            longThrowTakerId: e.target.value || null,
+                          })
+                        }
+                        className="min-h-[40px] w-full rounded-lg border border-slate-700 bg-[#0A1222] px-3 text-xs text-white outline-none focus:border-cyan-500"
+                      >
+                        <option value="" className="bg-[#0E172A]">
+                          {lang === 'id' ? 'Otomatis (Pemain Terdekat)' : 'Auto (Nearest)'}
+                        </option>
+                        {squad
+                          .filter((p) => p.position !== 'GK')
+                          .map((p) => (
+                            <option key={p.id} value={p.id} className="bg-[#0E172A]">
+                              {p.name} ({p.position} · STR {p.attributes.strength} · CRS {p.attributes.crossing})
+                            </option>
+                          ))}
+                      </select>
+                    </label>
+                  );
+                })()}
+              </div>
+
+              {/* Kickoff Routine */}
+              <div className="space-y-1.5 border-t border-slate-800 pt-3">
+                <div className="text-xs font-medium text-slate-300">
+                  {lang === 'id' ? 'Skema Kick-Off' : 'Kick-Off Routine'}
+                </div>
+                <div className="grid grid-cols-3 gap-1.5">
+                  {[
+                    { val: 'SHORT_BUILDUP' as const, id: 'Build-Up', en: 'Build-Up' },
+                    { val: 'DIRECT_LONG' as const, id: 'Bola Panjang', en: 'Direct Long' },
+                    { val: 'WING_OVERLOAD' as const, id: 'Overload Sayap', en: 'Wing Overload' },
+                  ].map((opt) => (
+                    <button
+                      key={opt.val}
+                      type="button"
+                      onClick={() =>
+                        onUpdateSetPieces?.({ ...defaultSetPieces, kickoffRoutine: opt.val })
+                      }
+                      className={`min-h-[40px] rounded-lg border px-2 py-1.5 text-[11px] font-medium transition-colors ${
+                        (defaultSetPieces.kickoffRoutine ?? 'SHORT_BUILDUP') === opt.val
+                          ? 'border-emerald-500/60 bg-emerald-500/15 text-emerald-200'
                           : 'border-slate-800 bg-[#0A1222] text-slate-300 hover:border-slate-700'
                       }`}
                     >

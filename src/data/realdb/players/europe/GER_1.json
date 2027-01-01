@@ -1,0 +1,3066 @@
+[
+  {
+    "clubId": "ger_bay",
+    "clubName": "FC Bayern München",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Manuel Neuer",
+        "GK",
+        40,
+        "Germany",
+        83,
+        83,
+        3,
+        1
+      ],
+      [
+        "Jonas Urbig",
+        "GK",
+        23,
+        "Germany",
+        77,
+        86,
+        20,
+        40
+      ],
+      [
+        "Dayot Upamecano",
+        "CB",
+        28,
+        "France",
+        85,
+        86,
+        55,
+        2
+      ],
+      [
+        "Kim Min-jae",
+        "CB",
+        30,
+        "South Korea",
+        83,
+        83,
+        36,
+        3
+      ],
+      [
+        "Hiroki Itō",
+        "CB",
+        27,
+        "Japan",
+        81,
+        83,
+        30,
+        21
+      ],
+      [
+        "Josip Stanišić",
+        "RB",
+        26,
+        "Croatia",
+        81,
+        84,
+        30,
+        44
+      ],
+      [
+        "Alphonso Davies",
+        "LB",
+        26,
+        "Canada",
+        85,
+        88,
+        62,
+        19
+      ],
+      [
+        "Nathaniel Brown",
+        "LB",
+        23,
+        "Germany",
+        79,
+        86,
+        30,
+        23
+      ],
+      [
+        "Konrad Laimer",
+        "RB",
+        29,
+        "Austria",
+        82,
+        82,
+        26,
+        27
+      ],
+      [
+        "Joshua Kimmich",
+        "DM",
+        31,
+        "Germany",
+        88,
+        88,
+        52,
+        6
+      ],
+      [
+        "Aleksandar Pavlović",
+        "DM",
+        22,
+        "Germany",
+        82,
+        89,
+        55,
+        45
+      ],
+      [
+        "Ismael Saibari",
+        "CM",
+        25,
+        "Morocco",
+        82,
+        86,
+        40,
+        14
+      ],
+      [
+        "Tom Bischof",
+        "CM",
+        21,
+        "Germany",
+        76,
+        86,
+        24,
+        20
+      ],
+      [
+        "Jamal Musiala",
+        "AM",
+        23,
+        "Germany",
+        90,
+        95,
+        155,
+        42
+      ],
+      [
+        "Michael Olise",
+        "RW",
+        25,
+        "France",
+        87,
+        90,
+        95,
+        17
+      ],
+      [
+        "Luis Díaz",
+        "LW",
+        29,
+        "Colombia",
+        86,
+        86,
+        65,
+        7
+      ],
+      [
+        "Serge Gnabry",
+        "RW",
+        31,
+        "Germany",
+        81,
+        81,
+        22,
+        11
+      ],
+      [
+        "Sacha Boey",
+        "RB",
+        26,
+        "France",
+        78,
+        82,
+        18,
+        24
+      ],
+      [
+        "Harry Kane",
+        "ST",
+        33,
+        "England",
+        90,
+        90,
+        75,
+        9
+      ],
+      [
+        "Mathys Tel",
+        "ST",
+        21,
+        "France",
+        77,
+        87,
+        36,
+        39
+      ],
+      [
+        "Jonathan Tah",
+        "CB",
+        30,
+        "Germany",
+        84,
+        84,
+        30,
+        4
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_lev",
+    "clubName": "Bayer 04 Leverkusen",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Lukáš Hrádecký",
+        "GK",
+        37,
+        "Finland",
+        78,
+        78,
+        2,
+        1
+      ],
+      [
+        "Matěj Kovář",
+        "GK",
+        26,
+        "Czechia",
+        76,
+        82,
+        12,
+        17
+      ],
+      [
+        "Edmond Tapsoba",
+        "CB",
+        27,
+        "Burkina Faso",
+        83,
+        85,
+        42,
+        12
+      ],
+      [
+        "Piero Hincapié",
+        "CB",
+        24,
+        "Ecuador",
+        83,
+        88,
+        48,
+        3
+      ],
+      [
+        "Mario Hermoso",
+        "CB",
+        31,
+        "Spain",
+        79,
+        79,
+        10,
+        5
+      ],
+      [
+        "Alejandro Grimaldo",
+        "LB",
+        31,
+        "Spain",
+        85,
+        85,
+        38,
+        20
+      ],
+      [
+        "Nordi Mukiele",
+        "RB",
+        29,
+        "France",
+        78,
+        79,
+        14,
+        23
+      ],
+      [
+        "Granit Xhaka",
+        "DM",
+        34,
+        "Switzerland",
+        83,
+        83,
+        14,
+        34
+      ],
+      [
+        "Exequiel Palacios",
+        "CM",
+        28,
+        "Argentina",
+        83,
+        85,
+        42,
+        25
+      ],
+      [
+        "Robert Andrich",
+        "DM",
+        32,
+        "Germany",
+        80,
+        80,
+        14,
+        8
+      ],
+      [
+        "Aleix García",
+        "CM",
+        29,
+        "Spain",
+        80,
+        81,
+        24,
+        24
+      ],
+      [
+        "Jonas Hofmann",
+        "AM",
+        34,
+        "Germany",
+        77,
+        77,
+        5,
+        7
+      ],
+      [
+        "Martin Terrier",
+        "LW",
+        29,
+        "France",
+        79,
+        80,
+        18,
+        11
+      ],
+      [
+        "Nathan Tella",
+        "RW",
+        27,
+        "Nigeria",
+        78,
+        81,
+        18,
+        19
+      ],
+      [
+        "Amine Adli",
+        "LW",
+        26,
+        "Morocco",
+        79,
+        83,
+        24,
+        21
+      ],
+      [
+        "Victor Boniface",
+        "ST",
+        26,
+        "Nigeria",
+        83,
+        86,
+        48,
+        22
+      ],
+      [
+        "Patrik Schick",
+        "ST",
+        30,
+        "Czechia",
+        82,
+        82,
+        26,
+        14
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_bvb",
+    "clubName": "Borussia Dortmund",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Gregor Kobel",
+        "GK",
+        29,
+        "Switzerland",
+        86,
+        87,
+        45,
+        1
+      ],
+      [
+        "Alexander Meyer",
+        "GK",
+        35,
+        "Germany",
+        73,
+        73,
+        1,
+        33
+      ],
+      [
+        "Nico Schlotterbeck",
+        "CB",
+        27,
+        "Germany",
+        84,
+        86,
+        48,
+        4
+      ],
+      [
+        "Waldemar Anton",
+        "CB",
+        30,
+        "Germany",
+        80,
+        80,
+        20,
+        3
+      ],
+      [
+        "Niklas Süle",
+        "CB",
+        31,
+        "Germany",
+        79,
+        79,
+        14,
+        25
+      ],
+      [
+        "Julian Ryerson",
+        "RB",
+        29,
+        "Norway",
+        80,
+        81,
+        22,
+        26
+      ],
+      [
+        "Daniel Svensson",
+        "LB",
+        24,
+        "Sweden",
+        77,
+        83,
+        16,
+        24
+      ],
+      [
+        "Ramy Bensebaini",
+        "LB",
+        31,
+        "Algeria",
+        78,
+        78,
+        10,
+        5
+      ],
+      [
+        "Yan Couto",
+        "RB",
+        24,
+        "Brazil",
+        78,
+        84,
+        22,
+        2
+      ],
+      [
+        "Felix Nmecha",
+        "CM",
+        26,
+        "Germany",
+        81,
+        84,
+        34,
+        8
+      ],
+      [
+        "Pascal Groß",
+        "CM",
+        35,
+        "Germany",
+        78,
+        78,
+        4,
+        13
+      ],
+      [
+        "Marcel Sabitzer",
+        "CM",
+        32,
+        "Austria",
+        79,
+        79,
+        12,
+        20
+      ],
+      [
+        "Emre Can",
+        "DM",
+        32,
+        "Germany",
+        78,
+        78,
+        8,
+        23
+      ],
+      [
+        "Julian Brandt",
+        "AM",
+        30,
+        "Germany",
+        82,
+        82,
+        32,
+        10
+      ],
+      [
+        "Giovanni Reyna",
+        "AM",
+        24,
+        "USA",
+        76,
+        82,
+        14,
+        7
+      ],
+      [
+        "Jamie Gittens",
+        "LW",
+        22,
+        "England",
+        81,
+        89,
+        52,
+        43
+      ],
+      [
+        "Karim Adeyemi",
+        "RW",
+        24,
+        "Germany",
+        82,
+        86,
+        46,
+        27
+      ],
+      [
+        "Maximilian Beier",
+        "ST",
+        24,
+        "Germany",
+        79,
+        85,
+        30,
+        14
+      ],
+      [
+        "Serhou Guirassy",
+        "ST",
+        30,
+        "Guinea",
+        84,
+        84,
+        40,
+        9
+      ],
+      [
+        "Jobe Bellingham",
+        "CM",
+        21,
+        "England",
+        74,
+        85,
+        18,
+        6
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_rbl",
+    "clubName": "RB Leipzig",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Péter Gulácsi",
+        "GK",
+        36,
+        "Hungary",
+        80,
+        80,
+        3,
+        1
+      ],
+      [
+        "Maarten Vandevoordt",
+        "GK",
+        24,
+        "Belgium",
+        77,
+        85,
+        16,
+        26
+      ],
+      [
+        "Willi Orbán",
+        "CB",
+        34,
+        "Hungary",
+        80,
+        80,
+        8,
+        4
+      ],
+      [
+        "Castello Lukeba",
+        "CB",
+        24,
+        "France",
+        82,
+        88,
+        48,
+        23
+      ],
+      [
+        "El Chadaille Bitshiabu",
+        "CB",
+        21,
+        "France",
+        74,
+        84,
+        16,
+        5
+      ],
+      [
+        "Lutsharel Geertruida",
+        "RB",
+        26,
+        "Netherlands",
+        80,
+        83,
+        28,
+        3
+      ],
+      [
+        "Benjamin Henrichs",
+        "RB",
+        29,
+        "Germany",
+        79,
+        80,
+        18,
+        39
+      ],
+      [
+        "David Raum",
+        "LB",
+        28,
+        "Germany",
+        81,
+        82,
+        26,
+        22
+      ],
+      [
+        "Arthur Vermeeren",
+        "DM",
+        21,
+        "Belgium",
+        77,
+        87,
+        28,
+        18
+      ],
+      [
+        "Amadou Haidara",
+        "CM",
+        28,
+        "Mali",
+        79,
+        80,
+        20,
+        8
+      ],
+      [
+        "Nicolas Seiwald",
+        "DM",
+        25,
+        "Austria",
+        78,
+        83,
+        20,
+        13
+      ],
+      [
+        "Xaver Schlager",
+        "CM",
+        29,
+        "Austria",
+        80,
+        80,
+        22,
+        24
+      ],
+      [
+        "Kevin Kampl",
+        "CM",
+        36,
+        "Slovenia",
+        75,
+        75,
+        2,
+        44
+      ],
+      [
+        "Christoph Baumgartner",
+        "AM",
+        27,
+        "Austria",
+        79,
+        81,
+        20,
+        14
+      ],
+      [
+        "Antonio Nusa",
+        "LW",
+        21,
+        "Norway",
+        78,
+        88,
+        36,
+        7
+      ],
+      [
+        "Ridle Baku",
+        "RW",
+        28,
+        "Germany",
+        77,
+        78,
+        12,
+        17
+      ],
+      [
+        "Yussuf Poulsen",
+        "ST",
+        32,
+        "Denmark",
+        75,
+        75,
+        4,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_sge",
+    "clubName": "Eintracht Frankfurt",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Kevin Trapp",
+        "GK",
+        36,
+        "Germany",
+        79,
+        79,
+        3,
+        1
+      ],
+      [
+        "Kauã Santos",
+        "GK",
+        23,
+        "Brazil",
+        76,
+        85,
+        16,
+        40
+      ],
+      [
+        "Robin Koch",
+        "CB",
+        30,
+        "Germany",
+        80,
+        80,
+        18,
+        4
+      ],
+      [
+        "Arthur Theate",
+        "CB",
+        26,
+        "Belgium",
+        80,
+        83,
+        26,
+        3
+      ],
+      [
+        "Tuta",
+        "CB",
+        27,
+        "Brazil",
+        78,
+        81,
+        18,
+        35
+      ],
+      [
+        "Nnamdi Collins",
+        "RB",
+        22,
+        "Germany",
+        74,
+        83,
+        12,
+        34
+      ],
+      [
+        "Rasmus Kristensen",
+        "RB",
+        29,
+        "Denmark",
+        77,
+        78,
+        11,
+        13
+      ],
+      [
+        "Niels Nkounkou",
+        "LB",
+        26,
+        "France",
+        74,
+        78,
+        8,
+        29
+      ],
+      [
+        "Ellyes Skhiri",
+        "DM",
+        31,
+        "Tunisia",
+        79,
+        79,
+        12,
+        15
+      ],
+      [
+        "Hugo Larsson",
+        "CM",
+        22,
+        "Sweden",
+        80,
+        88,
+        40,
+        16
+      ],
+      [
+        "Oscar Højlund",
+        "CM",
+        21,
+        "Denmark",
+        72,
+        82,
+        8,
+        6
+      ],
+      [
+        "Mario Götze",
+        "AM",
+        34,
+        "Germany",
+        77,
+        77,
+        4,
+        27
+      ],
+      [
+        "Can Uzun",
+        "AM",
+        21,
+        "Turkey",
+        75,
+        86,
+        18,
+        42
+      ],
+      [
+        "Farès Chaïbi",
+        "AM",
+        24,
+        "Algeria",
+        76,
+        82,
+        14,
+        8
+      ],
+      [
+        "Ansgar Knauff",
+        "RW",
+        24,
+        "Germany",
+        77,
+        82,
+        16,
+        36
+      ],
+      [
+        "Jean-Mattéo Bahoya",
+        "LW",
+        21,
+        "France",
+        74,
+        83,
+        12,
+        19
+      ],
+      [
+        "Elye Wahi",
+        "ST",
+        23,
+        "France",
+        77,
+        84,
+        22,
+        17
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_vfb",
+    "clubName": "VfB Stuttgart",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Fabian Bredlow",
+        "GK",
+        31,
+        "Germany",
+        73,
+        73,
+        2,
+        1
+      ],
+      [
+        "Dennis Seimen",
+        "GK",
+        21,
+        "Germany",
+        71,
+        82,
+        6,
+        41
+      ],
+      [
+        "Jeff Chabot",
+        "CB",
+        28,
+        "Germany",
+        78,
+        80,
+        16,
+        24
+      ],
+      [
+        "Ameen Al-Dakhil",
+        "CB",
+        24,
+        "Belgium",
+        75,
+        81,
+        10,
+        2
+      ],
+      [
+        "Dan-Axel Zagadou",
+        "CB",
+        27,
+        "France",
+        76,
+        78,
+        9,
+        23
+      ],
+      [
+        "Finn Jeltsch",
+        "CB",
+        20,
+        "Germany",
+        72,
+        83,
+        10,
+        29
+      ],
+      [
+        "Josha Vagnoman",
+        "RB",
+        26,
+        "Germany",
+        77,
+        81,
+        14,
+        4
+      ],
+      [
+        "Maximilian Mittelstädt",
+        "LB",
+        29,
+        "Germany",
+        81,
+        82,
+        24,
+        7
+      ],
+      [
+        "Ramon Hendriks",
+        "LB",
+        25,
+        "Netherlands",
+        73,
+        78,
+        5,
+        3
+      ],
+      [
+        "Angelo Stiller",
+        "DM",
+        25,
+        "Germany",
+        82,
+        87,
+        38,
+        6
+      ],
+      [
+        "Atakan Karazor",
+        "DM",
+        30,
+        "Turkey",
+        78,
+        78,
+        12,
+        16
+      ],
+      [
+        "Enzo Millot",
+        "AM",
+        24,
+        "France",
+        81,
+        87,
+        36,
+        8
+      ],
+      [
+        "Yannik Keitel",
+        "DM",
+        26,
+        "Germany",
+        74,
+        78,
+        6,
+        5
+      ],
+      [
+        "Chris Führich",
+        "LW",
+        28,
+        "Germany",
+        79,
+        80,
+        20,
+        27
+      ],
+      [
+        "Jamie Leweling",
+        "RW",
+        25,
+        "Germany",
+        79,
+        84,
+        24,
+        18
+      ],
+      [
+        "Deniz Undav",
+        "ST",
+        30,
+        "Germany",
+        81,
+        81,
+        24,
+        26
+      ],
+      [
+        "Ermedin Demirović",
+        "ST",
+        28,
+        "Bosnia",
+        79,
+        81,
+        22,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_scf",
+    "clubName": "SC Freiburg",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Noah Atubolu",
+        "GK",
+        24,
+        "Germany",
+        77,
+        84,
+        18,
+        1
+      ],
+      [
+        "Florian Müller",
+        "GK",
+        29,
+        "Germany",
+        72,
+        73,
+        2,
+        21
+      ],
+      [
+        "Matthias Ginter",
+        "CB",
+        32,
+        "Germany",
+        79,
+        79,
+        10,
+        28
+      ],
+      [
+        "Philipp Lienhart",
+        "CB",
+        30,
+        "Austria",
+        79,
+        79,
+        16,
+        3
+      ],
+      [
+        "Max Rosenfelder",
+        "CB",
+        23,
+        "Germany",
+        74,
+        82,
+        10,
+        37
+      ],
+      [
+        "Kiliann Sildillia",
+        "RB",
+        24,
+        "France",
+        76,
+        82,
+        14,
+        25
+      ],
+      [
+        "Lukas Kübler",
+        "RB",
+        34,
+        "Germany",
+        73,
+        73,
+        2,
+        17
+      ],
+      [
+        "Christian Günter",
+        "LB",
+        33,
+        "Germany",
+        76,
+        76,
+        5,
+        30
+      ],
+      [
+        "Jordy Makengo",
+        "LB",
+        25,
+        "France",
+        72,
+        77,
+        4,
+        33
+      ],
+      [
+        "Maximilian Eggestein",
+        "CM",
+        30,
+        "Germany",
+        77,
+        77,
+        10,
+        8
+      ],
+      [
+        "Patrick Osterhage",
+        "CM",
+        26,
+        "Germany",
+        75,
+        80,
+        10,
+        6
+      ],
+      [
+        "Nicolas Höfler",
+        "DM",
+        36,
+        "Germany",
+        74,
+        74,
+        1.5,
+        27
+      ],
+      [
+        "Merlin Röhl",
+        "AM",
+        24,
+        "Germany",
+        76,
+        83,
+        14,
+        34
+      ],
+      [
+        "Ritsu Doan",
+        "RW",
+        28,
+        "Japan",
+        80,
+        82,
+        26,
+        42
+      ],
+      [
+        "Vincenzo Grifo",
+        "LW",
+        33,
+        "Italy",
+        79,
+        79,
+        8,
+        32
+      ],
+      [
+        "Jan-Niklas Beste",
+        "LW",
+        27,
+        "Germany",
+        76,
+        79,
+        12,
+        19
+      ],
+      [
+        "Lucas Höler",
+        "ST",
+        32,
+        "Germany",
+        74,
+        74,
+        5,
+        9
+      ],
+      [
+        "Junior Adamu",
+        "ST",
+        25,
+        "Austria",
+        74,
+        79,
+        8,
+        20
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_bmg",
+    "clubName": "Borussia M'gladbach",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Moritz Nicolas",
+        "GK",
+        29,
+        "Germany",
+        75,
+        78,
+        7,
+        33
+      ],
+      [
+        "Jonas Omlin",
+        "GK",
+        32,
+        "Switzerland",
+        75,
+        75,
+        4,
+        1
+      ],
+      [
+        "Ko Itakura",
+        "CB",
+        29,
+        "Japan",
+        79,
+        80,
+        18,
+        3
+      ],
+      [
+        "Nico Elvedi",
+        "CB",
+        30,
+        "Switzerland",
+        77,
+        77,
+        10,
+        30
+      ],
+      [
+        "Marvin Friedrich",
+        "CB",
+        31,
+        "Germany",
+        73,
+        73,
+        3.5,
+        5
+      ],
+      [
+        "Joe Scally",
+        "RB",
+        23,
+        "USA",
+        76,
+        82,
+        14,
+        29
+      ],
+      [
+        "Lukas Ullrich",
+        "LB",
+        22,
+        "Germany",
+        73,
+        81,
+        8,
+        26
+      ],
+      [
+        "Luca Netz",
+        "LB",
+        23,
+        "Germany",
+        75,
+        81,
+        11,
+        20
+      ],
+      [
+        "Julian Weigl",
+        "DM",
+        31,
+        "Germany",
+        77,
+        77,
+        8,
+        8
+      ],
+      [
+        "Rocco Reitz",
+        "CM",
+        24,
+        "Germany",
+        77,
+        84,
+        18,
+        27
+      ],
+      [
+        "Philipp Sander",
+        "CM",
+        28,
+        "Germany",
+        74,
+        77,
+        6,
+        16
+      ],
+      [
+        "Florian Neuhaus",
+        "CM",
+        29,
+        "Germany",
+        75,
+        76,
+        6,
+        10
+      ],
+      [
+        "Kevin Stöger",
+        "AM",
+        33,
+        "Austria",
+        76,
+        76,
+        4,
+        7
+      ],
+      [
+        "Franck Honorat",
+        "RW",
+        30,
+        "France",
+        77,
+        78,
+        12,
+        9
+      ],
+      [
+        "Robin Hack",
+        "LW",
+        28,
+        "Germany",
+        77,
+        79,
+        14,
+        25
+      ],
+      [
+        "Nathan Ngoumou",
+        "RW",
+        26,
+        "France",
+        74,
+        78,
+        7,
+        19
+      ],
+      [
+        "Tim Kleindienst",
+        "ST",
+        31,
+        "Germany",
+        79,
+        79,
+        16,
+        11
+      ],
+      [
+        "Alassane Pléa",
+        "ST",
+        33,
+        "France",
+        76,
+        76,
+        4,
+        14
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_svw",
+    "clubName": "SV Werder Bremen",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Michael Zetterer",
+        "GK",
+        31,
+        "Germany",
+        76,
+        76,
+        6,
+        1
+      ],
+      [
+        "Mio Backhaus",
+        "GK",
+        22,
+        "Germany",
+        71,
+        82,
+        5,
+        30
+      ],
+      [
+        "Marco Friedl",
+        "CB",
+        28,
+        "Austria",
+        77,
+        79,
+        11,
+        32
+      ],
+      [
+        "Niklas Stark",
+        "CB",
+        31,
+        "Germany",
+        75,
+        75,
+        5,
+        4
+      ],
+      [
+        "Amos Pieper",
+        "CB",
+        28,
+        "Germany",
+        74,
+        76,
+        5,
+        5
+      ],
+      [
+        "Miloš Veljković",
+        "CB",
+        31,
+        "Serbia",
+        74,
+        74,
+        4,
+        13
+      ],
+      [
+        "Mitchell Weiser",
+        "RB",
+        32,
+        "Germany",
+        77,
+        77,
+        6,
+        8
+      ],
+      [
+        "Felix Agu",
+        "LB",
+        27,
+        "Germany",
+        75,
+        79,
+        8,
+        27
+      ],
+      [
+        "Issa Kaboré",
+        "RB",
+        25,
+        "Burkina Faso",
+        73,
+        79,
+        6,
+        29
+      ],
+      [
+        "Senne Lynen",
+        "DM",
+        27,
+        "Belgium",
+        76,
+        79,
+        10,
+        14
+      ],
+      [
+        "Jens Stage",
+        "CM",
+        30,
+        "Denmark",
+        77,
+        78,
+        13,
+        6
+      ],
+      [
+        "Romano Schmid",
+        "AM",
+        26,
+        "Austria",
+        78,
+        82,
+        18,
+        20
+      ],
+      [
+        "Leonardo Bittencourt",
+        "CM",
+        33,
+        "Germany",
+        73,
+        73,
+        2,
+        10
+      ],
+      [
+        "Skelly Alvero",
+        "DM",
+        24,
+        "France",
+        72,
+        79,
+        5,
+        28
+      ],
+      [
+        "Justin Njinmah",
+        "RW",
+        26,
+        "Germany",
+        75,
+        80,
+        10,
+        11
+      ],
+      [
+        "Marco Grüll",
+        "LW",
+        28,
+        "Austria",
+        74,
+        76,
+        6,
+        17
+      ],
+      [
+        "Marvin Ducksch",
+        "ST",
+        32,
+        "Germany",
+        76,
+        76,
+        7,
+        7
+      ],
+      [
+        "André Silva",
+        "ST",
+        31,
+        "Portugal",
+        74,
+        74,
+        5,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_m05",
+    "clubName": "1. FSV Mainz 05",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Robin Zentner",
+        "GK",
+        32,
+        "Germany",
+        77,
+        77,
+        6,
+        27
+      ],
+      [
+        "Lasse Rieß",
+        "GK",
+        25,
+        "Germany",
+        69,
+        75,
+        1.5,
+        1
+      ],
+      [
+        "Moritz Jenz",
+        "CB",
+        27,
+        "Germany",
+        76,
+        79,
+        10,
+        25
+      ],
+      [
+        "Dominik Kohr",
+        "CB",
+        32,
+        "Germany",
+        75,
+        75,
+        4,
+        31
+      ],
+      [
+        "Danny da Costa",
+        "RB",
+        33,
+        "Germany",
+        73,
+        73,
+        2,
+        21
+      ],
+      [
+        "Stefan Bell",
+        "CB",
+        35,
+        "Germany",
+        72,
+        72,
+        1,
+        16
+      ],
+      [
+        "Anthony Caci",
+        "RB",
+        29,
+        "France",
+        76,
+        78,
+        11,
+        19
+      ],
+      [
+        "Phillipp Mwene",
+        "LB",
+        32,
+        "Austria",
+        74,
+        74,
+        3,
+        2
+      ],
+      [
+        "Silvan Widmer",
+        "RB",
+        33,
+        "Switzerland",
+        73,
+        73,
+        2.5,
+        30
+      ],
+      [
+        "Kaishu Sano",
+        "DM",
+        26,
+        "Japan",
+        77,
+        82,
+        14,
+        6
+      ],
+      [
+        "Nadiem Amiri",
+        "CM",
+        30,
+        "Germany",
+        79,
+        80,
+        18,
+        18
+      ],
+      [
+        "Paul Nebel",
+        "AM",
+        24,
+        "Germany",
+        76,
+        83,
+        14,
+        8
+      ],
+      [
+        "Lee Jae-sung",
+        "AM",
+        34,
+        "South Korea",
+        76,
+        76,
+        3,
+        7
+      ],
+      [
+        "Hyun-seok Hong",
+        "CM",
+        27,
+        "South Korea",
+        74,
+        77,
+        6,
+        14
+      ],
+      [
+        "Nikolas Veratschnig",
+        "RB",
+        23,
+        "Austria",
+        72,
+        79,
+        4,
+        22
+      ],
+      [
+        "Armindo Sieb",
+        "LW",
+        23,
+        "Germany",
+        74,
+        82,
+        8,
+        11
+      ],
+      [
+        "Jonathan Burkardt",
+        "ST",
+        26,
+        "Germany",
+        80,
+        84,
+        28,
+        29
+      ],
+      [
+        "Nelson Weiper",
+        "ST",
+        21,
+        "Germany",
+        73,
+        84,
+        9,
+        44
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_tsg",
+    "clubName": "TSG Hoffenheim",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Oliver Baumann",
+        "GK",
+        36,
+        "Germany",
+        79,
+        79,
+        3,
+        1
+      ],
+      [
+        "Luca Philipp",
+        "GK",
+        26,
+        "Germany",
+        70,
+        75,
+        2,
+        37
+      ],
+      [
+        "Kevin Akpoguma",
+        "CB",
+        31,
+        "Nigeria",
+        74,
+        74,
+        4,
+        25
+      ],
+      [
+        "Arthur Chaves",
+        "CB",
+        25,
+        "Brazil",
+        74,
+        81,
+        8,
+        35
+      ],
+      [
+        "Leo Østigård",
+        "CB",
+        27,
+        "Norway",
+        75,
+        78,
+        8,
+        19
+      ],
+      [
+        "Pavel Kadeřábek",
+        "RB",
+        34,
+        "Czechia",
+        73,
+        73,
+        2,
+        3
+      ],
+      [
+        "Alexander Prass",
+        "LB",
+        25,
+        "Austria",
+        75,
+        80,
+        10,
+        22
+      ],
+      [
+        "David Jurásek",
+        "LB",
+        26,
+        "Czechia",
+        74,
+        79,
+        7,
+        18
+      ],
+      [
+        "Anton Stach",
+        "DM",
+        28,
+        "Germany",
+        79,
+        81,
+        18,
+        16
+      ],
+      [
+        "Grischa Prömel",
+        "CM",
+        31,
+        "Germany",
+        75,
+        75,
+        5,
+        6
+      ],
+      [
+        "Umut Tohumcu",
+        "CM",
+        22,
+        "Germany",
+        73,
+        82,
+        7,
+        17
+      ],
+      [
+        "Finn Ole Becker",
+        "CM",
+        26,
+        "Germany",
+        73,
+        77,
+        5,
+        20
+      ],
+      [
+        "Andrej Kramarić",
+        "AM",
+        35,
+        "Croatia",
+        78,
+        78,
+        4,
+        27
+      ],
+      [
+        "Marius Bülter",
+        "LW",
+        33,
+        "Germany",
+        74,
+        74,
+        3,
+        21
+      ],
+      [
+        "Jacob Bruun Larsen",
+        "LW",
+        28,
+        "Denmark",
+        74,
+        76,
+        6,
+        34
+      ],
+      [
+        "Adam Hložek",
+        "ST",
+        24,
+        "Czechia",
+        77,
+        83,
+        18,
+        23
+      ],
+      [
+        "Gift Orban",
+        "ST",
+        24,
+        "Nigeria",
+        75,
+        82,
+        12,
+        14
+      ],
+      [
+        "Max Moerstedt",
+        "ST",
+        20,
+        "Germany",
+        71,
+        82,
+        6,
+        33
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_fcu",
+    "clubName": "1. FC Union Berlin",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Frederik Rønnow",
+        "GK",
+        34,
+        "Denmark",
+        77,
+        77,
+        4,
+        1
+      ],
+      [
+        "Alexander Schwolow",
+        "GK",
+        34,
+        "Germany",
+        71,
+        71,
+        1,
+        37
+      ],
+      [
+        "Danilho Doekhi",
+        "CB",
+        28,
+        "Netherlands",
+        78,
+        80,
+        14,
+        5
+      ],
+      [
+        "Diogo Leite",
+        "CB",
+        27,
+        "Portugal",
+        78,
+        81,
+        16,
+        4
+      ],
+      [
+        "Leopold Querfeld",
+        "CB",
+        23,
+        "Austria",
+        75,
+        82,
+        10,
+        14
+      ],
+      [
+        "Kevin Vogt",
+        "CB",
+        35,
+        "Germany",
+        73,
+        73,
+        1.5,
+        2
+      ],
+      [
+        "Christopher Trimmel",
+        "RB",
+        39,
+        "Austria",
+        71,
+        71,
+        0.5,
+        28
+      ],
+      [
+        "Josip Juranović",
+        "RB",
+        31,
+        "Croatia",
+        75,
+        75,
+        6,
+        18
+      ],
+      [
+        "Tom Rothe",
+        "LB",
+        22,
+        "Germany",
+        75,
+        83,
+        12,
+        26
+      ],
+      [
+        "Rani Khedira",
+        "DM",
+        32,
+        "Germany",
+        76,
+        76,
+        5,
+        8
+      ],
+      [
+        "András Schäfer",
+        "CM",
+        27,
+        "Hungary",
+        75,
+        78,
+        7,
+        13
+      ],
+      [
+        "Janik Haberer",
+        "CM",
+        32,
+        "Germany",
+        74,
+        74,
+        3.5,
+        19
+      ],
+      [
+        "Lucas Tousart",
+        "DM",
+        29,
+        "France",
+        74,
+        75,
+        5,
+        29
+      ],
+      [
+        "Woo-yeong Jeong",
+        "AM",
+        27,
+        "South Korea",
+        75,
+        79,
+        8,
+        11
+      ],
+      [
+        "Tim Skarke",
+        "RW",
+        30,
+        "Germany",
+        73,
+        74,
+        3.5,
+        21
+      ],
+      [
+        "Robert Skov",
+        "LW",
+        30,
+        "Denmark",
+        74,
+        74,
+        4,
+        24
+      ],
+      [
+        "Benedict Hollerbach",
+        "ST",
+        25,
+        "Germany",
+        75,
+        80,
+        10,
+        16
+      ],
+      [
+        "Andrej Ilić",
+        "ST",
+        26,
+        "Serbia",
+        73,
+        78,
+        5,
+        23
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_fca",
+    "clubName": "FC Augsburg",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Finn Dahmen",
+        "GK",
+        28,
+        "Germany",
+        76,
+        79,
+        8,
+        1
+      ],
+      [
+        "Nediljko Labrović",
+        "GK",
+        27,
+        "Croatia",
+        73,
+        77,
+        4,
+        22
+      ],
+      [
+        "Jeffrey Gouweleeuw",
+        "CB",
+        35,
+        "Netherlands",
+        74,
+        74,
+        1.5,
+        6
+      ],
+      [
+        "Chrislain Matsima",
+        "CB",
+        24,
+        "France",
+        75,
+        82,
+        10,
+        5
+      ],
+      [
+        "Keven Schlotterbeck",
+        "CB",
+        29,
+        "Germany",
+        74,
+        76,
+        5,
+        31
+      ],
+      [
+        "Cédric Zesiger",
+        "CB",
+        28,
+        "Switzerland",
+        73,
+        76,
+        4.5,
+        16
+      ],
+      [
+        "Marius Wolf",
+        "RB",
+        31,
+        "Germany",
+        74,
+        74,
+        4,
+        11
+      ],
+      [
+        "Dimitrios Giannoulis",
+        "LB",
+        31,
+        "Greece",
+        74,
+        74,
+        4,
+        13
+      ],
+      [
+        "Mads Pedersen",
+        "LB",
+        30,
+        "Denmark",
+        72,
+        72,
+        2.5,
+        3
+      ],
+      [
+        "Kristijan Jakić",
+        "DM",
+        29,
+        "Croatia",
+        76,
+        77,
+        8,
+        17
+      ],
+      [
+        "Frank Onyeka",
+        "CM",
+        28,
+        "Nigeria",
+        76,
+        78,
+        9,
+        19
+      ],
+      [
+        "Elvis Rexhbecaj",
+        "CM",
+        29,
+        "Kosovo",
+        74,
+        75,
+        4.5,
+        8
+      ],
+      [
+        "Arne Maier",
+        "CM",
+        27,
+        "Germany",
+        74,
+        77,
+        6,
+        10
+      ],
+      [
+        "Alexis Claude-Maurice",
+        "AM",
+        28,
+        "France",
+        76,
+        78,
+        10,
+        20
+      ],
+      [
+        "Mert Kömür",
+        "AM",
+        21,
+        "Germany",
+        71,
+        82,
+        5,
+        36
+      ],
+      [
+        "Phillip Tietz",
+        "ST",
+        29,
+        "Germany",
+        74,
+        75,
+        5,
+        21
+      ],
+      [
+        "Samuel Essende",
+        "ST",
+        28,
+        "DR Congo",
+        74,
+        76,
+        6,
+        9
+      ],
+      [
+        "Steve Mounié",
+        "ST",
+        32,
+        "Benin",
+        72,
+        72,
+        2.5,
+        15
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_hsv",
+    "clubName": "Hamburger SV",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Daniel Heuer Fernandes",
+        "GK",
+        34,
+        "Portugal",
+        70,
+        70,
+        1.5,
+        1
+      ],
+      [
+        "Silvan Hefti",
+        "RB",
+        29,
+        "Switzerland",
+        70,
+        71,
+        3,
+        28
+      ],
+      [
+        "Sebastian Schonlau",
+        "CB",
+        32,
+        "Germany",
+        69,
+        69,
+        1.8,
+        4
+      ],
+      [
+        "Daniel Elfadli",
+        "CB",
+        29,
+        "Libya",
+        70,
+        72,
+        3,
+        8
+      ],
+      [
+        "Miro Muheim",
+        "LB",
+        28,
+        "Switzerland",
+        71,
+        73,
+        4.5,
+        21
+      ],
+      [
+        "Jonas Meffert",
+        "DM",
+        32,
+        "Germany",
+        70,
+        70,
+        2,
+        23
+      ],
+      [
+        "Ludovit Reis",
+        "CM",
+        26,
+        "Netherlands",
+        73,
+        78,
+        8,
+        14
+      ],
+      [
+        "Marco Richter",
+        "AM",
+        29,
+        "Germany",
+        70,
+        71,
+        3.5,
+        17
+      ],
+      [
+        "Bakery Jatta",
+        "RW",
+        28,
+        "Gambia",
+        70,
+        72,
+        3.5,
+        18
+      ],
+      [
+        "Jean-Luc Dompé",
+        "LW",
+        31,
+        "France",
+        72,
+        72,
+        4.2,
+        27
+      ],
+      [
+        "Davie Selke",
+        "ST",
+        31,
+        "Germany",
+        72,
+        72,
+        4,
+        9
+      ],
+      [
+        "Ransford-Yeboah Königsdörffer",
+        "ST",
+        25,
+        "Ghana",
+        71,
+        76,
+        5.5,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_koe",
+    "clubName": "1. FC Köln",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Marvin Schwäbe",
+        "GK",
+        31,
+        "Germany",
+        73,
+        73,
+        5,
+        1
+      ],
+      [
+        "Jusuf Gazibegović",
+        "RB",
+        26,
+        "Bosnia and Herzegovina",
+        72,
+        76,
+        6,
+        25
+      ],
+      [
+        "Timo Hübers",
+        "CB",
+        30,
+        "Germany",
+        73,
+        73,
+        6.5,
+        4
+      ],
+      [
+        "Julian Pauli",
+        "CB",
+        21,
+        "Germany",
+        69,
+        79,
+        4.5,
+        24
+      ],
+      [
+        "Leart Paqarada",
+        "LB",
+        32,
+        "Kosovo",
+        70,
+        70,
+        2.2,
+        17
+      ],
+      [
+        "Eric Martel",
+        "DM",
+        24,
+        "Germany",
+        73,
+        80,
+        9,
+        6
+      ],
+      [
+        "Dejan Ljubičić",
+        "CM",
+        29,
+        "Austria",
+        73,
+        74,
+        6.5,
+        7
+      ],
+      [
+        "Denis Huseinbašić",
+        "CM",
+        25,
+        "Bosnia and Herzegovina",
+        71,
+        77,
+        5.5,
+        8
+      ],
+      [
+        "Linton Maina",
+        "LW",
+        27,
+        "Germany",
+        72,
+        75,
+        5.5,
+        37
+      ],
+      [
+        "Jan Thielmann",
+        "RW",
+        24,
+        "Germany",
+        71,
+        77,
+        6,
+        29
+      ],
+      [
+        "Tim Lemperle",
+        "ST",
+        24,
+        "Germany",
+        72,
+        79,
+        7,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_s04",
+    "clubName": "FC Schalke 04",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Justin Heekeren",
+        "GK",
+        26,
+        "Germany",
+        66,
+        71,
+        1.5,
+        28
+      ],
+      [
+        "Taylan Bulut",
+        "RB",
+        20,
+        "Germany",
+        67,
+        79,
+        4,
+        31
+      ],
+      [
+        "Tomas Kalas",
+        "CB",
+        33,
+        "Czech Republic",
+        68,
+        68,
+        1.2,
+        26
+      ],
+      [
+        "Marcin Kamiński",
+        "CB",
+        34,
+        "Poland",
+        67,
+        67,
+        0.8,
+        35
+      ],
+      [
+        "Derry John Murkin",
+        "LB",
+        27,
+        "England",
+        68,
+        72,
+        2.5,
+        5
+      ],
+      [
+        "Ron Schallenberg",
+        "DM",
+        28,
+        "Germany",
+        69,
+        71,
+        2.5,
+        6
+      ],
+      [
+        "Paul Seguin",
+        "CM",
+        31,
+        "Germany",
+        69,
+        69,
+        2,
+        7
+      ],
+      [
+        "Kenan Karaman",
+        "AM",
+        32,
+        "Turkey",
+        71,
+        71,
+        3.2,
+        19
+      ],
+      [
+        "Amin Younes",
+        "LW",
+        33,
+        "Germany",
+        67,
+        67,
+        1,
+        8
+      ],
+      [
+        "Tobias Mohr",
+        "RW",
+        31,
+        "Germany",
+        67,
+        67,
+        1.3,
+        29
+      ],
+      [
+        "Moussa Sylla",
+        "ST",
+        27,
+        "Mali",
+        72,
+        76,
+        6.5,
+        9
+      ],
+      [
+        "Loris Karius",
+        "GK",
+        33,
+        "Germany",
+        71,
+        71,
+        1.5,
+        1
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_scp",
+    "clubName": "SC Paderborn 07",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Pelle Boevink",
+        "GK",
+        28,
+        "Netherlands",
+        65,
+        69,
+        1,
+        21
+      ],
+      [
+        "Raphael Obermair",
+        "RB",
+        30,
+        "Germany",
+        68,
+        68,
+        2,
+        23
+      ],
+      [
+        "Laurin Curda",
+        "CB",
+        25,
+        "Germany",
+        66,
+        72,
+        1.6,
+        2
+      ],
+      [
+        "Tjark Scheller",
+        "CB",
+        24,
+        "Germany",
+        65,
+        72,
+        1.4,
+        25
+      ],
+      [
+        "Aaron Zehnter",
+        "LB",
+        22,
+        "Germany",
+        67,
+        76,
+        3,
+        32
+      ],
+      [
+        "Santiago Castañeda",
+        "DM",
+        22,
+        "United States",
+        66,
+        75,
+        2.2,
+        5
+      ],
+      [
+        "Luis Engelns",
+        "CM",
+        19,
+        "Germany",
+        63,
+        75,
+        1.2,
+        34
+      ],
+      [
+        "Sebastian Klaas",
+        "AM",
+        28,
+        "Germany",
+        67,
+        69,
+        1.8,
+        26
+      ],
+      [
+        "Filip Bilbija",
+        "LW",
+        26,
+        "Germany",
+        69,
+        73,
+        3,
+        7
+      ],
+      [
+        "Ilyas Ansah",
+        "ST",
+        22,
+        "Germany",
+        67,
+        77,
+        3.2,
+        29
+      ],
+      [
+        "Adriano Grimaldi",
+        "ST",
+        35,
+        "Germany",
+        66,
+        66,
+        0.5,
+        39
+      ]
+    ]
+  },
+  {
+    "clubId": "ger_sve",
+    "clubName": "SV Elversberg",
+    "leagueId": "GER_1",
+    "nationId": "GER",
+    "players": [
+      [
+        "Nicolas Kristof",
+        "GK",
+        27,
+        "Germany",
+        66,
+        70,
+        1.4,
+        20
+      ],
+      [
+        "Elias Baum",
+        "RB",
+        21,
+        "Germany",
+        66,
+        76,
+        2.8,
+        2
+      ],
+      [
+        "Maximilian Rohr",
+        "CB",
+        31,
+        "Germany",
+        66,
+        66,
+        1.1,
+        4
+      ],
+      [
+        "Lukas Pinckert",
+        "CB",
+        26,
+        "Germany",
+        66,
+        71,
+        1.6,
+        19
+      ],
+      [
+        "Maurice Neubauer",
+        "LB",
+        30,
+        "Germany",
+        66,
+        67,
+        1.3,
+        33
+      ],
+      [
+        "Robin Fellhauer",
+        "DM",
+        28,
+        "Germany",
+        67,
+        70,
+        1.8,
+        23
+      ],
+      [
+        "Semih Şahin",
+        "CM",
+        27,
+        "Germany",
+        67,
+        71,
+        1.8,
+        8
+      ],
+      [
+        "Muhammed Damar",
+        "AM",
+        22,
+        "Germany",
+        68,
+        78,
+        4,
+        10
+      ],
+      [
+        "Paul Stock",
+        "LW",
+        29,
+        "Germany",
+        66,
+        67,
+        1.3,
+        17
+      ],
+      [
+        "Lukas Petkov",
+        "RW",
+        26,
+        "Bulgaria",
+        67,
+        72,
+        2,
+        25
+      ],
+      [
+        "Fisnik Asllani",
+        "ST",
+        24,
+        "Kosovo",
+        70,
+        79,
+        5.5,
+        18
+      ]
+    ]
+  }
+]

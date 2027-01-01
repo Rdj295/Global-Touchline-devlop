@@ -240,3 +240,143 @@ export interface ApplyPackSummary {
   mediaApplied: number;
   tacticsRebuilt: number;
 }
+
+export interface DbPatchTransferOp {
+  op: 'TRANSFER';
+  playerId?: string;
+  playerName: string;
+  fromClubId?: string;
+  toClubId: string; // Use 'FREE_AGENT' to release to free agency
+  toClubName?: string;
+  transferType?: TransferPatchType;
+  shirtNumber?: number;
+  contractYears?: number;
+  marketValueEur?: number;
+  note?: string;
+}
+
+export interface DbPatchUpdateRatingOp {
+  op: 'UPDATE_RATING';
+  playerId?: string;
+  playerName: string;
+  clubId?: string;
+  ca?: number;
+  dynamicPa?: number;
+  age?: number;
+  position?: Position;
+  marketValueEur?: number;
+  shirtNumber?: number;
+  nationality?: string;
+  note?: string;
+}
+
+export interface DbPatchUpdateProfileOp {
+  op: 'UPDATE_PROFILE';
+  playerId?: string;
+  playerName: string;
+  clubId?: string;
+  heightCm?: number;
+  weightKg?: number;
+  preferredFoot?: 'Right' | 'Left' | 'Either';
+  secondaryPositions?: Position[];
+  primaryRole?: PlayerRole;
+  roleFamiliarity?: Partial<Record<PlayerRole, number>>;
+  careerHistory?: PlayerCareerHistoryEntry[];
+  profileVerified?: 'full' | 'bio_only' | 'estimated';
+  note?: string;
+}
+
+export interface DbPatchAddPlayerOp {
+  op: 'ADD_PLAYER';
+  id?: string;
+  name: string;
+  clubId: string;
+  clubName?: string;
+  position: Position;
+  age: number;
+  nationality: string;
+  ca: number;
+  dynamicPa: number;
+  marketValueEur: number;
+  shirtNumber?: number;
+  contractYears?: number;
+  heightCm?: number;
+  weightKg?: number;
+  preferredFoot?: 'Right' | 'Left' | 'Either';
+  secondaryPositions?: Position[];
+  primaryRole?: PlayerRole;
+  careerHistory?: PlayerCareerHistoryEntry[];
+  note?: string;
+}
+
+export interface DbPatchRemovePlayerOp {
+  op: 'REMOVE_PLAYER';
+  playerId?: string;
+  playerName: string;
+  clubId?: string;
+  reason?: 'RETIRED' | 'DUPLICATE' | 'RELEASED' | 'REMOVED';
+  note?: string;
+}
+
+export interface DbPatchPromoteRelegateClubOp {
+  op: 'PROMOTE_RELEGATE_CLUB';
+  clubId: string;
+  toLeagueId: WorldLeagueId;
+  toNationId?: NationId;
+  clubName?: string;
+  note?: string;
+}
+
+export type DbPatchOperation =
+  | DbPatchTransferOp
+  | DbPatchUpdateRatingOp
+  | DbPatchUpdateProfileOp
+  | DbPatchAddPlayerOp
+  | DbPatchRemovePlayerOp
+  | DbPatchPromoteRelegateClubOp;
+
+export interface DbPatchDocument {
+  schemaVersion: 1;
+  patchId: string;
+  name: string;
+  version: string;
+  date: string;
+  description?: string;
+  author?: string;
+  operations: DbPatchOperation[];
+}
+
+export interface DbPatchIssue {
+  opIndex: number;
+  opType: DbPatchOperation['op'];
+  severity: 'error' | 'warning';
+  code: string;
+  message: string;
+  target?: string;
+}
+
+export interface DbPatchSummary {
+  totalOps: number;
+  transfers: number;
+  ratingUpdates: number;
+  profileUpdates: number;
+  playersAdded: number;
+  playersRemoved: number;
+  clubsMoved: number;
+}
+
+export interface DbPatchDiffPreview {
+  opIndex: number;
+  opType: DbPatchOperation['op'];
+  label: string;
+  detail: string;
+  status: 'applied' | 'warning' | 'error';
+}
+
+export interface DbPatchValidationResult {
+  valid: boolean;
+  summary: DbPatchSummary;
+  errors: DbPatchIssue[];
+  warnings: DbPatchIssue[];
+  preview: DbPatchDiffPreview[];
+}

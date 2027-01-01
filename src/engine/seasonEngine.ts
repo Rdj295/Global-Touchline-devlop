@@ -60,6 +60,7 @@ import {
   generatePressConference,
   getClubForeignQuota,
   getFifaBreakForDate,
+  snapToNextWeekdayISO,
   getPlayerScoutView,
   isDeadlineDayDate,
   isTransferWindowDate,
@@ -3545,7 +3546,7 @@ export function startNextSeason(career: CareerState): CareerState {
   };
   next.currentWeek = 1;
   const newStartDate = `${2025 + next.season}-07-06`;
-  const newKickoffDate = `${2025 + next.season}-08-08`;
+  const newKickoffDate = snapToNextWeekdayISO(`${2025 + next.season}-08-08`, 6);
   next.currentDate = newStartDate;
   next.transferWindowOpen = true;
   next.deadlineDayActive = false;

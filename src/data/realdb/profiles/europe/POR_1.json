@@ -1,0 +1,2137 @@
+{
+  "por_spo:Rui Silva": {
+    "h": 191,
+    "w": 91,
+    "f": "L",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Betis",
+        "La Liga",
+        32,
+        0,
+        0,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Betis",
+        "La Liga",
+        28,
+        0,
+        0,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Betis",
+        "La Liga",
+        37,
+        0,
+        0,
+        7.2
+      ],
+      [
+        -1,
+        "2024/25",
+        "Betis / Sporting CP",
+        "Primeira Liga",
+        36,
+        0,
+        0,
+        7.26
+      ]
+    ]
+  },
+  "por_spo:Ousmane Diomande": {
+    "h": 190,
+    "w": 86,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Mafra / Sporting CP",
+        "Primeira Liga",
+        34,
+        1,
+        0,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Sporting CP",
+        "Primeira Liga",
+        38,
+        3,
+        1,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Sporting CP",
+        "Primeira Liga",
+        42,
+        2,
+        1,
+        7.42
+      ]
+    ]
+  },
+  "por_spo:Gonçalo Inácio": {
+    "h": 185,
+    "w": 80,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Sporting CP",
+        "Primeira Liga",
+        45,
+        5,
+        2,
+        7.28
+      ],
+      [
+        -3,
+        "2022/23",
+        "Sporting CP",
+        "Primeira Liga",
+        52,
+        4,
+        3,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Sporting CP",
+        "Primeira Liga",
+        49,
+        4,
+        0,
+        7.38
+      ],
+      [
+        -1,
+        "2024/25",
+        "Sporting CP",
+        "Primeira Liga",
+        40,
+        5,
+        3,
+        7.44
+      ]
+    ]
+  },
+  "por_spo:Zeno Debast": {
+    "h": 191,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "por_spo:Maximiliano Araújo": {
+    "h": 179,
+    "w": 74,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Winger"
+    ]
+  },
+  "por_spo:Nuno Santos": {
+    "h": 179,
+    "w": 72,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Complete Wing-Back"
+    ]
+  },
+  "por_spo:Morten Hjulmand": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "US Lecce",
+        "Serie B",
+        38,
+        0,
+        3,
+        7.24
+      ],
+      [
+        -3,
+        "2022/23",
+        "US Lecce",
+        "Serie A",
+        36,
+        0,
+        5,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Sporting CP",
+        "Primeira Liga",
+        49,
+        4,
+        4,
+        7.46
+      ],
+      [
+        -1,
+        "2024/25",
+        "Sporting CP",
+        "Primeira Liga",
+        44,
+        3,
+        2,
+        7.52
+      ]
+    ]
+  },
+  "por_spo:Hidemasa Morita": {
+    "h": 177,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Carrilero",
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "por_spo:Pedro Gonçalves": {
+    "h": 173,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "LW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inside Forward",
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Sporting CP",
+        "Primeira Liga",
+        41,
+        15,
+        10,
+        7.52
+      ],
+      [
+        -3,
+        "2022/23",
+        "Sporting CP",
+        "Primeira Liga",
+        51,
+        20,
+        15,
+        7.62
+      ],
+      [
+        -2,
+        "2023/24",
+        "Sporting CP",
+        "Primeira Liga",
+        49,
+        18,
+        17,
+        7.68
+      ],
+      [
+        -1,
+        "2024/25",
+        "Sporting CP",
+        "Primeira Liga",
+        20,
+        5,
+        6,
+        7.46
+      ]
+    ]
+  },
+  "por_spo:Francisco Trincão": {
+    "h": 184,
+    "w": 77,
+    "f": "L",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Wolverhampton",
+        "Premier League",
+        30,
+        3,
+        1,
+        6.88
+      ],
+      [
+        -3,
+        "2022/23",
+        "Sporting CP",
+        "Primeira Liga",
+        52,
+        13,
+        4,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "Sporting CP",
+        "Primeira Liga",
+        48,
+        10,
+        10,
+        7.38
+      ],
+      [
+        -1,
+        "2024/25",
+        "Sporting CP",
+        "Primeira Liga",
+        48,
+        9,
+        17,
+        7.62
+      ]
+    ]
+  },
+  "por_spo:Conrad Harder": {
+    "h": 185,
+    "w": 78,
+    "f": "L",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "por_spo:Luis Javier Suárez": {
+    "h": 185,
+    "w": 81,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward",
+      "Poacher"
+    ]
+  },
+  "por_ben:Anatoliy Trubin": {
+    "h": 199,
+    "w": 88,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Shakhtar Donetsk",
+        "UPL",
+        18,
+        0,
+        0,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "Shakhtar Donetsk",
+        "UPL",
+        38,
+        0,
+        0,
+        7.3
+      ],
+      [
+        -2,
+        "2023/24",
+        "SL Benfica",
+        "Primeira Liga",
+        48,
+        0,
+        0,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "SL Benfica",
+        "Primeira Liga",
+        46,
+        0,
+        0,
+        7.38
+      ]
+    ]
+  },
+  "por_ben:Nicolás Otamendi": {
+    "h": 183,
+    "w": 81,
+    "f": "R",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SL Benfica",
+        "Primeira Liga",
+        43,
+        0,
+        1,
+        7.24
+      ],
+      [
+        -3,
+        "2022/23",
+        "SL Benfica",
+        "Primeira Liga",
+        46,
+        2,
+        1,
+        7.34
+      ],
+      [
+        -2,
+        "2023/24",
+        "SL Benfica",
+        "Primeira Liga",
+        51,
+        4,
+        2,
+        7.38
+      ],
+      [
+        -1,
+        "2024/25",
+        "SL Benfica",
+        "Primeira Liga",
+        47,
+        5,
+        3,
+        7.42
+      ]
+    ]
+  },
+  "por_ben:Tomás Araújo": {
+    "h": 187,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "por_ben:Alexander Bah": {
+    "h": 183,
+    "w": 74,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Complete Wing-Back"
+    ]
+  },
+  "por_ben:Álvaro Carreras": {
+    "h": 186,
+    "w": 78,
+    "f": "L",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Inverted Wing-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Preston North End",
+        "Championship",
+        42,
+        0,
+        6,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Granada / Benfica",
+        "Primeira Liga",
+        30,
+        1,
+        1,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "SL Benfica",
+        "Primeira Liga",
+        47,
+        4,
+        5,
+        7.46
+      ]
+    ]
+  },
+  "por_ben:Florentino Luís": {
+    "h": 184,
+    "w": 75,
+    "f": "R",
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "por_ben:Orkun Kökçü": {
+    "h": 175,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Feyenoord",
+        "Eredivisie",
+        51,
+        9,
+        9,
+        7.46
+      ],
+      [
+        -3,
+        "2022/23",
+        "Feyenoord",
+        "Eredivisie",
+        46,
+        12,
+        5,
+        7.58
+      ],
+      [
+        -2,
+        "2023/24",
+        "SL Benfica",
+        "Primeira Liga",
+        43,
+        7,
+        11,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "SL Benfica",
+        "Primeira Liga",
+        47,
+        11,
+        8,
+        7.5
+      ]
+    ]
+  },
+  "por_ben:Fredrik Aursnes": {
+    "h": 179,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "DM",
+      "RB",
+      "LW"
+    ],
+    "r": "Carrilero",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Full-Back"
+    ]
+  },
+  "por_ben:Kerem Aktürkoğlu": {
+    "h": 173,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "AM",
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Galatasaray SK",
+        "Süper Lig",
+        52,
+        13,
+        13,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Galatasaray SK",
+        "Süper Lig",
+        38,
+        10,
+        14,
+        7.44
+      ],
+      [
+        -2,
+        "2023/24",
+        "Galatasaray SK",
+        "Süper Lig",
+        54,
+        15,
+        9,
+        7.46
+      ],
+      [
+        -1,
+        "2024/25",
+        "Galatasaray / Benfica",
+        "Primeira Liga",
+        47,
+        16,
+        12,
+        7.54
+      ]
+    ]
+  },
+  "por_ben:Ángel Di María": {
+    "h": 180,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Wide Playmaker",
+    "sr": [
+      "Inverted Winger",
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        31,
+        5,
+        9,
+        7.28
+      ],
+      [
+        -3,
+        "2022/23",
+        "Juventus",
+        "Serie A",
+        40,
+        8,
+        7,
+        7.34
+      ],
+      [
+        -2,
+        "2023/24",
+        "SL Benfica",
+        "Primeira Liga",
+        48,
+        17,
+        15,
+        7.62
+      ],
+      [
+        -1,
+        "2024/25",
+        "SL Benfica",
+        "Primeira Liga",
+        38,
+        15,
+        9,
+        7.56
+      ]
+    ]
+  },
+  "por_ben:Vangelis Pavlidis": {
+    "h": 186,
+    "w": 81,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Advanced Forward",
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AZ Alkmaar",
+        "Eredivisie",
+        51,
+        25,
+        6,
+        7.42
+      ],
+      [
+        -3,
+        "2022/23",
+        "AZ Alkmaar",
+        "Eredivisie",
+        40,
+        22,
+        14,
+        7.52
+      ],
+      [
+        -2,
+        "2023/24",
+        "AZ Alkmaar",
+        "Eredivisie",
+        46,
+        33,
+        6,
+        7.68
+      ],
+      [
+        -1,
+        "2024/25",
+        "SL Benfica",
+        "Primeira Liga",
+        48,
+        27,
+        11,
+        7.58
+      ]
+    ]
+  },
+  "por_fcp:Diogo Costa": {
+    "h": 186,
+    "w": 82,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FC Porto",
+        "Primeira Liga",
+        43,
+        0,
+        0,
+        7.36
+      ],
+      [
+        -3,
+        "2022/23",
+        "FC Porto",
+        "Primeira Liga",
+        41,
+        0,
+        0,
+        7.44
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Porto",
+        "Primeira Liga",
+        45,
+        0,
+        0,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Porto",
+        "Primeira Liga",
+        42,
+        0,
+        0,
+        7.52
+      ]
+    ]
+  },
+  "por_fcp:Nehuén Pérez": {
+    "h": 184,
+    "w": 75,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "por_fcp:Martim Fernandes": {
+    "h": 181,
+    "w": 73,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "por_fcp:Alan Varela": {
+    "h": 177,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man",
+      "Half-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Boca Juniors",
+        "Liga Profesional",
+        36,
+        1,
+        1,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "Boca Juniors",
+        "Liga Profesional",
+        41,
+        1,
+        2,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Porto",
+        "Primeira Liga",
+        44,
+        2,
+        3,
+        7.38
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Porto",
+        "Primeira Liga",
+        42,
+        1,
+        2,
+        7.36
+      ]
+    ]
+  },
+  "por_fcp:Fábio Vieira": {
+    "h": 170,
+    "w": 58,
+    "f": "L",
+    "sec": [
+      "RW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Wide Playmaker",
+      "Mezzala"
+    ]
+  },
+  "por_fcp:Rodrigo Mora": {
+    "h": 168,
+    "w": 60,
+    "f": "R",
+    "sec": [
+      "LW",
+      "CM"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Advanced Playmaker",
+      "Shadow Striker"
+    ]
+  },
+  "por_fcp:Pepê": {
+    "h": 175,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RB"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wide Playmaker",
+      "Wing-Back"
+    ]
+  },
+  "por_fcp:Galeno": {
+    "h": 179,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "por_fcp:Samu Aghehowa": {
+    "h": 193,
+    "w": 90,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Advanced Forward",
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Recreativo Granada",
+        "Segunda RFEF",
+        29,
+        14,
+        2,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Deportivo Alavés",
+        "La Liga",
+        35,
+        8,
+        1,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Porto",
+        "Primeira Liga",
+        42,
+        25,
+        3,
+        7.58
+      ]
+    ]
+  },
+  "por_bra:Matheus Magalhães": {
+    "h": 189,
+    "w": 84,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "por_bra:Sikou Niakaté": {
+    "h": 186,
+    "w": 80,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "por_bra:João Moutinho": {
+    "h": 170,
+    "w": 61,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Wolverhampton",
+        "Premier League",
+        39,
+        2,
+        1,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "Wolverhampton",
+        "Premier League",
+        36,
+        0,
+        2,
+        7.04
+      ],
+      [
+        -2,
+        "2023/24",
+        "SC Braga",
+        "Primeira Liga",
+        44,
+        3,
+        3,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "SC Braga",
+        "Primeira Liga",
+        38,
+        1,
+        4,
+        7.18
+      ]
+    ]
+  },
+  "por_bra:Rodrigo Zalazar": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Advanced Playmaker",
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "por_bra:Ricardo Horta": {
+    "h": 173,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "AM",
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Wide Playmaker",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SC Braga",
+        "Primeira Liga",
+        49,
+        23,
+        10,
+        7.58
+      ],
+      [
+        -3,
+        "2022/23",
+        "SC Braga",
+        "Primeira Liga",
+        45,
+        17,
+        10,
+        7.52
+      ],
+      [
+        -2,
+        "2023/24",
+        "SC Braga",
+        "Primeira Liga",
+        40,
+        13,
+        12,
+        7.46
+      ],
+      [
+        -1,
+        "2024/25",
+        "SC Braga",
+        "Primeira Liga",
+        44,
+        14,
+        9,
+        7.48
+      ]
+    ]
+  },
+  "por_bra:Bruma": {
+    "h": 173,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "por_bra:Roger Fernandes": {
+    "h": 170,
+    "w": 64,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "por_bra:Simon Banza": {
+    "h": 189,
+    "w": 82,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Target Forward",
+      "Poacher"
+    ]
+  },
+  "por_vit:Bruno Varela": {
+    "h": 191,
+    "w": 87,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "por_vit:Tomás Händel": {
+    "h": 180,
+    "w": 72,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "por_vit:Tiago Silva": {
+    "h": 170,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "por_vit:Nélson Oliveira": {
+    "h": 186,
+    "w": 82,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Deep-Lying Forward"
+    ]
+  },
+  "por_fam:Zaydou Youssouf": {
+    "h": 182,
+    "w": 81,
+    "f": "L",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Carrilero"
+    ]
+  },
+  "por_fam:Gustavo Sá": {
+    "h": 187,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala",
+      "Shadow Striker"
+    ]
+  },
+  "por_mor:Alan": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ]
+  },
+  "por_scl:Vinícius Lopes": {
+    "h": 177,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "por_cpia:José Fonte": {
+    "h": 191,
+    "w": 81,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "LOSC Lille",
+        "Ligue 1",
+        49,
+        0,
+        1,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "LOSC Lille",
+        "Ligue 1",
+        33,
+        1,
+        0,
+        7.06
+      ],
+      [
+        -2,
+        "2023/24",
+        "SC Braga",
+        "Primeira Liga",
+        33,
+        0,
+        1,
+        7.04
+      ],
+      [
+        -1,
+        "2024/25",
+        "Casa Pia AC",
+        "Primeira Liga",
+        26,
+        0,
+        0,
+        7.02
+      ]
+    ]
+  },
+  "por_rio:Clayton": {
+    "h": 184,
+    "w": 78,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "por_est:João Carvalho": {
+    "h": 172,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ]
+  },
+  "por_gil:Kanya Fujimoto": {
+    "h": 176,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "RW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "por_aro:Henrique Araújo": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "por_nac:Bruno Costa": {
+    "h": 174,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Central Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "por_ea:Nani": {
+    "h": 177,
+    "w": 68,
+    "f": "E",
+    "sec": [
+      "RW",
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "por_spo:Daniel Bragança": {
+    "h": 174,
+    "w": 66,
+    "f": "L",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "por_spo:Geny Catamo": {
+    "h": 172,
+    "w": 64,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "por_spo:Franco Israel": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "por_spo:Jeremiah St. Juste": {
+    "h": 184,
+    "w": 76,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "por_spo:Eduardo Quaresma": {
+    "h": 185,
+    "w": 78,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "por_spo:Iván Fresneda": {
+    "h": 183,
+    "w": 74,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "por_spo:João Simões": {
+    "h": 175,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "por_ben:Leandro Barreiro": {
+    "h": 174,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "por_ben:Andreas Schjelderup": {
+    "h": 176,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "por_ben:Arthur Cabral": {
+    "h": 186,
+    "w": 88,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "por_ben:Samuel Dahl": {
+    "h": 171,
+    "w": 66,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "por_ben:Renato Sanches": {
+    "h": 176,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "por_ben:Adrian Bajrami": {
+    "h": 188,
+    "w": 78,
+    "f": "L",
+    "r": "Central Defender"
+  },
+  "por_ben:Gianluca Prestianni": {
+    "h": 166,
+    "w": 64,
+    "f": "R",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Trequartista"
+    ]
+  },
+  "por_ben:Samuel Soares": {
+    "h": 191,
+    "w": 83,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "por_fcp:Nico González Porto": {
+    "h": 188,
+    "w": 86,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "por_fcp:Tiago Djaló": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "por_fcp:João Mário": {
+    "h": 178,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "por_fcp:Francisco Moura": {
+    "h": 181,
+    "w": 74,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "por_fcp:Stephen Eustáquio": {
+    "h": 178,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "por_fcp:Otávio Ataíde": {
+    "h": 187,
+    "w": 80,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "por_fcp:Cláudio Ramos": {
+    "h": 184,
+    "w": 78,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "por_fcp:Gonçalo Borges": {
+    "h": 184,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "por_bra:Víctor Gómez": {
+    "h": 173,
+    "w": 69,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "por_bra:Vítor Carvalho": {
+    "h": 186,
+    "w": 79,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "por_bra:Fran Navarro": {
+    "h": 179,
+    "w": 75,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "por_bra:Paulo Oliveira": {
+    "h": 187,
+    "w": 80,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "por_bra:Bright Arrey-Mbi": {
+    "h": 187,
+    "w": 84,
+    "f": "L",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "por_bra:Amine El Ouazzani": {
+    "h": 188,
+    "w": 80,
+    "f": "L",
+    "r": "Target Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "por_bra:Adrián Marín": {
+    "h": 185,
+    "w": 76,
+    "f": "L",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "por_bra:Gorby": {
+    "h": 184,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "por_mor:Kewin Silva": {
+    "h": 188,
+    "w": 82,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "por_mor:Maracás": {
+    "h": 187,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "por_mor:Fabiano Souza": {
+    "h": 176,
+    "w": 70,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "por_mor:Lawrence Ofori": {
+    "h": 174,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "por_mor:Marcelo": {
+    "h": 188,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "por_scl:Gabriel Batista": {
+    "h": 188,
+    "w": 83,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "por_scl:Gabriel Silva": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "ST",
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "por_scl:Matheus Pereira": {
+    "h": 182,
+    "w": 74,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "por_scl:Adriano Firmino": {
+    "h": 181,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "por_scl:Alisson Safira": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "por_cpia:Patrick Sequeira": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "por_cpia:Leonardo Lelo": {
+    "h": 181,
+    "w": 74,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "por_cpia:Andrian Kraev": {
+    "h": 191,
+    "w": 85,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "por_cpia:Telasco Segovia": {
+    "h": 181,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "por_cpia:Nuno Moreira": {
+    "h": 177,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "por_rio:Cezary Miszta": {
+    "h": 193,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "por_rio:Omar Richards": {
+    "h": 179,
+    "w": 72,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "por_rio:Tiago Morais": {
+    "h": 173,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "por_rio:Aderllan Santos": {
+    "h": 192,
+    "w": 86,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "por_rio:Jonathan Panzo": {
+    "h": 185,
+    "w": 79,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "por_est:Rafik Guitane": {
+    "h": 168,
+    "w": 64,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Trequartista"
+    ]
+  },
+  "por_est:Joel Robles": {
+    "h": 195,
+    "w": 90,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "por_est:Pedro Álvaro": {
+    "h": 187,
+    "w": 81,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "por_est:Wagner Pina": {
+    "h": 180,
+    "w": 73,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "por_est:Jordan Holsgrove": {
+    "h": 184,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "por_gil:Andrew": {
+    "h": 189,
+    "w": 83,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "por_gil:Félix Correia": {
+    "h": 178,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "por_gil:Josué Sá": {
+    "h": 188,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "por_gil:Zé Carlos": {
+    "h": 177,
+    "w": 71,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "por_gil:Murilo Souza": {
+    "h": 179,
+    "w": 74,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "por_aro:Nico Mantl": {
+    "h": 193,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "por_aro:Morlaye Sylla": {
+    "h": 170,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "por_aro:Jason": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "por_aro:José Fontán": {
+    "h": 186,
+    "w": 79,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "por_aro:Chico Lamba": {
+    "h": 189,
+    "w": 81,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "por_nac:Lucas França": {
+    "h": 195,
+    "w": 88,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "por_nac:Ulisses": {
+    "h": 188,
+    "w": 81,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "por_nac:Gustavo Garcia": {
+    "h": 176,
+    "w": 70,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "por_nac:Luís Esteves": {
+    "h": 175,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Central Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "por_nac:Matheus Dias": {
+    "h": 187,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "por_aca:André Clóvis": {
+    "h": 188,
+    "w": 81,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Académico de Viseu",
+        "Liga Portugal 2",
+        32,
+        13,
+        3,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Académico de Viseu",
+        "Liga Portugal 2",
+        30,
+        11,
+        2,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "Académico de Viseu",
+        "Liga Portugal 2",
+        31,
+        12,
+        3,
+        7.18
+      ]
+    ]
+  },
+  "por_aca:Famana Quizera": {
+    "h": 168,
+    "w": 64,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  }
+}

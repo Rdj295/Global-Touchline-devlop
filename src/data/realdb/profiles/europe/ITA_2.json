@@ -1,0 +1,382 @@
+{
+  "ita_ver:Lorenzo Montipò": {
+    "h": 191,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ita_ver:Jackson Tchatchoua": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ita_emp:Ardian Ismajli": {
+    "h": 187,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ita_emp:Mattia Viti": {
+    "h": 190,
+    "w": 84,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ita_ver:Diego Coppola": {
+    "h": 193,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ita_ver:Tomáš Suslov": {
+    "h": 175,
+    "w": 70,
+    "f": "L",
+    "sec": [
+      "RW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "ita_ver:Ondrej Duda": {
+    "h": 181,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ita_ver:Suat Serdar": {
+    "h": 184,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ita_ver:Casper Tengstedt": {
+    "h": 184,
+    "w": 76,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "ita_emp:Jacopo Fazzini": {
+    "h": 179,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "ita_emp:Sebastiano Esposito": {
+    "h": 186,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Shadow Striker"
+    ]
+  },
+  "ita_emp:Devis Vásquez": {
+    "h": 195,
+    "w": 88,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "ita_emp:Saba Goglichidze": {
+    "h": 193,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "ita_emp:Giuseppe Pezzella": {
+    "h": 186,
+    "w": 78,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ita_pis:Matteo Tramoni": {
+    "h": 176,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "ita_pis:Simone Canestrelli": {
+    "h": 192,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ita_pis:Marius Marin": {
+    "h": 182,
+    "w": 76,
+    "f": "R",
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "ita_spe:Francesco Pio Esposito": {
+    "h": 191,
+    "w": 82,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Complete Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Spezia Calcio",
+        "Serie B",
+        38,
+        3,
+        0,
+        6.82
+      ],
+      [
+        -1,
+        "2024/25",
+        "Spezia Calcio",
+        "Serie B",
+        36,
+        17,
+        2,
+        7.48
+      ],
+      [
+        0,
+        "2025/26",
+        "Spezia Calcio",
+        "Serie B",
+        35,
+        16,
+        4,
+        7.46
+      ]
+    ]
+  },
+  "ita_spe:Salvatore Esposito": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "r": "Regista",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "ita_spe:Nicolò Bertola": {
+    "h": 192,
+    "w": 83,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ita_cre:Jari Vandeputte": {
+    "h": 175,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Wide Playmaker",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "ita_cre:Franco Vázquez": {
+    "h": 187,
+    "w": 80,
+    "f": "L",
+    "sec": [
+      "ST"
+    ],
+    "r": "Enganche",
+    "sr": [
+      "Trequartista"
+    ]
+  },
+  "ita_pal:Matteo Brunori": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Palermo FC",
+        "Serie B",
+        37,
+        17,
+        5,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Palermo FC",
+        "Serie B",
+        34,
+        10,
+        3,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Palermo FC",
+        "Serie B",
+        33,
+        12,
+        4,
+        7.18
+      ]
+    ]
+  },
+  "ita_pal:Filippo Ranocchia": {
+    "h": 185,
+    "w": 74,
+    "f": "R",
+    "r": "Mezzala",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "ita_pal:Sebastiano Desplanches": {
+    "h": 188,
+    "w": 80,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ita_sam:Estanis Pedrola": {
+    "h": 185,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "ita_sam:Gennaro Tutino": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ita_sam:Massimo Coda": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "ita_sal:Daniele Verde": {
+    "h": 168,
+    "w": 66,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ita_ces:Cristian Shpendi": {
+    "h": 181,
+    "w": 73,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "ita_ces:Tommaso Berti": {
+    "h": 177,
+    "w": 69,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ita_cat:Pietro Iemmello": {
+    "h": 185,
+    "w": 78,
+    "f": "R",
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Poacher"
+    ]
+  }
+}

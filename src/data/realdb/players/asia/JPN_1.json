@@ -1,0 +1,2412 @@
+[
+  {
+    "clubId": "jpn_vis",
+    "clubName": "Vissel Kobe",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Daiya Maekawa",
+        "GK",
+        32,
+        "Japan",
+        72,
+        72,
+        1.4,
+        1
+      ],
+      [
+        "Gotoku Sakai",
+        "RB",
+        35,
+        "Japan",
+        71,
+        71,
+        0.8,
+        24
+      ],
+      [
+        "Matheus Thuler",
+        "CB",
+        27,
+        "Brazil",
+        73,
+        75,
+        2.2,
+        3
+      ],
+      [
+        "Tetsushi Yamakawa",
+        "CB",
+        29,
+        "Japan",
+        70,
+        71,
+        1.1,
+        4
+      ],
+      [
+        "Takahiro Ogihara",
+        "DM",
+        35,
+        "Japan",
+        69,
+        69,
+        0.5,
+        6
+      ],
+      [
+        "Yosuke Ideguchi",
+        "CM",
+        30,
+        "Japan",
+        72,
+        72,
+        1.3,
+        7
+      ],
+      [
+        "Taisei Miyashiro",
+        "AM",
+        26,
+        "Japan",
+        72,
+        75,
+        1.8,
+        9
+      ],
+      [
+        "Yoshinori Muto",
+        "RW",
+        34,
+        "Japan",
+        74,
+        74,
+        1.8,
+        11
+      ],
+      [
+        "Yuya Osako",
+        "ST",
+        36,
+        "Japan",
+        75,
+        75,
+        1.6,
+        10
+      ],
+      [
+        "Yuto Tanaka",
+        "LB",
+        20,
+        "Japan",
+        73,
+        80,
+        0.58,
+        13
+      ],
+      [
+        "Kaito Tanaka",
+        "LW",
+        23,
+        "Japan",
+        70,
+        78,
+        0.47,
+        17
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_ura",
+    "clubName": "Urawa Red Diamonds",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Shusaku Nishikawa",
+        "GK",
+        40,
+        "Japan",
+        71,
+        71,
+        0.5,
+        1
+      ],
+      [
+        "Marius Høibråten",
+        "CB",
+        31,
+        "Norway",
+        72,
+        72,
+        1.5,
+        5
+      ],
+      [
+        "Hirokazu Ishihara",
+        "RB",
+        27,
+        "Japan",
+        70,
+        72,
+        1,
+        4
+      ],
+      [
+        "Samuel Gustafson",
+        "DM",
+        31,
+        "Sweden",
+        73,
+        73,
+        1.8,
+        11
+      ],
+      [
+        "Matheus Sávio",
+        "AM",
+        29,
+        "Brazil",
+        74,
+        75,
+        2.5,
+        8
+      ],
+      [
+        "Ryoma Watanabe",
+        "CM",
+        30,
+        "Japan",
+        72,
+        72,
+        1.5,
+        13
+      ],
+      [
+        "Thiago Santana",
+        "ST",
+        33,
+        "Brazil",
+        72,
+        72,
+        1.3,
+        12
+      ],
+      [
+        "Ado Onaiwu",
+        "ST",
+        31,
+        "Japan",
+        72,
+        72,
+        1.6,
+        9
+      ],
+      [
+        "Riku Tanaka",
+        "LB",
+        26,
+        "Japan",
+        71,
+        72,
+        0.39,
+        3
+      ],
+      [
+        "Daiki Tanaka",
+        "LW",
+        20,
+        "Japan",
+        72,
+        77,
+        0.54,
+        17
+      ],
+      [
+        "Takumi Tanaka",
+        "RW",
+        23,
+        "Japan",
+        73,
+        79,
+        0.58,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_san",
+    "clubName": "Sanfrecce Hiroshima",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Keisuke Osako",
+        "GK",
+        27,
+        "Japan",
+        74,
+        78,
+        3,
+        1
+      ],
+      [
+        "Sho Sasaki",
+        "CB",
+        37,
+        "Japan",
+        70,
+        70,
+        0.6,
+        19
+      ],
+      [
+        "Hayato Araki",
+        "CB",
+        30,
+        "Japan",
+        72,
+        73,
+        1.8,
+        4
+      ],
+      [
+        "Tsukasa Shiotani",
+        "CB",
+        38,
+        "Japan",
+        68,
+        68,
+        0.4,
+        33
+      ],
+      [
+        "Shuto Nakano",
+        "RB",
+        26,
+        "Japan",
+        71,
+        75,
+        1.6,
+        15
+      ],
+      [
+        "Shunki Higashi",
+        "LB",
+        26,
+        "Japan",
+        71,
+        75,
+        1.8,
+        24
+      ],
+      [
+        "Hayao Kawabe",
+        "CM",
+        31,
+        "Japan",
+        74,
+        74,
+        3,
+        6
+      ],
+      [
+        "Tolgay Arslan",
+        "AM",
+        36,
+        "Germany",
+        72,
+        72,
+        0.8,
+        18
+      ],
+      [
+        "Satoshi Tanaka",
+        "DM",
+        24,
+        "Japan",
+        71,
+        79,
+        2.2,
+        14
+      ],
+      [
+        "Mutsuki Kato",
+        "AM",
+        29,
+        "Japan",
+        71,
+        72,
+        1.5,
+        51
+      ],
+      [
+        "Valère Germain",
+        "ST",
+        36,
+        "France",
+        71,
+        71,
+        0.7,
+        98
+      ],
+      [
+        "Ryo Germain",
+        "ST",
+        31,
+        "Japan",
+        72,
+        72,
+        1.8,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_yfm",
+    "clubName": "Yokohama F. Marinos",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Park Il-gyu",
+        "GK",
+        37,
+        "South Korea",
+        69,
+        69,
+        0.4,
+        19
+      ],
+      [
+        "Thomas Deng",
+        "CB",
+        29,
+        "Australia",
+        70,
+        71,
+        1.1,
+        29
+      ],
+      [
+        "Jeison Quiñones",
+        "CB",
+        29,
+        "Colombia",
+        71,
+        72,
+        1.4,
+        44
+      ],
+      [
+        "Ken Matsubara",
+        "RB",
+        33,
+        "Japan",
+        69,
+        69,
+        0.7,
+        27
+      ],
+      [
+        "Katsuya Nagato",
+        "LB",
+        31,
+        "Japan",
+        70,
+        70,
+        1,
+        2
+      ],
+      [
+        "Takuya Kida",
+        "DM",
+        32,
+        "Japan",
+        71,
+        71,
+        1.2,
+        8
+      ],
+      [
+        "Kota Watanabe",
+        "CM",
+        28,
+        "Japan",
+        71,
+        72,
+        1.4,
+        6
+      ],
+      [
+        "Riku Yamane",
+        "CM",
+        23,
+        "Japan",
+        69,
+        77,
+        1.1,
+        28
+      ],
+      [
+        "Yan Matheus",
+        "RW",
+        28,
+        "Brazil",
+        73,
+        75,
+        2.8,
+        11
+      ],
+      [
+        "Élber",
+        "LW",
+        34,
+        "Brazil",
+        71,
+        71,
+        0.8,
+        7
+      ],
+      [
+        "Asahi Uenaka",
+        "AM",
+        25,
+        "Japan",
+        70,
+        76,
+        1.2,
+        14
+      ],
+      [
+        "Anderson Lopes",
+        "ST",
+        33,
+        "Brazil",
+        74,
+        74,
+        2.2,
+        10
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_kaw",
+    "clubName": "Kawasaki Frontale",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Sung-ryong Jung",
+        "GK",
+        41,
+        "South Korea",
+        68,
+        68,
+        0.2,
+        1
+      ],
+      [
+        "Kota Takai",
+        "CB",
+        22,
+        "Japan",
+        72,
+        82,
+        3.5,
+        2
+      ],
+      [
+        "Jesiel",
+        "CB",
+        32,
+        "Brazil",
+        70,
+        70,
+        0.9,
+        4
+      ],
+      [
+        "Asahi Sasaki",
+        "RB",
+        26,
+        "Japan",
+        71,
+        75,
+        1.5,
+        5
+      ],
+      [
+        "Sota Miura",
+        "LB",
+        26,
+        "Japan",
+        70,
+        75,
+        1.3,
+        13
+      ],
+      [
+        "Kento Tachibanada",
+        "DM",
+        28,
+        "Japan",
+        71,
+        72,
+        1.3,
+        8
+      ],
+      [
+        "So Kawahara",
+        "DM",
+        28,
+        "Japan",
+        70,
+        72,
+        1.2,
+        19
+      ],
+      [
+        "Yasuto Wakizaka",
+        "AM",
+        31,
+        "Japan",
+        73,
+        73,
+        2.2,
+        14
+      ],
+      [
+        "Akihiro Ienaga",
+        "RW",
+        40,
+        "Japan",
+        70,
+        70,
+        0.4,
+        41
+      ],
+      [
+        "Marcinho",
+        "LW",
+        31,
+        "Brazil",
+        72,
+        72,
+        1.6,
+        23
+      ],
+      [
+        "Erison",
+        "ST",
+        27,
+        "Brazil",
+        72,
+        75,
+        2,
+        9
+      ],
+      [
+        "Shin Yamada",
+        "ST",
+        26,
+        "Japan",
+        72,
+        76,
+        2,
+        20
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_kas",
+    "clubName": "Kashima Antlers",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Tomoki Hayakawa",
+        "GK",
+        27,
+        "Japan",
+        72,
+        76,
+        1.8,
+        1
+      ],
+      [
+        "Naomichi Ueda",
+        "CB",
+        32,
+        "Japan",
+        72,
+        72,
+        1.4,
+        55
+      ],
+      [
+        "Ikuma Sekigawa",
+        "CB",
+        26,
+        "Japan",
+        72,
+        76,
+        2,
+        5
+      ],
+      [
+        "Kimito Nono",
+        "RB",
+        24,
+        "Japan",
+        70,
+        78,
+        1.5,
+        22
+      ],
+      [
+        "Koki Anzai",
+        "LB",
+        31,
+        "Japan",
+        72,
+        72,
+        1.5,
+        2
+      ],
+      [
+        "Gaku Shibasaki",
+        "CM",
+        34,
+        "Japan",
+        72,
+        72,
+        1.1,
+        10
+      ],
+      [
+        "Kei Chinen",
+        "DM",
+        31,
+        "Japan",
+        72,
+        72,
+        1.5,
+        13
+      ],
+      [
+        "Yuta Higuchi",
+        "CM",
+        30,
+        "Japan",
+        72,
+        72,
+        1.5,
+        14
+      ],
+      [
+        "Léo Ceará",
+        "ST",
+        31,
+        "Brazil",
+        74,
+        74,
+        2.4,
+        9
+      ],
+      [
+        "Yuma Suzuki",
+        "ST",
+        30,
+        "Japan",
+        74,
+        74,
+        2.5,
+        40
+      ],
+      [
+        "Aleksandar Čavrić",
+        "RW",
+        32,
+        "Slovakia",
+        72,
+        72,
+        1.6,
+        7
+      ],
+      [
+        "Ryoya Ogawa",
+        "LB",
+        30,
+        "Japan",
+        71,
+        71,
+        1.2,
+        3
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_gam",
+    "clubName": "Gamba Osaka",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Jun Ichimori",
+        "GK",
+        35,
+        "Japan",
+        70,
+        70,
+        0.6,
+        22
+      ],
+      [
+        "Shinnosuke Nakatani",
+        "CB",
+        30,
+        "Japan",
+        72,
+        73,
+        1.8,
+        20
+      ],
+      [
+        "Shota Fukuoka",
+        "CB",
+        31,
+        "Japan",
+        69,
+        70,
+        0.9,
+        2
+      ],
+      [
+        "Riku Handa",
+        "RB",
+        24,
+        "Japan",
+        71,
+        78,
+        2,
+        3
+      ],
+      [
+        "Keisuke Kurokawa",
+        "LB",
+        29,
+        "Japan",
+        70,
+        72,
+        1.2,
+        4
+      ],
+      [
+        "Neta Lavi",
+        "DM",
+        30,
+        "Israel",
+        72,
+        73,
+        2.2,
+        6
+      ],
+      [
+        "Tokuma Suzuki",
+        "DM",
+        29,
+        "Japan",
+        70,
+        72,
+        1.3,
+        16
+      ],
+      [
+        "Dawhan",
+        "CM",
+        30,
+        "Brazil",
+        71,
+        72,
+        1.6,
+        23
+      ],
+      [
+        "Takashi Usami",
+        "AM",
+        34,
+        "Japan",
+        73,
+        73,
+        1.5,
+        7
+      ],
+      [
+        "Juan Alano",
+        "RW",
+        30,
+        "Brazil",
+        70,
+        71,
+        1.3,
+        47
+      ],
+      [
+        "Issam Jebali",
+        "ST",
+        35,
+        "Tunisia",
+        70,
+        70,
+        0.7,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_cer",
+    "clubName": "Cerezo Osaka",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Kim Jin-hyeon",
+        "GK",
+        39,
+        "South Korea",
+        69,
+        69,
+        0.3,
+        21
+      ],
+      [
+        "Ryosuke Shindo",
+        "CB",
+        30,
+        "Japan",
+        70,
+        71,
+        1.2,
+        3
+      ],
+      [
+        "Koji Toriumi",
+        "CB",
+        31,
+        "Japan",
+        69,
+        69,
+        0.9,
+        24
+      ],
+      [
+        "Kyohei Noborizato",
+        "LB",
+        36,
+        "Japan",
+        68,
+        68,
+        0.4,
+        5
+      ],
+      [
+        "Shunta Tanaka",
+        "DM",
+        29,
+        "Japan",
+        71,
+        73,
+        1.6,
+        10
+      ],
+      [
+        "Satoki Uejo",
+        "AM",
+        29,
+        "Japan",
+        69,
+        71,
+        1,
+        7
+      ],
+      [
+        "Lucas Fernandes",
+        "RW",
+        32,
+        "Brazil",
+        72,
+        72,
+        1.8,
+        77
+      ],
+      [
+        "Vitor Bueno",
+        "AM",
+        32,
+        "Brazil",
+        71,
+        71,
+        1.5,
+        55
+      ],
+      [
+        "Capixaba",
+        "LW",
+        29,
+        "Brazil",
+        70,
+        71,
+        1.4,
+        13
+      ],
+      [
+        "Rafael Ratão",
+        "ST",
+        31,
+        "Brazil",
+        72,
+        73,
+        2.2,
+        9
+      ],
+      [
+        "Kaito Sato",
+        "RB",
+        20,
+        "Japan",
+        68,
+        76,
+        0.4,
+        2
+      ],
+      [
+        "Shinji Kagawa",
+        "AM",
+        37,
+        "Japan",
+        69,
+        69,
+        0.4,
+        8
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_mac",
+    "clubName": "FC Machida Zelvia",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Kosei Tani",
+        "GK",
+        26,
+        "Japan",
+        72,
+        78,
+        2.2,
+        1
+      ],
+      [
+        "Gen Shoji",
+        "CB",
+        34,
+        "Japan",
+        71,
+        71,
+        1,
+        3
+      ],
+      [
+        "Ibrahim Drešević",
+        "CB",
+        29,
+        "Kosovo",
+        72,
+        74,
+        2.2,
+        5
+      ],
+      [
+        "Yuta Nakayama",
+        "CB",
+        29,
+        "Japan",
+        72,
+        74,
+        2.5,
+        19
+      ],
+      [
+        "Kotaro Hayashi",
+        "LB",
+        26,
+        "Japan",
+        70,
+        74,
+        1.3,
+        26
+      ],
+      [
+        "Hokuto Shimoda",
+        "CM",
+        35,
+        "Japan",
+        69,
+        69,
+        0.6,
+        18
+      ],
+      [
+        "Hiroyuki Mae",
+        "DM",
+        31,
+        "Japan",
+        70,
+        70,
+        1.1,
+        16
+      ],
+      [
+        "Takuma Nishimura",
+        "AM",
+        30,
+        "Japan",
+        72,
+        73,
+        2.4,
+        20
+      ],
+      [
+        "Yuki Soma",
+        "LW",
+        29,
+        "Japan",
+        72,
+        73,
+        2.2,
+        7
+      ],
+      [
+        "Mitchell Duke",
+        "ST",
+        35,
+        "Australia",
+        69,
+        69,
+        0.6,
+        15
+      ],
+      [
+        "Sang-ho Na",
+        "RW",
+        30,
+        "South Korea",
+        71,
+        72,
+        1.6,
+        10
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_nag",
+    "clubName": "Nagoya Grampus",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Daniel Schmidt",
+        "GK",
+        34,
+        "Japan",
+        71,
+        71,
+        1.1,
+        21
+      ],
+      [
+        "Yuki Nogami",
+        "CB",
+        35,
+        "Japan",
+        68,
+        68,
+        0.5,
+        2
+      ],
+      [
+        "Kennedy Egbus Mikuni",
+        "CB",
+        26,
+        "Japan",
+        70,
+        75,
+        1.4,
+        20
+      ],
+      [
+        "Taichi Kikuchi",
+        "AM",
+        27,
+        "Japan",
+        69,
+        73,
+        1.1,
+        33
+      ],
+      [
+        "Sho Inagaki",
+        "DM",
+        35,
+        "Japan",
+        70,
+        70,
+        0.8,
+        15
+      ],
+      [
+        "Keiya Shiihashi",
+        "DM",
+        29,
+        "Japan",
+        70,
+        72,
+        1.2,
+        8
+      ],
+      [
+        "Tsukasa Morishima",
+        "AM",
+        29,
+        "Japan",
+        72,
+        74,
+        2,
+        14
+      ],
+      [
+        "Ryuji Izumi",
+        "LW",
+        33,
+        "Japan",
+        69,
+        69,
+        0.8,
+        7
+      ],
+      [
+        "Mateus Castro",
+        "RW",
+        32,
+        "Brazil",
+        73,
+        73,
+        2.4,
+        10
+      ],
+      [
+        "Kasper Junker",
+        "ST",
+        32,
+        "Denmark",
+        72,
+        72,
+        2,
+        77
+      ],
+      [
+        "Riku Sato",
+        "LB",
+        23,
+        "Japan",
+        69,
+        73,
+        0.43,
+        3
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_fct",
+    "clubName": "FC Tokyo",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Taishi Brandon Nozawa",
+        "GK",
+        24,
+        "Japan",
+        71,
+        80,
+        2.2,
+        41
+      ],
+      [
+        "Masato Morishige",
+        "CB",
+        39,
+        "Japan",
+        68,
+        68,
+        0.3,
+        3
+      ],
+      [
+        "Henrique Trevisan",
+        "CB",
+        29,
+        "Brazil",
+        70,
+        72,
+        1.3,
+        44
+      ],
+      [
+        "Yuto Nagatomo",
+        "RB",
+        40,
+        "Japan",
+        68,
+        68,
+        0.3,
+        5
+      ],
+      [
+        "Kei Koizumi",
+        "DM",
+        31,
+        "Japan",
+        70,
+        70,
+        1.2,
+        37
+      ],
+      [
+        "Takahiro Ko",
+        "CM",
+        28,
+        "Japan",
+        70,
+        73,
+        1.4,
+        8
+      ],
+      [
+        "Teruhito Nakagawa",
+        "RW",
+        34,
+        "Japan",
+        69,
+        69,
+        0.7,
+        39
+      ],
+      [
+        "Kota Tawaratsumida",
+        "LW",
+        22,
+        "Japan",
+        70,
+        80,
+        2.2,
+        33
+      ],
+      [
+        "Keita Endo",
+        "LW",
+        29,
+        "Japan",
+        70,
+        71,
+        1.3,
+        22
+      ],
+      [
+        "Marcelo Ryan",
+        "ST",
+        24,
+        "Brazil",
+        71,
+        78,
+        2.2,
+        19
+      ],
+      [
+        "Daiki Sato",
+        "LB",
+        26,
+        "Japan",
+        70,
+        70,
+        0.37,
+        13
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_ver",
+    "clubName": "Tokyo Verdy",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Matheus Vidotto",
+        "GK",
+        33,
+        "Brazil",
+        68,
+        68,
+        0.6,
+        1
+      ],
+      [
+        "Naoki Hayashi",
+        "CB",
+        28,
+        "Japan",
+        69,
+        72,
+        1,
+        6
+      ],
+      [
+        "Hiroto Taniguchi",
+        "CB",
+        27,
+        "Japan",
+        69,
+        73,
+        1,
+        3
+      ],
+      [
+        "Kazuya Miyahara",
+        "RB",
+        30,
+        "Japan",
+        68,
+        69,
+        0.8,
+        2
+      ],
+      [
+        "Koki Morita",
+        "CM",
+        26,
+        "Japan",
+        71,
+        76,
+        1.6,
+        7
+      ],
+      [
+        "Kosuke Saito",
+        "DM",
+        29,
+        "Japan",
+        68,
+        70,
+        0.8,
+        8
+      ],
+      [
+        "Tomoya Miki",
+        "AM",
+        28,
+        "Japan",
+        69,
+        72,
+        1,
+        10
+      ],
+      [
+        "Itsuki Someno",
+        "ST",
+        25,
+        "Japan",
+        69,
+        75,
+        1.2,
+        9
+      ],
+      [
+        "Yudai Kimura",
+        "ST",
+        25,
+        "Japan",
+        69,
+        76,
+        1.3,
+        20
+      ],
+      [
+        "Takumi Sato",
+        "LB",
+        20,
+        "Japan",
+        70,
+        76,
+        0.47,
+        13
+      ],
+      [
+        "Kenta Sato",
+        "LW",
+        23,
+        "Japan",
+        67,
+        74,
+        0.37,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_avi",
+    "clubName": "Avispa Fukuoka",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Masaaki Murakami",
+        "GK",
+        34,
+        "Japan",
+        68,
+        68,
+        0.6,
+        31
+      ],
+      [
+        "Tatsuki Nara",
+        "CB",
+        33,
+        "Japan",
+        69,
+        69,
+        0.8,
+        3
+      ],
+      [
+        "Douglas Grolli",
+        "CB",
+        37,
+        "Brazil",
+        67,
+        67,
+        0.3,
+        33
+      ],
+      [
+        "Yota Maejima",
+        "RB",
+        29,
+        "Japan",
+        68,
+        70,
+        0.8,
+        29
+      ],
+      [
+        "Masato Shigemi",
+        "DM",
+        25,
+        "Japan",
+        68,
+        74,
+        0.9,
+        88
+      ],
+      [
+        "Kazuya Konno",
+        "RW",
+        29,
+        "Japan",
+        70,
+        72,
+        1.3,
+        8
+      ],
+      [
+        "Takeshi Kanamori",
+        "LW",
+        32,
+        "Japan",
+        68,
+        68,
+        0.7,
+        7
+      ],
+      [
+        "Shahab Zahedi",
+        "ST",
+        31,
+        "Iran",
+        71,
+        72,
+        1.8,
+        9
+      ],
+      [
+        "Wellington Tanque",
+        "ST",
+        38,
+        "Brazil",
+        67,
+        67,
+        0.3,
+        17
+      ],
+      [
+        "Shota Sato",
+        "LB",
+        26,
+        "Japan",
+        67,
+        68,
+        0.29,
+        13
+      ],
+      [
+        "Yuki Sato",
+        "CM",
+        20,
+        "Japan",
+        68,
+        72,
+        0.4,
+        15
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_kys",
+    "clubName": "Kyoto Sanga FC",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Gakuji Ota",
+        "GK",
+        36,
+        "Japan",
+        66,
+        66,
+        0.3,
+        26
+      ],
+      [
+        "Shinnosuke Fukuda",
+        "RB",
+        26,
+        "Japan",
+        68,
+        73,
+        0.9,
+        2
+      ],
+      [
+        "Yuta Miyamoto",
+        "CB",
+        27,
+        "Japan",
+        68,
+        72,
+        0.9,
+        5
+      ],
+      [
+        "Sota Kawasaki",
+        "DM",
+        25,
+        "Japan",
+        71,
+        78,
+        2,
+        7
+      ],
+      [
+        "Shimpei Fukuoka",
+        "CM",
+        26,
+        "Japan",
+        68,
+        73,
+        0.9,
+        16
+      ],
+      [
+        "Marco Túlio",
+        "LW",
+        28,
+        "Brazil",
+        70,
+        72,
+        1.4,
+        77
+      ],
+      [
+        "Taichi Hara",
+        "ST",
+        27,
+        "Japan",
+        70,
+        75,
+        1.5,
+        14
+      ],
+      [
+        "Rafael Elias",
+        "ST",
+        27,
+        "Brazil",
+        72,
+        76,
+        2.2,
+        9
+      ],
+      [
+        "Temma Matsuda",
+        "AM",
+        31,
+        "Japan",
+        68,
+        68,
+        0.7,
+        18
+      ],
+      [
+        "Keisuke Sato",
+        "LB",
+        23,
+        "Japan",
+        70,
+        75,
+        0.47,
+        3
+      ],
+      [
+        "Ryota Sato",
+        "RW",
+        26,
+        "Japan",
+        67,
+        67,
+        0.29,
+        22
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_rey",
+    "clubName": "Kashiwa Reysol",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Ryosuke Kojima",
+        "GK",
+        29,
+        "Japan",
+        70,
+        72,
+        1.4,
+        25
+      ],
+      [
+        "Taiyo Koga",
+        "CB",
+        28,
+        "Japan",
+        71,
+        74,
+        1.6,
+        4
+      ],
+      [
+        "Diego",
+        "LB",
+        31,
+        "Brazil",
+        69,
+        69,
+        0.9,
+        3
+      ],
+      [
+        "Tomoya Inukai",
+        "CB",
+        33,
+        "Japan",
+        68,
+        68,
+        0.6,
+        13
+      ],
+      [
+        "Yusuke Segawa",
+        "CM",
+        32,
+        "Japan",
+        69,
+        69,
+        0.9,
+        8
+      ],
+      [
+        "Yoshio Koizumi",
+        "AM",
+        30,
+        "Japan",
+        70,
+        71,
+        1.3,
+        18
+      ],
+      [
+        "Nobuteru Nakagawa",
+        "CM",
+        25,
+        "Japan",
+        68,
+        74,
+        0.9,
+        28
+      ],
+      [
+        "Mao Hosoya",
+        "ST",
+        25,
+        "Japan",
+        72,
+        80,
+        3,
+        9
+      ],
+      [
+        "Yuki Kakita",
+        "ST",
+        29,
+        "Japan",
+        69,
+        70,
+        1,
+        15
+      ],
+      [
+        "Kazuki Sato",
+        "RB",
+        20,
+        "Japan",
+        69,
+        76,
+        0.43,
+        2
+      ],
+      [
+        "Hayato Sato",
+        "DM",
+        23,
+        "Japan",
+        70,
+        78,
+        0.47,
+        6
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_alb",
+    "clubName": "Albirex Niigata",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Koto Abe",
+        "GK",
+        29,
+        "Japan",
+        67,
+        70,
+        0.7,
+        21
+      ],
+      [
+        "Michael James Fitzgerald",
+        "CB",
+        38,
+        "New Zealand",
+        66,
+        66,
+        0.2,
+        5
+      ],
+      [
+        "Kazuhiko Chiba",
+        "CB",
+        41,
+        "Japan",
+        65,
+        65,
+        0.2,
+        35
+      ],
+      [
+        "Soya Fujiwara",
+        "RB",
+        31,
+        "Japan",
+        68,
+        68,
+        0.8,
+        25
+      ],
+      [
+        "Yuzuru Shimada",
+        "DM",
+        36,
+        "Japan",
+        66,
+        66,
+        0.3,
+        20
+      ],
+      [
+        "Eiji Miyamoto",
+        "CM",
+        28,
+        "Japan",
+        68,
+        71,
+        0.9,
+        8
+      ],
+      [
+        "Yoshiaki Takagi",
+        "AM",
+        34,
+        "Japan",
+        68,
+        68,
+        0.6,
+        33
+      ],
+      [
+        "Motoki Hasegawa",
+        "RW",
+        28,
+        "Japan",
+        69,
+        72,
+        1.1,
+        41
+      ],
+      [
+        "Kaito Taniguchi",
+        "ST",
+        31,
+        "Japan",
+        69,
+        69,
+        1,
+        7
+      ],
+      [
+        "Kohei Sato",
+        "LB",
+        26,
+        "Japan",
+        68,
+        69,
+        0.31,
+        3
+      ],
+      [
+        "Tatsuya Sato",
+        "LW",
+        20,
+        "Japan",
+        65,
+        70,
+        0.31,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_sho",
+    "clubName": "Shonan Bellmare",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Naoto Kamifukumoto",
+        "GK",
+        37,
+        "Japan",
+        67,
+        67,
+        0.3,
+        99
+      ],
+      [
+        "Min-tae Kim",
+        "CB",
+        33,
+        "South Korea",
+        68,
+        68,
+        0.7,
+        47
+      ],
+      [
+        "Junnosuke Suzuki",
+        "CB",
+        23,
+        "Japan",
+        69,
+        79,
+        1.5,
+        32
+      ],
+      [
+        "Yuto Suzuki",
+        "RB",
+        33,
+        "Japan",
+        68,
+        68,
+        0.7,
+        37
+      ],
+      [
+        "Akimi Barada",
+        "CM",
+        35,
+        "Japan",
+        66,
+        66,
+        0.3,
+        14
+      ],
+      [
+        "Kosuke Onose",
+        "RW",
+        33,
+        "Japan",
+        69,
+        69,
+        0.8,
+        7
+      ],
+      [
+        "Taiyo Hiraoka",
+        "AM",
+        24,
+        "Japan",
+        69,
+        76,
+        1.2,
+        13
+      ],
+      [
+        "Sho Fukuda",
+        "ST",
+        25,
+        "Japan",
+        70,
+        77,
+        1.6,
+        19
+      ],
+      [
+        "Akito Suzuki",
+        "ST",
+        23,
+        "Japan",
+        69,
+        78,
+        1.5,
+        29
+      ],
+      [
+        "Masaki Sato",
+        "LB",
+        23,
+        "Japan",
+        67,
+        73,
+        0.37,
+        3
+      ],
+      [
+        "Naoki Sato",
+        "DM",
+        26,
+        "Japan",
+        68,
+        68,
+        0.31,
+        6
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_shi",
+    "clubName": "Shimizu S-Pulse",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Shuichi Gonda",
+        "GK",
+        37,
+        "Japan",
+        69,
+        69,
+        0.4,
+        57
+      ],
+      [
+        "Jelani Reshaun Sumiyoshi",
+        "CB",
+        29,
+        "Japan",
+        69,
+        72,
+        1.1,
+        66
+      ],
+      [
+        "Reon Yamahara",
+        "LB",
+        27,
+        "Japan",
+        69,
+        73,
+        1.2,
+        14
+      ],
+      [
+        "Shinya Yajima",
+        "CM",
+        32,
+        "Japan",
+        68,
+        68,
+        0.7,
+        21
+      ],
+      [
+        "Matheus Bueno",
+        "CM",
+        28,
+        "Brazil",
+        70,
+        73,
+        1.5,
+        98
+      ],
+      [
+        "Takashi Inui",
+        "AM",
+        38,
+        "Japan",
+        70,
+        70,
+        0.4,
+        33
+      ],
+      [
+        "Kai Matsuzaki",
+        "RW",
+        29,
+        "Japan",
+        68,
+        70,
+        0.9,
+        19
+      ],
+      [
+        "Koya Kitagawa",
+        "ST",
+        30,
+        "Japan",
+        70,
+        71,
+        1.4,
+        23
+      ],
+      [
+        "Ahmed Ahmedov",
+        "ST",
+        31,
+        "Bulgaria",
+        68,
+        68,
+        0.8,
+        99
+      ],
+      [
+        "Sora Sato",
+        "RB",
+        20,
+        "Japan",
+        70,
+        78,
+        0.47,
+        2
+      ],
+      [
+        "Haruto Suzuki",
+        "DM",
+        23,
+        "Japan",
+        67,
+        71,
+        0.37,
+        6
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_yfc",
+    "clubName": "Yokohama FC",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Akinori Ichikawa",
+        "GK",
+        28,
+        "Japan",
+        66,
+        69,
+        0.6,
+        21
+      ],
+      [
+        "Boniface Nduka",
+        "CB",
+        30,
+        "Japan",
+        68,
+        69,
+        0.8,
+        2
+      ],
+      [
+        "Gabriel",
+        "CB",
+        31,
+        "Brazil",
+        68,
+        68,
+        0.8,
+        5
+      ],
+      [
+        "Towa Yamane",
+        "RB",
+        27,
+        "Japan",
+        67,
+        71,
+        0.8,
+        18
+      ],
+      [
+        "Yuri Lara",
+        "DM",
+        32,
+        "Brazil",
+        69,
+        69,
+        1.1,
+        4
+      ],
+      [
+        "Kota Yamada",
+        "AM",
+        27,
+        "Japan",
+        69,
+        73,
+        1.2,
+        76
+      ],
+      [
+        "João Paulo",
+        "AM",
+        30,
+        "Brazil",
+        69,
+        70,
+        1.2,
+        10
+      ],
+      [
+        "Musashi Suzuki",
+        "ST",
+        32,
+        "Japan",
+        68,
+        68,
+        0.7,
+        9
+      ],
+      [
+        "Lukian",
+        "ST",
+        35,
+        "Brazil",
+        68,
+        68,
+        0.6,
+        91
+      ],
+      [
+        "Ren Suzuki",
+        "LB",
+        26,
+        "Japan",
+        67,
+        68,
+        0.29,
+        3
+      ],
+      [
+        "Sota Suzuki",
+        "CM",
+        20,
+        "Japan",
+        68,
+        74,
+        0.4,
+        8
+      ]
+    ]
+  },
+  {
+    "clubId": "jpn_fag",
+    "clubName": "Fagiano Okayama",
+    "leagueId": "JPN_1",
+    "nationId": "JPN",
+    "players": [
+      [
+        "Svend Brodersen",
+        "GK",
+        29,
+        "Germany",
+        69,
+        72,
+        1.2,
+        49
+      ],
+      [
+        "Daichi Tagami",
+        "CB",
+        33,
+        "Japan",
+        66,
+        66,
+        0.5,
+        18
+      ],
+      [
+        "Kaito Abe",
+        "CB",
+        27,
+        "Japan",
+        66,
+        70,
+        0.6,
+        4
+      ],
+      [
+        "Ryo Takeuchi",
+        "DM",
+        35,
+        "Japan",
+        65,
+        65,
+        0.3,
+        41
+      ],
+      [
+        "Ibuki Fujita",
+        "CM",
+        35,
+        "Japan",
+        65,
+        65,
+        0.3,
+        14
+      ],
+      [
+        "Ataru Esaka",
+        "AM",
+        34,
+        "Japan",
+        70,
+        70,
+        0.9,
+        8
+      ],
+      [
+        "Hiroto Iwabuchi",
+        "LW",
+        29,
+        "Japan",
+        67,
+        69,
+        0.8,
+        19
+      ],
+      [
+        "Takaya Kimura",
+        "RW",
+        28,
+        "Japan",
+        67,
+        69,
+        0.7,
+        27
+      ],
+      [
+        "Lucão",
+        "ST",
+        31,
+        "Brazil",
+        68,
+        68,
+        0.9,
+        99
+      ],
+      [
+        "Yuto Suzuki",
+        "LB",
+        23,
+        "Japan",
+        68,
+        75,
+        0.4,
+        3
+      ],
+      [
+        "Kaito Suzuki",
+        "RB",
+        26,
+        "Japan",
+        65,
+        65,
+        0.24,
+        2
+      ]
+    ]
+  }
+]

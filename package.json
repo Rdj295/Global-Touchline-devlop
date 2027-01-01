@@ -11,6 +11,8 @@
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.server.json",
     "test": "vitest run",
+    "db:build": "tsx scripts/build-real-db.ts",
+    "db:validate": "tsx scripts/build-real-db.ts --check",
     "apk:sync": "npm run build && npx cap sync android && node scripts/configure-android-portrait.mjs",
     "apk:portrait": "node scripts/configure-android-portrait.mjs",
     "apk:open": "npx cap open android"

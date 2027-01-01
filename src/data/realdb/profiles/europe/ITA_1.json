@@ -1,0 +1,4820 @@
+{
+  "ita_int:Yann Sommer": {
+    "h": 183,
+    "w": 79,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Borussia Mönchengladbach",
+        "Bundesliga",
+        36,
+        0,
+        0,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "Mönchengladbach / Bayern",
+        "Bundesliga",
+        36,
+        0,
+        0,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "Inter Milan",
+        "Serie A",
+        43,
+        0,
+        0,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Inter Milan",
+        "Serie A",
+        49,
+        0,
+        0,
+        7.32
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Milan",
+        "Serie A",
+        42,
+        0,
+        0,
+        7.26
+      ]
+    ]
+  },
+  "ita_int:Alessandro Bastoni": {
+    "h": 190,
+    "w": 75,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Inter Milan",
+        "Serie A",
+        44,
+        1,
+        3,
+        7.26
+      ],
+      [
+        -3,
+        "2022/23",
+        "Inter Milan",
+        "Serie A",
+        46,
+        0,
+        6,
+        7.34
+      ],
+      [
+        -2,
+        "2023/24",
+        "Inter Milan",
+        "Serie A",
+        37,
+        1,
+        3,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Inter Milan",
+        "Serie A",
+        50,
+        1,
+        6,
+        7.46
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Milan",
+        "Serie A",
+        47,
+        2,
+        5,
+        7.48
+      ]
+    ]
+  },
+  "ita_int:Federico Dimarco": {
+    "h": 175,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Inter Milan",
+        "Serie A",
+        42,
+        2,
+        5,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Inter Milan",
+        "Serie A",
+        50,
+        6,
+        10,
+        7.38
+      ],
+      [
+        -2,
+        "2023/24",
+        "Inter Milan",
+        "Serie A",
+        40,
+        6,
+        8,
+        7.44
+      ],
+      [
+        -1,
+        "2024/25",
+        "Inter Milan",
+        "Serie A",
+        47,
+        4,
+        11,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Milan",
+        "Serie A",
+        45,
+        6,
+        12,
+        7.48
+      ]
+    ]
+  },
+  "ita_int:Hakan Çalhanoğlu": {
+    "h": 178,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "CM",
+      "AM"
+    ],
+    "r": "Regista",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Inter Milan",
+        "Serie A",
+        46,
+        8,
+        13,
+        7.34
+      ],
+      [
+        -3,
+        "2022/23",
+        "Inter Milan",
+        "Serie A",
+        49,
+        4,
+        8,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Inter Milan",
+        "Serie A",
+        40,
+        15,
+        3,
+        7.62
+      ],
+      [
+        -1,
+        "2024/25",
+        "Inter Milan",
+        "Serie A",
+        44,
+        11,
+        8,
+        7.48
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Milan",
+        "Serie A",
+        42,
+        10,
+        9,
+        7.46
+      ]
+    ]
+  },
+  "ita_int:Nicolò Barella": {
+    "h": 172,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Inter Milan",
+        "Serie A",
+        48,
+        4,
+        13,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Inter Milan",
+        "Serie A",
+        52,
+        9,
+        10,
+        7.48
+      ],
+      [
+        -2,
+        "2023/24",
+        "Inter Milan",
+        "Serie A",
+        48,
+        2,
+        7,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Inter Milan",
+        "Serie A",
+        49,
+        3,
+        9,
+        7.48
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Milan",
+        "Serie A",
+        46,
+        5,
+        10,
+        7.52
+      ]
+    ]
+  },
+  "ita_int:Lautaro Martínez": {
+    "h": 174,
+    "w": 72,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Pressing Forward",
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Inter Milan",
+        "Serie A",
+        49,
+        25,
+        4,
+        7.42
+      ],
+      [
+        -3,
+        "2022/23",
+        "Inter Milan",
+        "Serie A",
+        57,
+        28,
+        11,
+        7.52
+      ],
+      [
+        -2,
+        "2023/24",
+        "Inter Milan",
+        "Serie A",
+        44,
+        27,
+        7,
+        7.7
+      ],
+      [
+        -1,
+        "2024/25",
+        "Inter Milan",
+        "Serie A",
+        49,
+        22,
+        6,
+        7.54
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Milan",
+        "Serie A",
+        47,
+        26,
+        7,
+        7.62
+      ]
+    ]
+  },
+  "ita_int:Marcus Thuram": {
+    "h": 192,
+    "w": 90,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Complete Forward",
+      "Target Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Borussia Mönchengladbach",
+        "Bundesliga",
+        32,
+        16,
+        7,
+        7.36
+      ],
+      [
+        -2,
+        "2023/24",
+        "Inter Milan",
+        "Serie A",
+        46,
+        15,
+        14,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "Inter Milan",
+        "Serie A",
+        48,
+        18,
+        9,
+        7.46
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Milan",
+        "Serie A",
+        45,
+        19,
+        10,
+        7.48
+      ]
+    ]
+  },
+  "ita_mil:Mike Maignan": {
+    "h": 191,
+    "w": 89,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AC Milan",
+        "Serie A",
+        39,
+        0,
+        1,
+        7.36
+      ],
+      [
+        -3,
+        "2022/23",
+        "AC Milan",
+        "Serie A",
+        29,
+        0,
+        0,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "AC Milan",
+        "Serie A",
+        42,
+        0,
+        1,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "AC Milan",
+        "Serie A",
+        47,
+        0,
+        0,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "AC Milan",
+        "Serie A",
+        44,
+        0,
+        1,
+        7.28
+      ]
+    ]
+  },
+  "ita_mil:Tijjani Reijnders": {
+    "h": 185,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "AZ Alkmaar",
+        "Eredivisie",
+        54,
+        7,
+        12,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "AC Milan",
+        "Serie A",
+        50,
+        4,
+        4,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "AC Milan",
+        "Serie A",
+        50,
+        15,
+        5,
+        7.52
+      ],
+      [
+        0,
+        "2025/26",
+        "AC Milan",
+        "Serie A",
+        46,
+        12,
+        8,
+        7.48
+      ]
+    ]
+  },
+  "ita_mil:Christian Pulisic": {
+    "h": 177,
+    "w": 73,
+    "f": "E",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Chelsea",
+        "Premier League",
+        38,
+        8,
+        5,
+        7.04
+      ],
+      [
+        -3,
+        "2022/23",
+        "Chelsea",
+        "Premier League",
+        30,
+        1,
+        2,
+        6.72
+      ],
+      [
+        -2,
+        "2023/24",
+        "AC Milan",
+        "Serie A",
+        50,
+        15,
+        11,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "AC Milan",
+        "Serie A",
+        46,
+        17,
+        12,
+        7.5
+      ],
+      [
+        0,
+        "2025/26",
+        "AC Milan",
+        "Serie A",
+        44,
+        14,
+        11,
+        7.46
+      ]
+    ]
+  },
+  "ita_mil:Rafael Leão": {
+    "h": 188,
+    "w": 81,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AC Milan",
+        "Serie A",
+        42,
+        14,
+        12,
+        7.56
+      ],
+      [
+        -3,
+        "2022/23",
+        "AC Milan",
+        "Serie A",
+        48,
+        16,
+        15,
+        7.52
+      ],
+      [
+        -2,
+        "2023/24",
+        "AC Milan",
+        "Serie A",
+        47,
+        15,
+        14,
+        7.46
+      ],
+      [
+        -1,
+        "2024/25",
+        "AC Milan",
+        "Serie A",
+        47,
+        12,
+        13,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "AC Milan",
+        "Serie A",
+        45,
+        16,
+        12,
+        7.48
+      ]
+    ]
+  },
+  "ita_mil:Santiago Giménez": {
+    "h": 182,
+    "w": 80,
+    "f": "L",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward",
+      "Target Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Feyenoord",
+        "Eredivisie",
+        45,
+        23,
+        3,
+        7.38
+      ],
+      [
+        -2,
+        "2023/24",
+        "Feyenoord",
+        "Eredivisie",
+        41,
+        26,
+        8,
+        7.52
+      ],
+      [
+        -1,
+        "2024/25",
+        "Feyenoord / AC Milan",
+        "Serie A",
+        37,
+        22,
+        6,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "AC Milan",
+        "Serie A",
+        41,
+        21,
+        5,
+        7.36
+      ]
+    ]
+  },
+  "ita_mil:Gonçalo Ramos": {
+    "h": 185,
+    "w": 79,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward",
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SL Benfica",
+        "Primeira Liga",
+        46,
+        8,
+        4,
+        6.96
+      ],
+      [
+        -3,
+        "2022/23",
+        "SL Benfica",
+        "Primeira Liga",
+        47,
+        27,
+        12,
+        7.52
+      ],
+      [
+        -2,
+        "2023/24",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        40,
+        14,
+        2,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        36,
+        17,
+        6,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "AC Milan",
+        "Serie A",
+        40,
+        18,
+        5,
+        7.3
+      ]
+    ]
+  },
+  "ita_juv:Bremer": {
+    "h": 188,
+    "w": 86,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back",
+      "Ball-Playing Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Torino FC",
+        "Serie A",
+        33,
+        3,
+        1,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Juventus",
+        "Serie A",
+        43,
+        5,
+        1,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Juventus",
+        "Serie A",
+        40,
+        3,
+        0,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Juventus",
+        "Serie A",
+        8,
+        0,
+        0,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Juventus",
+        "Serie A",
+        39,
+        3,
+        1,
+        7.36
+      ]
+    ]
+  },
+  "ita_juv:Andrea Cambiaso": {
+    "h": 182,
+    "w": 73,
+    "f": "E",
+    "sec": [
+      "RB",
+      "CM"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Complete Wing-Back",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Bologna",
+        "Serie A",
+        34,
+        0,
+        3,
+        6.96
+      ],
+      [
+        -2,
+        "2023/24",
+        "Juventus",
+        "Serie A",
+        39,
+        3,
+        6,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Juventus",
+        "Serie A",
+        42,
+        2,
+        5,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Juventus",
+        "Serie A",
+        43,
+        3,
+        7,
+        7.32
+      ]
+    ]
+  },
+  "ita_juv:Kenan Yıldız": {
+    "h": 187,
+    "w": 77,
+    "f": "E",
+    "sec": [
+      "AM",
+      "ST",
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Trequartista",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Juventus",
+        "Serie A",
+        32,
+        4,
+        1,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Juventus",
+        "Serie A",
+        46,
+        10,
+        6,
+        7.34
+      ],
+      [
+        0,
+        "2025/26",
+        "Juventus",
+        "Serie A",
+        45,
+        14,
+        10,
+        7.48
+      ]
+    ]
+  },
+  "ita_juv:Teun Koopmeiners": {
+    "h": 184,
+    "w": 77,
+    "f": "L",
+    "sec": [
+      "CM",
+      "DM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Atalanta",
+        "Serie A",
+        43,
+        4,
+        4,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Atalanta",
+        "Serie A",
+        35,
+        10,
+        4,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Atalanta",
+        "Serie A",
+        51,
+        15,
+        7,
+        7.5
+      ],
+      [
+        -1,
+        "2024/25",
+        "Juventus",
+        "Serie A",
+        40,
+        4,
+        3,
+        7.06
+      ],
+      [
+        0,
+        "2025/26",
+        "Juventus",
+        "Serie A",
+        42,
+        8,
+        7,
+        7.28
+      ]
+    ]
+  },
+  "ita_nap:Alessandro Buongiorno": {
+    "h": 194,
+    "w": 87,
+    "f": "L",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender",
+      "No-Nonsense Centre-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Torino FC",
+        "Serie A",
+        38,
+        1,
+        2,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "Torino FC",
+        "Serie A",
+        31,
+        3,
+        1,
+        7.38
+      ],
+      [
+        -1,
+        "2024/25",
+        "Napoli",
+        "Serie A",
+        24,
+        1,
+        0,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Napoli",
+        "Serie A",
+        38,
+        2,
+        1,
+        7.4
+      ]
+    ]
+  },
+  "ita_nap:Scott McTominay": {
+    "h": 193,
+    "w": 88,
+    "f": "R",
+    "sec": [
+      "AM",
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Shadow Striker",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester United",
+        "Premier League",
+        37,
+        2,
+        1,
+        6.86
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester United",
+        "Premier League",
+        39,
+        3,
+        1,
+        6.9
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        43,
+        10,
+        3,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Napoli",
+        "Serie A",
+        36,
+        12,
+        6,
+        7.56
+      ],
+      [
+        0,
+        "2025/26",
+        "Napoli",
+        "Serie A",
+        42,
+        11,
+        5,
+        7.46
+      ]
+    ]
+  },
+  "ita_nap:Romelu Lukaku": {
+    "h": 191,
+    "w": 94,
+    "f": "L",
+    "r": "Target Forward",
+    "sr": [
+      "Complete Forward",
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Chelsea",
+        "Premier League",
+        44,
+        15,
+        2,
+        6.96
+      ],
+      [
+        -3,
+        "2022/23",
+        "Inter Milan",
+        "Serie A",
+        37,
+        14,
+        7,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "AS Roma",
+        "Serie A",
+        47,
+        21,
+        4,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "Napoli",
+        "Serie A",
+        38,
+        14,
+        11,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Napoli",
+        "Serie A",
+        36,
+        13,
+        8,
+        7.24
+      ]
+    ]
+  },
+  "ita_ata:Ademola Lookman": {
+    "h": 174,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "ST",
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Shadow Striker",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Leicester City",
+        "Premier League",
+        42,
+        8,
+        5,
+        6.98
+      ],
+      [
+        -3,
+        "2022/23",
+        "Atalanta",
+        "Serie A",
+        33,
+        15,
+        8,
+        7.36
+      ],
+      [
+        -2,
+        "2023/24",
+        "Atalanta",
+        "Serie A",
+        45,
+        17,
+        10,
+        7.56
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atalanta",
+        "Serie A",
+        40,
+        20,
+        7,
+        7.58
+      ],
+      [
+        0,
+        "2025/26",
+        "Atalanta",
+        "Serie A",
+        42,
+        18,
+        9,
+        7.54
+      ]
+    ]
+  },
+  "ita_rom:Paulo Dybala": {
+    "h": 177,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "RW",
+      "ST"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "False Nine",
+      "Advanced Playmaker",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Juventus",
+        "Serie A",
+        39,
+        15,
+        6,
+        7.34
+      ],
+      [
+        -3,
+        "2022/23",
+        "AS Roma",
+        "Serie A",
+        38,
+        18,
+        8,
+        7.54
+      ],
+      [
+        -2,
+        "2023/24",
+        "AS Roma",
+        "Serie A",
+        39,
+        16,
+        10,
+        7.46
+      ],
+      [
+        -1,
+        "2024/25",
+        "AS Roma",
+        "Serie A",
+        36,
+        8,
+        4,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "AS Roma",
+        "Serie A",
+        34,
+        11,
+        7,
+        7.32
+      ]
+    ]
+  },
+  "ita_rom:Artem Dovbyk": {
+    "h": 189,
+    "w": 80,
+    "f": "L",
+    "r": "Target Forward",
+    "sr": [
+      "Advanced Forward",
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "SC Dnipro-1",
+        "UPL",
+        39,
+        29,
+        8,
+        7.62
+      ],
+      [
+        -2,
+        "2023/24",
+        "Girona FC",
+        "La Liga",
+        41,
+        25,
+        10,
+        7.52
+      ],
+      [
+        -1,
+        "2024/25",
+        "AS Roma",
+        "Serie A",
+        44,
+        17,
+        4,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "AS Roma",
+        "Serie A",
+        40,
+        16,
+        5,
+        7.22
+      ]
+    ]
+  },
+  "ita_laz:Ivan Provedel": {
+    "h": 194,
+    "w": 87,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Spezia Calcio",
+        "Serie A",
+        31,
+        0,
+        0,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "SS Lazio",
+        "Serie A",
+        45,
+        0,
+        0,
+        7.36
+      ],
+      [
+        -2,
+        "2023/24",
+        "SS Lazio",
+        "Serie A",
+        40,
+        1,
+        0,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "SS Lazio",
+        "Serie A",
+        36,
+        0,
+        0,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "SS Lazio",
+        "Serie A",
+        37,
+        0,
+        0,
+        7.16
+      ]
+    ]
+  },
+  "ita_laz:Alessio Romagnoli": {
+    "h": 185,
+    "w": 78,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ita_laz:Nuno Tavares": {
+    "h": 183,
+    "w": 75,
+    "f": "L",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ita_laz:Mario Gila": {
+    "h": 185,
+    "w": 77,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "ita_fio:David de Gea": {
+    "h": 192,
+    "w": 82,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester United",
+        "Premier League",
+        46,
+        0,
+        0,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester United",
+        "Premier League",
+        58,
+        0,
+        0,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "ACF Fiorentina",
+        "Serie A",
+        42,
+        0,
+        0,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "ACF Fiorentina",
+        "Serie A",
+        40,
+        0,
+        0,
+        7.36
+      ]
+    ]
+  },
+  "ita_fio:Robin Gosens": {
+    "h": 183,
+    "w": 76,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ita_fio:Dodô": {
+    "h": 166,
+    "w": 66,
+    "f": "R",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ita_fio:Pietro Comuzzo": {
+    "h": 185,
+    "w": 79,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ita_bol:Łukasz Skorupski": {
+    "h": 187,
+    "w": 84,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ita_bol:Sam Beukema": {
+    "h": 188,
+    "w": 82,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ita_bol:Jhon Lucumí": {
+    "h": 187,
+    "w": 84,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "ita_bol:Leonardo Balerdi": {
+    "h": 187,
+    "w": 76,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Olympique Marseille",
+        "Ligue 1",
+        44,
+        1,
+        0,
+        7.06
+      ],
+      [
+        -2,
+        "2023/24",
+        "Olympique Marseille",
+        "Ligue 1",
+        42,
+        2,
+        0,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Olympique Marseille",
+        "Ligue 1",
+        30,
+        0,
+        0,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Olympique Marseille",
+        "Ligue 1",
+        33,
+        1,
+        1,
+        7.26
+      ]
+    ]
+  },
+  "ita_tor:Vanja Milinković-Savić": {
+    "h": 202,
+    "w": 92,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ita_tor:Guillermo Maripán": {
+    "h": 193,
+    "w": 86,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ita_tor:Saúl Coco": {
+    "h": 187,
+    "w": 84,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ita_udi:Jaka Bijol": {
+    "h": 190,
+    "w": 85,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ita_udi:Oumar Solet": {
+    "h": 192,
+    "w": 88,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "ita_udi:Maduka Okoye": {
+    "h": 197,
+    "w": 88,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ita_gen:Koni De Winter": {
+    "h": 191,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ita_gen:Johan Vásquez": {
+    "h": 184,
+    "w": 80,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "ita_com:Jean Butez": {
+    "h": 189,
+    "w": 81,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ita_com:Marc-Oliver Kempf": {
+    "h": 186,
+    "w": 84,
+    "f": "L",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ita_com:Álex Valle": {
+    "h": 178,
+    "w": 70,
+    "f": "L",
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ita_par:Alessandro Circati": {
+    "h": 190,
+    "w": 82,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ita_par:Emanuele Valeri": {
+    "h": 181,
+    "w": 74,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ita_cag:Elia Caprile": {
+    "h": 191,
+    "w": 84,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ita_cag:Yerry Mina": {
+    "h": 195,
+    "w": 94,
+    "f": "R",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ita_lec:Wladimiro Falcone": {
+    "h": 195,
+    "w": 88,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ita_lec:Federico Baschirotto": {
+    "h": 187,
+    "w": 86,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ita_mon:Stefano Turati": {
+    "h": 188,
+    "w": 80,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ita_mon:Armando Izzo": {
+    "h": 183,
+    "w": 78,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "ita_ven:Jay Idzes": {
+    "h": 190,
+    "w": 82,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Go Ahead Eagles",
+        "Eredivisie",
+        25,
+        1,
+        0,
+        6.88
+      ],
+      [
+        -3,
+        "2022/23",
+        "Go Ahead Eagles",
+        "Eredivisie",
+        35,
+        1,
+        0,
+        7.04
+      ],
+      [
+        -2,
+        "2023/24",
+        "Venezia FC",
+        "Serie B",
+        30,
+        3,
+        0,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Venezia FC",
+        "Serie A",
+        35,
+        2,
+        0,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Venezia FC",
+        "Serie A",
+        34,
+        2,
+        1,
+        7.24
+      ]
+    ]
+  },
+  "ita_ven:Filip Stanković": {
+    "h": 187,
+    "w": 80,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ita_int:Josep Martínez": {
+    "h": 191,
+    "w": 86,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ita_int:Benjamin Pavard": {
+    "h": 186,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Wide Centre-Back",
+    "sr": [
+      "Ball-Playing Defender",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayern Munich",
+        "Bundesliga",
+        36,
+        0,
+        2,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayern Munich",
+        "Bundesliga",
+        43,
+        7,
+        1,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Inter Milan",
+        "Serie A",
+        31,
+        0,
+        3,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "Inter Milan",
+        "Serie A",
+        36,
+        1,
+        1,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Milan",
+        "Serie A",
+        34,
+        1,
+        2,
+        7.22
+      ]
+    ]
+  },
+  "ita_int:Stefan de Vrij": {
+    "h": 189,
+    "w": 78,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ita_int:Yann Bisseck": {
+    "h": 196,
+    "w": 90,
+    "f": "R",
+    "r": "Wide Centre-Back",
+    "sr": [
+      "Ball-Playing Defender",
+      "Central Defender"
+    ]
+  },
+  "ita_int:Djed Spence": {
+    "h": 184,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ita_int:Carlos Augusto": {
+    "h": 184,
+    "w": 79,
+    "f": "L",
+    "sec": [
+      "CB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Wide Centre-Back",
+      "Full-Back"
+    ]
+  },
+  "ita_int:Matteo Darmian": {
+    "h": 182,
+    "w": 70,
+    "f": "E",
+    "sec": [
+      "RB",
+      "LB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wide Centre-Back",
+      "Wing-Back"
+    ]
+  },
+  "ita_int:Aleksandar Stanković": {
+    "h": 185,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Regista",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Half-Back"
+    ]
+  },
+  "ita_int:Henrikh Mkhitaryan": {
+    "h": 177,
+    "w": 75,
+    "f": "E",
+    "sec": [
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AS Roma",
+        "Serie A",
+        44,
+        5,
+        9,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "Inter Milan",
+        "Serie A",
+        49,
+        5,
+        2,
+        7.2
+      ],
+      [
+        -2,
+        "2023/24",
+        "Inter Milan",
+        "Serie A",
+        46,
+        2,
+        11,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "Inter Milan",
+        "Serie A",
+        44,
+        1,
+        5,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Milan",
+        "Serie A",
+        31,
+        2,
+        4,
+        7.1
+      ]
+    ]
+  },
+  "ita_int:Davide Frattesi": {
+    "h": 178,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Shadow Striker",
+      "Box-to-Box Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "US Sassuolo",
+        "Serie A",
+        38,
+        4,
+        4,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "US Sassuolo",
+        "Serie A",
+        37,
+        7,
+        0,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Inter Milan",
+        "Serie A",
+        42,
+        8,
+        7,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "Inter Milan",
+        "Serie A",
+        40,
+        6,
+        2,
+        7.14
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Milan",
+        "Serie A",
+        36,
+        7,
+        3,
+        7.18
+      ]
+    ]
+  },
+  "ita_int:Piotr Zieliński": {
+    "h": 180,
+    "w": 75,
+    "f": "E",
+    "sec": [
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Advanced Playmaker",
+      "Central Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SSC Napoli",
+        "Serie A",
+        42,
+        8,
+        5,
+        7.26
+      ],
+      [
+        -3,
+        "2022/23",
+        "SSC Napoli",
+        "Serie A",
+        48,
+        7,
+        11,
+        7.34
+      ],
+      [
+        -2,
+        "2023/24",
+        "SSC Napoli",
+        "Serie A",
+        35,
+        4,
+        3,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Inter Milan",
+        "Serie A",
+        35,
+        2,
+        3,
+        7.08
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Milan",
+        "Serie A",
+        32,
+        3,
+        4,
+        7.12
+      ]
+    ]
+  },
+  "ita_int:Petar Sučić": {
+    "h": 183,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "ita_int:Mehdi Taremi": {
+    "h": 187,
+    "w": 83,
+    "f": "R",
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Advanced Forward",
+      "Poacher"
+    ]
+  },
+  "ita_mil:Marco Sportiello": {
+    "h": 192,
+    "w": 87,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "ita_mil:Fikayo Tomori": {
+    "h": 185,
+    "w": 79,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AC Milan",
+        "Serie A",
+        40,
+        1,
+        0,
+        7.28
+      ],
+      [
+        -3,
+        "2022/23",
+        "AC Milan",
+        "Serie A",
+        45,
+        1,
+        0,
+        7.2
+      ],
+      [
+        -2,
+        "2023/24",
+        "AC Milan",
+        "Serie A",
+        35,
+        4,
+        0,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "AC Milan",
+        "Serie A",
+        32,
+        0,
+        0,
+        7.02
+      ],
+      [
+        0,
+        "2025/26",
+        "AC Milan",
+        "Serie A",
+        34,
+        1,
+        0,
+        7.14
+      ]
+    ]
+  },
+  "ita_mil:Malick Thiaw": {
+    "h": 194,
+    "w": 89,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ita_mil:Matteo Gabbia": {
+    "h": 185,
+    "w": 78,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ita_mil:Strahinja Pavlović": {
+    "h": 194,
+    "w": 89,
+    "f": "L",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Wide Centre-Back",
+      "Central Defender"
+    ]
+  },
+  "ita_mil:Álex Jiménez": {
+    "h": 177,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "LB",
+      "RW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ita_mil:Kyle Walker": {
+    "h": 183,
+    "w": 83,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Inverted Full-Back",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester City",
+        "Premier League",
+        31,
+        1,
+        2,
+        7.24
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester City",
+        "Premier League",
+        39,
+        0,
+        1,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        47,
+        0,
+        5,
+        7.2
+      ],
+      [
+        -1,
+        "2024/25",
+        "Man City / AC Milan",
+        "Serie A",
+        34,
+        0,
+        0,
+        6.96
+      ],
+      [
+        0,
+        "2025/26",
+        "AC Milan",
+        "Serie A",
+        26,
+        0,
+        2,
+        6.98
+      ]
+    ]
+  },
+  "ita_mil:Youssouf Fofana": {
+    "h": 185,
+    "w": 81,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AS Monaco",
+        "Ligue 1",
+        46,
+        1,
+        4,
+        7.08
+      ],
+      [
+        -3,
+        "2022/23",
+        "AS Monaco",
+        "Ligue 1",
+        47,
+        2,
+        2,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "AS Monaco",
+        "Ligue 1",
+        35,
+        4,
+        4,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "AC Milan",
+        "Serie A",
+        44,
+        1,
+        8,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "AC Milan",
+        "Serie A",
+        38,
+        2,
+        5,
+        7.16
+      ]
+    ]
+  },
+  "ita_mil:Ardon Jashari": {
+    "h": 181,
+    "w": 77,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ita_mil:Ruben Loftus-Cheek": {
+    "h": 191,
+    "w": 88,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Shadow Striker"
+    ]
+  },
+  "ita_mil:Yunus Musah": {
+    "h": 178,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "RW",
+      "DM"
+    ],
+    "r": "Carrilero",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "ita_mil:Diego Moreira": {
+    "h": 179,
+    "w": 70,
+    "f": "L",
+    "sec": [
+      "LB",
+      "RW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "ita_mil:Samuel Chukwueze": {
+    "h": 172,
+    "w": 70,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ita_juv:Guglielmo Vicario": {
+    "h": 194,
+    "w": 83,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Empoli FC",
+        "Serie A",
+        39,
+        0,
+        0,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Empoli FC",
+        "Serie A",
+        32,
+        0,
+        0,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Tottenham Hotspur",
+        "Premier League",
+        40,
+        0,
+        0,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "Tottenham Hotspur",
+        "Premier League",
+        36,
+        0,
+        0,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "Juventus",
+        "Serie A",
+        34,
+        0,
+        0,
+        7.22
+      ]
+    ]
+  },
+  "ita_juv:Mattia Perin": {
+    "h": 188,
+    "w": 77,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ita_juv:Federico Gatti": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ita_juv:Pierre Kalulu": {
+    "h": 182,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Wide Centre-Back",
+    "sr": [
+      "Full-Back",
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AC Milan",
+        "Serie A",
+        37,
+        1,
+        1,
+        7.28
+      ],
+      [
+        -3,
+        "2022/23",
+        "AC Milan",
+        "Serie A",
+        46,
+        1,
+        0,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "AC Milan",
+        "Serie A",
+        11,
+        0,
+        0,
+        6.88
+      ],
+      [
+        -1,
+        "2024/25",
+        "Juventus",
+        "Serie A",
+        38,
+        1,
+        0,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Juventus",
+        "Serie A",
+        35,
+        1,
+        1,
+        7.2
+      ]
+    ]
+  },
+  "ita_juv:Renato Veiga": {
+    "h": 190,
+    "w": 84,
+    "f": "L",
+    "sec": [
+      "LB",
+      "DM"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Inverted Full-Back",
+      "Half-Back"
+    ]
+  },
+  "ita_juv:Nicolò Savona": {
+    "h": 192,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "ita_juv:Juan Cabal": {
+    "h": 186,
+    "w": 82,
+    "f": "L",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "ita_juv:Manuel Locatelli": {
+    "h": 185,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Half-Back",
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Juventus",
+        "Serie A",
+        43,
+        3,
+        5,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "Juventus",
+        "Serie A",
+        49,
+        0,
+        3,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Juventus",
+        "Serie A",
+        40,
+        1,
+        6,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Juventus",
+        "Serie A",
+        44,
+        1,
+        2,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Juventus",
+        "Serie A",
+        37,
+        2,
+        4,
+        7.2
+      ]
+    ]
+  },
+  "ita_juv:Khéphren Thuram": {
+    "h": 192,
+    "w": 90,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "OGC Nice",
+        "Ligue 1",
+        41,
+        4,
+        3,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "OGC Nice",
+        "Ligue 1",
+        48,
+        2,
+        8,
+        7.28
+      ],
+      [
+        -2,
+        "2023/24",
+        "OGC Nice",
+        "Ligue 1",
+        29,
+        1,
+        1,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Juventus",
+        "Serie A",
+        44,
+        4,
+        6,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "Juventus",
+        "Serie A",
+        38,
+        5,
+        5,
+        7.28
+      ]
+    ]
+  },
+  "ita_juv:Pape Matar Sarr": {
+    "h": 185,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Carrilero"
+    ]
+  },
+  "ita_juv:Weston McKennie": {
+    "h": 185,
+    "w": 84,
+    "f": "R",
+    "sec": [
+      "RB",
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Carrilero",
+      "Mezzala"
+    ]
+  },
+  "ita_juv:Kerim Alajbegović": {
+    "h": 180,
+    "w": 73,
+    "f": "E",
+    "sec": [
+      "AM",
+      "RW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "ita_juv:Francisco Conceição": {
+    "h": 170,
+    "w": 60,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger",
+      "Inside Forward"
+    ]
+  },
+  "ita_juv:Nicolás González": {
+    "h": 180,
+    "w": 72,
+    "f": "L",
+    "sec": [
+      "LW",
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger",
+      "Wide Target Forward"
+    ]
+  },
+  "ita_juv:Loïs Openda": {
+    "h": 177,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward",
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Vitesse",
+        "Eredivisie",
+        50,
+        24,
+        6,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "RC Lens",
+        "Ligue 1",
+        42,
+        21,
+        4,
+        7.52
+      ],
+      [
+        -2,
+        "2023/24",
+        "RB Leipzig",
+        "Bundesliga",
+        45,
+        28,
+        7,
+        7.54
+      ],
+      [
+        -1,
+        "2024/25",
+        "RB Leipzig",
+        "Bundesliga",
+        41,
+        13,
+        9,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Juventus",
+        "Serie A",
+        36,
+        15,
+        6,
+        7.26
+      ]
+    ]
+  },
+  "ita_juv:Randal Kolo Muani": {
+    "h": 187,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "RW",
+      "LW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward",
+      "Inside Forward"
+    ]
+  },
+  "ita_nap:Alex Meret": {
+    "h": 190,
+    "w": 83,
+    "f": "L",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SSC Napoli",
+        "Serie A",
+        15,
+        0,
+        0,
+        6.98
+      ],
+      [
+        -3,
+        "2022/23",
+        "SSC Napoli",
+        "Serie A",
+        44,
+        0,
+        0,
+        7.28
+      ],
+      [
+        -2,
+        "2023/24",
+        "SSC Napoli",
+        "Serie A",
+        39,
+        0,
+        0,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "SSC Napoli",
+        "Serie A",
+        34,
+        0,
+        0,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "SSC Napoli",
+        "Serie A",
+        36,
+        0,
+        0,
+        7.22
+      ]
+    ]
+  },
+  "ita_nap:Simone Scuffet": {
+    "h": 193,
+    "w": 88,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "ita_nap:Amir Rrahmani": {
+    "h": 192,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SSC Napoli",
+        "Serie A",
+        41,
+        4,
+        0,
+        7.24
+      ],
+      [
+        -3,
+        "2022/23",
+        "SSC Napoli",
+        "Serie A",
+        35,
+        2,
+        1,
+        7.28
+      ],
+      [
+        -2,
+        "2023/24",
+        "SSC Napoli",
+        "Serie A",
+        39,
+        3,
+        0,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "SSC Napoli",
+        "Serie A",
+        38,
+        1,
+        3,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "SSC Napoli",
+        "Serie A",
+        35,
+        2,
+        1,
+        7.2
+      ]
+    ]
+  },
+  "ita_nap:Juan Jesus": {
+    "h": 185,
+    "w": 75,
+    "f": "L",
+    "r": "Central Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "ita_nap:Rafa Marín": {
+    "h": 191,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ita_nap:Giovanni Di Lorenzo": {
+    "h": 183,
+    "w": 83,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SSC Napoli",
+        "Serie A",
+        42,
+        1,
+        6,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "SSC Napoli",
+        "Serie A",
+        47,
+        5,
+        6,
+        7.44
+      ],
+      [
+        -2,
+        "2023/24",
+        "SSC Napoli",
+        "Serie A",
+        47,
+        2,
+        8,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "SSC Napoli",
+        "Serie A",
+        39,
+        3,
+        3,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "SSC Napoli",
+        "Serie A",
+        37,
+        2,
+        5,
+        7.2
+      ]
+    ]
+  },
+  "ita_nap:Mathías Olivera": {
+    "h": 184,
+    "w": 78,
+    "f": "L",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ita_nap:Leonardo Spinazzola": {
+    "h": 186,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Complete Wing-Back"
+    ]
+  },
+  "ita_nap:Pasquale Mazzocchi": {
+    "h": 181,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ita_nap:Stanislav Lobotka": {
+    "h": 170,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Regista",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SSC Napoli",
+        "Serie A",
+        26,
+        1,
+        0,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "SSC Napoli",
+        "Serie A",
+        49,
+        1,
+        1,
+        7.44
+      ],
+      [
+        -2,
+        "2023/24",
+        "SSC Napoli",
+        "Serie A",
+        49,
+        0,
+        1,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "SSC Napoli",
+        "Serie A",
+        34,
+        0,
+        2,
+        7.32
+      ],
+      [
+        0,
+        "2025/26",
+        "SSC Napoli",
+        "Serie A",
+        36,
+        1,
+        3,
+        7.28
+      ]
+    ]
+  },
+  "ita_nap:André-Frank Zambo Anguissa": {
+    "h": 184,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SSC Napoli",
+        "Serie A",
+        30,
+        0,
+        2,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "SSC Napoli",
+        "Serie A",
+        45,
+        4,
+        8,
+        7.4
+      ],
+      [
+        -2,
+        "2023/24",
+        "SSC Napoli",
+        "Serie A",
+        41,
+        1,
+        3,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "SSC Napoli",
+        "Serie A",
+        36,
+        6,
+        5,
+        7.34
+      ],
+      [
+        0,
+        "2025/26",
+        "SSC Napoli",
+        "Serie A",
+        34,
+        4,
+        4,
+        7.24
+      ]
+    ]
+  },
+  "ita_nap:Billy Gilmour": {
+    "h": 170,
+    "w": 60,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista"
+    ]
+  },
+  "ita_nap:Philip Billing": {
+    "h": 193,
+    "w": 83,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ita_nap:Matteo Politano": {
+    "h": 171,
+    "w": 67,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "ita_nap:David Neres": {
+    "h": 175,
+    "w": 66,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ita_nap:Giacomo Raspadori": {
+    "h": 172,
+    "w": 69,
+    "f": "E",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "False Nine",
+      "Shadow Striker"
+    ]
+  },
+  "ita_nap:Rasmus Højlund": {
+    "h": 191,
+    "w": 79,
+    "f": "L",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward",
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Sturm Graz",
+        "Bundesliga AT",
+        21,
+        12,
+        4,
+        7.24
+      ],
+      [
+        -3,
+        "2022/23",
+        "Atalanta BC",
+        "Serie A",
+        34,
+        10,
+        4,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        43,
+        16,
+        2,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        46,
+        9,
+        4,
+        6.92
+      ],
+      [
+        0,
+        "2025/26",
+        "SSC Napoli",
+        "Serie A",
+        36,
+        16,
+        4,
+        7.28
+      ]
+    ]
+  },
+  "ita_rom:Mile Svilar": {
+    "h": 189,
+    "w": 78,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ita_rom:Gianluca Mancini": {
+    "h": 190,
+    "w": 77,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ita_rom:Evan Ndicka": {
+    "h": 192,
+    "w": 82,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ita_rom:Manu Koné": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ita_rom:Donyell Malen": {
+    "h": 179,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "ST",
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ita_rom:Lorenzo Pellegrini": {
+    "h": 186,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala",
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AS Roma",
+        "Serie A",
+        41,
+        14,
+        8,
+        7.44
+      ],
+      [
+        -3,
+        "2022/23",
+        "AS Roma",
+        "Serie A",
+        48,
+        8,
+        9,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "AS Roma",
+        "Serie A",
+        41,
+        10,
+        5,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "AS Roma",
+        "Serie A",
+        34,
+        3,
+        3,
+        6.98
+      ]
+    ]
+  },
+  "ita_rom:Santiago Castro": {
+    "h": 179,
+    "w": 76,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ita_rom:Angeliño": {
+    "h": 171,
+    "w": 69,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ita_ata:Éderson": {
+    "h": 183,
+    "w": 82,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "US Salernitana",
+        "Serie A",
+        15,
+        2,
+        1,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Atalanta BC",
+        "Serie A",
+        37,
+        1,
+        1,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "Atalanta BC",
+        "Serie A",
+        53,
+        7,
+        1,
+        7.46
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atalanta BC",
+        "Serie A",
+        49,
+        5,
+        2,
+        7.44
+      ]
+    ]
+  },
+  "ita_ata:Marco Carnesecchi": {
+    "h": 191,
+    "w": 84,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ita_ata:Charles De Ketelaere": {
+    "h": 192,
+    "w": 79,
+    "f": "L",
+    "sec": [
+      "ST",
+      "RW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Deep-Lying Forward",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Club Brugge",
+        "Pro League",
+        49,
+        18,
+        10,
+        7.46
+      ],
+      [
+        -3,
+        "2022/23",
+        "AC Milan",
+        "Serie A",
+        40,
+        0,
+        1,
+        6.54
+      ],
+      [
+        -2,
+        "2023/24",
+        "Atalanta BC",
+        "Serie A",
+        50,
+        14,
+        11,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atalanta BC",
+        "Serie A",
+        50,
+        13,
+        13,
+        7.44
+      ]
+    ]
+  },
+  "ita_ata:Mateo Retegui": {
+    "h": 186,
+    "w": 81,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Poacher",
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "CA Tigre",
+        "Liga Argentina",
+        27,
+        19,
+        2,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "CA Tigre",
+        "Liga Argentina",
+        21,
+        11,
+        1,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Genoa CFC",
+        "Serie A",
+        31,
+        9,
+        3,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atalanta BC",
+        "Serie A",
+        49,
+        28,
+        9,
+        7.58
+      ]
+    ]
+  },
+  "ita_ata:Giorgio Scalvini": {
+    "h": 194,
+    "w": 82,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ita_ata:Isak Hien": {
+    "h": 191,
+    "w": 88,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ita_ata:Odilon Kossounou": {
+    "h": 191,
+    "w": 84,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "ita_ata:Raoul Bellanova": {
+    "h": 188,
+    "w": 82,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Complete Wing-Back"
+    ]
+  },
+  "ita_gen:Morten Frendrup": {
+    "h": 178,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Genoa CFC",
+        "Serie A",
+        10,
+        0,
+        0,
+        6.88
+      ],
+      [
+        -3,
+        "2022/23",
+        "Genoa CFC",
+        "Serie B",
+        40,
+        2,
+        2,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Genoa CFC",
+        "Serie A",
+        39,
+        2,
+        6,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "Genoa CFC",
+        "Serie A",
+        37,
+        2,
+        1,
+        7.26
+      ]
+    ]
+  },
+  "ita_gen:Andrea Pinamonti": {
+    "h": 185,
+    "w": 77,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ita_gen:Fabio Miretti": {
+    "h": 180,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "ita_gen:Ruslan Malinovskyi": {
+    "h": 181,
+    "w": 79,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ]
+  },
+  "ita_gen:Aarón Martín": {
+    "h": 180,
+    "w": 71,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ita_par:Adrián Bernabé": {
+    "h": 170,
+    "w": 66,
+    "f": "L",
+    "sec": [
+      "AM",
+      "DM"
+    ],
+    "r": "Regista",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "ita_par:Dennis Man": {
+    "h": 183,
+    "w": 73,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Parma Calcio",
+        "Serie B",
+        27,
+        3,
+        2,
+        6.92
+      ],
+      [
+        -3,
+        "2022/23",
+        "Parma Calcio",
+        "Serie B",
+        32,
+        6,
+        2,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "Parma Calcio",
+        "Serie B",
+        35,
+        13,
+        7,
+        7.52
+      ],
+      [
+        -1,
+        "2024/25",
+        "Parma Calcio",
+        "Serie A",
+        34,
+        4,
+        5,
+        7.08
+      ]
+    ]
+  },
+  "ita_par:Ange-Yoan Bonny": {
+    "h": 189,
+    "w": 86,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Deep-Lying Forward"
+    ]
+  },
+  "ita_par:Enrico Delprato": {
+    "h": 184,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "ita_par:Mandela Keita": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "ita_cag:Roberto Piccoli": {
+    "h": 190,
+    "w": 82,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "ita_cag:Sebastiano Luperto": {
+    "h": 191,
+    "w": 84,
+    "f": "L",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ita_cag:Răzvan Marin": {
+    "h": 178,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "ita_cag:Nadir Zortea": {
+    "h": 182,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "ita_cag:Zito Luvumbo": {
+    "h": 171,
+    "w": 69,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "ita_lec:Nikola Krstović": {
+    "h": 185,
+    "w": 82,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Target Forward"
+    ]
+  },
+  "ita_lec:Antonino Gallo": {
+    "h": 181,
+    "w": 74,
+    "f": "L",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ita_lec:Kialonda Gaspar": {
+    "h": 193,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ita_lec:Ylber Ramadani": {
+    "h": 185,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ita_lec:Lassana Coulibaly": {
+    "h": 183,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ita_mon:Matteo Pessina": {
+    "h": 187,
+    "w": 78,
+    "f": "L",
+    "sec": [
+      "AM",
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ita_mon:Dany Mota": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ita_mon:Georgios Kyriakopoulos": {
+    "h": 178,
+    "w": 72,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ita_mon:Stefano Sensi": {
+    "h": 168,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Regista",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "ita_mon:Kacper Urbański": {
+    "h": 183,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "ita_ven:Hans Nicolussi Caviglia": {
+    "h": 184,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista"
+    ]
+  },
+  "ita_ven:Gianluca Busio": {
+    "h": 170,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "ita_ven:Gaetano Oristanio": {
+    "h": 174,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Trequartista"
+    ]
+  },
+  "ita_ven:Fali Candé": {
+    "h": 184,
+    "w": 76,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Wide Centre-Back",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ita_ven:Alessio Zerbin": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "ita_sas:Domenico Berardi": {
+    "h": 183,
+    "w": 72,
+    "f": "L",
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "US Sassuolo",
+        "Serie A",
+        17,
+        9,
+        3,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "US Sassuolo",
+        "Serie B",
+        29,
+        8,
+        13,
+        7.64
+      ],
+      [
+        0,
+        "2025/26",
+        "US Sassuolo",
+        "Serie B",
+        30,
+        11,
+        10,
+        7.56
+      ]
+    ]
+  },
+  "ita_sas:Armand Laurienté": {
+    "h": 171,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "US Sassuolo",
+        "Serie A",
+        37,
+        5,
+        4,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "US Sassuolo",
+        "Serie B",
+        34,
+        15,
+        6,
+        7.48
+      ],
+      [
+        0,
+        "2025/26",
+        "US Sassuolo",
+        "Serie B",
+        32,
+        12,
+        7,
+        7.42
+      ]
+    ]
+  },
+  "ita_sas:Kristian Thorstvedt": {
+    "h": 189,
+    "w": 80,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ita_sas:Josh Doig": {
+    "h": 185,
+    "w": 76,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ita_sas:Tarik Muharemović": {
+    "h": 187,
+    "w": 81,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ita_fro:Giuseppe Ambrosino": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "False Nine"
+    ]
+  },
+  "ita_ata:Berat Djimsiti": {
+    "h": 190,
+    "w": 85,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ita_ata:Sead Kolašinac": {
+    "h": 184,
+    "w": 79,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ita_ata:Mario Pašalić": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "ita_ata:Lazar Samardžić": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "ita_ata:Gianluca Gaetano": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "ita_ata:Gianluca Scamacca": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "ita_rom:Marten de Roon": {
+    "h": 184,
+    "w": 79,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "ita_rom:Bryan Cristante": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "ita_rom:Matías Soulé": {
+    "h": 174,
+    "w": 69,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "LW",
+      "AM"
+    ]
+  },
+  "ita_laz:Nicolò Rovella": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "ita_laz:Matteo Guendouzi": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "ita_laz:Mattia Zaccagni": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "sec": [
+      "AM"
+    ]
+  },
+  "ita_laz:Gustav Isaksen": {
+    "h": 178,
+    "w": 73,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "LW",
+      "AM"
+    ]
+  },
+  "ita_laz:Boulaye Dia": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "ita_laz:Valentín Castellanos": {
+    "h": 187,
+    "w": 82,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "ita_fio:Luca Ranieri": {
+    "h": 184,
+    "w": 79,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ita_fio:Nicolò Fagioli": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "ita_fio:Yacine Adli": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "ita_fio:Marco Brescianini": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "ita_fio:Albert Guðmundsson": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "ita_fio:Moise Kean": {
+    "h": 183,
+    "w": 79,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "ita_bol:Remo Freuler": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "ita_bol:Lewis Ferguson": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "ita_bol:Riccardo Orsolini": {
+    "h": 175,
+    "w": 70,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "LW",
+      "AM"
+    ]
+  },
+  "ita_bol:Dan Ndoye": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "RW",
+      "AM"
+    ]
+  },
+  "ita_tor:Samuele Ricci": {
+    "h": 182,
+    "w": 77,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "ita_tor:Ivan Ilić": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "ita_tor:Nikola Vlašić": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "ita_tor:Eljif Elmas": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "ita_udi:Lorenzo Lucca": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "ita_com:Maxence Caqueret": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "ita_com:Nico Paz": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "ita_com:Assane Diao": {
+    "h": 177,
+    "w": 72,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "LW",
+      "AM"
+    ]
+  },
+  "ita_par:Giovanni Leoni": {
+    "h": 188,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  }
+}

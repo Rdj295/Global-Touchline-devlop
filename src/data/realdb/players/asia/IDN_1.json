@@ -1,0 +1,3166 @@
+[
+  {
+    "clubId": "idn_psb",
+    "clubName": "Persib Bandung",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Teja Paku Alam",
+        "GK",
+        32,
+        "Indonesia",
+        66,
+        66,
+        0.3,
+        14
+      ],
+      [
+        "Kevin Ray Mendoza",
+        "GK",
+        32,
+        "Philippines",
+        67,
+        67,
+        0.45,
+        1
+      ],
+      [
+        "Nick Kuipers",
+        "CB",
+        34,
+        "Netherlands",
+        68,
+        68,
+        0.4,
+        2
+      ],
+      [
+        "Gabriel Mutombo",
+        "CB",
+        30,
+        "France",
+        68,
+        69,
+        0.45,
+        3
+      ],
+      [
+        "Gustavo Franca",
+        "CB",
+        30,
+        "Brazil",
+        67,
+        68,
+        0.4,
+        4
+      ],
+      [
+        "Kakang Rudianto",
+        "CB",
+        23,
+        "Indonesia",
+        63,
+        72,
+        0.25,
+        5
+      ],
+      [
+        "Henhen Herdiana",
+        "RB",
+        31,
+        "Indonesia",
+        63,
+        63,
+        0.2,
+        12
+      ],
+      [
+        "Edo Febriansah",
+        "LB",
+        29,
+        "Indonesia",
+        65,
+        67,
+        0.32,
+        97
+      ],
+      [
+        "Rezaldi Hehanussa",
+        "LB",
+        31,
+        "Indonesia",
+        63,
+        63,
+        0.2,
+        56
+      ],
+      [
+        "Thom Haye",
+        "DM",
+        31,
+        "Indonesia",
+        75,
+        75,
+        1.5,
+        19
+      ],
+      [
+        "Marc Klok",
+        "CM",
+        33,
+        "Indonesia",
+        69,
+        69,
+        0.5,
+        23
+      ],
+      [
+        "Dedi Kusnandar",
+        "DM",
+        35,
+        "Indonesia",
+        63,
+        63,
+        0.15,
+        11
+      ],
+      [
+        "Robi Darwis",
+        "CM",
+        23,
+        "Indonesia",
+        62,
+        71,
+        0.22,
+        6
+      ],
+      [
+        "Beckham Putra",
+        "AM",
+        25,
+        "Indonesia",
+        67,
+        73,
+        0.55,
+        7
+      ],
+      [
+        "Tyronne del Pino",
+        "AM",
+        35,
+        "Spain",
+        68,
+        68,
+        0.35,
+        10
+      ],
+      [
+        "Ciro Alves",
+        "RW",
+        37,
+        "Brazil",
+        68,
+        68,
+        0.35,
+        77
+      ],
+      [
+        "Ragnar Oratmangoen",
+        "LW",
+        28,
+        "Indonesia",
+        70,
+        72,
+        0.85,
+        17
+      ],
+      [
+        "Uilliam Barros",
+        "ST",
+        32,
+        "Brazil",
+        68,
+        68,
+        0.45,
+        9
+      ],
+      [
+        "Dimas Drajad",
+        "ST",
+        29,
+        "Indonesia",
+        66,
+        68,
+        0.35,
+        21
+      ],
+      [
+        "David da Silva",
+        "ST",
+        37,
+        "Brazil",
+        69,
+        69,
+        0.35,
+        24
+      ],
+      [
+        "Sandy Walsh",
+        "RB",
+        31,
+        "Indonesia",
+        70,
+        70,
+        0.9,
+        5
+      ],
+      [
+        "Eliano Reijnders",
+        "RB",
+        26,
+        "Indonesia",
+        69,
+        73,
+        0.9,
+        8
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_prj",
+    "clubName": "Persija Jakarta",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Andritany Ardhiyasa",
+        "GK",
+        35,
+        "Indonesia",
+        65,
+        65,
+        0.25,
+        26
+      ],
+      [
+        "Carlos Eduardo",
+        "GK",
+        34,
+        "Brazil",
+        65,
+        65,
+        0.22,
+        1
+      ],
+      [
+        "Rizky Ridho",
+        "CB",
+        25,
+        "Indonesia",
+        71,
+        76,
+        0.85,
+        5
+      ],
+      [
+        "Ondřej Kúdela",
+        "CB",
+        39,
+        "Czechia",
+        64,
+        64,
+        0.15,
+        17
+      ],
+      [
+        "Muhammad Ferarri",
+        "CB",
+        23,
+        "Indonesia",
+        66,
+        74,
+        0.4,
+        41
+      ],
+      [
+        "Hansamu Yama",
+        "CB",
+        31,
+        "Indonesia",
+        63,
+        63,
+        0.18,
+        23
+      ],
+      [
+        "Rio Fahmi",
+        "RB",
+        25,
+        "Indonesia",
+        65,
+        71,
+        0.32,
+        2
+      ],
+      [
+        "Pratama Arhan",
+        "LB",
+        25,
+        "Indonesia",
+        68,
+        73,
+        0.55,
+        12
+      ],
+      [
+        "Firza Andika",
+        "LB",
+        27,
+        "Indonesia",
+        64,
+        66,
+        0.25,
+        11
+      ],
+      [
+        "Maciej Gajos",
+        "CM",
+        35,
+        "Poland",
+        67,
+        67,
+        0.3,
+        10
+      ],
+      [
+        "Ramón Bueno",
+        "DM",
+        31,
+        "Spain",
+        66,
+        66,
+        0.32,
+        6
+      ],
+      [
+        "Rayhan Hannan",
+        "CM",
+        22,
+        "Indonesia",
+        62,
+        72,
+        0.22,
+        58
+      ],
+      [
+        "Marselino Ferdinan",
+        "AM",
+        22,
+        "Indonesia",
+        70,
+        78,
+        0.9,
+        7
+      ],
+      [
+        "Ryo Matsumura",
+        "AM",
+        32,
+        "Japan",
+        68,
+        68,
+        0.4,
+        8
+      ],
+      [
+        "Witan Sulaeman",
+        "RW",
+        25,
+        "Indonesia",
+        66,
+        72,
+        0.4,
+        78
+      ],
+      [
+        "Riko Simanjuntak",
+        "RW",
+        34,
+        "Indonesia",
+        64,
+        64,
+        0.18,
+        25
+      ],
+      [
+        "Gustavo Almeida",
+        "ST",
+        30,
+        "Brazil",
+        69,
+        70,
+        0.5,
+        70
+      ],
+      [
+        "Marko Šimić",
+        "ST",
+        38,
+        "Croatia",
+        64,
+        64,
+        0.15,
+        9
+      ],
+      [
+        "Shayne Pattynama",
+        "LB",
+        28,
+        "Indonesia",
+        68,
+        70,
+        0.65,
+        20
+      ],
+      [
+        "Ivan Mamut",
+        "ST",
+        29,
+        "Croatia",
+        66,
+        67,
+        0.45,
+        99
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_dwa",
+    "clubName": "Dewa United FC",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Sonny Stevens",
+        "GK",
+        34,
+        "Netherlands",
+        67,
+        67,
+        0.32,
+        92
+      ],
+      [
+        "Muhammad Natshir",
+        "GK",
+        33,
+        "Indonesia",
+        62,
+        62,
+        0.15,
+        1
+      ],
+      [
+        "Angelo Meneses",
+        "CB",
+        33,
+        "Portugal",
+        66,
+        66,
+        0.3,
+        4
+      ],
+      [
+        "Risto Mitrevski",
+        "CB",
+        35,
+        "North Macedonia",
+        66,
+        66,
+        0.28,
+        5
+      ],
+      [
+        "Brian Fatari",
+        "CB",
+        27,
+        "Indonesia",
+        62,
+        66,
+        0.2,
+        24
+      ],
+      [
+        "Altalariq Ballah",
+        "LB",
+        26,
+        "Indonesia",
+        62,
+        67,
+        0.2,
+        37
+      ],
+      [
+        "Reva Adi Utama",
+        "LB",
+        30,
+        "Indonesia",
+        63,
+        64,
+        0.22,
+        3
+      ],
+      [
+        "Adityaswara",
+        "RB",
+        24,
+        "Indonesia",
+        60,
+        66,
+        0.15,
+        2
+      ],
+      [
+        "Ivar Jenner",
+        "CM",
+        22,
+        "Indonesia",
+        71,
+        79,
+        1.1,
+        6
+      ],
+      [
+        "Hugo Gomes",
+        "CM",
+        31,
+        "Brazil",
+        69,
+        69,
+        0.55,
+        28
+      ],
+      [
+        "Alexis Messidoro",
+        "AM",
+        29,
+        "Argentina",
+        70,
+        71,
+        0.65,
+        10
+      ],
+      [
+        "Ricky Kambuaya",
+        "CM",
+        30,
+        "Indonesia",
+        67,
+        67,
+        0.38,
+        19
+      ],
+      [
+        "Theo Numberi",
+        "DM",
+        25,
+        "Indonesia",
+        61,
+        67,
+        0.18,
+        16
+      ],
+      [
+        "Egy Maulana Vikri",
+        "RW",
+        26,
+        "Indonesia",
+        69,
+        73,
+        0.58,
+        7
+      ],
+      [
+        "Taisei Marukawa",
+        "LW",
+        29,
+        "Japan",
+        69,
+        70,
+        0.52,
+        11
+      ],
+      [
+        "Feby Eka Putra",
+        "LW",
+        27,
+        "Indonesia",
+        62,
+        65,
+        0.18,
+        22
+      ],
+      [
+        "Alex Martins",
+        "ST",
+        33,
+        "Brazil",
+        70,
+        70,
+        0.55,
+        39
+      ],
+      [
+        "Septian Bagaskara",
+        "ST",
+        29,
+        "Indonesia",
+        63,
+        65,
+        0.22,
+        20
+      ],
+      [
+        "Rafael Struick",
+        "ST",
+        23,
+        "Indonesia",
+        66,
+        74,
+        0.55,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_prs",
+    "clubName": "Persebaya Surabaya",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Ernando Ari",
+        "GK",
+        24,
+        "Indonesia",
+        68,
+        74,
+        0.55,
+        21
+      ],
+      [
+        "Andhika Ramadhani",
+        "GK",
+        28,
+        "Indonesia",
+        61,
+        64,
+        0.15,
+        52
+      ],
+      [
+        "Slavko Damjanović",
+        "CB",
+        34,
+        "Montenegro",
+        65,
+        65,
+        0.25,
+        4
+      ],
+      [
+        "Kadek Raditya",
+        "CB",
+        27,
+        "Indonesia",
+        63,
+        66,
+        0.22,
+        2
+      ],
+      [
+        "Riswan Lauhin",
+        "CB",
+        28,
+        "Indonesia",
+        60,
+        62,
+        0.15,
+        44
+      ],
+      [
+        "Arif Catur",
+        "RB",
+        27,
+        "Indonesia",
+        62,
+        65,
+        0.18,
+        3
+      ],
+      [
+        "Mikael Tata",
+        "LB",
+        22,
+        "Indonesia",
+        61,
+        70,
+        0.2,
+        25
+      ],
+      [
+        "Alfan Suaib",
+        "RW",
+        22,
+        "Indonesia",
+        59,
+        68,
+        0.12,
+        22
+      ],
+      [
+        "Mohammed Rashid",
+        "DM",
+        31,
+        "Palestine",
+        67,
+        67,
+        0.4,
+        74
+      ],
+      [
+        "Gilson Costa",
+        "DM",
+        30,
+        "Portugal",
+        65,
+        66,
+        0.3,
+        6
+      ],
+      [
+        "Francisco Rivera",
+        "AM",
+        32,
+        "Mexico",
+        69,
+        69,
+        0.5,
+        7
+      ],
+      [
+        "Toni Firmansyah",
+        "CM",
+        21,
+        "Indonesia",
+        61,
+        72,
+        0.22,
+        68
+      ],
+      [
+        "Andre Oktaviansyah",
+        "CM",
+        24,
+        "Indonesia",
+        61,
+        67,
+        0.18,
+        8
+      ],
+      [
+        "Bruno Moreira",
+        "LW",
+        27,
+        "Brazil",
+        69,
+        70,
+        0.55,
+        10
+      ],
+      [
+        "Saddil Ramdani",
+        "RW",
+        27,
+        "Indonesia",
+        68,
+        71,
+        0.5,
+        11
+      ],
+      [
+        "Malik Risaldi",
+        "RW",
+        30,
+        "Indonesia",
+        65,
+        65,
+        0.3,
+        18
+      ],
+      [
+        "Kasim Botan",
+        "RW",
+        29,
+        "Indonesia",
+        61,
+        62,
+        0.16,
+        77
+      ],
+      [
+        "Flávio Silva",
+        "ST",
+        30,
+        "Portugal",
+        67,
+        68,
+        0.42,
+        17
+      ],
+      [
+        "Rachmat Irianto",
+        "DM",
+        27,
+        "Indonesia",
+        64,
+        67,
+        0,
+        53
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_brn",
+    "clubName": "Borneo FC Samarinda",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Nadeo Argawinata",
+        "GK",
+        29,
+        "Indonesia",
+        67,
+        68,
+        0.4,
+        25
+      ],
+      [
+        "Angga Saputro",
+        "GK",
+        33,
+        "Indonesia",
+        60,
+        60,
+        0.12,
+        1
+      ],
+      [
+        "Christophe Nduwarugira",
+        "CB",
+        32,
+        "Burundi",
+        66,
+        66,
+        0.3,
+        5
+      ],
+      [
+        "Gabriel Furtado",
+        "CB",
+        27,
+        "Brazil",
+        66,
+        69,
+        0.35,
+        4
+      ],
+      [
+        "Komang Teguh",
+        "CB",
+        24,
+        "Indonesia",
+        63,
+        71,
+        0.25,
+        16
+      ],
+      [
+        "Fajar Fathur Rahman",
+        "RB",
+        24,
+        "Indonesia",
+        65,
+        72,
+        0.35,
+        56
+      ],
+      [
+        "Leo Guntara",
+        "LB",
+        32,
+        "Indonesia",
+        62,
+        62,
+        0.18,
+        15
+      ],
+      [
+        "Dika Kuswardani",
+        "RB",
+        23,
+        "Indonesia",
+        59,
+        66,
+        0.14,
+        2
+      ],
+      [
+        "Kei Hirose",
+        "DM",
+        31,
+        "Japan",
+        66,
+        66,
+        0.32,
+        8
+      ],
+      [
+        "Rivaldo Pakpahan",
+        "DM",
+        23,
+        "Indonesia",
+        61,
+        70,
+        0.2,
+        6
+      ],
+      [
+        "Hendro Siswanto",
+        "DM",
+        36,
+        "Indonesia",
+        61,
+        61,
+        0.1,
+        12
+      ],
+      [
+        "Berguinho",
+        "AM",
+        29,
+        "Brazil",
+        67,
+        68,
+        0.4,
+        97
+      ],
+      [
+        "Juan Felipe Villa",
+        "CM",
+        27,
+        "Colombia",
+        68,
+        70,
+        0.55,
+        10
+      ],
+      [
+        "Stefano Lilipaly",
+        "LW",
+        36,
+        "Indonesia",
+        67,
+        67,
+        0.25,
+        14
+      ],
+      [
+        "Amar Brkic",
+        "LW",
+        19,
+        "Indonesia",
+        63,
+        75,
+        0.35,
+        17
+      ],
+      [
+        "Mariano Peralta",
+        "RW",
+        28,
+        "Argentina",
+        67,
+        69,
+        0.42,
+        23
+      ],
+      [
+        "Terens Puhiri",
+        "RW",
+        30,
+        "Indonesia",
+        63,
+        64,
+        0.2,
+        28
+      ],
+      [
+        "Daniel Mikolajewski",
+        "ST",
+        20,
+        "Poland",
+        64,
+        76,
+        0.4,
+        9
+      ],
+      [
+        "Rei Okada",
+        "CM",
+        27,
+        "Japan",
+        65,
+        67,
+        0.35,
+        8
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_blu",
+    "clubName": "Bali United FC",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Adilson Maringá",
+        "GK",
+        36,
+        "Brazil",
+        66,
+        66,
+        0.25,
+        1
+      ],
+      [
+        "Fitrul Dwi Rustapa",
+        "GK",
+        31,
+        "Indonesia",
+        60,
+        61,
+        0.14,
+        21
+      ],
+      [
+        "Elias Dolah",
+        "CB",
+        33,
+        "Thailand",
+        66,
+        66,
+        0.32,
+        4
+      ],
+      [
+        "Kadek Arel",
+        "CB",
+        21,
+        "Indonesia",
+        64,
+        75,
+        0.35,
+        44
+      ],
+      [
+        "Bagas Adi Nugroho",
+        "CB",
+        29,
+        "Indonesia",
+        62,
+        64,
+        0.18,
+        2
+      ],
+      [
+        "Andhika Wijaya",
+        "RB",
+        30,
+        "Indonesia",
+        63,
+        64,
+        0.2,
+        33
+      ],
+      [
+        "Ricky Fajrin",
+        "LB",
+        31,
+        "Indonesia",
+        65,
+        65,
+        0.28,
+        24
+      ],
+      [
+        "Yabes Roni",
+        "RW",
+        31,
+        "Indonesia",
+        61,
+        61,
+        0.15,
+        11
+      ],
+      [
+        "Brandon Wilson",
+        "DM",
+        29,
+        "Australia",
+        66,
+        67,
+        0.32,
+        6
+      ],
+      [
+        "Kadek Agung",
+        "CM",
+        28,
+        "Indonesia",
+        64,
+        66,
+        0.25,
+        18
+      ],
+      [
+        "Kenzo Nambu",
+        "AM",
+        34,
+        "Japan",
+        64,
+        64,
+        0.2,
+        39
+      ],
+      [
+        "Mitsuru Maruoka",
+        "CM",
+        30,
+        "Japan",
+        66,
+        67,
+        0.32,
+        8
+      ],
+      [
+        "Made Tito",
+        "CM",
+        23,
+        "Indonesia",
+        61,
+        70,
+        0.2,
+        55
+      ],
+      [
+        "Privat Mbarga",
+        "RW",
+        34,
+        "Cambodia",
+        67,
+        67,
+        0.3,
+        37
+      ],
+      [
+        "Irfan Jaya",
+        "LW",
+        30,
+        "Indonesia",
+        64,
+        64,
+        0.22,
+        41
+      ],
+      [
+        "Rahmat Arjuna",
+        "LW",
+        22,
+        "Indonesia",
+        61,
+        70,
+        0.2,
+        47
+      ],
+      [
+        "Alexander Jeremejeff",
+        "ST",
+        33,
+        "Sweden",
+        69,
+        69,
+        0.55,
+        9
+      ],
+      [
+        "Everton Nascimento",
+        "ST",
+        33,
+        "Brazil",
+        65,
+        65,
+        0.25,
+        99
+      ],
+      [
+        "Marko Dugandžić",
+        "ST",
+        32,
+        "Croatia",
+        67,
+        67,
+        0.5,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_psm",
+    "clubName": "PSM Makassar",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Hilman Syah",
+        "GK",
+        29,
+        "Indonesia",
+        62,
+        65,
+        0.18,
+        97
+      ],
+      [
+        "Reza Arya Pratama",
+        "GK",
+        26,
+        "Indonesia",
+        64,
+        69,
+        0.25,
+        30
+      ],
+      [
+        "Yuran Fernandes",
+        "CB",
+        32,
+        "Cape Verde",
+        68,
+        68,
+        0.45,
+        4
+      ],
+      [
+        "Aloísio Neto",
+        "CB",
+        29,
+        "Brazil",
+        65,
+        67,
+        0.32,
+        2
+      ],
+      [
+        "Daffa Salman",
+        "CB",
+        24,
+        "Indonesia",
+        61,
+        68,
+        0.18,
+        68
+      ],
+      [
+        "Syahrul Lasinari",
+        "RB",
+        27,
+        "Indonesia",
+        62,
+        65,
+        0.18,
+        13
+      ],
+      [
+        "Victor Luiz",
+        "LB",
+        29,
+        "Brazil",
+        66,
+        67,
+        0.35,
+        22
+      ],
+      [
+        "Rizky Eka Pratama",
+        "LB",
+        27,
+        "Indonesia",
+        62,
+        64,
+        0.18,
+        24
+      ],
+      [
+        "Akbar Tanjung",
+        "DM",
+        33,
+        "Indonesia",
+        63,
+        63,
+        0.18,
+        45
+      ],
+      [
+        "Latyr Fall",
+        "DM",
+        32,
+        "Senegal",
+        64,
+        64,
+        0.25,
+        19
+      ],
+      [
+        "Ananda Raehan",
+        "CM",
+        23,
+        "Indonesia",
+        63,
+        72,
+        0.25,
+        8
+      ],
+      [
+        "Daisuke Sakai",
+        "AM",
+        29,
+        "Japan",
+        66,
+        67,
+        0.32,
+        10
+      ],
+      [
+        "Rasyid Bakri",
+        "CM",
+        35,
+        "Indonesia",
+        60,
+        60,
+        0.1,
+        17
+      ],
+      [
+        "Victor Dethan",
+        "RW",
+        22,
+        "Indonesia",
+        62,
+        72,
+        0.25,
+        7
+      ],
+      [
+        "Abdul Rahman",
+        "LW",
+        24,
+        "Indonesia",
+        60,
+        67,
+        0.16,
+        81
+      ],
+      [
+        "Ricky Pratama",
+        "LW",
+        23,
+        "Indonesia",
+        61,
+        69,
+        0.18,
+        15
+      ],
+      [
+        "Nermin Haljeta",
+        "ST",
+        29,
+        "Slovenia",
+        67,
+        68,
+        0.42,
+        99
+      ],
+      [
+        "Adilson Silva",
+        "ST",
+        29,
+        "Portugal",
+        64,
+        66,
+        0.25,
+        20
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_are",
+    "clubName": "Arema FC",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Lucas Frigeri",
+        "GK",
+        37,
+        "Brazil",
+        64,
+        64,
+        0.18,
+        31
+      ],
+      [
+        "Dicki Agung",
+        "GK",
+        28,
+        "Indonesia",
+        59,
+        62,
+        0.12,
+        95
+      ],
+      [
+        "Thales Lira",
+        "CB",
+        33,
+        "Brazil",
+        65,
+        65,
+        0.28,
+        5
+      ],
+      [
+        "Choi Bo-kyung",
+        "CB",
+        38,
+        "South Korea",
+        63,
+        63,
+        0.15,
+        2
+      ],
+      [
+        "Syaeful Anwar",
+        "CB",
+        31,
+        "Indonesia",
+        60,
+        60,
+        0.12,
+        4
+      ],
+      [
+        "Achmad Maulana",
+        "RB",
+        23,
+        "Indonesia",
+        63,
+        71,
+        0.25,
+        19
+      ],
+      [
+        "Johan Alfarizi",
+        "LB",
+        36,
+        "Indonesia",
+        62,
+        62,
+        0.15,
+        87
+      ],
+      [
+        "Iksan Lestaluhu",
+        "LB",
+        27,
+        "Indonesia",
+        60,
+        63,
+        0.15,
+        72
+      ],
+      [
+        "Pablo Oliveira",
+        "DM",
+        31,
+        "Brazil",
+        65,
+        65,
+        0.28,
+        32
+      ],
+      [
+        "Julián Guevara",
+        "DM",
+        34,
+        "Colombia",
+        64,
+        64,
+        0.22,
+        6
+      ],
+      [
+        "Arkhan Fikri",
+        "CM",
+        22,
+        "Indonesia",
+        65,
+        75,
+        0.42,
+        8
+      ],
+      [
+        "Muhammad Rafli",
+        "AM",
+        28,
+        "Indonesia",
+        62,
+        64,
+        0.18,
+        10
+      ],
+      [
+        "Dendi Santoso",
+        "RW",
+        36,
+        "Indonesia",
+        60,
+        60,
+        0.1,
+        41
+      ],
+      [
+        "Wiliam Marcílio",
+        "AM",
+        30,
+        "Brazil",
+        67,
+        68,
+        0.4,
+        15
+      ],
+      [
+        "Dedik Setiawan",
+        "RW",
+        32,
+        "Indonesia",
+        62,
+        62,
+        0.18,
+        27
+      ],
+      [
+        "Salim Tuharea",
+        "LW",
+        25,
+        "Indonesia",
+        61,
+        67,
+        0.18,
+        30
+      ],
+      [
+        "Dalberto",
+        "ST",
+        32,
+        "Brazil",
+        68,
+        68,
+        0.45,
+        94
+      ],
+      [
+        "Charles Lokolingoy",
+        "ST",
+        29,
+        "Australia",
+        65,
+        66,
+        0.3,
+        11
+      ],
+      [
+        "Hanif Sjahbandi",
+        "DM",
+        29,
+        "Indonesia",
+        65,
+        67,
+        0.25,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_mlt",
+    "clubName": "Malut United FC",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Muhammad Fahri",
+        "GK",
+        26,
+        "Indonesia",
+        62,
+        67,
+        0.18,
+        96
+      ],
+      [
+        "Aldhila Ray Redondo",
+        "GK",
+        30,
+        "Indonesia",
+        59,
+        60,
+        0.12,
+        1
+      ],
+      [
+        "Safrudin Tahar",
+        "CB",
+        33,
+        "Indonesia",
+        61,
+        61,
+        0.15,
+        27
+      ],
+      [
+        "Wahyu Prasetyo",
+        "CB",
+        28,
+        "Indonesia",
+        64,
+        66,
+        0.25,
+        41
+      ],
+      [
+        "Cássio Scheid",
+        "CB",
+        32,
+        "Brazil",
+        64,
+        64,
+        0.24,
+        3
+      ],
+      [
+        "Chechu Meneses",
+        "CB",
+        31,
+        "Spain",
+        64,
+        64,
+        0.24,
+        18
+      ],
+      [
+        "Fredyan Wahyu",
+        "RB",
+        28,
+        "Indonesia",
+        62,
+        64,
+        0.18,
+        46
+      ],
+      [
+        "Yance Sayuri",
+        "LB",
+        29,
+        "Indonesia",
+        66,
+        67,
+        0.35,
+        23
+      ],
+      [
+        "Manahati Lestusen",
+        "DM",
+        33,
+        "Indonesia",
+        63,
+        63,
+        0.18,
+        16
+      ],
+      [
+        "Wbeymar Angulo",
+        "CM",
+        34,
+        "Armenia",
+        65,
+        65,
+        0.28,
+        8
+      ],
+      [
+        "Alwi Slamat",
+        "CM",
+        30,
+        "Indonesia",
+        61,
+        62,
+        0.16,
+        88
+      ],
+      [
+        "Adriano Castanheira",
+        "AM",
+        33,
+        "Portugal",
+        64,
+        64,
+        0.22,
+        10
+      ],
+      [
+        "Jonathan Bustos",
+        "AM",
+        32,
+        "Argentina",
+        65,
+        65,
+        0.26,
+        32
+      ],
+      [
+        "Yakob Sayuri",
+        "RW",
+        29,
+        "Indonesia",
+        67,
+        68,
+        0.42,
+        12
+      ],
+      [
+        "Frets Butuan",
+        "LW",
+        30,
+        "Indonesia",
+        63,
+        63,
+        0.2,
+        21
+      ],
+      [
+        "Sony Nordé",
+        "LW",
+        37,
+        "Haiti",
+        62,
+        62,
+        0.14,
+        19
+      ],
+      [
+        "Diego Martínez",
+        "ST",
+        30,
+        "Paraguay",
+        65,
+        66,
+        0.32,
+        9
+      ],
+      [
+        "Junior Brandão",
+        "ST",
+        31,
+        "Brazil",
+        64,
+        64,
+        0.24,
+        99
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_mdu",
+    "clubName": "Madura United FC",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Wagner Augusto",
+        "GK",
+        32,
+        "Brazil",
+        64,
+        64,
+        0.24,
+        98
+      ],
+      [
+        "Miswar Saputra",
+        "GK",
+        30,
+        "Indonesia",
+        60,
+        61,
+        0.14,
+        30
+      ],
+      [
+        "Pedro Monteiro",
+        "CB",
+        32,
+        "Portugal",
+        64,
+        64,
+        0.24,
+        4
+      ],
+      [
+        "Haudi Abdillah",
+        "CB",
+        33,
+        "Indonesia",
+        61,
+        61,
+        0.14,
+        5
+      ],
+      [
+        "Nurdiansyah",
+        "CB",
+        28,
+        "Indonesia",
+        60,
+        62,
+        0.14,
+        15
+      ],
+      [
+        "Koko Ari Araya",
+        "RB",
+        26,
+        "Indonesia",
+        62,
+        66,
+        0.18,
+        33
+      ],
+      [
+        "Frank Sokoy",
+        "LB",
+        29,
+        "Indonesia",
+        60,
+        61,
+        0.14,
+        24
+      ],
+      [
+        "Taufik Hidayat",
+        "RB",
+        33,
+        "Indonesia",
+        60,
+        60,
+        0.12,
+        22
+      ],
+      [
+        "Jordy Wehrmann",
+        "DM",
+        27,
+        "Netherlands",
+        66,
+        69,
+        0.35,
+        6
+      ],
+      [
+        "Ilhamsyah",
+        "DM",
+        27,
+        "Indonesia",
+        60,
+        63,
+        0.15,
+        68
+      ],
+      [
+        "Kerim Palić",
+        "CM",
+        29,
+        "Bosnia",
+        64,
+        65,
+        0.24,
+        8
+      ],
+      [
+        "Iran Júnior",
+        "AM",
+        31,
+        "Brazil",
+        66,
+        66,
+        0.32,
+        10
+      ],
+      [
+        "Riski Afrisal",
+        "LW",
+        20,
+        "Indonesia",
+        60,
+        70,
+        0.18,
+        77
+      ],
+      [
+        "Lulinha",
+        "LW",
+        36,
+        "Brazil",
+        66,
+        66,
+        0.24,
+        11
+      ],
+      [
+        "Hanis Saghara",
+        "RW",
+        27,
+        "Indonesia",
+        61,
+        64,
+        0.16,
+        19
+      ],
+      [
+        "Andi Irfan",
+        "RW",
+        25,
+        "Indonesia",
+        60,
+        65,
+        0.15,
+        17
+      ],
+      [
+        "Maxuel Silva",
+        "ST",
+        31,
+        "Brazil",
+        65,
+        65,
+        0.26,
+        9
+      ],
+      [
+        "Youssef Ezzejjari",
+        "ST",
+        33,
+        "Spain",
+        64,
+        64,
+        0.22,
+        99
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_pst",
+    "clubName": "Persita Tangerang",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Igor Rodrigues",
+        "GK",
+        31,
+        "Portugal",
+        65,
+        65,
+        0.28,
+        29
+      ],
+      [
+        "Kartika Ajie",
+        "GK",
+        30,
+        "Indonesia",
+        60,
+        61,
+        0.14,
+        96
+      ],
+      [
+        "Javlon Guseynov",
+        "CB",
+        35,
+        "Uzbekistan",
+        64,
+        64,
+        0.2,
+        19
+      ],
+      [
+        "Sandro Embaló",
+        "CB",
+        30,
+        "Guinea-Bissau",
+        63,
+        64,
+        0.22,
+        5
+      ],
+      [
+        "Charisma Fathoni",
+        "CB",
+        26,
+        "Indonesia",
+        59,
+        63,
+        0.13,
+        3
+      ],
+      [
+        "Muhammad Toha",
+        "RB",
+        29,
+        "Indonesia",
+        64,
+        65,
+        0.24,
+        11
+      ],
+      [
+        "Mario Jardel",
+        "LB",
+        26,
+        "Indonesia",
+        61,
+        65,
+        0.16,
+        66
+      ],
+      [
+        "Arif Setiawan",
+        "LB",
+        30,
+        "Indonesia",
+        59,
+        59,
+        0.12,
+        2
+      ],
+      [
+        "Bae Sin-yeong",
+        "DM",
+        34,
+        "South Korea",
+        64,
+        64,
+        0.2,
+        33
+      ],
+      [
+        "Gian Zola",
+        "CM",
+        28,
+        "Indonesia",
+        62,
+        64,
+        0.18,
+        8
+      ],
+      [
+        "Rifky Dwi Septiawan",
+        "CM",
+        24,
+        "Indonesia",
+        61,
+        67,
+        0.18,
+        6
+      ],
+      [
+        "Eber Bessa",
+        "AM",
+        34,
+        "Brazil",
+        66,
+        66,
+        0.3,
+        10
+      ],
+      [
+        "Irsyad Maulana",
+        "LW",
+        33,
+        "Indonesia",
+        61,
+        61,
+        0.14,
+        88
+      ],
+      [
+        "Ambrizal Umanailo",
+        "RW",
+        30,
+        "Indonesia",
+        60,
+        61,
+        0.14,
+        7
+      ],
+      [
+        "Yardan Yafi",
+        "RW",
+        22,
+        "Indonesia",
+        60,
+        69,
+        0.16,
+        46
+      ],
+      [
+        "Marios Ogkmpoe",
+        "ST",
+        32,
+        "Greece",
+        65,
+        65,
+        0.26,
+        9
+      ],
+      [
+        "Aji Kusuma",
+        "ST",
+        27,
+        "Indonesia",
+        60,
+        63,
+        0.15,
+        99
+      ],
+      [
+        "Esal Sahrul",
+        "LW",
+        24,
+        "Indonesia",
+        60,
+        67,
+        0.16,
+        20
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_prk",
+    "clubName": "Persik Kediri",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Leonardo Navacchio",
+        "GK",
+        34,
+        "Brazil",
+        64,
+        64,
+        0.22,
+        1
+      ],
+      [
+        "Husna Al Malik",
+        "GK",
+        25,
+        "Indonesia",
+        59,
+        64,
+        0.12,
+        94
+      ],
+      [
+        "Kiko Carneiro",
+        "CB",
+        31,
+        "Portugal",
+        65,
+        65,
+        0.26,
+        4
+      ],
+      [
+        "Brendon Lucas",
+        "CB",
+        31,
+        "Brazil",
+        64,
+        64,
+        0.24,
+        3
+      ],
+      [
+        "Hamra Hehanussa",
+        "CB",
+        27,
+        "Indonesia",
+        63,
+        66,
+        0.22,
+        16
+      ],
+      [
+        "Nuri Fasya",
+        "RB",
+        27,
+        "Indonesia",
+        61,
+        64,
+        0.16,
+        78
+      ],
+      [
+        "Yusuf Meilana",
+        "LB",
+        28,
+        "Indonesia",
+        62,
+        64,
+        0.18,
+        7
+      ],
+      [
+        "Dede Sapari",
+        "LB",
+        27,
+        "Indonesia",
+        59,
+        61,
+        0.12,
+        2
+      ],
+      [
+        "Ousmane Fané",
+        "DM",
+        33,
+        "France",
+        64,
+        64,
+        0.22,
+        5
+      ],
+      [
+        "Rohit Chand",
+        "DM",
+        34,
+        "Nepal",
+        64,
+        64,
+        0.22,
+        32
+      ],
+      [
+        "Bayu Otto",
+        "CM",
+        27,
+        "Indonesia",
+        62,
+        65,
+        0.18,
+        6
+      ],
+      [
+        "Zé Valente",
+        "AM",
+        32,
+        "Portugal",
+        68,
+        68,
+        0.42,
+        10
+      ],
+      [
+        "Majed Osman",
+        "AM",
+        32,
+        "Lebanon",
+        64,
+        64,
+        0.22,
+        14
+      ],
+      [
+        "Ezra Walian",
+        "LW",
+        29,
+        "Indonesia",
+        65,
+        66,
+        0.28,
+        11
+      ],
+      [
+        "Hugo Samir",
+        "RW",
+        21,
+        "Indonesia",
+        60,
+        71,
+        0.2,
+        28
+      ],
+      [
+        "Riyatno Abiyoso",
+        "LW",
+        27,
+        "Indonesia",
+        61,
+        64,
+        0.16,
+        17
+      ],
+      [
+        "Ramiro Fergonzi",
+        "ST",
+        37,
+        "Argentina",
+        65,
+        65,
+        0.2,
+        9
+      ],
+      [
+        "Mohammad Khanafi",
+        "ST",
+        29,
+        "Indonesia",
+        61,
+        63,
+        0.16,
+        97
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_pss",
+    "clubName": "PSS Sleman",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Alan Bernardon",
+        "GK",
+        32,
+        "Brazil",
+        65,
+        65,
+        0.26,
+        12
+      ],
+      [
+        "Ega Rizky",
+        "GK",
+        34,
+        "Indonesia",
+        59,
+        59,
+        0.1,
+        21
+      ],
+      [
+        "Cleberson",
+        "CB",
+        34,
+        "Brazil",
+        65,
+        65,
+        0.25,
+        4
+      ],
+      [
+        "Fachruddin Aryanto",
+        "CB",
+        37,
+        "Indonesia",
+        62,
+        62,
+        0.12,
+        19
+      ],
+      [
+        "Kevin Gomes",
+        "CB",
+        28,
+        "Indonesia",
+        60,
+        62,
+        0.14,
+        3
+      ],
+      [
+        "Achmad Figo",
+        "RB",
+        25,
+        "Indonesia",
+        61,
+        66,
+        0.16,
+        2
+      ],
+      [
+        "Abduh Lestaluhu",
+        "LB",
+        33,
+        "Indonesia",
+        61,
+        61,
+        0.14,
+        96
+      ],
+      [
+        "Ifan Nanda",
+        "CB",
+        25,
+        "Indonesia",
+        60,
+        65,
+        0.14,
+        78
+      ],
+      [
+        "Betinho",
+        "DM",
+        34,
+        "Brazil",
+        64,
+        64,
+        0.22,
+        6
+      ],
+      [
+        "Wahyu Sukarta",
+        "DM",
+        32,
+        "Indonesia",
+        59,
+        59,
+        0.12,
+        23
+      ],
+      [
+        "Paolo Sitanggang",
+        "CM",
+        31,
+        "Indonesia",
+        60,
+        60,
+        0.14,
+        17
+      ],
+      [
+        "Vico Duarte",
+        "AM",
+        30,
+        "Brazil",
+        65,
+        66,
+        0.28,
+        10
+      ],
+      [
+        "Marcelo Cirino",
+        "RW",
+        34,
+        "Brazil",
+        64,
+        64,
+        0.2,
+        7
+      ],
+      [
+        "Nicolao Cardoso",
+        "LW",
+        35,
+        "Italy",
+        64,
+        64,
+        0.2,
+        11
+      ],
+      [
+        "Dominikus Dion",
+        "AM",
+        22,
+        "Indonesia",
+        60,
+        69,
+        0.16,
+        33
+      ],
+      [
+        "Hokky Caraka",
+        "ST",
+        22,
+        "Indonesia",
+        65,
+        74,
+        0.42,
+        9
+      ],
+      [
+        "Gustavo Tocantins",
+        "ST",
+        30,
+        "Brazil",
+        66,
+        67,
+        0.36,
+        99
+      ],
+      [
+        "Ricky Cawor",
+        "LW",
+        28,
+        "Indonesia",
+        61,
+        63,
+        0.16,
+        15
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_bhy",
+    "clubName": "Bhayangkara Presisi",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Awan Setho",
+        "GK",
+        29,
+        "Indonesia",
+        61,
+        63,
+        0.35,
+        1
+      ],
+      [
+        "Putu Gede",
+        "RB",
+        31,
+        "Indonesia",
+        60,
+        60,
+        0.25,
+        2
+      ],
+      [
+        "Andy Setyo",
+        "CB",
+        29,
+        "Indonesia",
+        60,
+        61,
+        0.25,
+        4
+      ],
+      [
+        "Arif Satria",
+        "CB",
+        31,
+        "Indonesia",
+        59,
+        59,
+        0.22,
+        5
+      ],
+      [
+        "Ruben Sanadi",
+        "LB",
+        39,
+        "Indonesia",
+        57,
+        57,
+        0.08,
+        14
+      ],
+      [
+        "Muhammad Hargianto",
+        "DM",
+        30,
+        "Indonesia",
+        60,
+        60,
+        0.25,
+        8
+      ],
+      [
+        "Wahyu Subo Seto",
+        "CM",
+        33,
+        "Indonesia",
+        59,
+        59,
+        0.18,
+        23
+      ],
+      [
+        "Sani Fauzi",
+        "AM",
+        26,
+        "Indonesia",
+        58,
+        63,
+        0.22,
+        33
+      ],
+      [
+        "Dendy Sulistyawan",
+        "RW",
+        30,
+        "Indonesia",
+        60,
+        60,
+        0.28,
+        22
+      ],
+      [
+        "Sani Rizki",
+        "LW",
+        28,
+        "Indonesia",
+        60,
+        63,
+        0.28,
+        20
+      ],
+      [
+        "Ilija Spasojević",
+        "ST",
+        39,
+        "Indonesia",
+        60,
+        60,
+        0.12,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_psim",
+    "clubName": "PSIM Yogyakarta",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Harlan Suardi",
+        "GK",
+        27,
+        "Indonesia",
+        58,
+        62,
+        0.18,
+        26
+      ],
+      [
+        "Lucky Octavianto",
+        "RB",
+        25,
+        "Indonesia",
+        57,
+        63,
+        0.15,
+        2
+      ],
+      [
+        "Yusaku Yamadera",
+        "CB",
+        29,
+        "Japan",
+        61,
+        63,
+        0.32,
+        4
+      ],
+      [
+        "Sunni Hizbullah",
+        "CB",
+        26,
+        "Indonesia",
+        57,
+        62,
+        0.14,
+        5
+      ],
+      [
+        "Samuel Christianson",
+        "LB",
+        27,
+        "Indonesia",
+        58,
+        62,
+        0.18,
+        3
+      ],
+      [
+        "Adittia Gigis",
+        "DM",
+        27,
+        "Indonesia",
+        57,
+        61,
+        0.15,
+        6
+      ],
+      [
+        "Savio Sheva",
+        "CM",
+        25,
+        "Indonesia",
+        58,
+        64,
+        0.18,
+        8
+      ],
+      [
+        "Muammar Khadafi",
+        "AM",
+        26,
+        "Indonesia",
+        57,
+        62,
+        0.14,
+        10
+      ],
+      [
+        "Arya Gerryan",
+        "RW",
+        25,
+        "Indonesia",
+        57,
+        63,
+        0.16,
+        7
+      ],
+      [
+        "Sugiyanto",
+        "LW",
+        27,
+        "Indonesia",
+        57,
+        61,
+        0.14,
+        11
+      ],
+      [
+        "Rafael de Sá",
+        "ST",
+        34,
+        "Brazil",
+        61,
+        61,
+        0.22,
+        91
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_prj3",
+    "clubName": "Persijap Jepara",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Sendri Johansah",
+        "GK",
+        33,
+        "Indonesia",
+        56,
+        56,
+        0.1,
+        1
+      ],
+      [
+        "Rangga Widiansyah",
+        "LB",
+        24,
+        "Indonesia",
+        56,
+        63,
+        0.13,
+        3
+      ],
+      [
+        "Fikron Afriyanto",
+        "CB",
+        29,
+        "Indonesia",
+        55,
+        57,
+        0.1,
+        4
+      ],
+      [
+        "Rahmatsho Rahmatzoda",
+        "DM",
+        22,
+        "Tajikistan",
+        58,
+        68,
+        0.24,
+        6
+      ],
+      [
+        "Miftah Anwar Sani",
+        "RB",
+        31,
+        "Indonesia",
+        56,
+        56,
+        0.11,
+        2
+      ],
+      [
+        "Rizki Hidayatullah",
+        "CM",
+        26,
+        "Indonesia",
+        55,
+        60,
+        0.11,
+        8
+      ],
+      [
+        "Léo Lelis",
+        "CB",
+        33,
+        "Brazil",
+        58,
+        58,
+        0.15,
+        5
+      ],
+      [
+        "Rendi Saepul",
+        "AM",
+        26,
+        "Indonesia",
+        56,
+        61,
+        0.13,
+        10
+      ],
+      [
+        "Indra Arya",
+        "RW",
+        26,
+        "Indonesia",
+        56,
+        61,
+        0.13,
+        7
+      ],
+      [
+        "Ardiansyah",
+        "LW",
+        25,
+        "Indonesia",
+        55,
+        61,
+        0.11,
+        11
+      ],
+      [
+        "Rosalvo Junior",
+        "ST",
+        34,
+        "Brazil",
+        59,
+        59,
+        0.16,
+        9
+      ],
+      [
+        "Vasko Kalezic",
+        "LW",
+        32,
+        "Montenegro",
+        63,
+        63,
+        0.25,
+        10
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_gry",
+    "clubName": "Garudayaksa FC",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Daffa Fasya",
+        "GK",
+        22,
+        "Indonesia",
+        64,
+        73,
+        0.3,
+        14
+      ],
+      [
+        "Dominik Holec",
+        "GK",
+        32,
+        "Slovakia",
+        66,
+        66,
+        0.4,
+        30
+      ],
+      [
+        "Paulo Ricardo",
+        "CB",
+        32,
+        "Brazil",
+        67,
+        67,
+        0.5,
+        4
+      ],
+      [
+        "Al Hamra Hehanusa",
+        "CB",
+        27,
+        "Indonesia",
+        64,
+        67,
+        0.25,
+        16
+      ],
+      [
+        "Filip Stamenković",
+        "CB",
+        28,
+        "Serbia",
+        64,
+        66,
+        0.3,
+        28
+      ],
+      [
+        "Alfin Kelilauw",
+        "RB",
+        24,
+        "Indonesia",
+        61,
+        67,
+        0.15,
+        24
+      ],
+      [
+        "Azizu Milanesta",
+        "LB",
+        23,
+        "Indonesia",
+        60,
+        67,
+        0.15,
+        33
+      ],
+      [
+        "Christian Frydek",
+        "AM",
+        27,
+        "Czechia",
+        66,
+        68,
+        0.45,
+        11
+      ],
+      [
+        "Aleksandar Busnić",
+        "DM",
+        29,
+        "Serbia",
+        65,
+        66,
+        0.4,
+        22
+      ],
+      [
+        "Andik Vermansyah",
+        "RW",
+        35,
+        "Indonesia",
+        61,
+        61,
+        0.15,
+        7
+      ],
+      [
+        "Alfriyanto Nico",
+        "LW",
+        23,
+        "Indonesia",
+        63,
+        71,
+        0.25,
+        56
+      ],
+      [
+        "Arkhan Kaka",
+        "ST",
+        19,
+        "Indonesia",
+        64,
+        78,
+        0.4,
+        8
+      ]
+    ]
+  },
+  {
+    "clubId": "idn_ady",
+    "clubName": "Adhyaksa FC",
+    "leagueId": "IDN_1",
+    "nationId": "IDN",
+    "players": [
+      [
+        "Jefri Wibowo",
+        "GK",
+        28,
+        "Indonesia",
+        53,
+        56,
+        0.07,
+        1
+      ],
+      [
+        "Mahdi Albaar",
+        "RB",
+        30,
+        "Indonesia",
+        54,
+        55,
+        0.08,
+        2
+      ],
+      [
+        "Ivan Maric",
+        "CB",
+        32,
+        "Serbia",
+        56,
+        56,
+        0.12,
+        4
+      ],
+      [
+        "Herwin Tri Saputra",
+        "CB",
+        35,
+        "Indonesia",
+        53,
+        53,
+        0.05,
+        5
+      ],
+      [
+        "Ardi Idrus",
+        "LB",
+        33,
+        "Indonesia",
+        56,
+        56,
+        0.11,
+        3
+      ],
+      [
+        "Dedi Hartono",
+        "RW",
+        39,
+        "Indonesia",
+        53,
+        53,
+        0.04,
+        7
+      ],
+      [
+        "Galuh Aryanata",
+        "DM",
+        26,
+        "Indonesia",
+        53,
+        58,
+        0.07,
+        6
+      ],
+      [
+        "Rafael Conrado",
+        "AM",
+        30,
+        "Brazil",
+        56,
+        57,
+        0.14,
+        10
+      ],
+      [
+        "Dave Mustaine",
+        "CM",
+        34,
+        "Indonesia",
+        54,
+        54,
+        0.06,
+        8
+      ],
+      [
+        "Sehabudin Ahmad",
+        "LW",
+        25,
+        "Indonesia",
+        53,
+        59,
+        0.08,
+        11
+      ],
+      [
+        "Aleksa Rakić",
+        "ST",
+        28,
+        "Serbia",
+        56,
+        59,
+        0.14,
+        9
+      ]
+    ]
+  }
+]

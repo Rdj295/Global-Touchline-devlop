@@ -1,0 +1,1051 @@
+{
+  "jpn_vis:Yuya Osako": {
+    "h": 182,
+    "w": 71,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Deep-Lying Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Vissel Kobe",
+        "J1 League",
+        36,
+        22,
+        7,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Vissel Kobe",
+        "J1 League",
+        34,
+        11,
+        6,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Vissel Kobe",
+        "J1 League",
+        30,
+        10,
+        5,
+        7.12
+      ]
+    ]
+  },
+  "jpn_vis:Yoshinori Muto": {
+    "h": 179,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Wide Target Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Vissel Kobe",
+        "J1 League",
+        34,
+        10,
+        10,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "Vissel Kobe",
+        "J1 League",
+        35,
+        13,
+        8,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Vissel Kobe",
+        "J1 League",
+        31,
+        9,
+        7,
+        7.2
+      ]
+    ]
+  },
+  "jpn_vis:Matheus Thuler": {
+    "h": 186,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "jpn_vis:Daiya Maekawa": {
+    "h": 191,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "jpn_vis:Yosuke Ideguchi": {
+    "h": 171,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "jpn_vis:Taisei Miyashiro": {
+    "h": 178,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "jpn_ura:Matheus Sávio": {
+    "h": 175,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Kashiwa Reysol",
+        "J1 League",
+        35,
+        9,
+        8,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "Kashiwa Reysol",
+        "J1 League",
+        36,
+        9,
+        7,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Urawa Red Diamonds",
+        "J1 League",
+        33,
+        8,
+        9,
+        7.24
+      ]
+    ]
+  },
+  "jpn_ura:Samuel Gustafson": {
+    "h": 187,
+    "w": 77,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "jpn_ura:Marius Høibråten": {
+    "h": 184,
+    "w": 76,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "jpn_ura:Ryoma Watanabe": {
+    "h": 176,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "jpn_ura:Thiago Santana": {
+    "h": 186,
+    "w": 80,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "jpn_ura:Ado Onaiwu": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "jpn_san:Keisuke Osako": {
+    "h": 187,
+    "w": 85,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "jpn_san:Hayato Araki": {
+    "h": 186,
+    "w": 79,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "jpn_san:Shuto Nakano": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Wide Centre-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "jpn_san:Shunki Higashi": {
+    "h": 180,
+    "w": 72,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "jpn_san:Hayao Kawabe": {
+    "h": 178,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Standard Liège",
+        "Pro League",
+        36,
+        7,
+        8,
+        7.2
+      ],
+      [
+        -1,
+        "2024/25",
+        "Sanfrecce Hiroshima",
+        "J1 League",
+        22,
+        3,
+        4,
+        7.14
+      ],
+      [
+        0,
+        "2025/26",
+        "Sanfrecce Hiroshima",
+        "J1 League",
+        33,
+        6,
+        7,
+        7.22
+      ]
+    ]
+  },
+  "jpn_san:Tolgay Arslan": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Enganche"
+    ]
+  },
+  "jpn_san:Satoshi Tanaka": {
+    "h": 173,
+    "w": 69,
+    "f": "L",
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "jpn_san:Ryo Germain": {
+    "h": 182,
+    "w": 76,
+    "f": "L",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "jpn_yfm:Park Il-gyu": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "r": "Sweeper Keeper"
+  },
+  "jpn_yfm:Thomas Deng": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "jpn_yfm:Jeison Quiñones": {
+    "h": 187,
+    "w": 80,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "jpn_yfm:Takuya Kida": {
+    "h": 170,
+    "w": 63,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "jpn_yfm:Kota Watanabe": {
+    "h": 165,
+    "w": 60,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "jpn_yfm:Yan Matheus": {
+    "h": 174,
+    "w": 68,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "jpn_yfm:Anderson Lopes": {
+    "h": 185,
+    "w": 82,
+    "f": "L",
+    "r": "Complete Forward",
+    "sr": [
+      "Target Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Yokohama F. Marinos",
+        "J1 League",
+        34,
+        22,
+        4,
+        7.38
+      ],
+      [
+        -1,
+        "2024/25",
+        "Yokohama F. Marinos",
+        "J1 League",
+        36,
+        24,
+        3,
+        7.4
+      ],
+      [
+        0,
+        "2025/26",
+        "Yokohama F. Marinos",
+        "J1 League",
+        32,
+        16,
+        3,
+        7.2
+      ]
+    ]
+  },
+  "jpn_kaw:Kota Takai": {
+    "h": 192,
+    "w": 82,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Kawasaki Frontale",
+        "J1 League",
+        14,
+        0,
+        0,
+        6.88
+      ],
+      [
+        -1,
+        "2024/25",
+        "Kawasaki Frontale",
+        "J1 League",
+        24,
+        2,
+        0,
+        7.06
+      ],
+      [
+        0,
+        "2025/26",
+        "Kawasaki Frontale",
+        "J1 League",
+        30,
+        2,
+        1,
+        7.14
+      ]
+    ]
+  },
+  "jpn_kaw:Asahi Sasaki": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "jpn_kaw:Kento Tachibanada": {
+    "h": 168,
+    "w": 65,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "jpn_kaw:Yasuto Wakizaka": {
+    "h": 172,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Kawasaki Frontale",
+        "J1 League",
+        31,
+        9,
+        7,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Kawasaki Frontale",
+        "J1 League",
+        33,
+        6,
+        6,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "Kawasaki Frontale",
+        "J1 League",
+        32,
+        8,
+        7,
+        7.22
+      ]
+    ]
+  },
+  "jpn_kaw:Marcinho": {
+    "h": 174,
+    "w": 68,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "jpn_kaw:Erison": {
+    "h": 180,
+    "w": 80,
+    "f": "L",
+    "r": "Pressing Forward",
+    "sr": [
+      "Target Forward"
+    ]
+  },
+  "jpn_kaw:Shin Yamada": {
+    "h": 181,
+    "w": 75,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "jpn_kas:Tomoki Hayakawa": {
+    "h": 187,
+    "w": 82,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "jpn_kas:Naomichi Ueda": {
+    "h": 186,
+    "w": 79,
+    "f": "R",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "jpn_kas:Ikuma Sekigawa": {
+    "h": 183,
+    "w": 76,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "jpn_kas:Koki Anzai": {
+    "h": 172,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "jpn_kas:Gaku Shibasaki": {
+    "h": 175,
+    "w": 64,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista"
+    ]
+  },
+  "jpn_kas:Kei Chinen": {
+    "h": 177,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "jpn_kas:Yuta Higuchi": {
+    "h": 168,
+    "w": 64,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "jpn_kas:Léo Ceará": {
+    "h": 178,
+    "w": 76,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Cerezo Osaka",
+        "J1 League",
+        33,
+        12,
+        1,
+        7.1
+      ],
+      [
+        -1,
+        "2024/25",
+        "Cerezo Osaka",
+        "J1 League",
+        38,
+        21,
+        2,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Kashima Antlers",
+        "J1 League",
+        33,
+        18,
+        3,
+        7.3
+      ]
+    ]
+  },
+  "jpn_kas:Yuma Suzuki": {
+    "h": 182,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Kashima Antlers",
+        "J1 League",
+        32,
+        14,
+        5,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "Kashima Antlers",
+        "J1 League",
+        36,
+        15,
+        6,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Kashima Antlers",
+        "J1 League",
+        34,
+        13,
+        7,
+        7.22
+      ]
+    ]
+  },
+  "jpn_kas:Aleksandar Čavrić": {
+    "h": 186,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "jpn_gam:Shinnosuke Nakatani": {
+    "h": 184,
+    "w": 78,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "jpn_gam:Riku Handa": {
+    "h": 176,
+    "w": 69,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "jpn_gam:Neta Lavi": {
+    "h": 178,
+    "w": 72,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "jpn_gam:Takashi Usami": {
+    "h": 178,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Gamba Osaka",
+        "J1 League",
+        31,
+        6,
+        5,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Gamba Osaka",
+        "J1 League",
+        36,
+        12,
+        8,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Gamba Osaka",
+        "J1 League",
+        33,
+        10,
+        7,
+        7.26
+      ]
+    ]
+  },
+  "jpn_cer:Shunta Tanaka": {
+    "h": 183,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "jpn_cer:Lucas Fernandes": {
+    "h": 173,
+    "w": 68,
+    "f": "R",
+    "r": "Winger",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "jpn_cer:Rafael Ratão": {
+    "h": 183,
+    "w": 79,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "jpn_mac:Kosei Tani": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "jpn_mac:Yuta Nakayama": {
+    "h": 182,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "LB",
+      "DM"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "jpn_mac:Takuma Nishimura": {
+    "h": 178,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "jpn_mac:Yuki Soma": {
+    "h": 166,
+    "w": 66,
+    "f": "R",
+    "r": "Winger",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "jpn_nag:Daniel Schmidt": {
+    "h": 197,
+    "w": 88,
+    "f": "L",
+    "r": "Goalkeeper"
+  },
+  "jpn_nag:Tsukasa Morishima": {
+    "h": 175,
+    "w": 68,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "jpn_nag:Mateus Castro": {
+    "h": 168,
+    "w": 66,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "jpn_nag:Kasper Junker": {
+    "h": 186,
+    "w": 76,
+    "f": "L",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "jpn_fct:Taishi Brandon Nozawa": {
+    "h": 193,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "jpn_fct:Yuto Nagatomo": {
+    "h": 170,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "jpn_fct:Kota Tawaratsumida": {
+    "h": 177,
+    "w": 68,
+    "f": "R",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "jpn_ver:Koki Morita": {
+    "h": 168,
+    "w": 63,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "jpn_avi:Shahab Zahedi": {
+    "h": 187,
+    "w": 82,
+    "f": "L",
+    "r": "Target Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "jpn_kys:Sota Kawasaki": {
+    "h": 172,
+    "w": 65,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "jpn_kys:Rafael Elias": {
+    "h": 177,
+    "w": 76,
+    "f": "L",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "jpn_rey:Taiyo Koga": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "jpn_rey:Mao Hosoya": {
+    "h": 177,
+    "w": 70,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Kashiwa Reysol",
+        "J1 League",
+        36,
+        14,
+        2,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Kashiwa Reysol",
+        "J1 League",
+        33,
+        9,
+        3,
+        7.14
+      ],
+      [
+        0,
+        "2025/26",
+        "Kashiwa Reysol",
+        "J1 League",
+        34,
+        13,
+        4,
+        7.26
+      ]
+    ]
+  },
+  "jpn_sho:Sho Fukuda": {
+    "h": 173,
+    "w": 66,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "jpn_shi:Shuichi Gonda": {
+    "h": 187,
+    "w": 83,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "jpn_shi:Takashi Inui": {
+    "h": 169,
+    "w": 59,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "jpn_fag:Ataru Esaka": {
+    "h": 175,
+    "w": 67,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ]
+  }
+}

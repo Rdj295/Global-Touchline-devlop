@@ -1,0 +1,2406 @@
+[
+  {
+    "clubId": "fra_sdr",
+    "clubName": "Stade de Reims",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Yehvann Diouf",
+        "GK",
+        27,
+        "France",
+        76,
+        81,
+        12,
+        94
+      ],
+      [
+        "Ludovic Butelle",
+        "GK",
+        43,
+        "France",
+        67,
+        67,
+        0.2,
+        16
+      ],
+      [
+        "Cédric Kipré",
+        "CB",
+        30,
+        "Ivory Coast",
+        74,
+        75,
+        5,
+        21
+      ],
+      [
+        "Joseph Okumu",
+        "CB",
+        29,
+        "Kenya",
+        75,
+        77,
+        8,
+        5
+      ],
+      [
+        "Mory Gbane",
+        "DM",
+        26,
+        "Ivory Coast",
+        73,
+        78,
+        5,
+        14
+      ],
+      [
+        "Aurélio Buta",
+        "RB",
+        29,
+        "Portugal",
+        74,
+        75,
+        5,
+        23
+      ],
+      [
+        "Sergio Akieme",
+        "LB",
+        29,
+        "Spain",
+        75,
+        77,
+        8,
+        18
+      ],
+      [
+        "Hiroki Sekine",
+        "RB",
+        24,
+        "Japan",
+        72,
+        79,
+        4.5,
+        3
+      ],
+      [
+        "Valentin Atangana",
+        "CM",
+        21,
+        "France",
+        74,
+        83,
+        12,
+        6
+      ],
+      [
+        "Teddy Teuma",
+        "CM",
+        33,
+        "Malta",
+        75,
+        75,
+        4,
+        10
+      ],
+      [
+        "Amadou Koné",
+        "DM",
+        21,
+        "Ivory Coast",
+        72,
+        81,
+        6,
+        72
+      ],
+      [
+        "John Patrick",
+        "CM",
+        23,
+        "Ireland",
+        71,
+        79,
+        3.5,
+        24
+      ],
+      [
+        "Junya Ito",
+        "RW",
+        33,
+        "Japan",
+        77,
+        77,
+        7,
+        7
+      ],
+      [
+        "Keito Nakamura",
+        "LW",
+        26,
+        "Japan",
+        77,
+        82,
+        16,
+        17
+      ],
+      [
+        "Mamadou Diakhon",
+        "LW",
+        21,
+        "France",
+        72,
+        82,
+        6,
+        67
+      ],
+      [
+        "Reda Khadra",
+        "AM",
+        25,
+        "Germany",
+        73,
+        78,
+        5,
+        19
+      ],
+      [
+        "Oumar Diakité",
+        "ST",
+        23,
+        "Ivory Coast",
+        74,
+        82,
+        10,
+        22
+      ],
+      [
+        "Jordan Siebatcheu",
+        "ST",
+        30,
+        "USA",
+        73,
+        73,
+        4,
+        12
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_fcn",
+    "clubName": "FC Nantes",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Anthony Lopes",
+        "GK",
+        36,
+        "Portugal",
+        75,
+        75,
+        2,
+        16
+      ],
+      [
+        "Patrik Carlgren",
+        "GK",
+        34,
+        "Sweden",
+        69,
+        69,
+        0.8,
+        30
+      ],
+      [
+        "Nicolas Pallois",
+        "CB",
+        39,
+        "France",
+        71,
+        71,
+        0.5,
+        4
+      ],
+      [
+        "Jean-Charles Castelletto",
+        "CB",
+        31,
+        "Cameroon",
+        75,
+        75,
+        6,
+        21
+      ],
+      [
+        "Nathan Zézé",
+        "CB",
+        21,
+        "France",
+        74,
+        84,
+        14,
+        44
+      ],
+      [
+        "Saïdou Sow",
+        "CB",
+        24,
+        "Guinea",
+        72,
+        79,
+        4.5,
+        24
+      ],
+      [
+        "Kelvin Amian",
+        "RB",
+        28,
+        "France",
+        73,
+        75,
+        4,
+        98
+      ],
+      [
+        "Nicolas Cozza",
+        "LB",
+        27,
+        "France",
+        73,
+        76,
+        4.5,
+        3
+      ],
+      [
+        "Pedro Chirivella",
+        "DM",
+        29,
+        "Spain",
+        75,
+        76,
+        7,
+        5
+      ],
+      [
+        "Douglas Augusto",
+        "CM",
+        29,
+        "Brazil",
+        75,
+        77,
+        7,
+        6
+      ],
+      [
+        "Johann Lepenant",
+        "CM",
+        24,
+        "France",
+        74,
+        81,
+        8,
+        8
+      ],
+      [
+        "Francis Coquelin",
+        "DM",
+        35,
+        "France",
+        72,
+        72,
+        1,
+        13
+      ],
+      [
+        "Sorba Thomas",
+        "RW",
+        27,
+        "Wales",
+        73,
+        76,
+        4,
+        22
+      ],
+      [
+        "Moses Simon",
+        "LW",
+        31,
+        "Nigeria",
+        77,
+        77,
+        10,
+        27
+      ],
+      [
+        "Bahereba Guirassy",
+        "LW",
+        20,
+        "France",
+        69,
+        80,
+        4,
+        62
+      ],
+      [
+        "Matthis Abline",
+        "ST",
+        23,
+        "France",
+        76,
+        84,
+        16,
+        39
+      ],
+      [
+        "Mostafa Mohamed",
+        "ST",
+        29,
+        "Egypt",
+        75,
+        77,
+        8,
+        31
+      ],
+      [
+        "Tino Kadewere",
+        "ST",
+        30,
+        "Zimbabwe",
+        72,
+        72,
+        2.5,
+        10
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_ass",
+    "clubName": "AS Saint-Étienne",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Gautier Larsonneur",
+        "GK",
+        29,
+        "France",
+        74,
+        76,
+        4.5,
+        30
+      ],
+      [
+        "Brice Maubleu",
+        "GK",
+        37,
+        "France",
+        68,
+        68,
+        0.4,
+        1
+      ],
+      [
+        "Yunis Abdelhamid",
+        "CB",
+        39,
+        "Morocco",
+        70,
+        70,
+        0.5,
+        5
+      ],
+      [
+        "Dylan Batubinsika",
+        "CB",
+        30,
+        "DR Congo",
+        72,
+        73,
+        2.5,
+        21
+      ],
+      [
+        "Mickaël Nadé",
+        "CB",
+        27,
+        "France",
+        72,
+        76,
+        3,
+        3
+      ],
+      [
+        "Maxime Bernauer",
+        "CB",
+        28,
+        "France",
+        72,
+        75,
+        3,
+        13
+      ],
+      [
+        "Dennis Appiah",
+        "RB",
+        34,
+        "France",
+        71,
+        71,
+        1,
+        8
+      ],
+      [
+        "Léo Pétrot",
+        "LB",
+        29,
+        "France",
+        71,
+        72,
+        2,
+        19
+      ],
+      [
+        "Pierre Cornud",
+        "LB",
+        30,
+        "France",
+        70,
+        71,
+        1.5,
+        17
+      ],
+      [
+        "Pierre Ekwah",
+        "DM",
+        24,
+        "France",
+        74,
+        81,
+        8,
+        4
+      ],
+      [
+        "Benjamin Bouchouari",
+        "CM",
+        25,
+        "Morocco",
+        73,
+        79,
+        5,
+        6
+      ],
+      [
+        "Aïmen Moueffek",
+        "CM",
+        25,
+        "Morocco",
+        72,
+        78,
+        4,
+        29
+      ],
+      [
+        "Louis Mouton",
+        "CM",
+        24,
+        "France",
+        70,
+        77,
+        2.5,
+        14
+      ],
+      [
+        "Zuriko Davitashvili",
+        "LW",
+        25,
+        "Georgia",
+        76,
+        81,
+        12,
+        22
+      ],
+      [
+        "Irvin Cardona",
+        "RW",
+        29,
+        "France",
+        73,
+        74,
+        3.5,
+        7
+      ],
+      [
+        "Mathieu Cafaro",
+        "RW",
+        29,
+        "France",
+        72,
+        73,
+        2.5,
+        18
+      ],
+      [
+        "Lucas Stassin",
+        "ST",
+        22,
+        "Belgium",
+        74,
+        84,
+        12,
+        32
+      ],
+      [
+        "Ibrahim Sissoko",
+        "ST",
+        31,
+        "Mali",
+        72,
+        72,
+        2,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_mhsc",
+    "clubName": "Montpellier HSC",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Benjamin Lecomte",
+        "GK",
+        35,
+        "France",
+        74,
+        74,
+        2,
+        40
+      ],
+      [
+        "Dimitry Bertaud",
+        "GK",
+        28,
+        "DR Congo",
+        69,
+        72,
+        1.5,
+        16
+      ],
+      [
+        "Modibo Sagnan",
+        "CB",
+        27,
+        "Mali",
+        73,
+        77,
+        4,
+        5
+      ],
+      [
+        "Bećir Omeragić",
+        "CB",
+        24,
+        "Switzerland",
+        74,
+        81,
+        7,
+        27
+      ],
+      [
+        "Bamo Meïté",
+        "CB",
+        25,
+        "Ivory Coast",
+        72,
+        79,
+        4,
+        4
+      ],
+      [
+        "Falaye Sacko",
+        "RB",
+        31,
+        "Mali",
+        72,
+        72,
+        2,
+        77
+      ],
+      [
+        "Enzo Tchato",
+        "RB",
+        24,
+        "Cameroon",
+        72,
+        78,
+        4,
+        29
+      ],
+      [
+        "Issiaga Sylla",
+        "LB",
+        32,
+        "Guinea",
+        71,
+        71,
+        1.5,
+        3
+      ],
+      [
+        "Joris Chotard",
+        "DM",
+        25,
+        "France",
+        76,
+        82,
+        12,
+        13
+      ],
+      [
+        "Jordan Ferri",
+        "CM",
+        34,
+        "France",
+        72,
+        72,
+        1.5,
+        12
+      ],
+      [
+        "Téji Savanier",
+        "AM",
+        35,
+        "France",
+        76,
+        76,
+        3,
+        11
+      ],
+      [
+        "Rabby Nzingoula",
+        "DM",
+        21,
+        "France",
+        70,
+        80,
+        4,
+        19
+      ],
+      [
+        "Khalil Fayad",
+        "CM",
+        22,
+        "Morocco",
+        71,
+        80,
+        4.5,
+        22
+      ],
+      [
+        "Wahbi Khazri",
+        "AM",
+        35,
+        "Tunisia",
+        72,
+        72,
+        1.2,
+        10
+      ],
+      [
+        "Tanguy Coulibaly",
+        "RW",
+        25,
+        "France",
+        72,
+        77,
+        3.5,
+        70
+      ],
+      [
+        "Arnaud Nordin",
+        "LW",
+        28,
+        "France",
+        74,
+        75,
+        5,
+        7
+      ],
+      [
+        "Andy Delort",
+        "ST",
+        35,
+        "Algeria",
+        72,
+        72,
+        1.5,
+        9
+      ],
+      [
+        "Othmane Maamma",
+        "RW",
+        21,
+        "Morocco",
+        69,
+        79,
+        3,
+        41
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_met",
+    "clubName": "FC Metz",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Alexandre Oukidja",
+        "GK",
+        38,
+        "Algeria",
+        68,
+        68,
+        0.5,
+        16
+      ],
+      [
+        "Koffi Kouao",
+        "RB",
+        28,
+        "Ivory Coast",
+        68,
+        70,
+        2.2,
+        39
+      ],
+      [
+        "Sadibou Sané",
+        "CB",
+        22,
+        "Senegal",
+        68,
+        78,
+        4,
+        38
+      ],
+      [
+        "Ismaël Traoré",
+        "CB",
+        40,
+        "Ivory Coast",
+        66,
+        66,
+        0.3,
+        8
+      ],
+      [
+        "Matthieu Udol",
+        "LB",
+        30,
+        "France",
+        70,
+        71,
+        3.8,
+        3
+      ],
+      [
+        "Jessy Deminguet",
+        "CM",
+        28,
+        "France",
+        69,
+        71,
+        2.8,
+        20
+      ],
+      [
+        "Benjamin Stambouli",
+        "DM",
+        36,
+        "France",
+        69,
+        69,
+        0.8,
+        21
+      ],
+      [
+        "Gauthier Hein",
+        "AM",
+        30,
+        "France",
+        71,
+        72,
+        4.5,
+        10
+      ],
+      [
+        "Cheikh Sabaly",
+        "LW",
+        27,
+        "Senegal",
+        70,
+        74,
+        4,
+        14
+      ],
+      [
+        "Pape Diallo",
+        "RW",
+        22,
+        "Senegal",
+        68,
+        77,
+        3.5,
+        17
+      ],
+      [
+        "Ibou Sané",
+        "ST",
+        21,
+        "Senegal",
+        65,
+        76,
+        2,
+        24
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_clm",
+    "clubName": "Clermont Foot 63",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Mory Diaw",
+        "GK",
+        33,
+        "Senegal",
+        68,
+        68,
+        1.5,
+        99
+      ],
+      [
+        "Cheick Konaté",
+        "RB",
+        22,
+        "Mali",
+        67,
+        76,
+        2.8,
+        2
+      ],
+      [
+        "Andy Pelmard",
+        "CB",
+        26,
+        "France",
+        68,
+        73,
+        3,
+        5
+      ],
+      [
+        "Maximiliano Caufriez",
+        "CB",
+        29,
+        "Belgium",
+        67,
+        69,
+        2,
+        4
+      ],
+      [
+        "Damien Da Silva",
+        "CB",
+        38,
+        "France",
+        65,
+        65,
+        0.4,
+        24
+      ],
+      [
+        "Johan Gastien",
+        "DM",
+        38,
+        "France",
+        66,
+        66,
+        0.4,
+        25
+      ],
+      [
+        "Habib Keïta",
+        "CM",
+        24,
+        "Mali",
+        67,
+        75,
+        2.8,
+        12
+      ],
+      [
+        "Henri Saivet",
+        "AM",
+        36,
+        "Senegal",
+        66,
+        66,
+        0.6,
+        10
+      ],
+      [
+        "Kader Bamba",
+        "RW",
+        32,
+        "France",
+        67,
+        67,
+        1.4,
+        11
+      ],
+      [
+        "Maïdine Douane",
+        "LW",
+        24,
+        "Algeria",
+        66,
+        73,
+        2,
+        7
+      ],
+      [
+        "Famara Diédhiou",
+        "ST",
+        34,
+        "Senegal",
+        67,
+        67,
+        0.9,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_eag",
+    "clubName": "EA Guingamp",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Enzo Basilio",
+        "GK",
+        32,
+        "France",
+        66,
+        66,
+        1.1,
+        16
+      ],
+      [
+        "Alpha Sissoko",
+        "RB",
+        29,
+        "France",
+        66,
+        67,
+        1.4,
+        2
+      ],
+      [
+        "Donatien Gomis",
+        "CB",
+        32,
+        "Senegal",
+        66,
+        66,
+        1.1,
+        4
+      ],
+      [
+        "Sohaib Nair",
+        "CB",
+        24,
+        "Algeria",
+        66,
+        74,
+        2,
+        5
+      ],
+      [
+        "Taylor Luvambo",
+        "LB",
+        27,
+        "France",
+        65,
+        68,
+        1.1,
+        22
+      ],
+      [
+        "Dylan Louiserre",
+        "DM",
+        31,
+        "France",
+        67,
+        67,
+        1.4,
+        6
+      ],
+      [
+        "Kalidou Sidibé",
+        "CM",
+        27,
+        "France",
+        67,
+        71,
+        2,
+        10
+      ],
+      [
+        "Amine Hemia",
+        "AM",
+        28,
+        "France",
+        67,
+        69,
+        1.8,
+        28
+      ],
+      [
+        "Hugo Picard",
+        "LW",
+        23,
+        "France",
+        68,
+        77,
+        3.2,
+        20
+      ],
+      [
+        "Jacques Siwe",
+        "ST",
+        25,
+        "France",
+        67,
+        73,
+        2.2,
+        9
+      ],
+      [
+        "Rayan Ghrieb",
+        "RW",
+        27,
+        "France",
+        66,
+        69,
+        1.5,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_smc",
+    "clubName": "SM Caen",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Anthony Mandrea",
+        "GK",
+        30,
+        "Algeria",
+        67,
+        68,
+        2,
+        1
+      ],
+      [
+        "Valentin Henry",
+        "RB",
+        33,
+        "France",
+        65,
+        65,
+        0.7,
+        25
+      ],
+      [
+        "Romain Thomas",
+        "CB",
+        38,
+        "France",
+        64,
+        64,
+        0.3,
+        29
+      ],
+      [
+        "Brahim Traoré",
+        "CB",
+        22,
+        "France",
+        65,
+        74,
+        1.8,
+        3
+      ],
+      [
+        "Didier Lamkel Zé",
+        "LW",
+        30,
+        "Cameroon",
+        66,
+        66,
+        1.4,
+        11
+      ],
+      [
+        "Yann M'Vila",
+        "DM",
+        36,
+        "France",
+        67,
+        67,
+        0.6,
+        6
+      ],
+      [
+        "Noé Lebreton",
+        "CM",
+        22,
+        "France",
+        65,
+        75,
+        2,
+        19
+      ],
+      [
+        "Bilal Brahimi",
+        "AM",
+        26,
+        "Algeria",
+        66,
+        71,
+        1.6,
+        21
+      ],
+      [
+        "Tidiam Gomis",
+        "RW",
+        20,
+        "France",
+        66,
+        79,
+        3.5,
+        17
+      ],
+      [
+        "Godson Kyeremeh",
+        "LW",
+        26,
+        "France",
+        65,
+        70,
+        1.4,
+        7
+      ],
+      [
+        "Alexandre Mendy",
+        "ST",
+        32,
+        "Guinea-Bissau",
+        69,
+        69,
+        2.2,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_bas",
+    "clubName": "SC Bastia",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Johny Placide",
+        "GK",
+        38,
+        "Haiti",
+        65,
+        65,
+        0.4,
+        30
+      ],
+      [
+        "Tom Meynadier",
+        "RB",
+        26,
+        "France",
+        64,
+        69,
+        1,
+        2
+      ],
+      [
+        "Gustave Akueson",
+        "CB",
+        31,
+        "Togo",
+        65,
+        65,
+        1,
+        4
+      ],
+      [
+        "Dominique Guidi",
+        "CB",
+        30,
+        "France",
+        64,
+        65,
+        0.9,
+        6
+      ],
+      [
+        "Juan Guevara",
+        "LB",
+        27,
+        "Colombia",
+        64,
+        68,
+        1,
+        3
+      ],
+      [
+        "Christophe Vincent",
+        "DM",
+        34,
+        "France",
+        65,
+        65,
+        0.6,
+        8
+      ],
+      [
+        "Tom Ducrocq",
+        "CM",
+        27,
+        "France",
+        66,
+        70,
+        1.6,
+        13
+      ],
+      [
+        "Jocelyn Janneh",
+        "CM",
+        24,
+        "Sierra Leone",
+        65,
+        72,
+        1.4,
+        15
+      ],
+      [
+        "Amine Boutrah",
+        "LW",
+        26,
+        "France",
+        67,
+        73,
+        2.2,
+        7
+      ],
+      [
+        "Lamine Cissé",
+        "RW",
+        23,
+        "France",
+        66,
+        75,
+        2.2,
+        11
+      ],
+      [
+        "Clément Rodrigues",
+        "ST",
+        26,
+        "France",
+        65,
+        70,
+        1.3,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_ami",
+    "clubName": "Amiens SC",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Régis Gurtner",
+        "GK",
+        40,
+        "France",
+        66,
+        66,
+        0.3,
+        1
+      ],
+      [
+        "Sébastien Corchia",
+        "RB",
+        36,
+        "France",
+        65,
+        65,
+        0.5,
+        2
+      ],
+      [
+        "Rémy Fofana",
+        "CB",
+        24,
+        "France",
+        64,
+        72,
+        1.3,
+        4
+      ],
+      [
+        "Mohamed Jaouab",
+        "CB",
+        24,
+        "Morocco",
+        65,
+        73,
+        1.5,
+        3
+      ],
+      [
+        "Rémy Vita",
+        "LB",
+        25,
+        "Comoros",
+        65,
+        71,
+        1.4,
+        14
+      ],
+      [
+        "Owen Gene",
+        "DM",
+        23,
+        "France",
+        66,
+        75,
+        2.2,
+        6
+      ],
+      [
+        "Kylian Kaïboué",
+        "CM",
+        28,
+        "France",
+        65,
+        68,
+        1.2,
+        18
+      ],
+      [
+        "Rayyan Lutin",
+        "AM",
+        23,
+        "France",
+        65,
+        74,
+        1.6,
+        23
+      ],
+      [
+        "Antoine Léautey",
+        "RW",
+        30,
+        "France",
+        66,
+        67,
+        1.4,
+        10
+      ],
+      [
+        "Nordine Kandil",
+        "LW",
+        25,
+        "Morocco",
+        66,
+        72,
+        1.8,
+        7
+      ],
+      [
+        "Louis Mafouta",
+        "ST",
+        32,
+        "Central African Republic",
+        66,
+        66,
+        1.1,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_lav",
+    "clubName": "Stade Lavallois",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Mamadou Samassa",
+        "GK",
+        36,
+        "Mali",
+        65,
+        65,
+        0.5,
+        30
+      ],
+      [
+        "Thibaut Vargas",
+        "RB",
+        26,
+        "France",
+        65,
+        70,
+        1.3,
+        2
+      ],
+      [
+        "Yohan Tavares",
+        "CB",
+        38,
+        "Portugal",
+        63,
+        63,
+        0.3,
+        23
+      ],
+      [
+        "William Bianda",
+        "CB",
+        26,
+        "France",
+        64,
+        69,
+        1,
+        5
+      ],
+      [
+        "Amin Cherni",
+        "LB",
+        25,
+        "Tunisia",
+        65,
+        71,
+        1.3,
+        39
+      ],
+      [
+        "Sam Sanna",
+        "DM",
+        27,
+        "France",
+        65,
+        68,
+        1.2,
+        8
+      ],
+      [
+        "Jimmy Roye",
+        "CM",
+        38,
+        "France",
+        64,
+        64,
+        0.3,
+        27
+      ],
+      [
+        "Titouan Thomas",
+        "CM",
+        24,
+        "France",
+        64,
+        71,
+        1.1,
+        6
+      ],
+      [
+        "Malik Sellouki",
+        "AM",
+        26,
+        "France",
+        66,
+        71,
+        1.6,
+        10
+      ],
+      [
+        "Malik Tchokounté",
+        "ST",
+        38,
+        "France",
+        64,
+        64,
+        0.3,
+        9
+      ],
+      [
+        "Mamady Camara",
+        "LW",
+        22,
+        "Guinea-Bissau",
+        64,
+        73,
+        1.4,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_gre",
+    "clubName": "Grenoble Foot 38",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Mamadou Diop",
+        "GK",
+        26,
+        "Mauritania",
+        64,
+        70,
+        1,
+        16
+      ],
+      [
+        "Gaëtan Paquiez",
+        "RB",
+        32,
+        "France",
+        64,
+        64,
+        0.7,
+        29
+      ],
+      [
+        "Allan Tchaptchet",
+        "CB",
+        25,
+        "France",
+        64,
+        70,
+        1,
+        4
+      ],
+      [
+        "Loris Mouyokolo",
+        "CB",
+        25,
+        "France",
+        64,
+        70,
+        1,
+        5
+      ],
+      [
+        "Arial Mendy",
+        "LB",
+        32,
+        "Senegal",
+        64,
+        64,
+        0.7,
+        3
+      ],
+      [
+        "Théo Valls",
+        "CM",
+        31,
+        "France",
+        65,
+        65,
+        1,
+        8
+      ],
+      [
+        "Jessy Benet",
+        "CM",
+        31,
+        "France",
+        65,
+        65,
+        1,
+        6
+      ],
+      [
+        "Dante Rigo",
+        "DM",
+        28,
+        "Belgium",
+        65,
+        68,
+        1.1,
+        21
+      ],
+      [
+        "Lenny Joseph",
+        "RW",
+        26,
+        "France",
+        65,
+        70,
+        1.2,
+        7
+      ],
+      [
+        "Eddy Sylvestre",
+        "AM",
+        27,
+        "France",
+        65,
+        68,
+        1.1,
+        10
+      ],
+      [
+        "Pape Meïssa Ba",
+        "ST",
+        29,
+        "Senegal",
+        67,
+        69,
+        2,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_dun",
+    "clubName": "USL Dunkerque",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Adrián Ortolá",
+        "GK",
+        33,
+        "Spain",
+        65,
+        65,
+        0.7,
+        1
+      ],
+      [
+        "Alec Georgen",
+        "RB",
+        28,
+        "France",
+        65,
+        68,
+        1.1,
+        2
+      ],
+      [
+        "Opa Sanganté",
+        "CB",
+        35,
+        "Guinea-Bissau",
+        64,
+        64,
+        0.5,
+        28
+      ],
+      [
+        "Vincent Sasso",
+        "CB",
+        35,
+        "France",
+        64,
+        64,
+        0.5,
+        23
+      ],
+      [
+        "Abner Felipe",
+        "LB",
+        30,
+        "Brazil",
+        65,
+        66,
+        1.1,
+        3
+      ],
+      [
+        "Enzo Bardeli",
+        "CM",
+        25,
+        "France",
+        67,
+        74,
+        2.5,
+        20
+      ],
+      [
+        "Naatan Skyttä",
+        "AM",
+        24,
+        "Finland",
+        67,
+        76,
+        2.8,
+        10
+      ],
+      [
+        "Ugo Raghouber",
+        "DM",
+        23,
+        "France",
+        65,
+        74,
+        1.8,
+        6
+      ],
+      [
+        "Gessime Yassine",
+        "RW",
+        21,
+        "Morocco",
+        65,
+        76,
+        2,
+        80
+      ],
+      [
+        "Muhannad Al-Saad",
+        "LW",
+        23,
+        "Saudi Arabia",
+        64,
+        72,
+        1.2,
+        11
+      ],
+      [
+        "Gaëtan Courtet",
+        "ST",
+        37,
+        "France",
+        64,
+        64,
+        0.4,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_ann",
+    "clubName": "FC Annecy",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Florian Escales",
+        "GK",
+        30,
+        "France",
+        64,
+        65,
+        0.8,
+        1
+      ],
+      [
+        "Fabrice N'Sakala",
+        "LB",
+        36,
+        "DR Congo",
+        63,
+        63,
+        0.4,
+        3
+      ],
+      [
+        "Julien Kouadio",
+        "CB",
+        27,
+        "Ivory Coast",
+        64,
+        68,
+        1,
+        5
+      ],
+      [
+        "Axel Drouhin",
+        "CB",
+        26,
+        "France",
+        63,
+        69,
+        0.9,
+        4
+      ],
+      [
+        "Moïse Mahop",
+        "RB",
+        26,
+        "France",
+        64,
+        69,
+        1,
+        2
+      ],
+      [
+        "Vincent Pajot",
+        "DM",
+        36,
+        "France",
+        64,
+        64,
+        0.4,
+        8
+      ],
+      [
+        "Ahmed Kashi",
+        "CM",
+        38,
+        "Algeria",
+        63,
+        63,
+        0.3,
+        6
+      ],
+      [
+        "Yohan Demoncy",
+        "AM",
+        30,
+        "France",
+        65,
+        66,
+        1.1,
+        10
+      ],
+      [
+        "Antoine Larose",
+        "LW",
+        26,
+        "France",
+        64,
+        69,
+        1,
+        11
+      ],
+      [
+        "Tiago Coimbra",
+        "RW",
+        22,
+        "Canada",
+        62,
+        71,
+        0.8,
+        17
+      ],
+      [
+        "Kapit Djoco",
+        "ST",
+        31,
+        "France",
+        64,
+        64,
+        0.8,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_pau",
+    "clubName": "Pau FC",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Bingourou Kamara",
+        "GK",
+        30,
+        "Senegal",
+        65,
+        66,
+        1,
+        1
+      ],
+      [
+        "Jordy Gaspar",
+        "RB",
+        29,
+        "Angola",
+        64,
+        66,
+        0.9,
+        12
+      ],
+      [
+        "Jean Ruiz",
+        "CB",
+        28,
+        "France",
+        64,
+        67,
+        1,
+        4
+      ],
+      [
+        "Xavier Kouassi",
+        "CB",
+        37,
+        "Ivory Coast",
+        62,
+        62,
+        0.3,
+        5
+      ],
+      [
+        "Kenji-Van Boto",
+        "LB",
+        30,
+        "Madagascar",
+        64,
+        65,
+        0.9,
+        3
+      ],
+      [
+        "Steeve Beusnard",
+        "DM",
+        34,
+        "France",
+        64,
+        64,
+        0.5,
+        6
+      ],
+      [
+        "Iiyes Mohamed",
+        "CM",
+        24,
+        "France",
+        63,
+        70,
+        0.9,
+        14
+      ],
+      [
+        "Antonin Bobichon",
+        "AM",
+        31,
+        "France",
+        64,
+        64,
+        0.8,
+        10
+      ],
+      [
+        "Kandet Diawara",
+        "LW",
+        26,
+        "Guinea",
+        64,
+        69,
+        1,
+        11
+      ],
+      [
+        "Pathé Mboup",
+        "RW",
+        23,
+        "Senegal",
+        65,
+        74,
+        1.8,
+        22
+      ],
+      [
+        "Khalid Boutaïb",
+        "ST",
+        39,
+        "Morocco",
+        63,
+        63,
+        0.3,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_rod",
+    "clubName": "Rodez AF",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Lionel Mpasi",
+        "GK",
+        32,
+        "DR Congo",
+        65,
+        65,
+        0.9,
+        16
+      ],
+      [
+        "Eric Vandenabeele",
+        "CB",
+        35,
+        "France",
+        63,
+        63,
+        0.4,
+        4
+      ],
+      [
+        "Raphaël Lipinski",
+        "CB",
+        24,
+        "France",
+        63,
+        70,
+        0.9,
+        5
+      ],
+      [
+        "Stone Mambo",
+        "CB",
+        27,
+        "DR Congo",
+        64,
+        68,
+        0.9,
+        25
+      ],
+      [
+        "Akim Abdallah",
+        "LB",
+        29,
+        "Comoros",
+        64,
+        65,
+        0.8,
+        18
+      ],
+      [
+        "Waniss Taïbi",
+        "CM",
+        24,
+        "France",
+        65,
+        73,
+        1.6,
+        8
+      ],
+      [
+        "Alexis Trouillet",
+        "CM",
+        26,
+        "France",
+        64,
+        69,
+        1,
+        6
+      ],
+      [
+        "Noah Cadiou",
+        "DM",
+        28,
+        "France",
+        65,
+        68,
+        1.1,
+        14
+      ],
+      [
+        "Tawfik Bentayeb",
+        "LW",
+        24,
+        "Morocco",
+        64,
+        71,
+        1.1,
+        11
+      ],
+      [
+        "Ibrahima Baldé",
+        "ST",
+        23,
+        "France",
+        64,
+        72,
+        1.2,
+        19
+      ],
+      [
+        "Timothé Nkada",
+        "ST",
+        27,
+        "France",
+        66,
+        70,
+        1.6,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_aja2",
+    "clubName": "AC Ajaccio",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Mathieu Michel",
+        "GK",
+        35,
+        "France",
+        64,
+        64,
+        0.4,
+        16
+      ],
+      [
+        "Mohamed Youssouf",
+        "RB",
+        38,
+        "Comoros",
+        62,
+        62,
+        0.25,
+        2
+      ],
+      [
+        "Cédric Avinel",
+        "CB",
+        40,
+        "Guadeloupe",
+        61,
+        61,
+        0.2,
+        21
+      ],
+      [
+        "Thomas Mangani",
+        "DM",
+        39,
+        "France",
+        62,
+        62,
+        0.25,
+        23
+      ],
+      [
+        "Stephen Quemper",
+        "LB",
+        33,
+        "France",
+        63,
+        63,
+        0.5,
+        3
+      ],
+      [
+        "Tim Jabol-Folcarelli",
+        "CM",
+        27,
+        "France",
+        66,
+        71,
+        1.8,
+        18
+      ],
+      [
+        "Arsène Kouassi",
+        "CM",
+        22,
+        "Ivory Coast",
+        63,
+        72,
+        1,
+        14
+      ],
+      [
+        "Julien Anziani",
+        "AM",
+        27,
+        "France",
+        64,
+        67,
+        0.9,
+        10
+      ],
+      [
+        "Christopher Ibayi",
+        "ST",
+        31,
+        "Congo",
+        64,
+        64,
+        0.8,
+        9
+      ],
+      [
+        "Moussa Soumano",
+        "LW",
+        21,
+        "France",
+        64,
+        75,
+        1.6,
+        17
+      ],
+      [
+        "Yoann Touzghar",
+        "ST",
+        40,
+        "Tunisia",
+        62,
+        62,
+        0.25,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "fra_red",
+    "clubName": "Red Star FC",
+    "leagueId": "FRA_2",
+    "nationId": "FRA",
+    "players": [
+      [
+        "Quentin Beunardeau",
+        "GK",
+        32,
+        "France",
+        63,
+        63,
+        0.5,
+        16
+      ],
+      [
+        "Fodé Doucouré",
+        "RB",
+        25,
+        "Mali",
+        63,
+        70,
+        0.9,
+        2
+      ],
+      [
+        "Loïc Kouagba",
+        "CB",
+        32,
+        "France",
+        63,
+        63,
+        0.5,
+        4
+      ],
+      [
+        "Josué Escartin",
+        "CB",
+        23,
+        "France",
+        63,
+        71,
+        0.9,
+        5
+      ],
+      [
+        "Ryad Hachem",
+        "LB",
+        28,
+        "France",
+        63,
+        65,
+        0.7,
+        3
+      ],
+      [
+        "Fred Dembi",
+        "DM",
+        31,
+        "Congo",
+        63,
+        63,
+        0.6,
+        6
+      ],
+      [
+        "Hianga'a Mbock",
+        "CM",
+        27,
+        "France",
+        64,
+        68,
+        1,
+        8
+      ],
+      [
+        "Merwan Ifnaoui",
+        "AM",
+        28,
+        "France",
+        64,
+        66,
+        0.9,
+        10
+      ],
+      [
+        "Aliou Badji",
+        "ST",
+        29,
+        "Senegal",
+        65,
+        67,
+        1.2,
+        9
+      ],
+      [
+        "Hacène Benali",
+        "RW",
+        27,
+        "France",
+        63,
+        67,
+        0.8,
+        11
+      ],
+      [
+        "Damien Durand",
+        "LW",
+        31,
+        "France",
+        63,
+        63,
+        0.7,
+        7
+      ]
+    ]
+  }
+]

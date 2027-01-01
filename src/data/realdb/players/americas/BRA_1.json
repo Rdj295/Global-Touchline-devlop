@@ -1,0 +1,1960 @@
+[
+  {
+    "clubId": "bra_fla",
+    "clubName": "CR Flamengo",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "Agustín Rossi",
+        "GK",
+        31,
+        "Argentina",
+        79,
+        80,
+        9,
+        1
+      ],
+      [
+        "Danilo",
+        "CB",
+        35,
+        "Brazil",
+        79,
+        79,
+        5,
+        13
+      ],
+      [
+        "Léo Ortiz",
+        "CB",
+        30,
+        "Brazil",
+        79,
+        80,
+        14,
+        3
+      ],
+      [
+        "Alex Sandro",
+        "LB",
+        35,
+        "Brazil",
+        78,
+        78,
+        4,
+        26
+      ],
+      [
+        "Emerson Royal",
+        "RB",
+        27,
+        "Brazil",
+        79,
+        81,
+        16,
+        22
+      ],
+      [
+        "Erick Pulgar",
+        "DM",
+        32,
+        "Chile",
+        77,
+        77,
+        6,
+        5
+      ],
+      [
+        "Gerson",
+        "CM",
+        29,
+        "Brazil",
+        82,
+        83,
+        24,
+        8
+      ],
+      [
+        "Nicolás de la Cruz",
+        "CM",
+        29,
+        "Uruguay",
+        81,
+        82,
+        18,
+        18
+      ],
+      [
+        "Lucas Paquetá",
+        "AM",
+        29,
+        "Brazil",
+        83,
+        84,
+        38,
+        14
+      ],
+      [
+        "Giorgian de Arrascaeta",
+        "AM",
+        32,
+        "Uruguay",
+        82,
+        82,
+        16,
+        10
+      ],
+      [
+        "Bruno Henrique",
+        "LW",
+        36,
+        "Brazil",
+        77,
+        77,
+        3,
+        27
+      ],
+      [
+        "Pedro",
+        "ST",
+        29,
+        "Brazil",
+        81,
+        82,
+        22,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "bra_pal",
+    "clubName": "SE Palmeiras",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "Carlos Miguel",
+        "GK",
+        28,
+        "Brazil",
+        77,
+        81,
+        10,
+        1
+      ],
+      [
+        "Gustavo Gómez",
+        "CB",
+        33,
+        "Paraguay",
+        80,
+        80,
+        9,
+        15
+      ],
+      [
+        "Murilo",
+        "CB",
+        29,
+        "Brazil",
+        78,
+        79,
+        10,
+        26
+      ],
+      [
+        "Joaquín Piquerez",
+        "LB",
+        28,
+        "Uruguay",
+        78,
+        80,
+        14,
+        22
+      ],
+      [
+        "Aníbal Moreno",
+        "DM",
+        27,
+        "Argentina",
+        78,
+        81,
+        14,
+        5
+      ],
+      [
+        "Richard Ríos",
+        "CM",
+        26,
+        "Colombia",
+        79,
+        84,
+        20,
+        27
+      ],
+      [
+        "Andreas Pereira",
+        "CM",
+        31,
+        "Brazil",
+        80,
+        80,
+        18,
+        8
+      ],
+      [
+        "Raphael Veiga",
+        "AM",
+        31,
+        "Brazil",
+        80,
+        80,
+        16,
+        23
+      ],
+      [
+        "Jhon Arias",
+        "RW",
+        29,
+        "Colombia",
+        80,
+        81,
+        18,
+        21
+      ],
+      [
+        "Paulinho",
+        "LW",
+        26,
+        "Brazil",
+        79,
+        82,
+        19,
+        10
+      ],
+      [
+        "Vitor Roque",
+        "ST",
+        21,
+        "Brazil",
+        80,
+        88,
+        32,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "bra_spfc",
+    "clubName": "São Paulo FC",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "Rafael",
+        "GK",
+        37,
+        "Brazil",
+        74,
+        74,
+        1.5,
+        23
+      ],
+      [
+        "Robert Arboleda",
+        "CB",
+        35,
+        "Ecuador",
+        75,
+        75,
+        2.5,
+        5
+      ],
+      [
+        "Alan Franco",
+        "CB",
+        30,
+        "Argentina",
+        75,
+        76,
+        5,
+        28
+      ],
+      [
+        "Igor Vinícius",
+        "RB",
+        29,
+        "Brazil",
+        73,
+        74,
+        3,
+        2
+      ],
+      [
+        "Wendell",
+        "LB",
+        33,
+        "Brazil",
+        76,
+        76,
+        4.5,
+        18
+      ],
+      [
+        "Pablo Maia",
+        "DM",
+        24,
+        "Brazil",
+        77,
+        84,
+        12,
+        29
+      ],
+      [
+        "Alisson",
+        "CM",
+        33,
+        "Brazil",
+        75,
+        75,
+        3,
+        25
+      ],
+      [
+        "Damián Bobadilla",
+        "CM",
+        25,
+        "Paraguay",
+        74,
+        81,
+        6.5,
+        21
+      ],
+      [
+        "Lucas Moura",
+        "RW",
+        34,
+        "Brazil",
+        79,
+        79,
+        5.5,
+        7
+      ],
+      [
+        "Ferreira",
+        "LW",
+        29,
+        "Brazil",
+        75,
+        76,
+        6,
+        11
+      ],
+      [
+        "Luciano",
+        "AM",
+        33,
+        "Brazil",
+        76,
+        76,
+        4,
+        10
+      ],
+      [
+        "Jonathan Calleri",
+        "ST",
+        33,
+        "Argentina",
+        78,
+        78,
+        6.5,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "bra_cor",
+    "clubName": "SC Corinthians",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "Hugo Souza",
+        "GK",
+        27,
+        "Brazil",
+        76,
+        81,
+        7,
+        1
+      ],
+      [
+        "Félix Torres",
+        "CB",
+        29,
+        "Ecuador",
+        74,
+        75,
+        4,
+        3
+      ],
+      [
+        "André Ramalho",
+        "CB",
+        34,
+        "Brazil",
+        74,
+        74,
+        2.5,
+        5
+      ],
+      [
+        "Matheuzinho",
+        "RB",
+        26,
+        "Brazil",
+        74,
+        78,
+        5,
+        2
+      ],
+      [
+        "Matheus Bidu",
+        "LB",
+        27,
+        "Brazil",
+        73,
+        76,
+        3.5,
+        21
+      ],
+      [
+        "José Martínez",
+        "DM",
+        32,
+        "Venezuela",
+        74,
+        74,
+        3,
+        70
+      ],
+      [
+        "Breno Bidon",
+        "CM",
+        21,
+        "Brazil",
+        74,
+        84,
+        11,
+        27
+      ],
+      [
+        "André Carrillo",
+        "CM",
+        35,
+        "Peru",
+        74,
+        74,
+        2,
+        19
+      ],
+      [
+        "Rodrigo Garro",
+        "AM",
+        28,
+        "Argentina",
+        79,
+        81,
+        14,
+        8
+      ],
+      [
+        "Ángel Romero",
+        "RW",
+        34,
+        "Paraguay",
+        74,
+        74,
+        2.5,
+        11
+      ],
+      [
+        "Yuri Alberto",
+        "ST",
+        25,
+        "Brazil",
+        78,
+        83,
+        16,
+        9
+      ],
+      [
+        "Talles Magno",
+        "LW",
+        24,
+        "Brazil",
+        75,
+        81,
+        7.5,
+        43
+      ],
+      [
+        "Memphis Depay",
+        "ST",
+        32,
+        "Netherlands",
+        76,
+        76,
+        9,
+        10
+      ]
+    ]
+  },
+  {
+    "clubId": "bra_cam",
+    "clubName": "Atlético Mineiro",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "Éverson",
+        "GK",
+        36,
+        "Brazil",
+        75,
+        75,
+        2,
+        22
+      ],
+      [
+        "Lyanco",
+        "CB",
+        29,
+        "Brazil",
+        75,
+        77,
+        5,
+        4
+      ],
+      [
+        "Junior Alonso",
+        "CB",
+        33,
+        "Paraguay",
+        75,
+        75,
+        3,
+        8
+      ],
+      [
+        "Renzo Saravia",
+        "RB",
+        33,
+        "Argentina",
+        73,
+        73,
+        2,
+        26
+      ],
+      [
+        "Guilherme Arana",
+        "LB",
+        29,
+        "Brazil",
+        79,
+        80,
+        12,
+        13
+      ],
+      [
+        "Fausto Vera",
+        "DM",
+        26,
+        "Argentina",
+        75,
+        79,
+        6.5,
+        18
+      ],
+      [
+        "Gabriel Menino",
+        "CM",
+        26,
+        "Brazil",
+        75,
+        79,
+        6,
+        25
+      ],
+      [
+        "Gustavo Scarpa",
+        "AM",
+        32,
+        "Brazil",
+        78,
+        78,
+        8,
+        6
+      ],
+      [
+        "Bernard",
+        "LW",
+        34,
+        "Brazil",
+        74,
+        74,
+        2.5,
+        11
+      ],
+      [
+        "Júnior Santos",
+        "RW",
+        32,
+        "Brazil",
+        76,
+        76,
+        6,
+        37
+      ],
+      [
+        "Rony",
+        "LW",
+        31,
+        "Brazil",
+        75,
+        75,
+        5,
+        33
+      ],
+      [
+        "Igor Gomes",
+        "AM",
+        27,
+        "Brazil",
+        74,
+        77,
+        4.5,
+        17
+      ]
+    ]
+  },
+  {
+    "clubId": "bra_cru",
+    "clubName": "Cruzeiro EC",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "Cássio",
+        "GK",
+        39,
+        "Brazil",
+        74,
+        74,
+        0.9,
+        1
+      ],
+      [
+        "Fabrício Bruno",
+        "CB",
+        30,
+        "Brazil",
+        77,
+        78,
+        7.5,
+        15
+      ],
+      [
+        "Lucas Villalba",
+        "CB",
+        32,
+        "Argentina",
+        73,
+        73,
+        2.5,
+        25
+      ],
+      [
+        "William",
+        "RB",
+        31,
+        "Brazil",
+        75,
+        75,
+        4.5,
+        12
+      ],
+      [
+        "Kaiki Bruno",
+        "LB",
+        23,
+        "Brazil",
+        72,
+        81,
+        4,
+        6
+      ],
+      [
+        "Lucas Romero",
+        "DM",
+        32,
+        "Argentina",
+        74,
+        74,
+        3,
+        29
+      ],
+      [
+        "Matheus Henrique",
+        "CM",
+        29,
+        "Brazil",
+        76,
+        78,
+        7,
+        8
+      ],
+      [
+        "Christian Cardoso",
+        "CM",
+        26,
+        "Brazil",
+        74,
+        80,
+        5.5,
+        88
+      ],
+      [
+        "Lautaro Díaz",
+        "RW",
+        28,
+        "Argentina",
+        74,
+        76,
+        4.5,
+        26
+      ],
+      [
+        "Gabigol",
+        "ST",
+        30,
+        "Brazil",
+        78,
+        78,
+        9,
+        9
+      ],
+      [
+        "Kaio Jorge",
+        "ST",
+        24,
+        "Brazil",
+        75,
+        82,
+        7,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "bra_gre",
+    "clubName": "Grêmio FBPA",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "Tiago Volpi",
+        "GK",
+        36,
+        "Brazil",
+        73,
+        73,
+        1.2,
+        1
+      ],
+      [
+        "Walter Kannemann",
+        "CB",
+        35,
+        "Argentina",
+        73,
+        73,
+        1.5,
+        4
+      ],
+      [
+        "Rodrigo Ely",
+        "CB",
+        33,
+        "Brazil",
+        73,
+        73,
+        2,
+        5
+      ],
+      [
+        "Gustavo Martins",
+        "CB",
+        24,
+        "Brazil",
+        72,
+        80,
+        4,
+        53
+      ],
+      [
+        "Mathías Villasanti",
+        "DM",
+        29,
+        "Paraguay",
+        77,
+        78,
+        8.5,
+        20
+      ],
+      [
+        "Dodi",
+        "CM",
+        30,
+        "Brazil",
+        73,
+        74,
+        2.8,
+        17
+      ],
+      [
+        "Franco Cristaldo",
+        "AM",
+        30,
+        "Argentina",
+        77,
+        78,
+        8.5,
+        10
+      ],
+      [
+        "Cristian Pavón",
+        "RW",
+        30,
+        "Argentina",
+        75,
+        75,
+        5,
+        21
+      ],
+      [
+        "Alexander Aravena",
+        "LW",
+        24,
+        "Chile",
+        74,
+        82,
+        6,
+        16
+      ],
+      [
+        "Martin Braithwaite",
+        "ST",
+        35,
+        "Denmark",
+        76,
+        76,
+        2.8,
+        22
+      ],
+      [
+        "Matías Arezo",
+        "ST",
+        24,
+        "Uruguay",
+        73,
+        81,
+        5,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "bra_flu",
+    "clubName": "Fluminense FC",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "Fábio",
+        "GK",
+        46,
+        "Brazil",
+        72,
+        72,
+        0.3,
+        1
+      ],
+      [
+        "Thiago Silva",
+        "CB",
+        42,
+        "Brazil",
+        78,
+        78,
+        1.2,
+        3
+      ],
+      [
+        "Ignácio",
+        "CB",
+        30,
+        "Brazil",
+        74,
+        75,
+        3.5,
+        4
+      ],
+      [
+        "Samuel Xavier",
+        "RB",
+        36,
+        "Brazil",
+        71,
+        71,
+        0.8,
+        2
+      ],
+      [
+        "Gabriel Fuentes",
+        "LB",
+        29,
+        "Colombia",
+        72,
+        74,
+        2.5,
+        12
+      ],
+      [
+        "Martinelli",
+        "CM",
+        25,
+        "Brazil",
+        76,
+        82,
+        9,
+        8
+      ],
+      [
+        "Hércules",
+        "CM",
+        26,
+        "Brazil",
+        75,
+        81,
+        7,
+        35
+      ],
+      [
+        "Ganso",
+        "AM",
+        37,
+        "Brazil",
+        75,
+        75,
+        1.2,
+        10
+      ],
+      [
+        "Agustín Canobbio",
+        "RW",
+        28,
+        "Uruguay",
+        75,
+        77,
+        6,
+        17
+      ],
+      [
+        "Kevin Serna",
+        "LW",
+        29,
+        "Colombia",
+        73,
+        75,
+        3.2,
+        90
+      ],
+      [
+        "Germán Cano",
+        "ST",
+        38,
+        "Argentina",
+        75,
+        75,
+        1,
+        14
+      ],
+      [
+        "Hulk",
+        "ST",
+        40,
+        "Brazil",
+        75,
+        75,
+        2.5,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "bra_bah",
+    "clubName": "EC Bahia",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "Marcos Felipe",
+        "GK",
+        30,
+        "Brazil",
+        73,
+        74,
+        2.5,
+        22
+      ],
+      [
+        "Kanu",
+        "CB",
+        29,
+        "Brazil",
+        73,
+        74,
+        3,
+        4
+      ],
+      [
+        "Santiago Ramos Mingo",
+        "CB",
+        25,
+        "Argentina",
+        73,
+        80,
+        4.5,
+        21
+      ],
+      [
+        "Santiago Arias",
+        "RB",
+        34,
+        "Colombia",
+        73,
+        73,
+        1.8,
+        13
+      ],
+      [
+        "Luciano Juba",
+        "LB",
+        27,
+        "Brazil",
+        75,
+        79,
+        6,
+        46
+      ],
+      [
+        "Caio Alexandre",
+        "DM",
+        27,
+        "Brazil",
+        75,
+        79,
+        6.5,
+        19
+      ],
+      [
+        "Jean Lucas",
+        "CM",
+        28,
+        "Brazil",
+        75,
+        78,
+        6.5,
+        6
+      ],
+      [
+        "Éverton Ribeiro",
+        "AM",
+        37,
+        "Brazil",
+        75,
+        75,
+        1.5,
+        10
+      ],
+      [
+        "Cauly",
+        "AM",
+        31,
+        "Brazil",
+        76,
+        76,
+        6.5,
+        8
+      ],
+      [
+        "Erick Pulga",
+        "LW",
+        26,
+        "Brazil",
+        74,
+        80,
+        5,
+        16
+      ],
+      [
+        "Luciano Rodríguez",
+        "ST",
+        23,
+        "Uruguay",
+        75,
+        84,
+        11,
+        17
+      ]
+    ]
+  },
+  {
+    "clubId": "bra_for",
+    "clubName": "Fortaleza EC",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "João Ricardo",
+        "GK",
+        38,
+        "Brazil",
+        72,
+        72,
+        0.8,
+        1
+      ],
+      [
+        "Titi",
+        "CB",
+        38,
+        "Brazil",
+        70,
+        70,
+        0.5,
+        4
+      ],
+      [
+        "Emanuel Brítez",
+        "CB",
+        34,
+        "Argentina",
+        72,
+        72,
+        1.6,
+        19
+      ],
+      [
+        "Tinga",
+        "RB",
+        33,
+        "Brazil",
+        71,
+        71,
+        1.3,
+        2
+      ],
+      [
+        "Bruno Pacheco",
+        "LB",
+        35,
+        "Brazil",
+        71,
+        71,
+        1,
+        6
+      ],
+      [
+        "Zé Welison",
+        "DM",
+        31,
+        "Brazil",
+        72,
+        72,
+        2,
+        17
+      ],
+      [
+        "Emmanuel Martínez",
+        "CM",
+        32,
+        "Argentina",
+        73,
+        73,
+        2.5,
+        8
+      ],
+      [
+        "Tomás Pochettino",
+        "AM",
+        30,
+        "Argentina",
+        74,
+        75,
+        4,
+        7
+      ],
+      [
+        "Moisés",
+        "LW",
+        30,
+        "Brazil",
+        74,
+        75,
+        4.2,
+        21
+      ],
+      [
+        "Juan Martín Lucero",
+        "ST",
+        35,
+        "Argentina",
+        74,
+        74,
+        2.2,
+        9
+      ],
+      [
+        "Breno Lopes",
+        "RW",
+        30,
+        "Brazil",
+        72,
+        73,
+        2.5,
+        26
+      ]
+    ]
+  },
+  {
+    "clubId": "bra_vas",
+    "clubName": "CR Vasco da Gama",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "Léo Jardim",
+        "GK",
+        31,
+        "Brazil",
+        75,
+        76,
+        5,
+        1
+      ],
+      [
+        "João Victor",
+        "CB",
+        28,
+        "Brazil",
+        74,
+        77,
+        4.5,
+        38
+      ],
+      [
+        "Mauricio Lemos",
+        "CB",
+        31,
+        "Uruguay",
+        72,
+        72,
+        2,
+        4
+      ],
+      [
+        "Paulo Henrique",
+        "RB",
+        30,
+        "Brazil",
+        73,
+        74,
+        2.8,
+        96
+      ],
+      [
+        "Lucas Piton",
+        "LB",
+        26,
+        "Brazil",
+        75,
+        80,
+        7,
+        6
+      ],
+      [
+        "Hugo Moura",
+        "DM",
+        28,
+        "Brazil",
+        73,
+        75,
+        3.2,
+        25
+      ],
+      [
+        "Tchê Tchê",
+        "CM",
+        34,
+        "Brazil",
+        73,
+        73,
+        2,
+        3
+      ],
+      [
+        "Benjamin Garré",
+        "RW",
+        26,
+        "Argentina",
+        73,
+        78,
+        3.8,
+        15
+      ],
+      [
+        "Rayan",
+        "RW",
+        20,
+        "Brazil",
+        72,
+        84,
+        6.5,
+        77
+      ],
+      [
+        "Pablo Vegetti",
+        "ST",
+        38,
+        "Argentina",
+        75,
+        75,
+        1.2,
+        99
+      ],
+      [
+        "Guilherme Estrella",
+        "AM",
+        21,
+        "Brazil",
+        64,
+        76,
+        1.2,
+        24
+      ]
+    ]
+  },
+  {
+    "clubId": "bra_san",
+    "clubName": "Santos FC",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "Gabriel Brazão",
+        "GK",
+        26,
+        "Brazil",
+        74,
+        80,
+        4.5,
+        77
+      ],
+      [
+        "Gil",
+        "CB",
+        39,
+        "Brazil",
+        71,
+        71,
+        0.4,
+        4
+      ],
+      [
+        "Zé Ivaldo",
+        "CB",
+        29,
+        "Brazil",
+        72,
+        74,
+        2.5,
+        2
+      ],
+      [
+        "Gonzalo Escobar",
+        "LB",
+        29,
+        "Argentina",
+        71,
+        72,
+        2,
+        31
+      ],
+      [
+        "João Schmidt",
+        "DM",
+        33,
+        "Brazil",
+        72,
+        72,
+        1.8,
+        5
+      ],
+      [
+        "Diego Pituca",
+        "CM",
+        34,
+        "Brazil",
+        72,
+        72,
+        1.8,
+        21
+      ],
+      [
+        "Benjamín Rollheiser",
+        "AM",
+        26,
+        "Argentina",
+        76,
+        82,
+        9,
+        32
+      ],
+      [
+        "Yeferson Soteldo",
+        "LW",
+        29,
+        "Venezuela",
+        76,
+        77,
+        7,
+        7
+      ],
+      [
+        "Guilherme Augusto",
+        "LW",
+        31,
+        "Brazil",
+        73,
+        73,
+        2.8,
+        11
+      ],
+      [
+        "Tiquinho Soares",
+        "ST",
+        35,
+        "Brazil",
+        74,
+        74,
+        2.2,
+        9
+      ],
+      [
+        "Luan Silva",
+        "RB",
+        20,
+        "Brazil",
+        73,
+        80,
+        0.58,
+        12
+      ],
+      [
+        "Philippe Coutinho",
+        "AM",
+        34,
+        "Brazil",
+        76,
+        76,
+        4.5,
+        10
+      ]
+    ]
+  },
+  {
+    "clubId": "bra_cap",
+    "clubName": "Athletico Paranaense",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "Mycael",
+        "GK",
+        22,
+        "Brazil",
+        72,
+        81,
+        4,
+        1
+      ],
+      [
+        "Thiago Heleno",
+        "CB",
+        38,
+        "Brazil",
+        70,
+        70,
+        0.4,
+        44
+      ],
+      [
+        "Léo",
+        "CB",
+        30,
+        "Brazil",
+        72,
+        73,
+        2.5,
+        3
+      ],
+      [
+        "Lucas Esquivel",
+        "LB",
+        25,
+        "Argentina",
+        74,
+        81,
+        5.5,
+        37
+      ],
+      [
+        "Bruno Zapelli",
+        "AM",
+        24,
+        "Argentina",
+        74,
+        81,
+        6,
+        10
+      ],
+      [
+        "Felipinho",
+        "DM",
+        29,
+        "Brazil",
+        71,
+        73,
+        2,
+        5
+      ],
+      [
+        "Tomás Cuello",
+        "LW",
+        26,
+        "Argentina",
+        74,
+        79,
+        5.5,
+        28
+      ],
+      [
+        "João Cruz",
+        "AM",
+        20,
+        "Brazil",
+        69,
+        80,
+        2.5,
+        57
+      ],
+      [
+        "Gonzalo Mastriani",
+        "ST",
+        33,
+        "Uruguay",
+        73,
+        73,
+        2.2,
+        9
+      ],
+      [
+        "Nikão",
+        "RW",
+        34,
+        "Brazil",
+        70,
+        70,
+        0.9,
+        11
+      ],
+      [
+        "Arthur Silva",
+        "RB",
+        23,
+        "Brazil",
+        73,
+        81,
+        0.58,
+        2
+      ]
+    ]
+  },
+  {
+    "clubId": "bra_rbb",
+    "clubName": "Red Bull Bragantino",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "Cleiton",
+        "GK",
+        29,
+        "Brazil",
+        74,
+        76,
+        4,
+        1
+      ],
+      [
+        "Pedro Henrique",
+        "CB",
+        31,
+        "Brazil",
+        73,
+        73,
+        2.5,
+        14
+      ],
+      [
+        "Eduardo Santos",
+        "CB",
+        29,
+        "Brazil",
+        71,
+        73,
+        2,
+        4
+      ],
+      [
+        "Juninho Capixaba",
+        "LB",
+        29,
+        "Brazil",
+        74,
+        75,
+        4.5,
+        29
+      ],
+      [
+        "Jadsom",
+        "DM",
+        25,
+        "Brazil",
+        73,
+        79,
+        4.5,
+        5
+      ],
+      [
+        "Matheus Fernandes",
+        "CM",
+        28,
+        "Brazil",
+        73,
+        75,
+        3.5,
+        35
+      ],
+      [
+        "Lucas Evangelista",
+        "CM",
+        31,
+        "Brazil",
+        75,
+        75,
+        5,
+        8
+      ],
+      [
+        "Jhon Jhon",
+        "AM",
+        24,
+        "Brazil",
+        73,
+        81,
+        5,
+        10
+      ],
+      [
+        "Henry Mosquera",
+        "LW",
+        25,
+        "Colombia",
+        73,
+        80,
+        4.5,
+        16
+      ],
+      [
+        "Eduardo Sasha",
+        "ST",
+        34,
+        "Brazil",
+        72,
+        72,
+        1.5,
+        19
+      ],
+      [
+        "Isidro Pitta",
+        "ST",
+        27,
+        "Paraguay",
+        74,
+        78,
+        5,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "bra_vit",
+    "clubName": "EC Vitória",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "Lucas Arcanjo",
+        "GK",
+        28,
+        "Brazil",
+        72,
+        75,
+        2.5,
+        1
+      ],
+      [
+        "Wagner Leonardo",
+        "CB",
+        27,
+        "Brazil",
+        73,
+        77,
+        3.5,
+        4
+      ],
+      [
+        "Neris",
+        "CB",
+        34,
+        "Brazil",
+        69,
+        69,
+        0.8,
+        77
+      ],
+      [
+        "Lucas Esteves",
+        "LB",
+        26,
+        "Brazil",
+        71,
+        75,
+        2,
+        16
+      ],
+      [
+        "Willian Oliveira",
+        "DM",
+        33,
+        "Brazil",
+        70,
+        70,
+        1.2,
+        29
+      ],
+      [
+        "Gabriel Baralhas",
+        "CM",
+        28,
+        "Brazil",
+        71,
+        73,
+        2,
+        44
+      ],
+      [
+        "Matheuzinho Silva",
+        "AM",
+        29,
+        "Brazil",
+        73,
+        74,
+        3,
+        30
+      ],
+      [
+        "Wellington Rato",
+        "RW",
+        34,
+        "Brazil",
+        71,
+        71,
+        1.3,
+        10
+      ],
+      [
+        "Gustavo Mosquito",
+        "RW",
+        29,
+        "Brazil",
+        71,
+        72,
+        1.8,
+        19
+      ],
+      [
+        "Alerrandro",
+        "ST",
+        26,
+        "Brazil",
+        73,
+        77,
+        4,
+        9
+      ],
+      [
+        "Lucas Santos",
+        "RB",
+        26,
+        "Brazil",
+        69,
+        69,
+        0.34,
+        2
+      ]
+    ]
+  },
+  {
+    "clubId": "bra_juv",
+    "clubName": "EC Juventude",
+    "leagueId": "BRA_1",
+    "nationId": "BRA",
+    "players": [
+      [
+        "Gustavo",
+        "GK",
+        33,
+        "Brazil",
+        70,
+        70,
+        1,
+        1
+      ],
+      [
+        "Danilo Boza",
+        "CB",
+        28,
+        "Brazil",
+        70,
+        72,
+        1.5,
+        4
+      ],
+      [
+        "Alan Ruschel",
+        "LB",
+        37,
+        "Brazil",
+        68,
+        68,
+        0.4,
+        28
+      ],
+      [
+        "Jadson",
+        "DM",
+        33,
+        "Brazil",
+        70,
+        70,
+        1.1,
+        16
+      ],
+      [
+        "Mandaca",
+        "CM",
+        25,
+        "Brazil",
+        70,
+        76,
+        1.8,
+        44
+      ],
+      [
+        "Gabriel Taliari",
+        "AM",
+        29,
+        "Brazil",
+        69,
+        71,
+        1.2,
+        19
+      ],
+      [
+        "Jean Carlos",
+        "AM",
+        34,
+        "Brazil",
+        70,
+        70,
+        1,
+        20
+      ],
+      [
+        "Ênio",
+        "LW",
+        25,
+        "Brazil",
+        69,
+        75,
+        1.5,
+        11
+      ],
+      [
+        "Gilberto",
+        "ST",
+        37,
+        "Brazil",
+        70,
+        70,
+        0.6,
+        9
+      ],
+      [
+        "Erick Farias",
+        "ST",
+        29,
+        "Brazil",
+        70,
+        72,
+        1.4,
+        7
+      ],
+      [
+        "Mateus Santos",
+        "RB",
+        20,
+        "Brazil",
+        69,
+        74,
+        0.43,
+        2
+      ]
+    ]
+  }
+]

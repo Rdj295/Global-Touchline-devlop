@@ -1116,6 +1116,97 @@ export function generateAwardSocialPosts(
   return mergeSocialUpdate(career, posts, followerDelta, sentimentDelta, true);
 }
 
+export function generateTeamTalkSocialPosts(
+  career: CareerState,
+  params: {
+    context: 'PRE_MATCH' | 'HALF_TIME';
+    moraleDelta: number;
+    focusDelta: number;
+    branchLabelId?: string;
+    branchLabelEn?: string;
+    positiveCount?: number;
+    negativeCount?: number;
+    oppName?: string;
+  },
+): SocialMediaState {
+  const userClub = career.clubs[career.userClubId];
+  if (!userClub) return ensureSocialMediaState(career);
+
+  const date = career.currentDate;
+  const fan = pick(FAN_ACCOUNTS, params.moraleDelta + 5);
+  const pundit = pick(PUNDIT_ACCOUNTS, params.focusDelta + 2);
+  const suffix = `${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`;
+  const cTag = clubHashtag(userClub);
+  const oppRef = params.oppName ? ` vs ${params.oppName}` : '';
+
+  const isPositive = params.moraleDelta >= 3 || (params.positiveCount ?? 0) >= 7;
+  const isTense = params.moraleDelta < 0 || (params.negativeCount ?? 0) >= 4;
+  const sentiment: SocialPostSentiment = isPositive
+    ? 'POSITIVE'
+    : isTense
+    ? 'CRITICAL'
+    : 'NEUTRAL';
+
+  const momentId = params.context === 'PRE_MATCH' ? 'ruang ganti jelang laga' : 'jeda babak pertama';
+  const momentEn = params.context === 'PRE_MATCH' ? 'pre-match dressing room' : 'half-time talk';
+  const branchTextId = params.branchLabelId ? ` (${params.branchLabelId})` : '';
+  const branchTextEn = params.branchLabelEn ? ` (${params.branchLabelEn})` : '';
+
+  const posts: SocialPost[] = [
+    makePost(userClub, {
+      id: `soc_tt_fan_${suffix}`,
+      date,
+      timeLabel: params.context === 'PRE_MATCH' ? '14:40' : '15:52',
+      persona: 'FAN',
+      authorName: fan.name,
+      handle: fan.handle,
+      sentiment,
+      category: 'MATCH',
+      textId: isPositive
+        ? `Kabar dari ${momentId}${oppRef}: arahan Coach ${career.managerName}${branchTextId} bikin skuad tampil penuh api! Atmosfer tribune langsung panas!`
+        : isTense
+        ? `Ada sedikit ketegangan dari ${momentId}${oppRef}${branchTextId}. Semoga para pemain bisa merespons cepat di lapangan!`
+        : `Fokus penuh dari ${momentId}${oppRef}${branchTextId}. Sekarang waktunya pembuktian taktik di atas rumput.`,
+      textEn: isPositive
+        ? `Word from the ${momentEn}${oppRef}: Coach ${career.managerName}'s message${branchTextEn} fired the squad right up! Buzzing atmosphere!`
+        : isTense
+        ? `Rumors of a tense ${momentEn}${oppRef}${branchTextEn}. Hoping the players answer straight away on the pitch!`
+        : `Steady focus out of the ${momentEn}${oppRef}${branchTextEn}. Time to execute on the grass.`,
+      tags: [cTag, params.context === 'PRE_MATCH' ? '#Matchday' : '#HalfTime'],
+      relatedClubId: userClub.id,
+    }),
+  ];
+
+  if (isPositive || isTense) {
+    posts.push(
+      makePost(userClub, {
+        id: `soc_tt_pun_${suffix}`,
+        date,
+        timeLabel: params.context === 'PRE_MATCH' ? '14:45' : '15:55',
+        persona: 'PUNDIT',
+        authorName: pundit.name,
+        handle: pundit.handle,
+        verified: pundit.verified,
+        sentiment,
+        category: 'TACTICS',
+        textId: isPositive
+          ? `Manajemen ruang ganti ${userClub.shortName} tepat sasaran (${params.positiveCount ?? 8}/11 respons positif). Perhatikan lonjakan intensitas duel di 15 menit pertama.`
+          : `Nada keras dari ${userClub.shortName} bisa jadi pedang bermata dua. Respons mental pemain senior akan sangat menentukan.`,
+        textEn: isPositive
+          ? `Sharp man-management from ${userClub.shortName} (${params.positiveCount ?? 8}/11 positive response). Watch for sharper duel intensity in the next 15 minutes.`
+          : `A tough tone from ${userClub.shortName} carries risk. How the senior core reacts mentally will decide the tempo.`,
+        tags: [cTag, '#DressingRoom'],
+        relatedClubId: userClub.id,
+      }),
+    );
+  }
+
+  const followerDelta = isPositive ? 420 : isTense ? -120 : 80;
+  const sentimentDelta = isPositive ? 2 : isTense ? -2 : 0;
+
+  return mergeSocialUpdate(career, posts, followerDelta, sentimentDelta, true);
+}
+
 export function computeTrendingTags(
   posts: SocialPost[],
   limit = 6,

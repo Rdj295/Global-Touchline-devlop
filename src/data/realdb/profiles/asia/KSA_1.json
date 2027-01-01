@@ -1,0 +1,2290 @@
+{
+  "ksa_nas:Cristiano Ronaldo": {
+    "h": 187,
+    "w": 83,
+    "f": "E",
+    "r": "Poacher",
+    "sr": [
+      "Complete Forward",
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester United",
+        "Premier League",
+        38,
+        24,
+        3,
+        7.36
+      ],
+      [
+        -3,
+        "2022/23",
+        "Man Utd / Al-Nassr",
+        "Saudi Pro League",
+        35,
+        17,
+        4,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Al-Nassr",
+        "Saudi Pro League",
+        45,
+        44,
+        13,
+        7.98
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Nassr",
+        "Saudi Pro League",
+        39,
+        33,
+        4,
+        7.72
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Nassr",
+        "Saudi Pro League",
+        36,
+        29,
+        5,
+        7.64
+      ]
+    ]
+  },
+  "ksa_nas:Kingsley Coman": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inverted Winger",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayern Munich",
+        "Bundesliga",
+        32,
+        8,
+        6,
+        7.32
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayern Munich",
+        "Bundesliga",
+        35,
+        9,
+        7,
+        7.3
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayern Munich",
+        "Bundesliga",
+        27,
+        5,
+        3,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayern Munich",
+        "Bundesliga",
+        38,
+        7,
+        4,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Nassr",
+        "Saudi Pro League",
+        34,
+        11,
+        10,
+        7.42
+      ]
+    ]
+  },
+  "ksa_nas:Sadio Mané": {
+    "h": 174,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "ST",
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Forward",
+      "Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool",
+        "Premier League",
+        51,
+        23,
+        5,
+        7.42
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayern Munich",
+        "Bundesliga",
+        38,
+        12,
+        6,
+        7.06
+      ],
+      [
+        -2,
+        "2023/24",
+        "Al-Nassr",
+        "Saudi Pro League",
+        46,
+        19,
+        11,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Nassr",
+        "Saudi Pro League",
+        42,
+        16,
+        12,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Nassr",
+        "Saudi Pro League",
+        36,
+        14,
+        9,
+        7.3
+      ]
+    ]
+  },
+  "ksa_hil:Yassine Bounou": {
+    "h": 195,
+    "w": 78,
+    "f": "L",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Sevilla FC",
+        "La Liga",
+        41,
+        0,
+        0,
+        7.26
+      ],
+      [
+        -3,
+        "2022/23",
+        "Sevilla FC",
+        "La Liga",
+        36,
+        0,
+        0,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Al-Hilal",
+        "Saudi Pro League",
+        43,
+        0,
+        0,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Hilal",
+        "Saudi Pro League",
+        42,
+        0,
+        0,
+        7.32
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Hilal",
+        "Saudi Pro League",
+        38,
+        0,
+        0,
+        7.28
+      ]
+    ]
+  },
+  "ksa_hil:Théo Hernandez": {
+    "h": 184,
+    "w": 81,
+    "f": "L",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AC Milan",
+        "Serie A",
+        41,
+        5,
+        10,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "AC Milan",
+        "Serie A",
+        45,
+        4,
+        5,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "AC Milan",
+        "Serie A",
+        46,
+        5,
+        11,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "AC Milan",
+        "Serie A",
+        45,
+        5,
+        6,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Hilal",
+        "Saudi Pro League",
+        38,
+        6,
+        11,
+        7.46
+      ]
+    ]
+  },
+  "ksa_hil:Sergej Milinković-Savić": {
+    "h": 192,
+    "w": 76,
+    "f": "E",
+    "sec": [
+      "AM",
+      "DM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SS Lazio",
+        "Serie A",
+        47,
+        11,
+        12,
+        7.48
+      ],
+      [
+        -3,
+        "2022/23",
+        "SS Lazio",
+        "Serie A",
+        47,
+        11,
+        8,
+        7.38
+      ],
+      [
+        -2,
+        "2023/24",
+        "Al-Hilal",
+        "Saudi Pro League",
+        44,
+        12,
+        17,
+        7.62
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Hilal",
+        "Saudi Pro League",
+        43,
+        15,
+        9,
+        7.56
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Hilal",
+        "Saudi Pro League",
+        38,
+        12,
+        10,
+        7.52
+      ]
+    ]
+  },
+  "ksa_hil:Darwin Núñez": {
+    "h": 187,
+    "w": 81,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward",
+      "Complete Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SL Benfica",
+        "Primeira Liga",
+        41,
+        34,
+        4,
+        7.62
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool",
+        "Premier League",
+        42,
+        15,
+        4,
+        7.06
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        54,
+        18,
+        13,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        43,
+        7,
+        7,
+        6.96
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Hilal",
+        "Saudi Pro League",
+        36,
+        22,
+        8,
+        7.48
+      ]
+    ]
+  },
+  "ksa_itt:Karim Benzema": {
+    "h": 185,
+    "w": 81,
+    "f": "E",
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Complete Forward",
+      "False Nine"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Madrid",
+        "La Liga",
+        46,
+        44,
+        15,
+        8.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Madrid",
+        "La Liga",
+        43,
+        31,
+        6,
+        7.68
+      ],
+      [
+        -2,
+        "2023/24",
+        "Al-Ittihad",
+        "Saudi Pro League",
+        29,
+        13,
+        8,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Ittihad",
+        "Saudi Pro League",
+        33,
+        25,
+        9,
+        7.72
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Ittihad",
+        "Saudi Pro League",
+        31,
+        20,
+        7,
+        7.56
+      ]
+    ]
+  },
+  "ksa_itt:N’Golo Kanté": {
+    "h": 168,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Chelsea",
+        "Premier League",
+        42,
+        2,
+        5,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Chelsea",
+        "Premier League",
+        9,
+        0,
+        1,
+        6.96
+      ],
+      [
+        -2,
+        "2023/24",
+        "Al-Ittihad",
+        "Saudi Pro League",
+        44,
+        4,
+        6,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Ittihad",
+        "Saudi Pro League",
+        36,
+        4,
+        4,
+        7.34
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Ittihad",
+        "Saudi Pro League",
+        34,
+        3,
+        5,
+        7.28
+      ]
+    ]
+  },
+  "ksa_ahl:Édouard Mendy": {
+    "h": 194,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        35,
+        0,
+        0,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        33,
+        0,
+        0,
+        7.02
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        32,
+        0,
+        0,
+        7.05
+      ]
+    ]
+  },
+  "ksa_ahl:Roger Ibañez": {
+    "h": 186,
+    "w": 78,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        32,
+        3,
+        1,
+        7.05
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        31,
+        2,
+        1,
+        7.1
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        30,
+        2,
+        0,
+        7.08
+      ]
+    ]
+  },
+  "ksa_ahl:Merih Demiral": {
+    "h": 190,
+    "w": 86,
+    "f": "R",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ksa_ahl:Ali Majrashi": {
+    "h": 174,
+    "w": 68,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ksa_ahl:Matteo Dams": {
+    "h": 182,
+    "w": 74,
+    "f": "L",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ksa_ahl:Franck Kessié": {
+    "h": 183,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        33,
+        10,
+        4,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        32,
+        8,
+        3,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        31,
+        7,
+        4,
+        7.14
+      ]
+    ]
+  },
+  "ksa_ahl:Gabri Veiga": {
+    "h": 184,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        20,
+        4,
+        3,
+        6.98
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        30,
+        7,
+        6,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        31,
+        8,
+        7,
+        7.22
+      ]
+    ]
+  },
+  "ksa_ahl:Riyad Mahrez": {
+    "h": 179,
+    "w": 67,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        33,
+        12,
+        14,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        31,
+        11,
+        12,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        30,
+        10,
+        11,
+        7.3
+      ]
+    ]
+  },
+  "ksa_ahl:Roberto Firmino": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "False Nine",
+    "sr": [
+      "Deep-Lying Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        34,
+        9,
+        7,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        29,
+        8,
+        5,
+        7.02
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        26,
+        6,
+        5,
+        6.95
+      ]
+    ]
+  },
+  "ksa_ahl:Firas Al-Buraikan": {
+    "h": 181,
+    "w": 73,
+    "f": "L",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "ksa_ahl:Ivan Toney": {
+    "h": 185,
+    "w": 84,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Target Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Brentford",
+        "Premier League",
+        17,
+        4,
+        2,
+        6.92
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        30,
+        21,
+        4,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Ahli Saudi FC",
+        "Saudi Pro League",
+        31,
+        20,
+        5,
+        7.38
+      ]
+    ]
+  },
+  "ksa_qad:Koen Casteels": {
+    "h": 197,
+    "w": 86,
+    "f": "L",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "VfL Wolfsburg",
+        "Bundesliga",
+        27,
+        0,
+        0,
+        7.02
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Qadsiah FC",
+        "Saudi Pro League",
+        33,
+        0,
+        0,
+        7.14
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Qadsiah FC",
+        "Saudi Pro League",
+        32,
+        0,
+        0,
+        7.08
+      ]
+    ]
+  },
+  "ksa_qad:Nacho Fernández": {
+    "h": 180,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "RB",
+      "LB"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        45,
+        0,
+        1,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Qadsiah FC",
+        "Saudi Pro League",
+        31,
+        1,
+        0,
+        7.08
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Qadsiah FC",
+        "Saudi Pro League",
+        28,
+        0,
+        1,
+        6.98
+      ]
+    ]
+  },
+  "ksa_qad:Gastón Álvarez": {
+    "h": 184,
+    "w": 76,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ksa_qad:Ezequiel Fernández": {
+    "h": 178,
+    "w": 72,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Boca Juniors",
+        "Liga Profesional",
+        28,
+        2,
+        2,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Qadsiah FC",
+        "Saudi Pro League",
+        31,
+        2,
+        4,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Qadsiah FC",
+        "Saudi Pro League",
+        32,
+        3,
+        5,
+        7.2
+      ]
+    ]
+  },
+  "ksa_qad:Nahitan Nández": {
+    "h": 172,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "RB",
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ksa_qad:Cameron Puertas": {
+    "h": 178,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ksa_qad:Julián Quiñones": {
+    "h": 177,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Club América",
+        "Liga MX",
+        42,
+        18,
+        7,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Qadsiah FC",
+        "Saudi Pro League",
+        30,
+        17,
+        5,
+        7.32
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Qadsiah FC",
+        "Saudi Pro League",
+        31,
+        15,
+        6,
+        7.24
+      ]
+    ]
+  },
+  "ksa_qad:Pierre-Emerick Aubameyang": {
+    "h": 187,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Olympique Marseille",
+        "Ligue 1",
+        51,
+        30,
+        11,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Qadsiah FC",
+        "Saudi Pro League",
+        32,
+        19,
+        3,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Qadsiah FC",
+        "Saudi Pro League",
+        28,
+        15,
+        3,
+        7.08
+      ]
+    ]
+  },
+  "ksa_sha:Georgiy Bushchan": {
+    "h": 196,
+    "w": 87,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ksa_sha:Wesley Hoedt": {
+    "h": 188,
+    "w": 77,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ksa_sha:Robert Renan": {
+    "h": 186,
+    "w": 74,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ksa_sha:Gustavo Cuéllar": {
+    "h": 176,
+    "w": 72,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ksa_sha:Cristian Guanca": {
+    "h": 181,
+    "w": 76,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ]
+  },
+  "ksa_sha:Yannick Carrasco": {
+    "h": 181,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Al-Shabab FC",
+        "Saudi Pro League",
+        28,
+        11,
+        8,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Shabab FC",
+        "Saudi Pro League",
+        29,
+        10,
+        9,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Shabab FC",
+        "Saudi Pro League",
+        27,
+        8,
+        7,
+        7.14
+      ]
+    ]
+  },
+  "ksa_sha:Daniel Podence": {
+    "h": 165,
+    "w": 58,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Olympiacos",
+        "Super League Greece",
+        47,
+        15,
+        13,
+        7.3
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Shabab FC",
+        "Saudi Pro League",
+        28,
+        6,
+        7,
+        7.1
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Shabab FC",
+        "Saudi Pro League",
+        29,
+        7,
+        8,
+        7.12
+      ]
+    ]
+  },
+  "ksa_sha:Abderrazak Hamdallah": {
+    "h": 182,
+    "w": 79,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Target Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Al-Ittihad Club",
+        "Saudi Pro League",
+        35,
+        28,
+        4,
+        7.38
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Shabab FC",
+        "Saudi Pro League",
+        29,
+        19,
+        3,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Shabab FC",
+        "Saudi Pro League",
+        26,
+        14,
+        2,
+        7.06
+      ]
+    ]
+  },
+  "ksa_sha:Musab Al-Juwayr": {
+    "h": 174,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "ksa_ett:Marek Rodák": {
+    "h": 194,
+    "w": 88,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "ksa_ett:Jack Hendry": {
+    "h": 191,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ksa_ett:Álvaro Medrán": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "ksa_ett:Karl Toko Ekambi": {
+    "h": 182,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ksa_ett:Demarai Gray": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Al-Ettifaq FC",
+        "Saudi Pro League",
+        25,
+        4,
+        4,
+        6.92
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Ettifaq FC",
+        "Saudi Pro League",
+        28,
+        6,
+        5,
+        7.02
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Ettifaq FC",
+        "Saudi Pro League",
+        27,
+        5,
+        6,
+        6.98
+      ]
+    ]
+  },
+  "ksa_ett:Moussa Dembélé": {
+    "h": 187,
+    "w": 79,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Target Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Al-Ettifaq FC",
+        "Saudi Pro League",
+        26,
+        14,
+        2,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Ettifaq FC",
+        "Saudi Pro League",
+        29,
+        15,
+        3,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Ettifaq FC",
+        "Saudi Pro League",
+        28,
+        13,
+        3,
+        7.06
+      ]
+    ]
+  },
+  "ksa_taa:Andrei Girotto": {
+    "h": 186,
+    "w": 78,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "ksa_taa:Aschraf El Mahdioui": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "ksa_taa:Musa Barrow": {
+    "h": 183,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Al-Taawoun FC",
+        "Saudi Pro League",
+        21,
+        6,
+        3,
+        7.1
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Taawoun FC",
+        "Saudi Pro League",
+        30,
+        13,
+        9,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Taawoun FC",
+        "Saudi Pro League",
+        29,
+        11,
+        7,
+        7.28
+      ]
+    ]
+  },
+  "ksa_taa:Roger Martínez": {
+    "h": 180,
+    "w": 79,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "ksa_fat:Jason Denayer": {
+    "h": 184,
+    "w": 78,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ksa_fat:Lucas Zelarayán": {
+    "h": 172,
+    "w": 69,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Al-Fateh SC",
+        "Saudi Pro League",
+        30,
+        8,
+        9,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Fateh SC",
+        "Saudi Pro League",
+        28,
+        7,
+        8,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Fateh SC",
+        "Saudi Pro League",
+        26,
+        6,
+        6,
+        7.12
+      ]
+    ]
+  },
+  "ksa_fat:Matías Vargas": {
+    "h": 168,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ksa_dam:Nicolae Stanciu": {
+    "h": 170,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Damac FC",
+        "Saudi Pro League",
+        27,
+        4,
+        7,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Damac FC",
+        "Saudi Pro League",
+        29,
+        6,
+        8,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Damac FC",
+        "Saudi Pro League",
+        28,
+        5,
+        7,
+        7.16
+      ]
+    ]
+  },
+  "ksa_dam:Georges-Kévin Nkoudou": {
+    "h": 172,
+    "w": 68,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Damac FC",
+        "Saudi Pro League",
+        31,
+        15,
+        5,
+        7.4
+      ],
+      [
+        -1,
+        "2024/25",
+        "Damac FC",
+        "Saudi Pro League",
+        30,
+        13,
+        6,
+        7.32
+      ],
+      [
+        0,
+        "2025/26",
+        "Damac FC",
+        "Saudi Pro League",
+        29,
+        11,
+        5,
+        7.22
+      ]
+    ]
+  },
+  "ksa_dam:Habib Diallo": {
+    "h": 186,
+    "w": 79,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ksa_fay:Chris Smalling": {
+    "h": 194,
+    "w": 81,
+    "f": "R",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "AS Roma",
+        "Serie A",
+        12,
+        0,
+        0,
+        6.88
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Fayha FC",
+        "Saudi Pro League",
+        27,
+        1,
+        0,
+        7.02
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Fayha FC",
+        "Saudi Pro League",
+        25,
+        1,
+        0,
+        6.94
+      ]
+    ]
+  },
+  "ksa_fay:Fashion Sakala": {
+    "h": 178,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Al-Fayha FC",
+        "Saudi Pro League",
+        31,
+        19,
+        6,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Fayha FC",
+        "Saudi Pro League",
+        30,
+        14,
+        5,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Fayha FC",
+        "Saudi Pro League",
+        29,
+        13,
+        5,
+        7.18
+      ]
+    ]
+  },
+  "ksa_fay:Alejandro Pozuelo": {
+    "h": 170,
+    "w": 64,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Enganche"
+    ]
+  },
+  "ksa_kha:Kostas Fortounis": {
+    "h": 183,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "ksa_kha:Dimitrios Kourbelis": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "ksa_kha:Khaled Narey": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ksa_rae:Mathias Normann": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ksa_rae:Karim El Berkaoui": {
+    "h": 177,
+    "w": 71,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ksa_riy:Bernard Mensah": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ksa_riy:Mohamed Konaté": {
+    "h": 191,
+    "w": 84,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "ksa_riy:Yoann Barbet": {
+    "h": 187,
+    "w": 80,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ksa_weh:Craig Goodwin": {
+    "h": 183,
+    "w": 76,
+    "f": "L",
+    "r": "Winger",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "ksa_weh:Odion Ighalo": {
+    "h": 181,
+    "w": 77,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Target Forward"
+    ]
+  },
+  "ksa_weh:Juninho Bacuna": {
+    "h": 180,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ksa_akh:Christian Bassogog": {
+    "h": 173,
+    "w": 71,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "ksa_akh:Ibrahima Koné": {
+    "h": 190,
+    "w": 83,
+    "f": "L",
+    "r": "Target Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "ksa_oro:Kurt Zouma": {
+    "h": 190,
+    "w": 92,
+    "f": "R",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "West Ham United",
+        "Premier League",
+        39,
+        3,
+        0,
+        7.04
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Orobah FC",
+        "Saudi Pro League",
+        26,
+        1,
+        0,
+        7.1
+      ],
+      [
+        0,
+        "2025/26",
+        "Al-Orobah FC",
+        "Saudi Pro League",
+        27,
+        2,
+        0,
+        7.12
+      ]
+    ]
+  },
+  "ksa_oro:Jean Michaël Seri": {
+    "h": 170,
+    "w": 65,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista"
+    ]
+  },
+  "ksa_oro:Cristian Tello": {
+    "h": 178,
+    "w": 65,
+    "f": "R",
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ksa_oro:Omar Al Somah": {
+    "h": 192,
+    "w": 83,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Complete Forward"
+    ]
+  },
+  "ksa_kho:William Troost-Ekong": {
+    "h": 191,
+    "w": 86,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ksa_kho:Aliou Dieng": {
+    "h": 184,
+    "w": 79,
+    "f": "R",
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "ksa_kho:Jackson Muleka": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ksa_hil:Kalidou Koulibaly": {
+    "h": 186,
+    "w": 89,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ksa_hil:João Cancelo": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Complete Wing-Back"
+    ],
+    "sec": [
+      "LB"
+    ]
+  },
+  "ksa_hil:Rúben Neves": {
+    "h": 180,
+    "w": 80,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "ksa_hil:Salem Al-Dawsari": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "RW",
+      "AM"
+    ]
+  },
+  "ksa_hil:Gabriel Martinelli": {
+    "h": 178,
+    "w": 75,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "ST"
+    ]
+  },
+  "ksa_hil:Malcom": {
+    "h": 172,
+    "w": 74,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ],
+    "sec": [
+      "AM"
+    ]
+  },
+  "ksa_hil:Ollie Watkins": {
+    "h": 180,
+    "w": 78,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "ksa_nas:Bento": {
+    "h": 193,
+    "w": 87,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ksa_nas:Aymeric Laporte": {
+    "h": 189,
+    "w": 85,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ksa_nas:Mohamed Simakan": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ksa_nas:Marcelo Brozović": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "ksa_nas:Otávio": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "ksa_nas:João Félix": {
+    "h": 181,
+    "w": 70,
+    "f": "R",
+    "r": "Trequartista",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "LW",
+      "ST"
+    ]
+  },
+  "ksa_nas:Jhon Durán": {
+    "h": 186,
+    "w": 81,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "ksa_itt:Predrag Rajković": {
+    "h": 193,
+    "w": 87,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ksa_itt:Danilo Pereira": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "ksa_itt:Fabinho": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "ksa_itt:Houssem Aouar": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "ksa_itt:Moussa Diaby": {
+    "h": 170,
+    "w": 68,
+    "f": "L",
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "ksa_itt:Steven Bergwijn": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "RW",
+      "AM"
+    ]
+  },
+  "ksa_itt:Faisal Al-Otaibi": {
+    "h": 189,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ksa_itt:Turki Al-Otaibi": {
+    "h": 182,
+    "w": 77,
+    "f": "L",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ],
+    "sec": [
+      "RB"
+    ]
+  },
+  "ksa_itt:Bandar Al-Otaibi": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ],
+    "sec": [
+      "LB"
+    ]
+  }
+}

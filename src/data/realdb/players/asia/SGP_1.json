@@ -1,0 +1,1064 @@
+[
+  {
+    "clubId": "sgp_lcs",
+    "clubName": "Lion City Sailors",
+    "leagueId": "SGP_1",
+    "nationId": "SGP",
+    "players": [
+      [
+        "Izwan Mahbud",
+        "GK",
+        36,
+        "Singapore",
+        60,
+        60,
+        0.12,
+        1
+      ],
+      [
+        "Lionel Tan",
+        "CB",
+        29,
+        "Singapore",
+        60,
+        62,
+        0.24,
+        5
+      ],
+      [
+        "Bailey Wright",
+        "CB",
+        34,
+        "Australia",
+        65,
+        65,
+        0.3,
+        4
+      ],
+      [
+        "Toni Datković",
+        "CB",
+        33,
+        "Croatia",
+        64,
+        64,
+        0.3,
+        26
+      ],
+      [
+        "Christopher van Huizen",
+        "RB",
+        34,
+        "Singapore",
+        59,
+        59,
+        0.16,
+        11
+      ],
+      [
+        "Hariss Harun",
+        "DM",
+        36,
+        "Singapore",
+        63,
+        63,
+        0.2,
+        14
+      ],
+      [
+        "Rui Pires",
+        "CM",
+        28,
+        "Portugal",
+        65,
+        69,
+        0.6,
+        8
+      ],
+      [
+        "Bart Ramselaar",
+        "AM",
+        30,
+        "Netherlands",
+        68,
+        69,
+        0.95,
+        10
+      ],
+      [
+        "Maxime Lestienne",
+        "LW",
+        34,
+        "Belgium",
+        68,
+        68,
+        0.55,
+        17
+      ],
+      [
+        "Shawal Anuar",
+        "RW",
+        35,
+        "Singapore",
+        62,
+        62,
+        0.2,
+        7
+      ],
+      [
+        "Lennart Thy",
+        "ST",
+        34,
+        "Germany",
+        67,
+        67,
+        0.5,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "sgp_tam",
+    "clubName": "BG Tampines Rovers",
+    "leagueId": "SGP_1",
+    "nationId": "SGP",
+    "players": [
+      [
+        "Syazwan Buhari",
+        "GK",
+        34,
+        "Singapore",
+        58,
+        58,
+        0.12,
+        24
+      ],
+      [
+        "Shuya Yamashita",
+        "CB",
+        27,
+        "Japan",
+        62,
+        66,
+        0.35,
+        4
+      ],
+      [
+        "Miloš Zlatković",
+        "CB",
+        30,
+        "Serbia",
+        61,
+        62,
+        0.25,
+        5
+      ],
+      [
+        "Irfan Najeeb",
+        "RB",
+        27,
+        "Singapore",
+        59,
+        63,
+        0.2,
+        2
+      ],
+      [
+        "Jared Gallagher",
+        "LB",
+        24,
+        "Singapore",
+        58,
+        65,
+        0.2,
+        3
+      ],
+      [
+        "Kyoga Nakamura",
+        "CM",
+        30,
+        "Singapore",
+        64,
+        65,
+        0.45,
+        10
+      ],
+      [
+        "Shah Shahiran",
+        "DM",
+        27,
+        "Singapore",
+        60,
+        64,
+        0.24,
+        6
+      ],
+      [
+        "Glenn Kweh",
+        "RW",
+        26,
+        "Singapore",
+        60,
+        66,
+        0.26,
+        7
+      ],
+      [
+        "Taufik Suparno",
+        "LW",
+        31,
+        "Singapore",
+        59,
+        59,
+        0.18,
+        11
+      ],
+      [
+        "Seia Kunori",
+        "AM",
+        25,
+        "Japan",
+        63,
+        70,
+        0.48,
+        20
+      ],
+      [
+        "Boris Kopitović",
+        "ST",
+        32,
+        "Montenegro",
+        64,
+        64,
+        0.35,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "sgp_gey",
+    "clubName": "Geylang International",
+    "leagueId": "SGP_1",
+    "nationId": "SGP",
+    "players": [
+      [
+        "Rudy Khairullah",
+        "GK",
+        32,
+        "Singapore",
+        56,
+        56,
+        0.1,
+        1
+      ],
+      [
+        "Rio Sakuma",
+        "CB",
+        29,
+        "Japan",
+        60,
+        61,
+        0.24,
+        4
+      ],
+      [
+        "Joshua Pereira",
+        "CB",
+        29,
+        "Singapore",
+        57,
+        59,
+        0.14,
+        5
+      ],
+      [
+        "Akmal Azman",
+        "RB",
+        26,
+        "Singapore",
+        56,
+        61,
+        0.14,
+        2
+      ],
+      [
+        "Keito Hariya",
+        "LB",
+        23,
+        "Japan",
+        57,
+        65,
+        0.2,
+        3
+      ],
+      [
+        "Takahiro Tezuka",
+        "CM",
+        28,
+        "Japan",
+        61,
+        64,
+        0.28,
+        8
+      ],
+      [
+        "Vincent Bezecourt",
+        "AM",
+        33,
+        "France",
+        62,
+        62,
+        0.22,
+        10
+      ],
+      [
+        "Ryoya Taniguchi",
+        "RW",
+        27,
+        "Japan",
+        63,
+        67,
+        0.4,
+        7
+      ],
+      [
+        "Tomoyuki Doi",
+        "ST",
+        29,
+        "Japan",
+        65,
+        67,
+        0.55,
+        9
+      ],
+      [
+        "Iqbal Hussain",
+        "LW",
+        33,
+        "Singapore",
+        57,
+        57,
+        0.12,
+        11
+      ],
+      [
+        "Huzaifah Aziz",
+        "DM",
+        32,
+        "Singapore",
+        56,
+        56,
+        0.1,
+        6
+      ]
+    ]
+  },
+  {
+    "clubId": "sgp_bal",
+    "clubName": "Balestier Khalsa",
+    "leagueId": "SGP_1",
+    "nationId": "SGP",
+    "players": [
+      [
+        "Hafiz Ahmad",
+        "GK",
+        28,
+        "Singapore",
+        55,
+        58,
+        0.1,
+        1
+      ],
+      [
+        "Madhu Mohana",
+        "CB",
+        35,
+        "Singapore",
+        56,
+        56,
+        0.08,
+        4
+      ],
+      [
+        "Emmeric Ong",
+        "CB",
+        35,
+        "Singapore",
+        55,
+        55,
+        0.08,
+        5
+      ],
+      [
+        "Darren Teh",
+        "RB",
+        30,
+        "Singapore",
+        55,
+        56,
+        0.1,
+        2
+      ],
+      [
+        "Tajeli Salamat",
+        "LB",
+        32,
+        "Singapore",
+        56,
+        56,
+        0.1,
+        3
+      ],
+      [
+        "Ismail Sassi",
+        "CM",
+        35,
+        "Tunisia",
+        59,
+        59,
+        0.14,
+        8
+      ],
+      [
+        "Alen Kozar",
+        "DM",
+        29,
+        "Slovenia",
+        60,
+        62,
+        0.24,
+        6
+      ],
+      [
+        "Riku Fukashiro",
+        "AM",
+        26,
+        "Japan",
+        60,
+        66,
+        0.28,
+        10
+      ],
+      [
+        "Anton Fase",
+        "LW",
+        26,
+        "Netherlands",
+        60,
+        66,
+        0.28,
+        11
+      ],
+      [
+        "Kodai Tanaka",
+        "ST",
+        27,
+        "Japan",
+        62,
+        66,
+        0.35,
+        9
+      ],
+      [
+        "Masahiro Sugita",
+        "RW",
+        27,
+        "Japan",
+        59,
+        63,
+        0.22,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "sgp_alb",
+    "clubName": "Albirex Niigata (S)",
+    "leagueId": "SGP_1",
+    "nationId": "SGP",
+    "players": [
+      [
+        "Hassan Sunny",
+        "GK",
+        42,
+        "Singapore",
+        58,
+        58,
+        0.06,
+        18
+      ],
+      [
+        "Koki Kawachi",
+        "CB",
+        26,
+        "Japan",
+        58,
+        63,
+        0.18,
+        4
+      ],
+      [
+        "SteviaEgbus Mikuni",
+        "CB",
+        28,
+        "Japan",
+        58,
+        61,
+        0.16,
+        5
+      ],
+      [
+        "Syed Akmal",
+        "RB",
+        26,
+        "Singapore",
+        55,
+        60,
+        0.12,
+        2
+      ],
+      [
+        "Junkai",
+        "LB",
+        25,
+        "Singapore",
+        55,
+        60,
+        0.12,
+        3
+      ],
+      [
+        "Yohei Otake",
+        "AM",
+        37,
+        "Japan",
+        59,
+        59,
+        0.1,
+        10
+      ],
+      [
+        "Yojiro Takahagi",
+        "CM",
+        40,
+        "Japan",
+        59,
+        59,
+        0.08,
+        8
+      ],
+      [
+        "Arya Igami",
+        "DM",
+        25,
+        "Japan",
+        57,
+        63,
+        0.16,
+        6
+      ],
+      [
+        "Shuhei Hoshino",
+        "ST",
+        31,
+        "Japan",
+        60,
+        60,
+        0.22,
+        9
+      ],
+      [
+        "Shingo Nakano",
+        "LW",
+        26,
+        "Japan",
+        58,
+        63,
+        0.18,
+        11
+      ],
+      [
+        "Daniel Goh",
+        "RW",
+        27,
+        "Singapore",
+        58,
+        62,
+        0.18,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "sgp_hou",
+    "clubName": "Hougang United",
+    "leagueId": "SGP_1",
+    "nationId": "SGP",
+    "players": [
+      [
+        "Zaiful Nizam",
+        "GK",
+        39,
+        "Singapore",
+        54,
+        54,
+        0.06,
+        1
+      ],
+      [
+        "Anders Aplin",
+        "CB",
+        29,
+        "Singapore",
+        55,
+        57,
+        0.12,
+        4
+      ],
+      [
+        "Ensar Brunčević",
+        "CB",
+        27,
+        "Serbia",
+        58,
+        62,
+        0.2,
+        5
+      ],
+      [
+        "Nazrul Nazari",
+        "RB",
+        35,
+        "Singapore",
+        55,
+        55,
+        0.08,
+        2
+      ],
+      [
+        "Jordan Vestering",
+        "LB",
+        26,
+        "Singapore",
+        56,
+        61,
+        0.14,
+        3
+      ],
+      [
+        "Zulfahmi Arifin",
+        "DM",
+        35,
+        "Singapore",
+        56,
+        56,
+        0.08,
+        6
+      ],
+      [
+        "Shodai Yokoyama",
+        "CM",
+        26,
+        "Japan",
+        58,
+        63,
+        0.18,
+        8
+      ],
+      [
+        "Hazzuwan Halim",
+        "LW",
+        32,
+        "Singapore",
+        55,
+        55,
+        0.09,
+        11
+      ],
+      [
+        "Farhan Zulkifli",
+        "RW",
+        24,
+        "Singapore",
+        57,
+        65,
+        0.18,
+        7
+      ],
+      [
+        "Dejan Račić",
+        "ST",
+        28,
+        "Montenegro",
+        60,
+        62,
+        0.24,
+        9
+      ],
+      [
+        "Stjepan Plazonja",
+        "AM",
+        28,
+        "Croatia",
+        59,
+        61,
+        0.2,
+        10
+      ]
+    ]
+  },
+  {
+    "clubId": "sgp_dpm",
+    "clubName": "Brunei DPMM FC",
+    "leagueId": "SGP_1",
+    "nationId": "SGP",
+    "players": [
+      [
+        "Kristijan Naumovski",
+        "GK",
+        38,
+        "North Macedonia",
+        57,
+        57,
+        0.08,
+        1
+      ],
+      [
+        "Yura Indera Putera",
+        "CB",
+        30,
+        "Brunei",
+        55,
+        56,
+        0.1,
+        4
+      ],
+      [
+        "Damir Muminović",
+        "CB",
+        36,
+        "Serbia",
+        58,
+        58,
+        0.1,
+        5
+      ],
+      [
+        "Abdul Mu'iz",
+        "RB",
+        31,
+        "Brunei",
+        54,
+        54,
+        0.08,
+        2
+      ],
+      [
+        "Hanif Hamir",
+        "LB",
+        29,
+        "Brunei",
+        54,
+        55,
+        0.08,
+        3
+      ],
+      [
+        "Gabriel Gama",
+        "AM",
+        33,
+        "Brazil",
+        60,
+        60,
+        0.18,
+        10
+      ],
+      [
+        "Miguel Oliveira",
+        "CM",
+        27,
+        "Portugal",
+        60,
+        64,
+        0.24,
+        8
+      ],
+      [
+        "Azwan Ali Rahman",
+        "DM",
+        34,
+        "Brunei",
+        55,
+        55,
+        0.08,
+        6
+      ],
+      [
+        "Hakeme Yazid Said",
+        "RW",
+        23,
+        "Brunei",
+        56,
+        65,
+        0.16,
+        7
+      ],
+      [
+        "Julio Cruz",
+        "ST",
+        31,
+        "Mexico",
+        61,
+        61,
+        0.24,
+        9
+      ],
+      [
+        "Davis Ikaunieks",
+        "LW",
+        32,
+        "Latvia",
+        61,
+        61,
+        0.22,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "sgp_tan",
+    "clubName": "Tanjong Pagar United",
+    "leagueId": "SGP_1",
+    "nationId": "SGP",
+    "players": [
+      [
+        "Prathip Ekamparam",
+        "GK",
+        25,
+        "Singapore",
+        53,
+        59,
+        0.08,
+        1
+      ],
+      [
+        "Shahrin Saberin",
+        "CB",
+        31,
+        "Singapore",
+        54,
+        54,
+        0.08,
+        4
+      ],
+      [
+        "Faizal Roslan",
+        "CB",
+        31,
+        "Singapore",
+        54,
+        54,
+        0.08,
+        5
+      ],
+      [
+        "Akram Azman",
+        "RB",
+        25,
+        "Singapore",
+        57,
+        63,
+        0.1,
+        2
+      ],
+      [
+        "Syed Firdaus",
+        "LB",
+        28,
+        "Singapore",
+        54,
+        56,
+        0.09,
+        3
+      ],
+      [
+        "Stefan Paunović",
+        "CM",
+        31,
+        "Serbia",
+        57,
+        57,
+        0.14,
+        8
+      ],
+      [
+        "Tomoki Wada",
+        "AM",
+        32,
+        "Japan",
+        58,
+        58,
+        0.14,
+        10
+      ],
+      [
+        "Shodai Nishikawa",
+        "DM",
+        33,
+        "Japan",
+        57,
+        57,
+        0.12,
+        6
+      ],
+      [
+        "Sahil Suhaimi",
+        "LW",
+        34,
+        "Singapore",
+        54,
+        54,
+        0.08,
+        11
+      ],
+      [
+        "Salif Cissé",
+        "ST",
+        34,
+        "France",
+        58,
+        58,
+        0.14,
+        9
+      ],
+      [
+        "Reo Nishiguchi",
+        "RW",
+        29,
+        "Japan",
+        58,
+        59,
+        0.16,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "sgp_yln",
+    "clubName": "Young Lions",
+    "leagueId": "SGP_1",
+    "nationId": "SGP",
+    "players": [
+      [
+        "Aizil Yazid",
+        "GK",
+        22,
+        "Singapore",
+        53,
+        64,
+        0.12,
+        1
+      ],
+      [
+        "Raoul Suhaimi",
+        "LB",
+        21,
+        "Singapore",
+        53,
+        65,
+        0.14,
+        3
+      ],
+      [
+        "Kieran Teo",
+        "CB",
+        22,
+        "Singapore",
+        53,
+        64,
+        0.12,
+        4
+      ],
+      [
+        "Aqil Yazid",
+        "CB",
+        22,
+        "Singapore",
+        52,
+        63,
+        0.1,
+        5
+      ],
+      [
+        "Fairuz Fazli",
+        "RB",
+        21,
+        "Singapore",
+        52,
+        63,
+        0.1,
+        2
+      ],
+      [
+        "Ryu Hardy",
+        "CM",
+        22,
+        "Singapore",
+        54,
+        65,
+        0.14,
+        8
+      ],
+      [
+        "Amir Syafiz",
+        "DM",
+        22,
+        "Singapore",
+        53,
+        64,
+        0.12,
+        6
+      ],
+      [
+        "Kan Kobayashi",
+        "AM",
+        27,
+        "Japan",
+        58,
+        62,
+        0.2,
+        10
+      ],
+      [
+        "Itsuki Enomoto",
+        "ST",
+        26,
+        "Japan",
+        59,
+        64,
+        0.24,
+        9
+      ],
+      [
+        "Jun Kobayashi",
+        "RW",
+        27,
+        "Japan",
+        57,
+        61,
+        0.16,
+        7
+      ],
+      [
+        "Syafie Redzuan",
+        "LW",
+        23,
+        "Singapore",
+        53,
+        62,
+        0.1,
+        11
+      ]
+    ]
+  }
+]

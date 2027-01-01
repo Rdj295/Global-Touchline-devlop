@@ -6,6 +6,7 @@ import {
   Swords,
   Crosshair,
   Wand2,
+  RotateCcw,
 } from 'lucide-react';
 import {
   CareerState,
@@ -13,12 +14,17 @@ import {
   Language,
   OppositionInstruction,
   TacticsConfig,
+  TeamInstructions,
 } from '../../types/game';
 import {
   buildOppositionMatchupReport,
   buildTacticalProfileFeedback,
   getEdgeBadgeMeta,
 } from '../../engine/matchdayInsightEngine';
+import {
+  AssistantCounterPlan,
+  buildAssistantCounterPlans,
+} from '../../engine/tacticsIntelligenceEngine';
 
 interface OppositionMatchupPanelProps {
   career: CareerState;
@@ -27,6 +33,10 @@ interface OppositionMatchupPanelProps {
   lang: Language;
   overrideTactics?: TacticsConfig;
   onApplyCounterPreset?: (preset: Record<string, OppositionInstruction>) => void;
+  onApplyCounterPlan?: (
+    instructionPatch: Partial<TeamInstructions>,
+    oppositionPreset: Record<string, OppositionInstruction>,
+  ) => void;
 }
 
 export const OppositionMatchupPanel: React.FC<OppositionMatchupPanelProps> = ({
@@ -36,9 +46,14 @@ export const OppositionMatchupPanel: React.FC<OppositionMatchupPanelProps> = ({
   lang,
   overrideTactics,
   onApplyCounterPreset,
+  onApplyCounterPlan,
 }) => {
   const isId = lang === 'id';
   const [applied, setApplied] = useState(false);
+  const [activePlanId, setActivePlanId] = useState<string | null>(null);
+  const [previousSnapshot, setPreviousSnapshot] = useState<{
+    instructions: TeamInstructions;
+  } | null>(null);
 
   const feedback = useMemo(
     () => buildTacticalProfileFeedback(userClub, career.players, overrideTactics),
@@ -49,6 +64,34 @@ export const OppositionMatchupPanel: React.FC<OppositionMatchupPanelProps> = ({
     () => (oppClub ? buildOppositionMatchupReport(userClub, oppClub, career) : null),
     [userClub, oppClub, career],
   );
+
+  const counterPlans = useMemo(
+    () => (oppClub ? buildAssistantCounterPlans(userClub, oppClub, career) : []),
+    [userClub, oppClub, career],
+  );
+
+  const handleApplyPlan = (plan: AssistantCounterPlan) => {
+    const currentTi = overrideTactics?.teamInstructions ?? userClub.tactics.teamInstructions;
+    if (!previousSnapshot) {
+      setPreviousSnapshot({ instructions: { ...currentTi } });
+    }
+    if (onApplyCounterPlan) {
+      onApplyCounterPlan(plan.instructionPatch, plan.oppositionPreset);
+    } else if (onApplyCounterPreset) {
+      onApplyCounterPreset(plan.oppositionPreset);
+    }
+    setActivePlanId(plan.id);
+    setApplied(true);
+  };
+
+  const handleRevertPlan = () => {
+    if (!previousSnapshot) return;
+    if (onApplyCounterPlan) {
+      onApplyCounterPlan(previousSnapshot.instructions, {});
+    }
+    setPreviousSnapshot(null);
+    setActivePlanId(null);
+  };
 
   const edgeMeta = matchup ? getEdgeBadgeMeta(matchup.edgeVerdict, lang) : null;
 
@@ -215,6 +258,86 @@ export const OppositionMatchupPanel: React.FC<OppositionMatchupPanelProps> = ({
                 </span>
               </div>
             ))}
+          </div>
+        </div>
+      )}
+
+      {/* Full-Width Row: Assistant One-Tap Counter-Tactics Cards */}
+      {counterPlans.length > 0 && oppClub && (onApplyCounterPlan || onApplyCounterPreset) && (
+        <div className="lg:col-span-2 rounded-xl border border-slate-800 bg-[#0E172A] p-3.5 space-y-2.5">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-2">
+            <div>
+              <h3 className="font-display text-xs font-extrabold uppercase tracking-wider text-white">
+                {isId
+                  ? `Rekomendasi Counter-Taktik vs ${oppClub.shortName}`
+                  : `Assistant Counter-Tactics vs ${oppClub.shortName}`}
+              </h3>
+              <div className="text-[11px] text-slate-400">
+                {isId
+                  ? '1-ketuk untuk menerapkan penyesuaian tim & instruksi lawan. Bisa dikembalikan kapan saja.'
+                  : 'One-tap team and opposition adjustments based on live mismatches. Fully reversible.'}
+              </div>
+            </div>
+            {previousSnapshot && onApplyCounterPlan && (
+              <button
+                type="button"
+                onClick={handleRevertPlan}
+                className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg border border-slate-700 bg-[#070D1A] px-3 text-[11px] font-semibold text-slate-200 hover:border-amber-400/60 hover:text-amber-200 whitespace-nowrap"
+              >
+                <RotateCcw className="h-3.5 w-3.5" />
+                {isId ? 'Kembalikan Semula' : 'Revert Taktik'}
+              </button>
+            )}
+          </div>
+
+          <div className="grid gap-2.5 md:grid-cols-3">
+            {counterPlans.map((plan) => {
+              const isSelected = activePlanId === plan.id;
+              return (
+                <div
+                  key={plan.id}
+                  className={`flex flex-col justify-between gap-2.5 rounded-lg border p-3 ${
+                    isSelected
+                      ? 'border-[#10B981]/60 bg-[#10B981]/8'
+                      : 'border-slate-800 bg-[#070D1A]'
+                  }`}
+                >
+                  <div className="space-y-1.5">
+                    <div className="text-xs font-bold text-white">
+                      {isId ? plan.titleId : plan.titleEn}
+                    </div>
+                    <p className="text-[11px] leading-snug text-slate-300">
+                      {isId ? plan.triggerId : plan.triggerEn}
+                    </p>
+                    <div className="font-mono text-[10.5px] font-semibold text-[#38BDF8]">
+                      {isId ? plan.changesSummaryId : plan.changesSummaryEn}
+                    </div>
+                    <div className="flex items-start gap-1.5 text-[10.5px] text-amber-300/90">
+                      <AlertTriangle className="mt-0.5 h-3 w-3 shrink-0" />
+                      <span>{isId ? plan.tradeoffId : plan.tradeoffEn}</span>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => handleApplyPlan(plan)}
+                    className={`inline-flex min-h-[40px] w-full items-center justify-center gap-1.5 rounded-lg text-[11px] font-bold transition-colors ${
+                      isSelected
+                        ? 'border border-[#10B981]/60 bg-[#10B981]/20 text-emerald-200'
+                        : 'border border-slate-700 bg-[#0E172A] text-white hover:border-[#10B981] hover:text-emerald-200'
+                    }`}
+                  >
+                    <Wand2 className="h-3.5 w-3.5" />
+                    {isSelected
+                      ? isId
+                        ? 'Diterapkan'
+                        : 'Applied'
+                      : isId
+                      ? 'Terapkan Rencana Ini'
+                      : 'Apply Counter Plan'}
+                  </button>
+                </div>
+              );
+            })}
           </div>
         </div>
       )}

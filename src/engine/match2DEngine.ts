@@ -55,6 +55,7 @@ import {
 } from './clubSystemsEngine';
 import { recordPlayerInjuryEvent } from './playerProfileEngine';
 import { getPhilosophyById } from '../data/philosophies';
+import { computeMatch2DInstructionModifiers } from './tacticalDepthEngine';
 import {
   analyzeTacticalSynergiesAndRisks,
   clampTacticalBonus,
@@ -3258,7 +3259,20 @@ export class Match2DEngine {
     this.ball.passTargetId = null;
 
     this.setRefereePoint(throwSide === 'home' ? 0 : Math.PI, 'THROW_IN', 1.2);
-    const taker = this.findNearestOutfield(throwSide, clampedSpotX, boundaryY);
+    const attClubForThrow = throwSide === 'home' ? this.homeClub : this.awayClub;
+    const isAttackingThirdThrow = throwSide === 'home' ? clampedSpotX >= PITCH_W - 26 : clampedSpotX <= 26;
+    const designatedLongThrower =
+      attClubForThrow.setPieceTakers?.throwInRoutine === 'LONG_BOX_BOMB' &&
+      isAttackingThirdThrow &&
+      attClubForThrow.setPieceTakers?.longThrowTakerId
+        ? this.simPlayers.find(
+            (p) =>
+              p.side === throwSide &&
+              !p.redCard &&
+              p.id === attClubForThrow.setPieceTakers?.longThrowTakerId,
+          ) ?? null
+        : null;
+    const taker = designatedLongThrower ?? this.findNearestOutfield(throwSide, clampedSpotX, boundaryY);
     if (!taker) return;
 
     this.setPieceTakerId = taker.id;
@@ -6176,6 +6190,9 @@ export class Match2DEngine {
         p.role === 'Shadow Striker' && sideSynergy ? sideSynergy.shadowStrikerStaminaSaveMult : 1.0;
       const deepAmMisfitDrain =
         sideSynergy?.deepAmMisfitPlayerIds.includes(p.id) ? 1.16 : 1.0;
+      const sideMods = computeMatch2DInstructionModifiers(ti);
+      // Bounded subtle factor from transitionBehavior / pressingTrigger / tempo / build-up
+      const instructionDrainAdj = clamp(0.92 + (sideMods.staminaDrainMul - 1.0) * 0.45, 0.88, 1.18);
       const drainRate =
         baseDrainPerMatchSec *
         staminaResist *
@@ -6188,7 +6205,8 @@ export class Match2DEngine {
         injuryDrainMult *
         weatherStaminaMult *
         shadowStrikerSave *
-        deepAmMisfitDrain;
+        deepAmMisfitDrain *
+        instructionDrainAdj;
       const staminaFloor = p.injurySeverity === 'SEVERE' ? 35 : 52;
       p.stamina = clamp(p.stamina - drainRate * matchDt, staminaFloor, 100);
     }
@@ -6782,8 +6800,8 @@ export class Match2DEngine {
       }
 
       // Synchronized Linked Defensive Chain (Back-4 / Back-5) with Dynamic Cover-Stagger & Role Structure
-      const defCompactMult =
-        ti.defensiveCompactness === 'Compact' ? 0.84 : ti.defensiveCompactness === 'Wide' ? 1.12 : 1.0;
+      const defMods = computeMatch2DInstructionModifiers(ti);
+      const defCompactMult = defMods.compactnessWidthMul;
       let targetX: number;
       let targetY: number;
       if (isBackline) {
@@ -6886,8 +6904,10 @@ export class Match2DEngine {
       1.0,
     );
     const staminaFreshness = clamp(0.62 + (p.stamina / 100) * 0.38, 0.62, 1.0);
+    const oppDefMods = computeMatch2DInstructionModifiers(oppTactics.teamInstructions);
     const mistimeThreshold =
-      (oppTactics.teamInstructions.offsideTrap ? 0.72 : 0.84) + (runTimingQuality - 0.55) * 0.22;
+      (oppTactics.teamInstructions.offsideTrap ? 0.72 - oppDefMods.offsideTrapBonus * 0.16 : 0.84) +
+      (runTimingQuality - 0.55) * 0.22;
     const timingWave = Math.sin(this.matchSeconds * 0.12 + p.slotIndex * 1.9);
     const mistimeMargin =
       timingWave > mistimeThreshold && runTimingQuality < 0.78 ? 1.1 : -0.95;
@@ -8015,15 +8035,17 @@ export class Match2DEngine {
             true,
           );
 
+          const defFoulMods = computeMatch2DInstructionModifiers(defTeamTi);
           const aggressiveHardTackle =
             nearestDef.aggression >= 15 &&
             (Boolean(nearestDef.instructions.tackleHarder) || Boolean(defTeamTi.getStuckIn));
           const foulProb = Math.max(
             0.04,
-            (nearestDef.instructions.tackleHarder ? 0.15 : 0.085) +
+            ((nearestDef.instructions.tackleHarder ? 0.15 : 0.085) +
               (oiHardTackle ? 0.04 : oiEaseOff ? -0.03 : 0) +
               (defTeamTi.getStuckIn ? 0.03 : 0) +
-              (aggressiveHardTackle ? 0.04 : 0),
+              (aggressiveHardTackle ? 0.04 : 0)) *
+              clamp(0.92 + (defFoulMods.foulRiskMul - 1.0) * 0.4, 0.86, 1.32),
           );
           if (Math.random() < foulProb) {
             const defStats = oppSide === 'home' ? this.homeStats : this.awayStats;
@@ -8425,6 +8447,13 @@ export class Match2DEngine {
         carrier.position === 'ST' || carrier.role === 'Inside Forward' || carrier.role === 'Shadow Striker'
           ? 0.18
           : 0;
+      const attMods = computeMatch2DInstructionModifiers(
+        (carrier.side === 'home' ? this.homeTactics : this.awayTactics).teamInstructions,
+      );
+      const retentionLongShotDampen =
+        distToGoal >= 19.5 && !carrier.instructions.shootMore
+          ? attMods.retentionRecycleBonus * 0.35
+          : 0;
       const shootPropensity =
         (distToGoal < 15.5 ? 0.94 : distToGoal < 19.5 ? 0.74 : 0.22) +
         strikerInstinct +
@@ -8434,6 +8463,7 @@ export class Match2DEngine {
         (hasLongShotsTrait ? 0.14 : 0) +
         rb.shootBonus * 0.22 +
         philShotMod -
+        retentionLongShotDampen -
         anglePenalty * 0.26;
 
       if (Math.random() < clamp(shootPropensity, 0.08, 0.98)) {
@@ -13412,14 +13442,14 @@ export interface OpponentTacticalAdaptation {
 }
 
 const AI_STYLE_FORMATION_PREFERENCES: Record<string, FormationId[]> = {
-  Gegenpress: ['4-2-3-1', '4-3-3', '3-4-2-1', '4-2-2-2'],
-  'Tiki-Taka': ['4-3-3', '3-2-4-1', '4-2-3-1'],
-  'Vertical Possession': ['4-2-3-1', '4-3-3', '3-4-2-1', '4-1-4-1'],
-  'Wing Play': ['4-3-3', '4-4-2', '4-2-3-1', '3-5-2'],
-  'Low-Block Counter': ['3-5-2', '5-3-2', '4-4-2', '4-1-4-1'],
-  Catenaccio: ['5-3-2', '3-5-2', '4-1-4-1', '4-4-2'],
-  'Direct Counter': ['3-5-2', '4-4-2', '4-2-3-1', '4-3-3'],
-  Balanced: ['4-2-3-1', '4-3-3', '4-4-2', '4-1-4-1'],
+  Gegenpress: ['4-2-3-1', '4-3-3', '3-4-2-1', '4-2-2-2', '4-1-3-2', '3-3-3-1'],
+  'Tiki-Taka': ['4-3-3', '3-2-4-1', '4-2-3-1', '4-3-1-2', '3-1-4-2'],
+  'Vertical Possession': ['4-2-3-1', '4-3-3', '3-4-2-1', '4-1-4-1', '3-4-1-2', '4-2-4'],
+  'Wing Play': ['4-3-3', '4-4-2', '4-2-3-1', '3-5-2', '3-4-3', '4-4-1-1'],
+  'Low-Block Counter': ['3-5-2', '5-3-2', '4-4-2', '4-1-4-1', '5-4-1', '5-2-3'],
+  Catenaccio: ['5-3-2', '3-5-2', '4-1-4-1', '4-4-2', '5-4-1', '4-5-1'],
+  'Direct Counter': ['3-5-2', '4-4-2', '4-2-3-1', '4-3-3', '4-1-2-1-2 Narrow', '5-2-3'],
+  Balanced: ['4-2-3-1', '4-3-3', '4-4-2', '4-1-4-1', '4-4-1-1', '4-3-1-2'],
 };
 
 const AI_FALLBACK_CANDIDATE_FORMATIONS: FormationId[] = [
@@ -13432,6 +13462,18 @@ const AI_FALLBACK_CANDIDATE_FORMATIONS: FormationId[] = [
   '4-1-4-1',
   '4-2-2-2',
   '4-4-2 Diamond',
+  '4-2-4',
+  '3-4-3',
+  '3-1-4-2',
+  '5-2-3',
+  '5-4-1',
+  '4-1-2-1-2 Narrow',
+  '4-3-1-2',
+  '4-5-1',
+  '3-4-1-2',
+  '4-1-3-2',
+  '3-3-3-1',
+  '4-4-1-1',
 ];
 
 /**

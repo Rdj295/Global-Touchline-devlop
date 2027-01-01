@@ -1,0 +1,5239 @@
+{
+  "esp_rma:Thibaut Courtois": {
+    "h": 200,
+    "w": 96,
+    "f": "L",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Madrid",
+        "La Liga",
+        52,
+        0,
+        0,
+        7.48
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Madrid",
+        "La Liga",
+        49,
+        0,
+        0,
+        7.36
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        5,
+        0,
+        0,
+        7.5
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        46,
+        0,
+        0,
+        7.44
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        47,
+        0,
+        0,
+        7.46
+      ]
+    ]
+  },
+  "esp_rma:Éder Militão": {
+    "h": 186,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Madrid",
+        "La Liga",
+        50,
+        2,
+        3,
+        7.3
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Madrid",
+        "La Liga",
+        51,
+        7,
+        1,
+        7.38
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        13,
+        0,
+        0,
+        6.96
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        17,
+        1,
+        1,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        40,
+        3,
+        1,
+        7.32
+      ]
+    ]
+  },
+  "esp_rma:Antonio Rüdiger": {
+    "h": 190,
+    "w": 85,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Chelsea",
+        "Premier League",
+        54,
+        5,
+        4,
+        7.32
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Madrid",
+        "La Liga",
+        53,
+        2,
+        0,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        48,
+        2,
+        3,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        50,
+        3,
+        1,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        45,
+        2,
+        1,
+        7.3
+      ]
+    ]
+  },
+  "esp_rma:Trent Alexander-Arnold": {
+    "h": 175,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "CM",
+      "DM"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Complete Wing-Back",
+      "Deep-Lying Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool",
+        "Premier League",
+        47,
+        2,
+        18,
+        7.56
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool",
+        "Premier League",
+        47,
+        4,
+        10,
+        7.34
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        37,
+        3,
+        9,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        44,
+        4,
+        10,
+        7.46
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        46,
+        3,
+        14,
+        7.52
+      ]
+    ]
+  },
+  "esp_rma:Denzel Dumfries": {
+    "h": 188,
+    "w": 80,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Complete Wing-Back",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Inter Milan",
+        "Serie A",
+        45,
+        5,
+        7,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Inter Milan",
+        "Serie A",
+        51,
+        2,
+        6,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Inter Milan",
+        "Serie A",
+        36,
+        4,
+        6,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Inter Milan",
+        "Serie A",
+        46,
+        10,
+        6,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Milan",
+        "Serie A",
+        43,
+        6,
+        7,
+        7.36
+      ]
+    ]
+  },
+  "esp_rma:Aurélien Tchouaméni": {
+    "h": 187,
+    "w": 81,
+    "f": "R",
+    "sec": [
+      "CB",
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Half-Back",
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AS Monaco",
+        "Ligue 1",
+        50,
+        5,
+        3,
+        7.36
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Madrid",
+        "La Liga",
+        50,
+        0,
+        4,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        38,
+        3,
+        1,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        52,
+        2,
+        1,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        48,
+        3,
+        3,
+        7.36
+      ]
+    ]
+  },
+  "esp_rma:Federico Valverde": {
+    "h": 182,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "DM",
+      "RW",
+      "RB"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Carrilero",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Madrid",
+        "La Liga",
+        46,
+        1,
+        2,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Madrid",
+        "La Liga",
+        56,
+        12,
+        7,
+        7.46
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        54,
+        3,
+        8,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        58,
+        9,
+        8,
+        7.58
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        52,
+        8,
+        9,
+        7.56
+      ]
+    ]
+  },
+  "esp_rma:Eduardo Camavinga": {
+    "h": 182,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "DM",
+      "LB"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder",
+      "Deep-Lying Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Madrid",
+        "La Liga",
+        40,
+        2,
+        2,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Madrid",
+        "La Liga",
+        59,
+        0,
+        2,
+        7.28
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        46,
+        0,
+        4,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        35,
+        2,
+        2,
+        7.2
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        44,
+        3,
+        5,
+        7.36
+      ]
+    ]
+  },
+  "esp_rma:Jude Bellingham": {
+    "h": 186,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "CM",
+      "ST"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Advanced Playmaker",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Borussia Dortmund",
+        "Bundesliga",
+        44,
+        6,
+        14,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Borussia Dortmund",
+        "Bundesliga",
+        42,
+        14,
+        7,
+        7.52
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        42,
+        23,
+        13,
+        7.9
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        52,
+        15,
+        14,
+        7.64
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        49,
+        19,
+        13,
+        7.72
+      ]
+    ]
+  },
+  "esp_rma:Arda Güler": {
+    "h": 175,
+    "w": 69,
+    "f": "L",
+    "sec": [
+      "RW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Fenerbahçe",
+        "Süper Lig",
+        35,
+        6,
+        7,
+        7.3
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        12,
+        6,
+        0,
+        7.38
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        38,
+        6,
+        8,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        42,
+        9,
+        12,
+        7.42
+      ]
+    ]
+  },
+  "esp_rma:Vinícius Júnior": {
+    "h": 176,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Madrid",
+        "La Liga",
+        52,
+        22,
+        20,
+        7.7
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Madrid",
+        "La Liga",
+        55,
+        23,
+        21,
+        7.72
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        39,
+        24,
+        11,
+        7.86
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        52,
+        22,
+        16,
+        7.68
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        49,
+        25,
+        17,
+        7.78
+      ]
+    ]
+  },
+  "esp_rma:Rodrygo": {
+    "h": 174,
+    "w": 64,
+    "f": "R",
+    "sec": [
+      "LW",
+      "ST",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Madrid",
+        "La Liga",
+        49,
+        9,
+        10,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Madrid",
+        "La Liga",
+        57,
+        19,
+        11,
+        7.42
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        51,
+        17,
+        9,
+        7.4
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        50,
+        14,
+        10,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        45,
+        15,
+        11,
+        7.4
+      ]
+    ]
+  },
+  "esp_rma:Kylian Mbappé": {
+    "h": 178,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Complete Forward",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        46,
+        39,
+        26,
+        8.02
+      ],
+      [
+        -3,
+        "2022/23",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        43,
+        41,
+        10,
+        7.88
+      ],
+      [
+        -2,
+        "2023/24",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        48,
+        44,
+        10,
+        7.84
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        56,
+        43,
+        7,
+        7.76
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        50,
+        41,
+        12,
+        7.9
+      ]
+    ]
+  },
+  "esp_bar:Marc-André ter Stegen": {
+    "h": 187,
+    "w": 85,
+    "f": "E",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FC Barcelona",
+        "La Liga",
+        49,
+        0,
+        0,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "FC Barcelona",
+        "La Liga",
+        50,
+        0,
+        0,
+        7.46
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Barcelona",
+        "La Liga",
+        36,
+        0,
+        0,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Barcelona",
+        "La Liga",
+        10,
+        0,
+        0,
+        7.05
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        38,
+        0,
+        0,
+        7.24
+      ]
+    ]
+  },
+  "esp_bar:Pau Cubarsí": {
+    "h": 184,
+    "w": 79,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Libero"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "FC Barcelona",
+        "La Liga",
+        24,
+        0,
+        1,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Barcelona",
+        "La Liga",
+        53,
+        1,
+        4,
+        7.44
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        49,
+        2,
+        3,
+        7.5
+      ]
+    ]
+  },
+  "esp_bar:Ronald Araújo": {
+    "h": 192,
+    "w": 91,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "No-Nonsense Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FC Barcelona",
+        "La Liga",
+        43,
+        4,
+        0,
+        7.26
+      ],
+      [
+        -3,
+        "2022/23",
+        "FC Barcelona",
+        "La Liga",
+        31,
+        1,
+        2,
+        7.36
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Barcelona",
+        "La Liga",
+        37,
+        1,
+        2,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Barcelona",
+        "La Liga",
+        25,
+        2,
+        2,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        38,
+        3,
+        1,
+        7.3
+      ]
+    ]
+  },
+  "esp_bar:Jules Koundé": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Inverted Full-Back",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Sevilla FC",
+        "La Liga",
+        44,
+        3,
+        1,
+        7.26
+      ],
+      [
+        -3,
+        "2022/23",
+        "FC Barcelona",
+        "La Liga",
+        40,
+        1,
+        6,
+        7.3
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Barcelona",
+        "La Liga",
+        48,
+        2,
+        4,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Barcelona",
+        "La Liga",
+        53,
+        4,
+        8,
+        7.46
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        48,
+        2,
+        7,
+        7.44
+      ]
+    ]
+  },
+  "esp_bar:Alejandro Balde": {
+    "h": 175,
+    "w": 69,
+    "f": "L",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "FC Barcelona",
+        "La Liga",
+        44,
+        1,
+        7,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Barcelona",
+        "La Liga",
+        28,
+        1,
+        1,
+        7.04
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Barcelona",
+        "La Liga",
+        46,
+        1,
+        9,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        45,
+        2,
+        8,
+        7.4
+      ]
+    ]
+  },
+  "esp_bar:Pedri": {
+    "h": 174,
+    "w": 60,
+    "f": "R",
+    "sec": [
+      "AM",
+      "DM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala",
+      "Deep-Lying Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FC Barcelona",
+        "La Liga",
+        22,
+        5,
+        1,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "FC Barcelona",
+        "La Liga",
+        35,
+        7,
+        1,
+        7.42
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Barcelona",
+        "La Liga",
+        34,
+        4,
+        5,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Barcelona",
+        "La Liga",
+        56,
+        6,
+        8,
+        7.72
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        50,
+        8,
+        12,
+        7.78
+      ]
+    ]
+  },
+  "esp_bar:Gavi": {
+    "h": 173,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "AM",
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FC Barcelona",
+        "La Liga",
+        47,
+        2,
+        6,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "FC Barcelona",
+        "La Liga",
+        49,
+        3,
+        7,
+        7.3
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Barcelona",
+        "La Liga",
+        15,
+        2,
+        1,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Barcelona",
+        "La Liga",
+        38,
+        3,
+        3,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        44,
+        5,
+        6,
+        7.36
+      ]
+    ]
+  },
+  "esp_bar:Frenkie de Jong": {
+    "h": 181,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista",
+      "Box-to-Box Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FC Barcelona",
+        "La Liga",
+        47,
+        4,
+        5,
+        7.24
+      ],
+      [
+        -3,
+        "2022/23",
+        "FC Barcelona",
+        "La Liga",
+        43,
+        2,
+        4,
+        7.38
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Barcelona",
+        "La Liga",
+        30,
+        2,
+        0,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Barcelona",
+        "La Liga",
+        44,
+        2,
+        2,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        45,
+        3,
+        6,
+        7.4
+      ]
+    ]
+  },
+  "esp_bar:Dani Olmo": {
+    "h": 179,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "LW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker",
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "RB Leipzig",
+        "Bundesliga",
+        31,
+        4,
+        5,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "RB Leipzig",
+        "Bundesliga",
+        31,
+        5,
+        11,
+        7.3
+      ],
+      [
+        -2,
+        "2023/24",
+        "RB Leipzig",
+        "Bundesliga",
+        25,
+        8,
+        5,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Barcelona",
+        "La Liga",
+        36,
+        11,
+        7,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        40,
+        12,
+        9,
+        7.44
+      ]
+    ]
+  },
+  "esp_bar:Raphinha": {
+    "h": 176,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "RW",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger",
+      "Raumdeuter"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Leeds United",
+        "Premier League",
+        36,
+        11,
+        3,
+        7.26
+      ],
+      [
+        -3,
+        "2022/23",
+        "FC Barcelona",
+        "La Liga",
+        50,
+        10,
+        12,
+        7.28
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Barcelona",
+        "La Liga",
+        37,
+        10,
+        13,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Barcelona",
+        "La Liga",
+        54,
+        34,
+        22,
+        7.94
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        48,
+        22,
+        16,
+        7.68
+      ]
+    ]
+  },
+  "esp_bar:Lamine Yamal": {
+    "h": 180,
+    "w": 72,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "FC Barcelona",
+        "La Liga",
+        50,
+        7,
+        9,
+        7.44
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Barcelona",
+        "La Liga",
+        53,
+        18,
+        24,
+        7.86
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        51,
+        21,
+        22,
+        7.92
+      ]
+    ]
+  },
+  "esp_bar:Anthony Gordon": {
+    "h": 183,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "RW",
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger",
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Everton",
+        "Premier League",
+        40,
+        4,
+        3,
+        6.94
+      ],
+      [
+        -3,
+        "2022/23",
+        "Everton / Newcastle",
+        "Premier League",
+        34,
+        4,
+        0,
+        6.86
+      ],
+      [
+        -2,
+        "2023/24",
+        "Newcastle United",
+        "Premier League",
+        48,
+        12,
+        11,
+        7.4
+      ],
+      [
+        -1,
+        "2024/25",
+        "Newcastle United",
+        "Premier League",
+        42,
+        9,
+        7,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Newcastle United",
+        "Premier League",
+        43,
+        13,
+        10,
+        7.38
+      ]
+    ]
+  },
+  "esp_atm:Jan Oblak": {
+    "h": 188,
+    "w": 87,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Atlético Madrid",
+        "La Liga",
+        51,
+        0,
+        0,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Atlético Madrid",
+        "La Liga",
+        38,
+        0,
+        0,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Atlético Madrid",
+        "La Liga",
+        54,
+        0,
+        0,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atlético Madrid",
+        "La Liga",
+        48,
+        0,
+        0,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Atlético Madrid",
+        "La Liga",
+        46,
+        0,
+        0,
+        7.34
+      ]
+    ]
+  },
+  "esp_atm:Cristian Romero": {
+    "h": 185,
+    "w": 79,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "No-Nonsense Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Tottenham Hotspur",
+        "Premier League",
+        30,
+        1,
+        0,
+        7.24
+      ],
+      [
+        -3,
+        "2022/23",
+        "Tottenham Hotspur",
+        "Premier League",
+        34,
+        0,
+        1,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "Tottenham Hotspur",
+        "Premier League",
+        34,
+        5,
+        0,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "Tottenham Hotspur",
+        "Premier League",
+        26,
+        1,
+        2,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Atlético Madrid",
+        "La Liga",
+        41,
+        4,
+        1,
+        7.42
+      ]
+    ]
+  },
+  "esp_atm:Antoine Griezmann": {
+    "h": 176,
+    "w": 73,
+    "f": "L",
+    "sec": [
+      "ST",
+      "CM"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Deep-Lying Forward",
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Atlético Madrid",
+        "La Liga",
+        36,
+        8,
+        7,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Atlético Madrid",
+        "La Liga",
+        48,
+        16,
+        19,
+        7.58
+      ],
+      [
+        -2,
+        "2023/24",
+        "Atlético Madrid",
+        "La Liga",
+        48,
+        24,
+        8,
+        7.62
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atlético Madrid",
+        "La Liga",
+        51,
+        16,
+        9,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Atlético Madrid",
+        "La Liga",
+        44,
+        14,
+        10,
+        7.34
+      ]
+    ]
+  },
+  "esp_atm:Julián Álvarez": {
+    "h": 170,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Complete Forward",
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "River Plate",
+        "Liga Profesional",
+        26,
+        18,
+        6,
+        7.62
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester City",
+        "Premier League",
+        49,
+        17,
+        5,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        54,
+        19,
+        13,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atlético Madrid",
+        "La Liga",
+        53,
+        29,
+        7,
+        7.64
+      ],
+      [
+        0,
+        "2025/26",
+        "Atlético Madrid",
+        "La Liga",
+        49,
+        27,
+        10,
+        7.62
+      ]
+    ]
+  },
+  "esp_ath:Nico Williams": {
+    "h": 181,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Athletic Club",
+        "La Liga",
+        40,
+        3,
+        1,
+        6.94
+      ],
+      [
+        -3,
+        "2022/23",
+        "Athletic Club",
+        "La Liga",
+        43,
+        9,
+        6,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Athletic Club",
+        "La Liga",
+        37,
+        8,
+        19,
+        7.56
+      ],
+      [
+        -1,
+        "2024/25",
+        "Athletic Club",
+        "La Liga",
+        45,
+        11,
+        7,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "Athletic Club",
+        "La Liga",
+        44,
+        13,
+        11,
+        7.48
+      ]
+    ]
+  },
+  "esp_rso:Takefusa Kubo": {
+    "h": 173,
+    "w": 67,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wide Playmaker",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "RCD Mallorca",
+        "La Liga",
+        31,
+        2,
+        3,
+        6.84
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Sociedad",
+        "La Liga",
+        44,
+        9,
+        9,
+        7.38
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Sociedad",
+        "La Liga",
+        41,
+        7,
+        5,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Sociedad",
+        "La Liga",
+        49,
+        7,
+        4,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Sociedad",
+        "La Liga",
+        43,
+        9,
+        8,
+        7.36
+      ]
+    ]
+  },
+  "esp_vil:Álex Baena": {
+    "h": 174,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "AM",
+      "CM"
+    ],
+    "r": "Wide Playmaker",
+    "sr": [
+      "Advanced Playmaker",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Villarreal CF",
+        "La Liga",
+        48,
+        12,
+        6,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Villarreal CF",
+        "La Liga",
+        45,
+        5,
+        18,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "Villarreal CF",
+        "La Liga",
+        35,
+        7,
+        10,
+        7.46
+      ],
+      [
+        0,
+        "2025/26",
+        "Villarreal CF",
+        "La Liga",
+        40,
+        8,
+        13,
+        7.5
+      ]
+    ]
+  },
+  "esp_bet:Álvaro Valles": {
+    "h": 191,
+    "w": 82,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "UD Las Palmas",
+        "LaLiga 2",
+        34,
+        0,
+        0,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "UD Las Palmas",
+        "La Liga",
+        37,
+        0,
+        0,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "UD Las Palmas",
+        "La Liga",
+        10,
+        0,
+        0,
+        6.88
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Betis",
+        "La Liga",
+        36,
+        0,
+        0,
+        7.22
+      ]
+    ]
+  },
+  "esp_bet:Diego Llorente": {
+    "h": 186,
+    "w": 75,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "esp_bet:Marc Bartra": {
+    "h": 184,
+    "w": 74,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "esp_bet:Héctor Bellerín": {
+    "h": 178,
+    "w": 74,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "esp_sev:Loïc Badé": {
+    "h": 191,
+    "w": 89,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Sevilla FC",
+        "La Liga",
+        27,
+        2,
+        0,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Sevilla FC",
+        "La Liga",
+        33,
+        0,
+        1,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Sevilla FC",
+        "La Liga",
+        35,
+        1,
+        1,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "Sevilla FC",
+        "La Liga",
+        36,
+        2,
+        1,
+        7.28
+      ]
+    ]
+  },
+  "esp_sev:Nemanja Gudelj": {
+    "h": 187,
+    "w": 81,
+    "f": "R",
+    "sec": [
+      "CB",
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "esp_sev:Ørjan Nyland": {
+    "h": 192,
+    "w": 90,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "esp_sev:Adrià Pedrosa": {
+    "h": 176,
+    "w": 71,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "esp_val:Cristhian Mosquera": {
+    "h": 191,
+    "w": 80,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Valencia CF",
+        "La Liga",
+        4,
+        0,
+        0,
+        6.72
+      ],
+      [
+        -2,
+        "2023/24",
+        "Valencia CF",
+        "La Liga",
+        38,
+        0,
+        0,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Valencia CF",
+        "La Liga",
+        37,
+        1,
+        0,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Valencia CF",
+        "La Liga",
+        36,
+        1,
+        1,
+        7.24
+      ]
+    ]
+  },
+  "esp_val:Stole Dimitrievski": {
+    "h": 188,
+    "w": 84,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "esp_val:Thierry Correia": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "esp_osa:Sergio Herrera": {
+    "h": 192,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "CA Osasuna",
+        "La Liga",
+        36,
+        0,
+        0,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "CA Osasuna",
+        "La Liga",
+        24,
+        0,
+        0,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "CA Osasuna",
+        "La Liga",
+        32,
+        0,
+        0,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "CA Osasuna",
+        "La Liga",
+        36,
+        0,
+        0,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "CA Osasuna",
+        "La Liga",
+        35,
+        0,
+        0,
+        7.14
+      ]
+    ]
+  },
+  "esp_osa:Enzo Boyomo": {
+    "h": 184,
+    "w": 78,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "esp_osa:Jesús Areso": {
+    "h": 183,
+    "w": 79,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "esp_cel:Óscar Mingueza": {
+    "h": 184,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "LB",
+      "CB"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Inverted Wing-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FC Barcelona",
+        "La Liga",
+        27,
+        0,
+        1,
+        6.76
+      ],
+      [
+        -3,
+        "2022/23",
+        "Celta Vigo",
+        "La Liga",
+        21,
+        0,
+        1,
+        6.84
+      ],
+      [
+        -2,
+        "2023/24",
+        "Celta Vigo",
+        "La Liga",
+        41,
+        2,
+        3,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Celta Vigo",
+        "La Liga",
+        36,
+        4,
+        6,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Celta Vigo",
+        "La Liga",
+        35,
+        3,
+        7,
+        7.26
+      ]
+    ]
+  },
+  "esp_cel:Marcos Alonso": {
+    "h": 188,
+    "w": 85,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "esp_cel:Vicente Guaita": {
+    "h": 190,
+    "w": 83,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "esp_ray:Andrei Rațiu": {
+    "h": 183,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "esp_ray:Florian Lejeune": {
+    "h": 190,
+    "w": 81,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "esp_ray:Augusto Batalla": {
+    "h": 186,
+    "w": 80,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "esp_get:David Soria": {
+    "h": 192,
+    "w": 85,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "esp_get:Djené": {
+    "h": 178,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "DM",
+      "RB"
+    ],
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "esp_get:Omar Alderete": {
+    "h": 188,
+    "w": 79,
+    "f": "L",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "esp_ala:Antonio Sivera": {
+    "h": 184,
+    "w": 76,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "esp_ala:Nahuel Tenaglia": {
+    "h": 182,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Inverted Full-Back"
+    ]
+  },
+  "esp_esp:Joan García": {
+    "h": 191,
+    "w": 83,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "RCD Espanyol",
+        "LaLiga 2",
+        21,
+        0,
+        0,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "RCD Espanyol",
+        "La Liga",
+        38,
+        0,
+        0,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "RCD Espanyol",
+        "La Liga",
+        38,
+        0,
+        0,
+        7.44
+      ]
+    ]
+  },
+  "esp_esp:Marash Kumbulla": {
+    "h": 191,
+    "w": 78,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "esp_esp:Omar El Hilali": {
+    "h": 182,
+    "w": 73,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Inverted Full-Back"
+    ]
+  },
+  "esp_rma:Andriy Lunin": {
+    "h": 191,
+    "w": 80,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Madrid",
+        "La Liga",
+        4,
+        0,
+        0,
+        6.92
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Madrid",
+        "La Liga",
+        12,
+        0,
+        0,
+        6.98
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        31,
+        0,
+        0,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        12,
+        0,
+        0,
+        7.04
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        14,
+        0,
+        0,
+        7.08
+      ]
+    ]
+  },
+  "esp_rma:Raúl Asencio": {
+    "h": 184,
+    "w": 77,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Ball-Playing Defender"
+    ]
+  },
+  "esp_rma:David Alaba": {
+    "h": 180,
+    "w": 78,
+    "f": "L",
+    "sec": [
+      "LB",
+      "DM"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Libero",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Madrid",
+        "La Liga",
+        46,
+        3,
+        4,
+        7.42
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Madrid",
+        "La Liga",
+        39,
+        2,
+        3,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        17,
+        0,
+        2,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        14,
+        0,
+        0,
+        6.94
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        22,
+        1,
+        1,
+        7.02
+      ]
+    ]
+  },
+  "esp_rma:Ferland Mendy": {
+    "h": 180,
+    "w": 73,
+    "f": "L",
+    "r": "Full-Back",
+    "sr": [
+      "Inverted Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Madrid",
+        "La Liga",
+        35,
+        2,
+        5,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Madrid",
+        "La Liga",
+        28,
+        0,
+        1,
+        6.96
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        37,
+        1,
+        0,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        30,
+        0,
+        2,
+        7.02
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        27,
+        0,
+        1,
+        7.04
+      ]
+    ]
+  },
+  "esp_rma:Fran García": {
+    "h": 169,
+    "w": 69,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Complete Wing-Back",
+      "Full-Back"
+    ]
+  },
+  "esp_rma:Dani Ceballos": {
+    "h": 179,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala",
+      "Central Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Madrid",
+        "La Liga",
+        18,
+        0,
+        1,
+        6.94
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Madrid",
+        "La Liga",
+        46,
+        1,
+        9,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        27,
+        1,
+        2,
+        6.92
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        31,
+        0,
+        1,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Madrid",
+        "La Liga",
+        28,
+        1,
+        4,
+        7.08
+      ]
+    ]
+  },
+  "esp_rma:Yan Diomande": {
+    "h": 180,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "esp_rma:Endrick": {
+    "h": 173,
+    "w": 66,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward",
+      "Poacher"
+    ]
+  },
+  "esp_bar:Iñaki Peña": {
+    "h": 184,
+    "w": 78,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "esp_bar:Iñigo Martínez": {
+    "h": 182,
+    "w": 76,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Athletic Club",
+        "La Liga",
+        34,
+        4,
+        0,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Athletic Club",
+        "La Liga",
+        18,
+        1,
+        0,
+        7.06
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Barcelona",
+        "La Liga",
+        25,
+        0,
+        0,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Barcelona",
+        "La Liga",
+        40,
+        3,
+        5,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        29,
+        1,
+        2,
+        7.18
+      ]
+    ]
+  },
+  "esp_bar:Andreas Christensen": {
+    "h": 187,
+    "w": 82,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Anchor Man"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Chelsea",
+        "Premier League",
+        34,
+        2,
+        1,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "FC Barcelona",
+        "La Liga",
+        32,
+        1,
+        1,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Barcelona",
+        "La Liga",
+        42,
+        3,
+        2,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Barcelona",
+        "La Liga",
+        12,
+        0,
+        0,
+        6.96
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        25,
+        1,
+        0,
+        7.08
+      ]
+    ]
+  },
+  "esp_bar:Gerard Martín": {
+    "h": 186,
+    "w": 78,
+    "f": "L",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Inverted Full-Back"
+    ]
+  },
+  "esp_bar:Marc Casadó": {
+    "h": 172,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "CM",
+      "RB"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Ball-Winning Midfielder",
+      "Half-Back"
+    ]
+  },
+  "esp_bar:Fermín López": {
+    "h": 174,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Mezzala",
+      "Box-to-Box Midfielder"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "FC Barcelona",
+        "La Liga",
+        42,
+        11,
+        1,
+        7.2
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Barcelona",
+        "La Liga",
+        36,
+        6,
+        8,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        38,
+        9,
+        6,
+        7.26
+      ]
+    ]
+  },
+  "esp_bar:Ferran Torres": {
+    "h": 184,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "RW",
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Forward",
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Man City / Barcelona",
+        "La Liga",
+        33,
+        10,
+        7,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "FC Barcelona",
+        "La Liga",
+        45,
+        7,
+        3,
+        6.96
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Barcelona",
+        "La Liga",
+        42,
+        11,
+        4,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Barcelona",
+        "La Liga",
+        39,
+        16,
+        4,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        36,
+        13,
+        5,
+        7.2
+      ]
+    ]
+  },
+  "esp_bar:Gabriel Jesus": {
+    "h": 175,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Deep-Lying Forward",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester City",
+        "Premier League",
+        41,
+        13,
+        12,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Arsenal",
+        "Premier League",
+        33,
+        11,
+        8,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Arsenal",
+        "Premier League",
+        36,
+        8,
+        8,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Arsenal",
+        "Premier League",
+        27,
+        7,
+        2,
+        7.04
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Barcelona",
+        "La Liga",
+        30,
+        10,
+        6,
+        7.16
+      ]
+    ]
+  },
+  "esp_atm:Juan Musso": {
+    "h": 191,
+    "w": 93,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "esp_atm:Robin Le Normand": {
+    "h": 187,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Sociedad",
+        "La Liga",
+        48,
+        2,
+        1,
+        7.2
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Sociedad",
+        "La Liga",
+        41,
+        0,
+        0,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Sociedad",
+        "La Liga",
+        43,
+        2,
+        0,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atlético Madrid",
+        "La Liga",
+        31,
+        0,
+        0,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Atlético Madrid",
+        "La Liga",
+        35,
+        1,
+        0,
+        7.18
+      ]
+    ]
+  },
+  "esp_atm:José María Giménez": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Atlético Madrid",
+        "La Liga",
+        33,
+        1,
+        0,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Atlético Madrid",
+        "La Liga",
+        36,
+        2,
+        2,
+        7.2
+      ],
+      [
+        -2,
+        "2023/24",
+        "Atlético Madrid",
+        "La Liga",
+        33,
+        0,
+        1,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atlético Madrid",
+        "La Liga",
+        35,
+        1,
+        0,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "Atlético Madrid",
+        "La Liga",
+        32,
+        1,
+        1,
+        7.18
+      ]
+    ]
+  },
+  "esp_atm:Clément Lenglet": {
+    "h": 186,
+    "w": 81,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "esp_atm:Nahuel Molina": {
+    "h": 175,
+    "w": 70,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Complete Wing-Back",
+      "Full-Back"
+    ]
+  },
+  "esp_atm:Marcos Llorente": {
+    "h": 184,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM",
+      "RW",
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Wing-Back",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Atlético Madrid",
+        "La Liga",
+        40,
+        0,
+        3,
+        7.04
+      ],
+      [
+        -3,
+        "2022/23",
+        "Atlético Madrid",
+        "La Liga",
+        29,
+        3,
+        3,
+        7.1
+      ],
+      [
+        -2,
+        "2023/24",
+        "Atlético Madrid",
+        "La Liga",
+        52,
+        6,
+        6,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atlético Madrid",
+        "La Liga",
+        42,
+        5,
+        8,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Atlético Madrid",
+        "La Liga",
+        39,
+        4,
+        7,
+        7.22
+      ]
+    ]
+  },
+  "esp_atm:Javi Galán": {
+    "h": 172,
+    "w": 70,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "esp_atm:Koke": {
+    "h": 176,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Carrilero",
+      "Central Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Atlético Madrid",
+        "La Liga",
+        43,
+        1,
+        3,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "Atlético Madrid",
+        "La Liga",
+        42,
+        0,
+        3,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Atlético Madrid",
+        "La Liga",
+        50,
+        0,
+        6,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atlético Madrid",
+        "La Liga",
+        34,
+        1,
+        2,
+        7.06
+      ],
+      [
+        0,
+        "2025/26",
+        "Atlético Madrid",
+        "La Liga",
+        30,
+        1,
+        3,
+        7.08
+      ]
+    ]
+  },
+  "esp_atm:Pablo Barrios": {
+    "h": 181,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Carrilero"
+    ]
+  },
+  "esp_atm:Conor Gallagher": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "AM",
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Crystal Palace",
+        "Premier League",
+        39,
+        8,
+        5,
+        7.32
+      ],
+      [
+        -3,
+        "2022/23",
+        "Chelsea",
+        "Premier League",
+        45,
+        3,
+        1,
+        6.92
+      ],
+      [
+        -2,
+        "2023/24",
+        "Chelsea",
+        "Premier League",
+        50,
+        7,
+        9,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atlético Madrid",
+        "La Liga",
+        41,
+        4,
+        5,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "Atlético Madrid",
+        "La Liga",
+        37,
+        5,
+        4,
+        7.18
+      ]
+    ]
+  },
+  "esp_atm:Thomas Lemar": {
+    "h": 171,
+    "w": 62,
+    "f": "L",
+    "sec": [
+      "LW",
+      "CM"
+    ],
+    "r": "Wide Playmaker",
+    "sr": [
+      "Advanced Playmaker",
+      "Inverted Winger"
+    ]
+  },
+  "esp_atm:Giuliano Simeone": {
+    "h": 173,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Pressing Forward",
+      "Wide Target Forward"
+    ]
+  },
+  "esp_atm:Samuel Lino": {
+    "h": 170,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "LB",
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wing-Back",
+      "Inside Forward"
+    ]
+  },
+  "esp_atm:Rodrigo Riquelme": {
+    "h": 174,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "AM",
+      "LB"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wide Playmaker",
+      "Wing-Back"
+    ]
+  },
+  "esp_atm:Alexander Sørloth": {
+    "h": 195,
+    "w": 90,
+    "f": "L",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher",
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Sociedad",
+        "La Liga",
+        44,
+        8,
+        1,
+        6.96
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Sociedad",
+        "La Liga",
+        47,
+        16,
+        4,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Villarreal CF",
+        "La Liga",
+        41,
+        26,
+        6,
+        7.58
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atlético Madrid",
+        "La Liga",
+        44,
+        17,
+        3,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "Atlético Madrid",
+        "La Liga",
+        38,
+        15,
+        4,
+        7.2
+      ]
+    ]
+  },
+  "esp_ath:Unai Simón": {
+    "h": 190,
+    "w": 88,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Athletic Club",
+        "La Liga",
+        37,
+        0,
+        0,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "Athletic Club",
+        "La Liga",
+        31,
+        0,
+        0,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Athletic Club",
+        "La Liga",
+        36,
+        0,
+        0,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Athletic Club",
+        "La Liga",
+        23,
+        0,
+        0,
+        7.26
+      ]
+    ]
+  },
+  "esp_ath:Dani Vivian": {
+    "h": 184,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Athletic Club",
+        "La Liga",
+        27,
+        2,
+        0,
+        7.08
+      ],
+      [
+        -3,
+        "2022/23",
+        "Athletic Club",
+        "La Liga",
+        36,
+        1,
+        0,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "Athletic Club",
+        "La Liga",
+        40,
+        0,
+        1,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "Athletic Club",
+        "La Liga",
+        42,
+        4,
+        0,
+        7.34
+      ]
+    ]
+  },
+  "esp_ath:Oihan Sancet": {
+    "h": 188,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Athletic Club",
+        "La Liga",
+        33,
+        6,
+        4,
+        7.08
+      ],
+      [
+        -3,
+        "2022/23",
+        "Athletic Club",
+        "La Liga",
+        41,
+        10,
+        2,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "Athletic Club",
+        "La Liga",
+        38,
+        6,
+        6,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Athletic Club",
+        "La Liga",
+        36,
+        17,
+        3,
+        7.46
+      ]
+    ]
+  },
+  "esp_ath:Iñaki Williams": {
+    "h": 186,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward",
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Athletic Club",
+        "La Liga",
+        44,
+        8,
+        5,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "Athletic Club",
+        "La Liga",
+        42,
+        11,
+        5,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "Athletic Club",
+        "La Liga",
+        39,
+        14,
+        5,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Athletic Club",
+        "La Liga",
+        50,
+        11,
+        9,
+        7.32
+      ]
+    ]
+  },
+  "esp_ath:Aitor Paredes": {
+    "h": 186,
+    "w": 79,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "esp_ath:Yeray Álvarez": {
+    "h": 182,
+    "w": 78,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "esp_ath:Iñigo Ruiz de Galarreta": {
+    "h": 175,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "esp_ath:Álex Berenguer": {
+    "h": 175,
+    "w": 73,
+    "f": "E",
+    "sec": [
+      "RW",
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "esp_rso:Mikel Oyarzabal": {
+    "h": 181,
+    "w": 79,
+    "f": "L",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Inside Forward",
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Sociedad",
+        "La Liga",
+        33,
+        15,
+        4,
+        7.36
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Sociedad",
+        "La Liga",
+        28,
+        4,
+        1,
+        6.98
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Sociedad",
+        "La Liga",
+        44,
+        14,
+        3,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Sociedad",
+        "La Liga",
+        53,
+        18,
+        8,
+        7.34
+      ]
+    ]
+  },
+  "esp_rso:Álex Remiro": {
+    "h": 191,
+    "w": 83,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "esp_rso:Brais Méndez": {
+    "h": 187,
+    "w": 76,
+    "f": "L",
+    "sec": [
+      "AM",
+      "RW"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "esp_rso:Nayef Aguerd": {
+    "h": 190,
+    "w": 80,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "esp_rso:Igor Zubeldia": {
+    "h": 180,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "esp_rso:Luka Sučić": {
+    "h": 185,
+    "w": 71,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "esp_rso:Sergio Gómez": {
+    "h": 171,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "LB",
+      "RW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "esp_rso:Beñat Turrientes": {
+    "h": 179,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Central Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "esp_vil:Juan Foyth": {
+    "h": 187,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Inverted Full-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "esp_vil:Yéremy Pino": {
+    "h": 172,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "esp_vil:Ayoze Pérez": {
+    "h": 178,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Deep-Lying Forward"
+    ]
+  },
+  "esp_vil:Gerard Moreno": {
+    "h": 180,
+    "w": 77,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Complete Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Villarreal CF",
+        "La Liga",
+        27,
+        13,
+        6,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Villarreal CF",
+        "La Liga",
+        29,
+        11,
+        5,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Villarreal CF",
+        "La Liga",
+        38,
+        11,
+        8,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Villarreal CF",
+        "La Liga",
+        20,
+        8,
+        2,
+        7.18
+      ]
+    ]
+  },
+  "esp_vil:Dani Parejo": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Villarreal CF",
+        "La Liga",
+        46,
+        3,
+        13,
+        7.48
+      ],
+      [
+        -3,
+        "2022/23",
+        "Villarreal CF",
+        "La Liga",
+        50,
+        3,
+        6,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Villarreal CF",
+        "La Liga",
+        44,
+        3,
+        5,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Villarreal CF",
+        "La Liga",
+        38,
+        3,
+        3,
+        7.12
+      ]
+    ]
+  },
+  "esp_vil:Pape Gueye": {
+    "h": 189,
+    "w": 78,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "esp_vil:Logan Costa": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "esp_vil:Sergi Cardona": {
+    "h": 186,
+    "w": 77,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "esp_val:José Gayà": {
+    "h": 172,
+    "w": 66,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Valencia CF",
+        "La Liga",
+        31,
+        2,
+        5,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "Valencia CF",
+        "La Liga",
+        36,
+        1,
+        5,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "Valencia CF",
+        "La Liga",
+        24,
+        1,
+        3,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Valencia CF",
+        "La Liga",
+        23,
+        0,
+        2,
+        7.02
+      ]
+    ]
+  },
+  "esp_val:Pepelu": {
+    "h": 186,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "esp_val:Javi Guerra": {
+    "h": 187,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "esp_val:Hugo Duro": {
+    "h": 177,
+    "w": 70,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "esp_val:André Almeida": {
+    "h": 171,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "esp_val:Diego López": {
+    "h": 172,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "LW",
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "esp_val:César Tárrega": {
+    "h": 194,
+    "w": 85,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "esp_val:Mouctar Diakhaby": {
+    "h": 192,
+    "w": 85,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "esp_osa:Aimar Oroz": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "esp_osa:Bryan Zaragoza": {
+    "h": 164,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "esp_osa:Ante Budimir": {
+    "h": 190,
+    "w": 83,
+    "f": "L",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "CA Osasuna",
+        "La Liga",
+        30,
+        9,
+        1,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "CA Osasuna",
+        "La Liga",
+        37,
+        8,
+        0,
+        6.98
+      ],
+      [
+        -2,
+        "2023/24",
+        "CA Osasuna",
+        "La Liga",
+        38,
+        18,
+        2,
+        7.38
+      ],
+      [
+        -1,
+        "2024/25",
+        "CA Osasuna",
+        "La Liga",
+        42,
+        24,
+        4,
+        7.48
+      ]
+    ]
+  },
+  "esp_osa:Jon Moncayola": {
+    "h": 182,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Carrilero"
+    ]
+  },
+  "esp_osa:Alejandro Catena": {
+    "h": 194,
+    "w": 86,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "esp_cel:Iago Aspas": {
+    "h": 176,
+    "w": 67,
+    "f": "L",
+    "sec": [
+      "RW",
+      "AM"
+    ],
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Celta Vigo",
+        "La Liga",
+        38,
+        18,
+        6,
+        7.58
+      ],
+      [
+        -3,
+        "2022/23",
+        "Celta Vigo",
+        "La Liga",
+        39,
+        12,
+        4,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Celta Vigo",
+        "La Liga",
+        36,
+        9,
+        10,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Celta Vigo",
+        "La Liga",
+        31,
+        10,
+        5,
+        7.44
+      ]
+    ]
+  },
+  "esp_cel:Fran Beltrán": {
+    "h": 170,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "esp_cel:Carl Starfelt": {
+    "h": 187,
+    "w": 80,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "esp_cel:Hugo Álvarez": {
+    "h": 177,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "esp_cel:Ilaix Moriba": {
+    "h": 185,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "esp_ray:Isi Palazón": {
+    "h": 169,
+    "w": 66,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "esp_ray:Abdul Mumin": {
+    "h": 188,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "esp_ray:Pathé Ciss": {
+    "h": 183,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "CM",
+      "CB"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "esp_ray:Unai López": {
+    "h": 170,
+    "w": 63,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "esp_ray:Álvaro García": {
+    "h": 168,
+    "w": 62,
+    "f": "L",
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "esp_get:Mauro Arambarri": {
+    "h": 175,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "esp_get:Luis Milla": {
+    "h": 175,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "esp_get:Borja Mayoral": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "esp_get:Christantus Uche": {
+    "h": 190,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "CM",
+      "ST"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "esp_get:Domingos Duarte": {
+    "h": 192,
+    "w": 85,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "esp_ala:Abdel Abqar": {
+    "h": 188,
+    "w": 81,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "esp_ala:Antonio Blanco": {
+    "h": 176,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "esp_ala:Carlos Vicente": {
+    "h": 179,
+    "w": 72,
+    "f": "R",
+    "r": "Winger",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "esp_ala:Santiago Mouriño": {
+    "h": 186,
+    "w": 79,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "esp_ala:Manu Sánchez": {
+    "h": 171,
+    "w": 66,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "esp_bet:Isco": {
+    "h": 176,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "LW",
+      "CM"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Madrid",
+        "La Liga",
+        17,
+        2,
+        0,
+        6.92
+      ],
+      [
+        -3,
+        "2022/23",
+        "Sevilla FC",
+        "La Liga",
+        19,
+        1,
+        3,
+        6.94
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Betis",
+        "La Liga",
+        36,
+        9,
+        7,
+        7.62
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Betis",
+        "La Liga",
+        33,
+        12,
+        11,
+        7.72
+      ]
+    ]
+  },
+  "esp_bet:Giovani Lo Celso": {
+    "h": 177,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "CM",
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Villarreal CF",
+        "La Liga",
+        22,
+        1,
+        1,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "Villarreal CF",
+        "La Liga",
+        29,
+        2,
+        3,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "Tottenham Hotspur",
+        "Premier League",
+        24,
+        2,
+        2,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Betis",
+        "La Liga",
+        34,
+        9,
+        3,
+        7.46
+      ]
+    ]
+  },
+  "esp_bet:Johnny Cardoso": {
+    "h": 186,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "esp_bet:Antony": {
+    "h": 174,
+    "w": 63,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AFC Ajax",
+        "Eredivisie",
+        33,
+        12,
+        10,
+        7.58
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester United",
+        "Premier League",
+        44,
+        8,
+        3,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        38,
+        3,
+        2,
+        6.82
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Betis",
+        "La Liga",
+        26,
+        9,
+        5,
+        7.48
+      ]
+    ]
+  },
+  "esp_bet:Pablo Fornals": {
+    "h": 178,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "AM",
+      "RW"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "esp_lev:Carlos Álvarez": {
+    "h": 168,
+    "w": 64,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Levante UD",
+        "La Liga 2",
+        30,
+        4,
+        2,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Levante UD",
+        "La Liga 2",
+        39,
+        7,
+        11,
+        7.48
+      ],
+      [
+        0,
+        "2025/26",
+        "Levante UD",
+        "La Liga 2",
+        36,
+        9,
+        10,
+        7.46
+      ]
+    ]
+  },
+  "esp_lev:Giorgi Kochorashvili": {
+    "h": 178,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "esp_lev:José Luis Morales": {
+    "h": 180,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "esp_rac:Iñigo Vicente": {
+    "h": 178,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Wide Playmaker",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "esp_rac:Andrés Martín": {
+    "h": 176,
+    "w": 72,
+    "f": "L",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "esp_elc:Nico Fernández Mercau": {
+    "h": 172,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Wide Playmaker",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "esp_elc:David Affengruber": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "esp_dep:Yeremay Hernández": {
+    "h": 170,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Deportivo La Coruña",
+        "Primera RFEF",
+        25,
+        4,
+        4,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Deportivo La Coruña",
+        "La Liga 2",
+        38,
+        13,
+        5,
+        7.46
+      ],
+      [
+        0,
+        "2025/26",
+        "Deportivo La Coruña",
+        "La Liga 2",
+        35,
+        12,
+        7,
+        7.44
+      ]
+    ]
+  },
+  "esp_dep:David Mella": {
+    "h": 173,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "esp_dep:Rafael Obrador": {
+    "h": 182,
+    "w": 74,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "esp_mlg:Antonio Cordero": {
+    "h": 178,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "esp_ath:Julen Agirrezabala": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "esp_ath:Mikel Jauregizar": {
+    "h": 183,
+    "w": 78,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "esp_ath:Gorka Guruzeta": {
+    "h": 186,
+    "w": 81,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "esp_rso:Ander Barrenetxea": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "RW",
+      "AM"
+    ]
+  },
+  "esp_vil:Santi Comesaña": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "esp_vil:Thierno Barry": {
+    "h": 182,
+    "w": 77,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "esp_bet:Marc Roca": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "esp_bet:Abde Ezzalzouli": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "RW",
+      "AM"
+    ]
+  },
+  "esp_bet:Jesús Rodríguez": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "RW",
+      "AM"
+    ]
+  },
+  "esp_bet:Cucho Hernández": {
+    "h": 186,
+    "w": 81,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "esp_sev:Dodi Lukébakio": {
+    "h": 180,
+    "w": 75,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "LW",
+      "AM"
+    ]
+  },
+  "esp_val:Yarek Gasiorowski": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "esp_esp:Javi Puado": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "RW",
+      "AM"
+    ]
+  }
+}

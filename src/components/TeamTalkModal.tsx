@@ -16,6 +16,10 @@ export interface TeamTalkModalProps {
     focusDelta: number;
     summaryId: string;
     summaryEn: string;
+    branchLabelId?: string;
+    branchLabelEn?: string;
+    positiveCount?: number;
+    negativeCount?: number;
   }) => void;
 }
 
@@ -423,13 +427,14 @@ export const TeamTalkModal: React.FC<TeamTalkModalProps> = ({
   const [selectedToneId, setSelectedToneId] = useState<DeliveryToneId>(defaultTone);
   const [selectedSpeechId, setSelectedSpeechId] = useState<string>(speeches[0].id);
   const [delivered, setDelivered] = useState(false);
+  const [selectedBranchId, setSelectedBranchId] = useState<string>('none');
 
   const selectedTone =
     DELIVERY_TONES.find((t) => t.id === selectedToneId) ?? DELIVERY_TONES[0];
   const selectedSpeech =
     speeches.find((s) => s.id === selectedSpeechId) ?? speeches[0];
 
-  const reactions = useMemo(
+  const baseReactions = useMemo(
     () =>
       players.slice(0, 11).map((p) => ({
         player: p,
@@ -437,6 +442,102 @@ export const TeamTalkModal: React.FC<TeamTalkModalProps> = ({
       })),
     [players, selectedTone, selectedSpeech, context, scoreDiff],
   );
+
+  const followUpBranches = useMemo(() => {
+    const doubtfulCount = baseReactions.filter(
+      (r) => r.reaction === 'Confused' || r.reaction === 'Switched Off',
+    ).length;
+    const branches: Array<{
+      id: string;
+      labelId: string;
+      labelEn: string;
+      descId: string;
+      descEn: string;
+      moraleBonus: number;
+      focusBonus: number;
+      targetPositions?: string[];
+    }> = [];
+
+    if (doubtfulCount > 0) {
+      branches.push({
+        id: 'reassure_doubtful',
+        labelId: `Tenangkan ${doubtfulCount} Pemain Ragu`,
+        labelEn: `Reassure ${doubtfulCount} Doubtful`,
+        descId: 'Pulihkan moral pemain yang bingung atau kehilangan fokus.',
+        descEn: 'Calms confused or switched-off players back into the plan.',
+        moraleBonus: 3,
+        focusBonus: 2,
+      });
+    }
+
+    branches.push({
+      id: 'challenge_leaders',
+      labelId: 'Pimpin Bersama Pemain Senior',
+      labelEn: 'Rally Senior Leaders',
+      descId: 'Dorong determinasi & disiplin lini belakang/tengah.',
+      descEn: 'Sharpens defensive and midfield accountability.',
+      moraleBonus: 1,
+      focusBonus: 4,
+      targetPositions: ['CB', 'DM', 'CM', 'GK'],
+    });
+
+    branches.push({
+      id: 'back_attackers',
+      labelId: 'Bakar Percaya Diri Lini Depan',
+      labelEn: 'Back the Attackers',
+      descId: 'Beri kebebasan & keyakinan ekstra untuk penyerang.',
+      descEn: 'Gives forwards extra composure and belief in front of goal.',
+      moraleBonus: 3,
+      focusBonus: 1,
+      targetPositions: ['ST', 'LW', 'RW', 'AM'],
+    });
+
+    branches.push({
+      id: 'none',
+      labelId: 'Cukup (Tanpa Lanjutan)',
+      labelEn: 'Finish Without Follow-Up',
+      descId: 'Langsung tutup sesi ruang ganti.',
+      descEn: 'End the dressing room talk as delivered.',
+      moraleBonus: 0,
+      focusBonus: 0,
+    });
+
+    return branches;
+  }, [baseReactions]);
+
+  const activeBranch =
+    followUpBranches.find((b) => b.id === selectedBranchId) ?? followUpBranches[0];
+
+  const reactions = useMemo(() => {
+    if (!delivered || !activeBranch || activeBranch.id === 'none') return baseReactions;
+    return baseReactions.map((r) => {
+      if (
+        activeBranch.id === 'reassure_doubtful' &&
+        (r.reaction === 'Confused' || r.reaction === 'Switched Off')
+      ) {
+        return {
+          ...r,
+          reaction: 'Focused' as BodyLanguageReaction,
+          moraleEffect: r.moraleEffect + 4,
+          focusEffect: r.focusEffect + 3,
+        };
+      }
+      if (activeBranch.targetPositions?.includes(r.player.position)) {
+        return {
+          ...r,
+          reaction:
+            r.reaction === 'Confused'
+              ? ('Focused' as BodyLanguageReaction)
+              : r.reaction === 'Focused'
+              ? ('Fired Up' as BodyLanguageReaction)
+              : r.reaction,
+          moraleEffect: r.moraleEffect + activeBranch.moraleBonus,
+          focusEffect: r.focusEffect + activeBranch.focusBonus,
+        };
+      }
+      return r;
+    });
+  }, [baseReactions, delivered, activeBranch]);
 
   const aggregate = useMemo(() => {
     if (reactions.length === 0) return { moraleDelta: 0, focusDelta: 0, positiveCount: 0, negativeCount: 0 };
@@ -489,11 +590,18 @@ export const TeamTalkModal: React.FC<TeamTalkModalProps> = ({
   };
 
   const handleConfirm = () => {
+    const branchUsed = activeBranch && activeBranch.id !== 'none' ? activeBranch : null;
+    const branchSuffixId = branchUsed ? ` + ${branchUsed.labelId}` : '';
+    const branchSuffixEn = branchUsed ? ` + ${branchUsed.labelEn}` : '';
     onApplyTalk({
       moraleDelta: aggregate.moraleDelta,
       focusDelta: aggregate.focusDelta,
-      summaryId: `[${selectedTone.labelId}] ${selectedSpeech.labelId} (${aggregate.positiveCount}/11 respons positif)`,
-      summaryEn: `[${selectedTone.labelEn}] ${selectedSpeech.labelEn} (${aggregate.positiveCount}/11 positive response)`,
+      summaryId: `[${selectedTone.labelId}] ${selectedSpeech.labelId}${branchSuffixId} (${aggregate.positiveCount}/11 respons positif)`,
+      summaryEn: `[${selectedTone.labelEn}] ${selectedSpeech.labelEn}${branchSuffixEn} (${aggregate.positiveCount}/11 positive response)`,
+      branchLabelId: branchUsed?.labelId,
+      branchLabelEn: branchUsed?.labelEn,
+      positiveCount: aggregate.positiveCount,
+      negativeCount: aggregate.negativeCount,
     });
   };
 
@@ -618,6 +726,47 @@ export const TeamTalkModal: React.FC<TeamTalkModalProps> = ({
             </div>
           </div>
 
+          {/* Step 2 Branch: Targeted Follow-Up After Initial Speech Delivery */}
+          {delivered && (
+            <div className="rounded-xl border border-[#38BDF8]/40 bg-[#070D1A] p-3.5 space-y-2.5">
+              <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span className="font-display font-bold text-[#7DD3FC]">
+                  {lang === 'id'
+                    ? 'Lanjutan Bercabang: Tindak Lanjut Ruang Ganti'
+                    : 'Branching Follow-Up: Target a Group'}
+                </span>
+                <span className="font-mono text-[10.5px] text-slate-400 tabular-nums">
+                  {aggregate.positiveCount}/11 {lang === 'id' ? 'positif' : 'positive'} ·{' '}
+                  {aggregate.negativeCount} {lang === 'id' ? 'ragu' : 'doubtful'}
+                </span>
+              </div>
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                {followUpBranches.map((br) => {
+                  const active = activeBranch?.id === br.id;
+                  return (
+                    <button
+                      key={br.id}
+                      type="button"
+                      onClick={() => setSelectedBranchId(br.id)}
+                      className={`min-h-[44px] rounded-lg border p-2.5 text-left transition-colors ${
+                        active
+                          ? 'border-[#10B981]/70 bg-[#10B981]/12 text-white'
+                          : 'border-slate-800 bg-[#0E172A] text-slate-300 hover:border-slate-700'
+                      }`}
+                    >
+                      <div className="text-xs font-bold text-white">
+                        {lang === 'id' ? br.labelId : br.labelEn}
+                      </div>
+                      <div className="mt-0.5 text-[10.5px] text-slate-400">
+                        {lang === 'id' ? br.descId : br.descEn}
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
           {/* Step 3: Live Squad Body Language Reactions */}
           <div className="rounded-xl border border-slate-800 bg-[#0A1222] p-3.5">
             <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
@@ -689,8 +838,14 @@ export const TeamTalkModal: React.FC<TeamTalkModalProps> = ({
                 </button>
                 <button
                   type="button"
-                  onClick={() => setDelivered(true)}
-                  className="min-h-[38px] rounded-lg bg-[#38BDF8] px-4 py-1.5 font-display text-xs font-bold text-[#04101B] hover:bg-sky-300 whitespace-nowrap"
+                  onClick={() => {
+                    const hasDoubtful = baseReactions.some(
+                      (r) => r.reaction === 'Confused' || r.reaction === 'Switched Off',
+                    );
+                    setSelectedBranchId(hasDoubtful ? 'reassure_doubtful' : 'challenge_leaders');
+                    setDelivered(true);
+                  }}
+                  className="min-h-[40px] rounded-lg bg-[#38BDF8] px-4 py-1.5 font-display text-xs font-bold text-[#04101B] hover:bg-sky-300 whitespace-nowrap"
                 >
                   {lang === 'id' ? 'Sampaikan Arahan' : 'Deliver Team Talk'}
                 </button>

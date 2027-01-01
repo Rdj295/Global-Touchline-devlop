@@ -2,6 +2,7 @@ import React from 'react';
 import { BarChart3, Film, Trophy } from 'lucide-react';
 import type { Club, Language, MatchEvent, MatchRecord } from '../../types/game';
 import type { LiveMatchSnapshot } from '../../engine/match2DEngine';
+import { PostMatchVisualStrip } from './PostMatchVisualStrip';
 
 interface PostMatchReportCardProps {
   snapshot: LiveMatchSnapshot;
@@ -85,6 +86,15 @@ export const PostMatchReportCard: React.FC<PostMatchReportCardProps> = ({
           </div>
         </div>
       </div>
+
+      {/* Shot Map, xG Race Timeline & Embedded Heatmap */}
+      <PostMatchVisualStrip
+        shots={snapshot.shots ?? finalRecord?.shots ?? []}
+        finalRecord={finalRecord}
+        homeClub={homeClub}
+        awayClub={awayClub}
+        lang={lang}
+      />
 
       {/* Man of the Match */}
       {motm && (

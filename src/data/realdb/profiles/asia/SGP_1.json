@@ -1,0 +1,261 @@
+{
+  "sgp_lcs:Maxime Lestienne": {
+    "h": 176,
+    "w": 71,
+    "f": "L",
+    "sec": [
+      "RW",
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Lion City Sailors",
+        "Singapore Premier League",
+        24,
+        25,
+        22,
+        8.18
+      ],
+      [
+        -2,
+        "2024/25",
+        "Lion City Sailors",
+        "Singapore Premier League",
+        28,
+        16,
+        18,
+        7.86
+      ],
+      [
+        -1,
+        "2025/26",
+        "Lion City Sailors",
+        "Singapore Premier League",
+        26,
+        14,
+        16,
+        7.76
+      ]
+    ]
+  },
+  "sgp_lcs:Bart Ramselaar": {
+    "h": 180,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "FC Utrecht",
+        "Eredivisie",
+        11,
+        2,
+        1,
+        6.72
+      ],
+      [
+        -2,
+        "2024/25",
+        "Lion City Sailors",
+        "Singapore Premier League",
+        26,
+        12,
+        9,
+        7.46
+      ],
+      [
+        -1,
+        "2025/26",
+        "Lion City Sailors",
+        "Singapore Premier League",
+        25,
+        10,
+        11,
+        7.44
+      ]
+    ]
+  },
+  "sgp_lcs:Lennart Thy": {
+    "h": 184,
+    "w": 78,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "PEC Zwolle",
+        "Eredivisie",
+        32,
+        13,
+        3,
+        7.06
+      ],
+      [
+        -2,
+        "2024/25",
+        "Lion City Sailors",
+        "Singapore Premier League",
+        27,
+        22,
+        6,
+        7.58
+      ],
+      [
+        -1,
+        "2025/26",
+        "Lion City Sailors",
+        "Singapore Premier League",
+        24,
+        18,
+        5,
+        7.44
+      ]
+    ]
+  },
+  "sgp_lcs:Hariss Harun": {
+    "h": 178,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "sgp_lcs:Izwan Mahbud": {
+    "h": 180,
+    "w": 77,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "sgp_lcs:Shawal Anuar": {
+    "h": 168,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "ST",
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "sgp_tam:Boris Kopitović": {
+    "h": 189,
+    "w": 84,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "BG Tampines Rovers",
+        "Singapore Premier League",
+        24,
+        17,
+        4,
+        7.42
+      ],
+      [
+        -2,
+        "2024/25",
+        "BG Tampines Rovers",
+        "Singapore Premier League",
+        26,
+        20,
+        5,
+        7.52
+      ],
+      [
+        -1,
+        "2025/26",
+        "BG Tampines Rovers",
+        "Singapore Premier League",
+        24,
+        16,
+        4,
+        7.36
+      ]
+    ]
+  },
+  "sgp_tam:Kyoga Nakamura": {
+    "h": 166,
+    "w": 60,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista"
+    ]
+  },
+  "sgp_gey:Tomoyuki Doi": {
+    "h": 179,
+    "w": 73,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Bylis Ballsh",
+        "Kategoria Superiore",
+        18,
+        4,
+        2,
+        6.72
+      ],
+      [
+        -2,
+        "2024/25",
+        "Geylang International",
+        "Singapore Premier League",
+        28,
+        32,
+        9,
+        7.98
+      ],
+      [
+        -1,
+        "2025/26",
+        "Geylang International",
+        "Singapore Premier League",
+        26,
+        24,
+        7,
+        7.68
+      ]
+    ]
+  }
+}

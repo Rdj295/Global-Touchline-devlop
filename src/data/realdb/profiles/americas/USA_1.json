@@ -1,0 +1,1903 @@
+{
+  "usa_mia:Lionel Messi": {
+    "h": 170,
+    "w": 67,
+    "f": "L",
+    "sec": [
+      "RW",
+      "ST"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "False Nine",
+      "Enganche",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        34,
+        11,
+        15,
+        7.72
+      ],
+      [
+        -3,
+        "2022/23",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        41,
+        21,
+        20,
+        8.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "Inter Miami CF",
+        "MLS",
+        25,
+        23,
+        13,
+        8.2
+      ],
+      [
+        -1,
+        "2024/25",
+        "Inter Miami CF",
+        "MLS",
+        32,
+        26,
+        16,
+        8.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Miami CF",
+        "MLS",
+        30,
+        22,
+        15,
+        7.98
+      ]
+    ]
+  },
+  "usa_mia:Luis Suárez": {
+    "h": 182,
+    "w": 86,
+    "f": "R",
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Poacher",
+      "Target Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Atlético Madrid",
+        "La Liga",
+        45,
+        13,
+        3,
+        7.04
+      ],
+      [
+        -3,
+        "2022/23",
+        "Grêmio",
+        "Brasileirão",
+        53,
+        26,
+        17,
+        7.66
+      ],
+      [
+        -2,
+        "2023/24",
+        "Inter Miami CF",
+        "MLS",
+        37,
+        25,
+        12,
+        7.56
+      ],
+      [
+        -1,
+        "2024/25",
+        "Inter Miami CF",
+        "MLS",
+        33,
+        17,
+        10,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Miami CF",
+        "MLS",
+        29,
+        14,
+        8,
+        7.22
+      ]
+    ]
+  },
+  "usa_mia:Rodrigo De Paul": {
+    "h": 180,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Atlético Madrid",
+        "La Liga",
+        48,
+        4,
+        2,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Atlético Madrid",
+        "La Liga",
+        38,
+        3,
+        8,
+        7.2
+      ],
+      [
+        -2,
+        "2023/24",
+        "Atlético Madrid",
+        "La Liga",
+        48,
+        4,
+        6,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atlético Madrid",
+        "La Liga",
+        46,
+        3,
+        9,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Miami CF",
+        "MLS",
+        32,
+        5,
+        11,
+        7.42
+      ]
+    ]
+  },
+  "usa_mia:Casemiro": {
+    "h": 185,
+    "w": 84,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder",
+      "Half-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Madrid",
+        "La Liga",
+        48,
+        1,
+        4,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester United",
+        "Premier League",
+        51,
+        7,
+        6,
+        7.42
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        32,
+        5,
+        3,
+        6.94
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        40,
+        5,
+        3,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "Inter Miami CF",
+        "MLS",
+        30,
+        3,
+        4,
+        7.24
+      ]
+    ]
+  },
+  "usa_clb:Patrick Schulte": {
+    "h": 193,
+    "w": 86,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "usa_clb:Steven Moreira": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Wide Centre-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "usa_clb:Mohamed Farsi": {
+    "h": 175,
+    "w": 69,
+    "f": "R",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "usa_clb:Max Arfsten": {
+    "h": 185,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "usa_clb:Darlington Nagbe": {
+    "h": 175,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Central Midfielder"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Columbus Crew",
+        "MLS",
+        36,
+        1,
+        2,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Columbus Crew",
+        "MLS",
+        33,
+        1,
+        3,
+        7.1
+      ],
+      [
+        0,
+        "2025/26",
+        "Columbus Crew",
+        "MLS",
+        28,
+        0,
+        2,
+        6.98
+      ]
+    ]
+  },
+  "usa_clb:Daniel Gazdag": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM",
+      "ST"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Philadelphia Union",
+        "MLS",
+        41,
+        22,
+        7,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "Philadelphia Union",
+        "MLS",
+        33,
+        18,
+        5,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Columbus Crew",
+        "MLS",
+        31,
+        14,
+        6,
+        7.18
+      ]
+    ]
+  },
+  "usa_clb:Diego Rossi": {
+    "h": 170,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "AM",
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Columbus Crew",
+        "MLS",
+        38,
+        14,
+        12,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Columbus Crew",
+        "MLS",
+        36,
+        15,
+        11,
+        7.32
+      ],
+      [
+        0,
+        "2025/26",
+        "Columbus Crew",
+        "MLS",
+        33,
+        13,
+        9,
+        7.26
+      ]
+    ]
+  },
+  "usa_cin:Roman Celentano": {
+    "h": 191,
+    "w": 88,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "usa_cin:Matt Miazga": {
+    "h": 193,
+    "w": 88,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "usa_cin:Miles Robinson": {
+    "h": 188,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "usa_cin:DeAndre Yedlin": {
+    "h": 173,
+    "w": 75,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "usa_cin:Luca Orellano": {
+    "h": 171,
+    "w": 64,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "usa_cin:Obi Nwobodo": {
+    "h": 178,
+    "w": 76,
+    "f": "R",
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "usa_cin:Evander": {
+    "h": 179,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Enganche"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Portland Timbers",
+        "MLS",
+        29,
+        11,
+        5,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "Portland Timbers",
+        "MLS",
+        30,
+        15,
+        19,
+        7.62
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Cincinnati",
+        "MLS",
+        32,
+        14,
+        15,
+        7.48
+      ]
+    ]
+  },
+  "usa_cin:Kévin Denkey": {
+    "h": 181,
+    "w": 79,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Cercle Brugge",
+        "Pro League",
+        39,
+        28,
+        2,
+        7.44
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Cincinnati",
+        "MLS",
+        30,
+        17,
+        4,
+        7.3
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Cincinnati",
+        "MLS",
+        32,
+        19,
+        5,
+        7.36
+      ]
+    ]
+  },
+  "usa_atl:Brad Guzan": {
+    "h": 193,
+    "w": 95,
+    "f": "L",
+    "r": "Goalkeeper"
+  },
+  "usa_atl:Stian Gregersen": {
+    "h": 191,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "usa_atl:Brooks Lennon": {
+    "h": 178,
+    "w": 71,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "usa_atl:Bartosz Slisz": {
+    "h": 180,
+    "w": 73,
+    "f": "R",
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "usa_atl:Mateusz Klich": {
+    "h": 183,
+    "w": 73,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "usa_atl:Aleksei Miranchuk": {
+    "h": 182,
+    "w": 74,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Atalanta BC",
+        "Serie A",
+        42,
+        4,
+        12,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atlanta United FC",
+        "MLS",
+        28,
+        8,
+        7,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Atlanta United FC",
+        "MLS",
+        31,
+        10,
+        9,
+        7.28
+      ]
+    ]
+  },
+  "usa_atl:Saba Lobjanidze": {
+    "h": 176,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "usa_atl:Emmanuel Latte Lath": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Middlesbrough",
+        "Championship",
+        36,
+        18,
+        1,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atlanta United FC",
+        "MLS",
+        30,
+        16,
+        3,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "Atlanta United FC",
+        "MLS",
+        31,
+        17,
+        4,
+        7.28
+      ]
+    ]
+  },
+  "usa_lafc:Hugo Lloris": {
+    "h": 188,
+    "w": 82,
+    "f": "L",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Los Angeles FC",
+        "MLS",
+        36,
+        0,
+        0,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Los Angeles FC",
+        "MLS",
+        34,
+        0,
+        0,
+        7.02
+      ],
+      [
+        0,
+        "2025/26",
+        "Los Angeles FC",
+        "MLS",
+        30,
+        0,
+        0,
+        6.96
+      ]
+    ]
+  },
+  "usa_lafc:Aaron Long": {
+    "h": 185,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "usa_lafc:Sergi Palencia": {
+    "h": 169,
+    "w": 68,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "usa_lafc:Ryan Hollingshead": {
+    "h": 185,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "usa_lafc:Timothy Tillman": {
+    "h": 182,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "usa_lafc:Denis Bouanga": {
+    "h": 180,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Los Angeles FC",
+        "MLS",
+        41,
+        25,
+        10,
+        7.52
+      ],
+      [
+        -1,
+        "2024/25",
+        "Los Angeles FC",
+        "MLS",
+        38,
+        23,
+        11,
+        7.46
+      ],
+      [
+        0,
+        "2025/26",
+        "Los Angeles FC",
+        "MLS",
+        34,
+        20,
+        9,
+        7.38
+      ]
+    ]
+  },
+  "usa_lafc:Cengiz Ünder": {
+    "h": 173,
+    "w": 66,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Fenerbahçe",
+        "Süper Lig",
+        33,
+        9,
+        3,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Los Angeles FC",
+        "MLS",
+        26,
+        7,
+        6,
+        7.1
+      ],
+      [
+        0,
+        "2025/26",
+        "Los Angeles FC",
+        "MLS",
+        29,
+        9,
+        7,
+        7.18
+      ]
+    ]
+  },
+  "usa_lafc:David Martínez": {
+    "h": 178,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "usa_lag:Marco Reus": {
+    "h": 180,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Borussia Dortmund",
+        "Bundesliga",
+        42,
+        9,
+        10,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "LA Galaxy",
+        "MLS",
+        24,
+        6,
+        8,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "LA Galaxy",
+        "MLS",
+        26,
+        7,
+        9,
+        7.22
+      ]
+    ]
+  },
+  "usa_lag:Riqui Puig": {
+    "h": 169,
+    "w": 56,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "LA Galaxy",
+        "MLS",
+        35,
+        10,
+        12,
+        7.52
+      ],
+      [
+        -1,
+        "2024/25",
+        "LA Galaxy",
+        "MLS",
+        34,
+        15,
+        18,
+        7.74
+      ],
+      [
+        0,
+        "2025/26",
+        "LA Galaxy",
+        "MLS",
+        33,
+        13,
+        15,
+        7.62
+      ]
+    ]
+  },
+  "usa_lag:Gabriel Pec": {
+    "h": 172,
+    "w": 66,
+    "f": "L",
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "CR Vasco da Gama",
+        "Brasileirão",
+        40,
+        11,
+        5,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "LA Galaxy",
+        "MLS",
+        37,
+        19,
+        16,
+        7.64
+      ],
+      [
+        0,
+        "2025/26",
+        "LA Galaxy",
+        "MLS",
+        35,
+        16,
+        12,
+        7.48
+      ]
+    ]
+  },
+  "usa_lag:Joseph Paintsil": {
+    "h": 169,
+    "w": 67,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "usa_nyrb:Emil Forsberg": {
+    "h": 177,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "RB Leipzig",
+        "Bundesliga",
+        22,
+        3,
+        2,
+        6.92
+      ],
+      [
+        -1,
+        "2024/25",
+        "New York Red Bulls",
+        "MLS",
+        28,
+        11,
+        6,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "New York Red Bulls",
+        "MLS",
+        27,
+        9,
+        7,
+        7.28
+      ]
+    ]
+  },
+  "usa_nyrb:Eric Maxim Choupo-Moting": {
+    "h": 191,
+    "w": 90,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Deep-Lying Forward"
+    ]
+  },
+  "usa_nyrb:Lewis Morgan": {
+    "h": 178,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "usa_nycf:Alonso Martínez": {
+    "h": 179,
+    "w": 73,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "usa_nycf:Hannes Wolf": {
+    "h": 179,
+    "w": 70,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "usa_orl:Pedro Gallese": {
+    "h": 189,
+    "w": 80,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "usa_orl:Martín Ojeda": {
+    "h": 177,
+    "w": 71,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "usa_orl:Marco Pašalić": {
+    "h": 183,
+    "w": 76,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "usa_orl:Luis Muriel": {
+    "h": 179,
+    "w": 79,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "usa_clt:Wilfried Zaha": {
+    "h": 180,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Galatasaray",
+        "Süper Lig",
+        42,
+        10,
+        5,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Charlotte FC",
+        "MLS",
+        29,
+        12,
+        6,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Charlotte FC",
+        "MLS",
+        30,
+        11,
+        7,
+        7.3
+      ]
+    ]
+  },
+  "usa_clt:Liel Abada": {
+    "h": 168,
+    "w": 65,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "usa_clt:Pep Biel": {
+    "h": 172,
+    "w": 68,
+    "f": "L",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "usa_phi:Andre Blake": {
+    "h": 193,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "usa_phi:Kai Wagner": {
+    "h": 182,
+    "w": 75,
+    "f": "L",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "usa_phi:Cavan Sullivan": {
+    "h": 170,
+    "w": 62,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "usa_phi:Tai Baribo": {
+    "h": 184,
+    "w": 77,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "usa_sea:Obed Vargas": {
+    "h": 175,
+    "w": 68,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "usa_sea:Albert Rusnák": {
+    "h": 176,
+    "w": 70,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "usa_sea:Pedro de la Vega": {
+    "h": 172,
+    "w": 68,
+    "f": "R",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "usa_sea:Jesús Ferreira": {
+    "h": 173,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "False Nine"
+    ]
+  },
+  "usa_rsl:Diego Luna": {
+    "h": 173,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "usa_rsl:Diogo Gonçalves": {
+    "h": 178,
+    "w": 72,
+    "f": "R",
+    "r": "Inverted Winger",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "usa_por:David da Costa": {
+    "h": 167,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "usa_por:Santiago Moreno": {
+    "h": 171,
+    "w": 65,
+    "f": "R",
+    "r": "Winger",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "usa_van:Ryan Gauld": {
+    "h": 168,
+    "w": 63,
+    "f": "L",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Vancouver Whitecaps FC",
+        "MLS",
+        39,
+        12,
+        13,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "Vancouver Whitecaps FC",
+        "MLS",
+        37,
+        15,
+        17,
+        7.62
+      ],
+      [
+        0,
+        "2025/26",
+        "Vancouver Whitecaps FC",
+        "MLS",
+        34,
+        12,
+        14,
+        7.48
+      ]
+    ]
+  },
+  "usa_van:Brian White": {
+    "h": 180,
+    "w": 76,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "usa_sdg:Anders Dreyer": {
+    "h": 174,
+    "w": 69,
+    "f": "L",
+    "r": "Inside Forward",
+    "sr": [
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "RSC Anderlecht",
+        "Pro League",
+        39,
+        21,
+        9,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "San Diego FC",
+        "MLS",
+        31,
+        14,
+        11,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "San Diego FC",
+        "MLS",
+        32,
+        16,
+        10,
+        7.44
+      ]
+    ]
+  },
+  "usa_sdg:Hirving Lozano": {
+    "h": 175,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "PSV Eindhoven",
+        "Eredivisie",
+        33,
+        6,
+        3,
+        7.04
+      ],
+      [
+        -1,
+        "2024/25",
+        "San Diego FC",
+        "MLS",
+        29,
+        12,
+        8,
+        7.34
+      ],
+      [
+        0,
+        "2025/26",
+        "San Diego FC",
+        "MLS",
+        30,
+        11,
+        9,
+        7.3
+      ]
+    ]
+  },
+  "usa_sdg:Luca de la Torre": {
+    "h": 177,
+    "w": 65,
+    "f": "R",
+    "r": "Mezzala",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "usa_chi:Hugo Cuypers": {
+    "h": 185,
+    "w": 79,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "usa_chi:Brian Gutiérrez": {
+    "h": 178,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "usa_nsh:Hany Mukhtar": {
+    "h": 173,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Nashville SC",
+        "MLS",
+        37,
+        16,
+        12,
+        7.5
+      ],
+      [
+        -1,
+        "2024/25",
+        "Nashville SC",
+        "MLS",
+        32,
+        11,
+        9,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Nashville SC",
+        "MLS",
+        33,
+        14,
+        11,
+        7.38
+      ]
+    ]
+  },
+  "usa_nsh:Walker Zimmerman": {
+    "h": 191,
+    "w": 88,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "usa_nsh:Sam Surridge": {
+    "h": 191,
+    "w": 82,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "usa_dal:Maarten Paes": {
+    "h": 191,
+    "w": 82,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "FC Dallas",
+        "MLS",
+        34,
+        0,
+        0,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Dallas",
+        "MLS",
+        35,
+        0,
+        0,
+        7.14
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Dallas",
+        "MLS",
+        34,
+        0,
+        0,
+        7.12
+      ]
+    ]
+  },
+  "usa_dal:Luciano Acosta": {
+    "h": 160,
+    "w": 60,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Enganche"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "FC Cincinnati",
+        "MLS",
+        41,
+        21,
+        14,
+        7.72
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Cincinnati",
+        "MLS",
+        36,
+        15,
+        19,
+        7.68
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Dallas",
+        "MLS",
+        33,
+        12,
+        15,
+        7.46
+      ]
+    ]
+  },
+  "usa_dal:Petar Musa": {
+    "h": 190,
+    "w": 83,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "usa_atx:Myrto Uzuni": {
+    "h": 178,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "usa_atx:Osman Bukari": {
+    "h": 170,
+    "w": 66,
+    "f": "R",
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "usa_atx:Brandon Vázquez": {
+    "h": 190,
+    "w": 88,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "usa_stl:Roman Bürki": {
+    "h": 187,
+    "w": 85,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "usa_stl:Marcel Hartel": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "usa_stl:Eduard Löwen": {
+    "h": 188,
+    "w": 82,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "usa_col:Djordje Mihailovic": {
+    "h": 178,
+    "w": 70,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "usa_col:Zack Steffen": {
+    "h": 191,
+    "w": 86,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "usa_sje:Cristian Espinoza": {
+    "h": 168,
+    "w": 68,
+    "f": "R",
+    "r": "Wide Playmaker",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "usa_sje:Cristian Arango": {
+    "h": 178,
+    "w": 76,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "usa_ner:Carles Gil": {
+    "h": 170,
+    "w": 65,
+    "f": "L",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "New England Revolution",
+        "MLS",
+        35,
+        12,
+        15,
+        7.58
+      ],
+      [
+        -1,
+        "2024/25",
+        "New England Revolution",
+        "MLS",
+        30,
+        9,
+        11,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "New England Revolution",
+        "MLS",
+        32,
+        10,
+        13,
+        7.42
+      ]
+    ]
+  },
+  "usa_ner:Leonardo Campana": {
+    "h": 187,
+    "w": 79,
+    "f": "L",
+    "r": "Target Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "usa_dcu:Christian Benteke": {
+    "h": 190,
+    "w": 83,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Complete Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "D.C. United",
+        "MLS",
+        34,
+        14,
+        3,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "D.C. United",
+        "MLS",
+        33,
+        23,
+        5,
+        7.52
+      ],
+      [
+        0,
+        "2025/26",
+        "D.C. United",
+        "MLS",
+        30,
+        17,
+        4,
+        7.32
+      ]
+    ]
+  },
+  "usa_min:Kelvin Yeboah": {
+    "h": 185,
+    "w": 77,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "usa_hou:Jack McGlynn": {
+    "h": 180,
+    "w": 70,
+    "f": "L",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "usa_skc:Dejan Joveljić": {
+    "h": 182,
+    "w": 76,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "usa_skc:Manu García": {
+    "h": 170,
+    "w": 66,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "usa_tor:Richie Laryea": {
+    "h": 175,
+    "w": 72,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "usa_mtl:Jonathan Sirois": {
+    "h": 186,
+    "w": 78,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "usa_mia:Sergio Busquets": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  }
+}

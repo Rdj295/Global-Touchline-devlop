@@ -1,0 +1,332 @@
+{
+  "fra_sdr:Keito Nakamura": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "fra_sdr:Junya Ito": {
+    "h": 176,
+    "w": 66,
+    "f": "R",
+    "r": "Winger",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "fra_fcn:Moses Simon": {
+    "h": 168,
+    "w": 67,
+    "f": "E",
+    "sec": [
+      "RW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "fra_fcn:Anthony Lopes": {
+    "h": 184,
+    "w": 81,
+    "f": "L",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "fra_ass:Gautier Larsonneur": {
+    "h": 181,
+    "w": 74,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "fra_ass:Zuriko Davitashvili": {
+    "h": 175,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "RW",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "fra_mhsc:Téji Savanier": {
+    "h": 171,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Enganche",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "fra_mhsc:Benjamin Lecomte": {
+    "h": 186,
+    "w": 78,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "fra_sdr:Yehvann Diouf": {
+    "h": 189,
+    "w": 82,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "fra_sdr:Joseph Okumu": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "fra_sdr:Sergio Akieme": {
+    "h": 175,
+    "w": 71,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "fra_sdr:Teddy Teuma": {
+    "h": 179,
+    "w": 73,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "fra_sdr:Cédric Kipré": {
+    "h": 193,
+    "w": 90,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "fra_sdr:Aurélio Buta": {
+    "h": 172,
+    "w": 69,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "fra_sdr:Valentin Atangana": {
+    "h": 173,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "fra_sdr:Oumar Diakité": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "fra_fcn:Matthis Abline": {
+    "h": 182,
+    "w": 76,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "fra_fcn:Pedro Chirivella": {
+    "h": 178,
+    "w": 71,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "fra_fcn:Douglas Augusto": {
+    "h": 173,
+    "w": 71,
+    "f": "L",
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "fra_mhsc:Joris Chotard": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "fra_mhsc:Bećir Omeragić": {
+    "h": 187,
+    "w": 79,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "fra_ass:Pierre Ekwah": {
+    "h": 189,
+    "w": 82,
+    "f": "L",
+    "r": "Anchor Man",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "fra_ass:Lucas Stassin": {
+    "h": 184,
+    "w": 76,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "fra_met:Gauthier Hein": {
+    "h": 171,
+    "w": 67,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "AJ Auxerre",
+        "Ligue 2",
+        37,
+        11,
+        10,
+        7.52
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Metz",
+        "Ligue 2",
+        33,
+        12,
+        6,
+        7.4
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Metz",
+        "Ligue 2",
+        31,
+        10,
+        7,
+        7.36
+      ]
+    ]
+  },
+  "fra_met:Matthieu Udol": {
+    "h": 178,
+    "w": 73,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "fra_met:Cheikh Sabaly": {
+    "h": 168,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "fra_smc:Alexandre Mendy": {
+    "h": 184,
+    "w": 78,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "fra_smc:Tidiam Gomis": {
+    "h": 183,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "fra_dun:Enzo Bardeli": {
+    "h": 174,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "fra_fcn:Nathan Zézé": {
+    "h": 189,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  }
+}

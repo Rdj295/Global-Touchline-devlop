@@ -110,6 +110,56 @@ export function getFifaBreakForDate(isoDate: string): FifaBreakWindow | null {
   return FIFA_BREAK_WINDOWS.find((w) => w.month === m && d >= w.startDay && d <= w.endDay) ?? null;
 }
 
+/**
+ * Returns the nearest ISO date on or after `isoDate` matching `targetWeekday` (0=Sun..6=Sat).
+ */
+export function snapToNextWeekdayISO(isoDate: string, targetWeekday: number): string {
+  const [y, m, d] = isoDate.split('-').map(Number);
+  const dt = new Date(Date.UTC(y || 2026, (m || 1) - 1, d || 1));
+  const curDow = dt.getUTCDay();
+  const delta = (targetWeekday - curDow + 7) % 7;
+  if (delta > 0) dt.setUTCDate(dt.getUTCDate() + delta);
+  const ry = dt.getUTCFullYear();
+  const rm = String(dt.getUTCMonth() + 1).padStart(2, '0');
+  const rd = String(dt.getUTCDate()).padStart(2, '0');
+  return `${ry}-${rm}-${rd}`;
+}
+
+/**
+ * Finds the nearest ISO date on or after `isoDate` matching `targetWeekday` (optional)
+ * that does NOT fall inside any FIFA_BREAK_WINDOWS window.
+ */
+export function findNextNonFifaWeekdayISO(isoDate: string, targetWeekday?: number): string {
+  const [y, m, d] = isoDate.split('-').map(Number);
+  const dt = new Date(Date.UTC(y || 2026, (m || 1) - 1, d || 1));
+  if (targetWeekday !== undefined) {
+    const delta = (targetWeekday - dt.getUTCDay() + 7) % 7;
+    if (delta > 0) dt.setUTCDate(dt.getUTCDate() + delta);
+  }
+  const step = targetWeekday !== undefined ? 7 : 1;
+  for (let i = 0; i < 60; i++) {
+    const ry = dt.getUTCFullYear();
+    const rm = String(dt.getUTCMonth() + 1).padStart(2, '0');
+    const rd = String(dt.getUTCDate()).padStart(2, '0');
+    const candidate = `${ry}-${rm}-${rd}`;
+    if (!getFifaBreakForDate(candidate)) return candidate;
+    dt.setUTCDate(dt.getUTCDate() + step);
+  }
+  const ry = dt.getUTCFullYear();
+  const rm = String(dt.getUTCMonth() + 1).padStart(2, '0');
+  const rd = String(dt.getUTCDate()).padStart(2, '0');
+  return `${ry}-${rm}-${rd}`;
+}
+
+/**
+ * Returns the starting calendar year of a football season (e.g. '2026-08-08' -> 2026, '2027-02-10' -> 2026).
+ */
+export function getSeasonAnchorYear(seasonStartISO: string): number {
+  const [y, m] = seasonStartISO.split('-').map(Number);
+  if (!Number.isFinite(y) || !Number.isFinite(m)) return 2026;
+  return m >= 6 ? y : y - 1;
+}
+
 export function isTransferWindowDate(isoDate: string): boolean {
   const [, m, d] = isoDate.split('-').map(Number);
   // Pre-season window: Jul 1 – Aug 31 | Mid-season window: Jan 1 – Jan 31

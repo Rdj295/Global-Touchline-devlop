@@ -417,7 +417,19 @@ export type FormationId =
   | '3-2-4-1'
   | '4-2-2-2'
   | '4-3-2-1'
-  | '4-4-2 Diamond';
+  | '4-4-2 Diamond'
+  | '4-2-4'
+  | '3-4-3'
+  | '3-1-4-2'
+  | '5-2-3'
+  | '5-4-1'
+  | '4-1-2-1-2 Narrow'
+  | '4-3-1-2'
+  | '4-5-1'
+  | '3-4-1-2'
+  | '4-1-3-2'
+  | '3-3-3-1'
+  | '4-4-1-1';
 
 export interface TacticsConfig {
   formation: FormationId;

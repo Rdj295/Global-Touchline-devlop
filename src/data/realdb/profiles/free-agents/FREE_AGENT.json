@@ -1,0 +1,3312 @@
+{
+  "FREE_AGENT:Keylor Navas": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        26,
+        0,
+        0,
+        7.24
+      ],
+      [
+        -3,
+        "2022/23",
+        "Nottingham Forest",
+        "Premier League",
+        19,
+        0,
+        0,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        6,
+        0,
+        0,
+        6.92
+      ],
+      [
+        -1,
+        "2024/25",
+        "Newell's Old Boys",
+        "Liga Profesional",
+        16,
+        0,
+        0,
+        7.14
+      ],
+      [
+        0,
+        "2025/26",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        7
+      ]
+    ]
+  },
+  "FREE_AGENT:Loris Karius": {
+    "h": 189,
+    "w": 87,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool",
+        "Premier League",
+        0,
+        0,
+        0,
+        6.7
+      ],
+      [
+        -3,
+        "2022/23",
+        "Newcastle United",
+        "Premier League",
+        1,
+        0,
+        0,
+        6.88
+      ],
+      [
+        -2,
+        "2023/24",
+        "Newcastle United",
+        "Premier League",
+        1,
+        0,
+        0,
+        6.74
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Schalke 04",
+        "2. Bundesliga",
+        4,
+        0,
+        0,
+        6.98
+      ],
+      [
+        0,
+        "2025/26",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        6.85
+      ]
+    ]
+  },
+  "FREE_AGENT:Sergio Ramos": {
+    "h": 184,
+    "w": 82,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "No-Nonsense Centre-Back",
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        13,
+        2,
+        0,
+        7.1
+      ],
+      [
+        -3,
+        "2022/23",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        45,
+        4,
+        1,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Sevilla FC",
+        "La Liga",
+        37,
+        7,
+        1,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "CF Monterrey",
+        "Liga MX",
+        20,
+        4,
+        0,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        7.12
+      ]
+    ]
+  },
+  "FREE_AGENT:Nikola Maksimović": {
+    "h": 193,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Genoa CFC",
+        "Serie A",
+        14,
+        0,
+        0,
+        6.78
+      ],
+      [
+        -3,
+        "2022/23",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        6.65
+      ],
+      [
+        -2,
+        "2023/24",
+        "Hatayspor",
+        "Süper Lig",
+        22,
+        0,
+        0,
+        6.86
+      ],
+      [
+        -1,
+        "2024/25",
+        "Montpellier HSC",
+        "Ligue 1",
+        14,
+        0,
+        0,
+        6.74
+      ]
+    ]
+  },
+  "FREE_AGENT:César Azpilicueta": {
+    "h": 178,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "RB",
+      "LB"
+    ],
+    "r": "Inverted Full-Back",
+    "sr": [
+      "Wide Centre-Back",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Chelsea",
+        "Premier League",
+        47,
+        3,
+        3,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "Chelsea",
+        "Premier League",
+        32,
+        0,
+        0,
+        6.88
+      ],
+      [
+        -2,
+        "2023/24",
+        "Atlético Madrid",
+        "La Liga",
+        34,
+        0,
+        2,
+        7.04
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atlético Madrid",
+        "La Liga",
+        22,
+        1,
+        0,
+        6.98
+      ]
+    ]
+  },
+  "FREE_AGENT:Serge Aurier": {
+    "h": 176,
+    "w": 76,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Villarreal CF",
+        "La Liga",
+        24,
+        0,
+        2,
+        6.92
+      ],
+      [
+        -3,
+        "2022/23",
+        "Nottingham Forest",
+        "Premier League",
+        28,
+        1,
+        0,
+        6.98
+      ],
+      [
+        -2,
+        "2023/24",
+        "Forest / Galatasaray",
+        "Süper Lig",
+        17,
+        0,
+        2,
+        6.86
+      ],
+      [
+        -1,
+        "2024/25",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        6.78
+      ]
+    ]
+  },
+  "FREE_AGENT:Cédric Soares": {
+    "h": 172,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Arsenal",
+        "Premier League",
+        26,
+        1,
+        1,
+        6.9
+      ],
+      [
+        -3,
+        "2022/23",
+        "Arsenal / Fulham",
+        "Premier League",
+        12,
+        0,
+        0,
+        6.74
+      ],
+      [
+        -2,
+        "2023/24",
+        "Arsenal",
+        "Premier League",
+        5,
+        0,
+        0,
+        6.72
+      ],
+      [
+        -1,
+        "2024/25",
+        "São Paulo FC",
+        "Brasileirão",
+        20,
+        0,
+        1,
+        6.88
+      ]
+    ]
+  },
+  "FREE_AGENT:Radamel Falcao": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward",
+      "Target Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Rayo Vallecano",
+        "La Liga",
+        25,
+        6,
+        0,
+        6.92
+      ],
+      [
+        -3,
+        "2022/23",
+        "Rayo Vallecano",
+        "La Liga",
+        29,
+        2,
+        0,
+        6.76
+      ],
+      [
+        -2,
+        "2023/24",
+        "Rayo Vallecano",
+        "La Liga",
+        26,
+        4,
+        1,
+        6.82
+      ],
+      [
+        -1,
+        "2024/25",
+        "Millonarios",
+        "Categoría Primera A",
+        24,
+        10,
+        0,
+        7.08
+      ]
+    ]
+  },
+  "FREE_AGENT:Miralem Pjanić": {
+    "h": 178,
+    "w": 72,
+    "f": "E",
+    "sec": [
+      "DM"
+    ],
+    "r": "Regista",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Beşiktaş JK",
+        "Süper Lig",
+        26,
+        0,
+        4,
+        7.08
+      ],
+      [
+        -3,
+        "2022/23",
+        "Sharjah FC",
+        "UAE Pro League",
+        28,
+        5,
+        5,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Sharjah FC",
+        "UAE Pro League",
+        34,
+        0,
+        11,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "CSKA Moscow",
+        "Russian Premier",
+        25,
+        0,
+        3,
+        7.04
+      ]
+    ]
+  },
+  "FREE_AGENT:Christian Eriksen": {
+    "h": 182,
+    "w": 76,
+    "f": "E",
+    "sec": [
+      "AM",
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Advanced Playmaker",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Brentford",
+        "Premier League",
+        11,
+        1,
+        4,
+        7.48
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester United",
+        "Premier League",
+        44,
+        2,
+        10,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        28,
+        1,
+        3,
+        6.96
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        35,
+        5,
+        6,
+        7.14
+      ]
+    ]
+  },
+  "FREE_AGENT:Thomas Müller": {
+    "h": 185,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "ST",
+      "RW"
+    ],
+    "r": "Raumdeuter",
+    "sr": [
+      "Shadow Striker",
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayern Munich",
+        "Bundesliga",
+        45,
+        13,
+        25,
+        7.62
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayern Munich",
+        "Bundesliga",
+        40,
+        8,
+        12,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayern Munich",
+        "Bundesliga",
+        41,
+        7,
+        12,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayern Munich",
+        "Bundesliga",
+        42,
+        6,
+        8,
+        7.16
+      ]
+    ]
+  },
+  "FREE_AGENT:James Rodríguez": {
+    "h": 180,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "RW",
+      "CM"
+    ],
+    "r": "Enganche",
+    "sr": [
+      "Advanced Playmaker",
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Al-Rayyan SC",
+        "Stars League",
+        15,
+        5,
+        7,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Olympiacos FC",
+        "Super League",
+        23,
+        5,
+        6,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "São Paulo FC",
+        "Brasileirão",
+        22,
+        2,
+        4,
+        6.98
+      ],
+      [
+        -1,
+        "2024/25",
+        "Rayo Vallecano / León",
+        "Liga MX",
+        24,
+        4,
+        8,
+        7.26
+      ]
+    ]
+  },
+  "FREE_AGENT:Dele Alli": {
+    "h": 188,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Spurs / Everton",
+        "Premier League",
+        29,
+        2,
+        1,
+        6.76
+      ],
+      [
+        -3,
+        "2022/23",
+        "Beşiktaş JK",
+        "Süper Lig",
+        15,
+        3,
+        0,
+        6.68
+      ],
+      [
+        -2,
+        "2023/24",
+        "Everton",
+        "Premier League",
+        0,
+        0,
+        0,
+        6.5
+      ],
+      [
+        -1,
+        "2024/25",
+        "Como 1907",
+        "Serie A",
+        1,
+        0,
+        0,
+        6.5
+      ]
+    ]
+  },
+  "FREE_AGENT:Alex Oxlade-Chamberlain": {
+    "h": 175,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "RW",
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool",
+        "Premier League",
+        29,
+        3,
+        3,
+        6.92
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool",
+        "Premier League",
+        13,
+        1,
+        0,
+        6.74
+      ],
+      [
+        -2,
+        "2023/24",
+        "Beşiktaş JK",
+        "Süper Lig",
+        30,
+        4,
+        1,
+        6.94
+      ],
+      [
+        -1,
+        "2024/25",
+        "Beşiktaş JK",
+        "Süper Lig",
+        20,
+        1,
+        0,
+        6.82
+      ]
+    ]
+  },
+  "FREE_AGENT:Georginio Wijnaldum": {
+    "h": 175,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        38,
+        3,
+        3,
+        6.86
+      ],
+      [
+        -3,
+        "2022/23",
+        "AS Roma",
+        "Serie A",
+        23,
+        2,
+        1,
+        6.88
+      ],
+      [
+        -2,
+        "2023/24",
+        "Al-Ettifaq",
+        "Saudi Pro League",
+        31,
+        7,
+        5,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Ettifaq",
+        "Saudi Pro League",
+        32,
+        10,
+        4,
+        7.24
+      ]
+    ]
+  },
+  "FREE_AGENT:Hakim Ziyech": {
+    "h": 181,
+    "w": 65,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wide Playmaker",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Chelsea",
+        "Premier League",
+        44,
+        8,
+        6,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Chelsea",
+        "Premier League",
+        24,
+        0,
+        3,
+        6.84
+      ],
+      [
+        -2,
+        "2023/24",
+        "Galatasaray SK",
+        "Süper Lig",
+        23,
+        8,
+        4,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "Galatasaray / Al-Duhail",
+        "Stars League",
+        24,
+        4,
+        4,
+        7.06
+      ]
+    ]
+  },
+  "FREE_AGENT:Alexis Sánchez": {
+    "h": 169,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RW",
+      "AM"
+    ],
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Trequartista",
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Inter Milan",
+        "Serie A",
+        39,
+        9,
+        5,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "Olympique Marseille",
+        "Ligue 1",
+        44,
+        18,
+        3,
+        7.48
+      ],
+      [
+        -2,
+        "2023/24",
+        "Inter Milan",
+        "Serie A",
+        33,
+        4,
+        5,
+        6.98
+      ],
+      [
+        -1,
+        "2024/25",
+        "Udinese Calcio",
+        "Serie A",
+        16,
+        1,
+        0,
+        6.82
+      ]
+    ]
+  },
+  "FREE_AGENT:Memphis Depay": {
+    "h": 176,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "False Nine",
+    "sr": [
+      "Deep-Lying Forward",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FC Barcelona",
+        "La Liga",
+        38,
+        13,
+        2,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "Barcelona / Atlético",
+        "La Liga",
+        13,
+        5,
+        0,
+        7.1
+      ],
+      [
+        -2,
+        "2023/24",
+        "Atlético Madrid",
+        "La Liga",
+        31,
+        9,
+        2,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "SC Corinthians",
+        "Brasileirão",
+        38,
+        13,
+        11,
+        7.46
+      ]
+    ]
+  },
+  "FREE_AGENT:Anthony Martial": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Forward",
+      "Deep-Lying Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Man Utd / Sevilla",
+        "La Liga",
+        23,
+        2,
+        1,
+        6.78
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester United",
+        "Premier League",
+        29,
+        9,
+        3,
+        7.02
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        19,
+        2,
+        1,
+        6.74
+      ],
+      [
+        -1,
+        "2024/25",
+        "AEK Athens",
+        "Super League",
+        23,
+        9,
+        2,
+        7.22
+      ]
+    ]
+  },
+  "FREE_AGENT:Wissam Ben Yedder": {
+    "h": 170,
+    "w": 68,
+    "f": "E",
+    "r": "Poacher",
+    "sr": [
+      "Deep-Lying Forward",
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AS Monaco",
+        "Ligue 1",
+        52,
+        32,
+        7,
+        7.62
+      ],
+      [
+        -3,
+        "2022/23",
+        "AS Monaco",
+        "Ligue 1",
+        43,
+        25,
+        7,
+        7.48
+      ],
+      [
+        -2,
+        "2023/24",
+        "AS Monaco",
+        "Ligue 1",
+        34,
+        20,
+        2,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Sepahan SC",
+        "Pro League",
+        12,
+        4,
+        1,
+        6.96
+      ]
+    ]
+  },
+  "FREE_AGENT:Mario Balotelli": {
+    "h": 189,
+    "w": 88,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Target Forward",
+      "Complete Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Adana Demirspor",
+        "Süper Lig",
+        33,
+        19,
+        6,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "FC Sion",
+        "Super League",
+        19,
+        6,
+        0,
+        6.88
+      ],
+      [
+        -2,
+        "2023/24",
+        "Adana Demirspor",
+        "Süper Lig",
+        16,
+        7,
+        1,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Genoa CFC",
+        "Serie A",
+        6,
+        0,
+        0,
+        6.64
+      ]
+    ]
+  },
+  "FREE_AGENT:Edinson Cavani": {
+    "h": 184,
+    "w": 77,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Poacher",
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester United",
+        "Premier League",
+        20,
+        2,
+        1,
+        6.86
+      ],
+      [
+        -3,
+        "2022/23",
+        "Valencia CF",
+        "La Liga",
+        28,
+        7,
+        2,
+        6.94
+      ],
+      [
+        -2,
+        "2023/24",
+        "Boca Juniors",
+        "Liga Profesional",
+        39,
+        20,
+        0,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Boca Juniors",
+        "Liga Profesional",
+        24,
+        9,
+        2,
+        7.14
+      ]
+    ]
+  },
+  "FREE_AGENT:Lorenzo Insigne": {
+    "h": 163,
+    "w": 59,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SSC Napoli",
+        "Serie A",
+        37,
+        13,
+        10,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Toronto FC",
+        "MLS",
+        21,
+        5,
+        4,
+        7.04
+      ],
+      [
+        -2,
+        "2023/24",
+        "Toronto FC",
+        "MLS",
+        30,
+        7,
+        7,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Toronto FC",
+        "MLS",
+        24,
+        6,
+        5,
+        7.06
+      ]
+    ]
+  },
+  "FREE_AGENT:Federico Bernardeschi": {
+    "h": 185,
+    "w": 77,
+    "f": "L",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Juventus",
+        "Serie A",
+        36,
+        2,
+        6,
+        6.98
+      ],
+      [
+        -3,
+        "2022/23",
+        "Toronto FC",
+        "MLS",
+        33,
+        5,
+        3,
+        7.02
+      ],
+      [
+        -2,
+        "2023/24",
+        "Toronto FC",
+        "MLS",
+        37,
+        9,
+        8,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "Toronto FC",
+        "MLS",
+        28,
+        7,
+        6,
+        7.18
+      ]
+    ]
+  },
+  "FREE_AGENT:Ivan Rakitić": {
+    "h": 184,
+    "w": 78,
+    "f": "E",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala",
+      "Regista"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Sevilla FC",
+        "La Liga",
+        46,
+        7,
+        6,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "Sevilla FC",
+        "La Liga",
+        51,
+        2,
+        6,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Sevilla / Al-Shabab",
+        "Saudi Pro League",
+        35,
+        3,
+        5,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "HNK Hajduk Split",
+        "HNL",
+        35,
+        2,
+        5,
+        7.16
+      ]
+    ]
+  },
+  "FREE_AGENT:Dries Mertens": {
+    "h": 169,
+    "w": 61,
+    "f": "R",
+    "sec": [
+      "ST",
+      "LW"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Shadow Striker",
+      "False Nine"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SSC Napoli",
+        "Serie A",
+        37,
+        13,
+        2,
+        7.28
+      ],
+      [
+        -3,
+        "2022/23",
+        "Galatasaray SK",
+        "Süper Lig",
+        33,
+        7,
+        4,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Galatasaray SK",
+        "Süper Lig",
+        51,
+        12,
+        19,
+        7.58
+      ],
+      [
+        -1,
+        "2024/25",
+        "Galatasaray SK",
+        "Süper Lig",
+        48,
+        6,
+        18,
+        7.42
+      ]
+    ]
+  },
+  "FREE_AGENT:Stefan Savić": {
+    "h": 187,
+    "w": 81,
+    "f": "R",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Atlético Madrid",
+        "La Liga",
+        33,
+        0,
+        0,
+        7.1
+      ],
+      [
+        -3,
+        "2022/23",
+        "Atlético Madrid",
+        "La Liga",
+        29,
+        0,
+        0,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "Atlético Madrid",
+        "La Liga",
+        33,
+        0,
+        0,
+        7.02
+      ],
+      [
+        -1,
+        "2024/25",
+        "Trabzonspor",
+        "Süper Lig",
+        24,
+        1,
+        0,
+        7.06
+      ]
+    ]
+  },
+  "FREE_AGENT:Sokratis": {
+    "h": 186,
+    "w": 85,
+    "f": "R",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Olympiacos FC",
+        "Super League",
+        37,
+        1,
+        0,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Olympiacos FC",
+        "Super League",
+        32,
+        2,
+        0,
+        7.02
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Betis",
+        "La Liga",
+        15,
+        0,
+        0,
+        6.88
+      ],
+      [
+        -1,
+        "2024/25",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        6.75
+      ]
+    ]
+  },
+  "FREE_AGENT:Salvatore Sirigu": {
+    "h": 192,
+    "w": 80,
+    "f": "R",
+    "r": "Goalkeeper",
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Genoa CFC",
+        "Serie A",
+        37,
+        0,
+        0,
+        7.04
+      ],
+      [
+        -3,
+        "2022/23",
+        "SSC Napoli",
+        "Serie A",
+        0,
+        0,
+        0,
+        6.8
+      ],
+      [
+        -2,
+        "2023/24",
+        "OGC Nice",
+        "Ligue 1",
+        0,
+        0,
+        0,
+        6.75
+      ],
+      [
+        -1,
+        "2024/25",
+        "Palermo FC",
+        "Serie B",
+        5,
+        0,
+        0,
+        6.92
+      ]
+    ]
+  },
+  "FREE_AGENT:Claudio Bravo": {
+    "h": 184,
+    "w": 80,
+    "f": "L",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Betis",
+        "La Liga",
+        23,
+        0,
+        0,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Betis",
+        "La Liga",
+        21,
+        0,
+        0,
+        7.06
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Betis",
+        "La Liga",
+        9,
+        0,
+        0,
+        6.98
+      ],
+      [
+        -1,
+        "2024/25",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        6.9
+      ]
+    ]
+  },
+  "FREE_AGENT:Joel Matip": {
+    "h": 195,
+    "w": 90,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool FC",
+        "Premier League",
+        43,
+        3,
+        3,
+        7.48
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool FC",
+        "Premier League",
+        21,
+        2,
+        0,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool FC",
+        "Premier League",
+        14,
+        0,
+        0,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        7
+      ]
+    ]
+  },
+  "FREE_AGENT:Simon Kjær": {
+    "h": 190,
+    "w": 86,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AC Milan",
+        "Serie A",
+        14,
+        0,
+        0,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "AC Milan",
+        "Serie A",
+        24,
+        0,
+        0,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "AC Milan",
+        "Serie A",
+        25,
+        0,
+        1,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        6.95
+      ]
+    ]
+  },
+  "FREE_AGENT:Juan Cuadrado": {
+    "h": 179,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "RW",
+      "LB"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Juventus FC",
+        "Serie A",
+        45,
+        5,
+        7,
+        7.28
+      ],
+      [
+        -3,
+        "2022/23",
+        "Juventus FC",
+        "Serie A",
+        47,
+        2,
+        4,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "Inter Milan",
+        "Serie A",
+        12,
+        0,
+        2,
+        6.92
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atalanta BC",
+        "Serie A",
+        32,
+        0,
+        3,
+        7.06
+      ]
+    ]
+  },
+  "FREE_AGENT:Lucas Vázquez": {
+    "h": 173,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back",
+      "Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Madrid",
+        "La Liga",
+        41,
+        3,
+        5,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Madrid",
+        "La Liga",
+        30,
+        4,
+        3,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        38,
+        3,
+        8,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Madrid",
+        "La Liga",
+        51,
+        2,
+        8,
+        7.18
+      ]
+    ]
+  },
+  "FREE_AGENT:Benjamin Mendy": {
+    "h": 185,
+    "w": 85,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester City",
+        "Premier League",
+        2,
+        0,
+        0,
+        6.7
+      ],
+      [
+        -3,
+        "2022/23",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        6.65
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Lorient",
+        "Ligue 1",
+        15,
+        2,
+        1,
+        6.88
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Lorient",
+        "Ligue 2",
+        8,
+        0,
+        1,
+        6.8
+      ]
+    ]
+  },
+  "FREE_AGENT:Gary Medel": {
+    "h": 171,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bologna FC",
+        "Serie A",
+        34,
+        0,
+        1,
+        7.08
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bologna FC",
+        "Serie A",
+        31,
+        0,
+        0,
+        7
+      ],
+      [
+        -2,
+        "2023/24",
+        "Vasco da Gama",
+        "Brasileirão",
+        32,
+        0,
+        0,
+        7.04
+      ],
+      [
+        -1,
+        "2024/25",
+        "Boca Juniors",
+        "Liga Argentina",
+        11,
+        0,
+        0,
+        6.86
+      ]
+    ]
+  },
+  "FREE_AGENT:Víctor Ruiz": {
+    "h": 185,
+    "w": 78,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Betis",
+        "La Liga",
+        23,
+        0,
+        0,
+        7.02
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Betis",
+        "La Liga",
+        11,
+        0,
+        0,
+        6.88
+      ],
+      [
+        -2,
+        "2023/24",
+        "RCD Espanyol",
+        "La Liga 2",
+        16,
+        0,
+        0,
+        6.92
+      ],
+      [
+        -1,
+        "2024/25",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        6.8
+      ]
+    ]
+  },
+  "FREE_AGENT:Paul Pogba": {
+    "h": 191,
+    "w": 84,
+    "f": "E",
+    "sec": [
+      "AM",
+      "DM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester United",
+        "Premier League",
+        27,
+        1,
+        9,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Juventus FC",
+        "Serie A",
+        10,
+        0,
+        1,
+        6.88
+      ],
+      [
+        -2,
+        "2023/24",
+        "Juventus FC",
+        "Serie A",
+        2,
+        0,
+        0,
+        6.75
+      ],
+      [
+        -1,
+        "2024/25",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        7
+      ]
+    ]
+  },
+  "FREE_AGENT:Thiago Alcântara": {
+    "h": 174,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Regista",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool FC",
+        "Premier League",
+        39,
+        2,
+        5,
+        7.58
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool FC",
+        "Premier League",
+        28,
+        0,
+        1,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool FC",
+        "Premier League",
+        1,
+        0,
+        0,
+        6.9
+      ],
+      [
+        -1,
+        "2024/25",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        7.05
+      ]
+    ]
+  },
+  "FREE_AGENT:Ander Herrera": {
+    "h": 182,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        28,
+        4,
+        2,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Athletic Club",
+        "La Liga",
+        20,
+        0,
+        1,
+        7.04
+      ],
+      [
+        -2,
+        "2023/24",
+        "Athletic Club",
+        "La Liga",
+        27,
+        0,
+        3,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Athletic Club",
+        "La Liga",
+        14,
+        0,
+        0,
+        7.02
+      ]
+    ]
+  },
+  "FREE_AGENT:Giacomo Bonaventura": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Advanced Playmaker",
+      "Box-to-Box Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "ACF Fiorentina",
+        "Serie A",
+        35,
+        4,
+        8,
+        7.28
+      ],
+      [
+        -3,
+        "2022/23",
+        "ACF Fiorentina",
+        "Serie A",
+        51,
+        7,
+        6,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "ACF Fiorentina",
+        "Serie A",
+        43,
+        8,
+        4,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Shabab",
+        "Saudi Pro League",
+        33,
+        4,
+        3,
+        7.12
+      ]
+    ]
+  },
+  "FREE_AGENT:Oscar": {
+    "h": 179,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Shanghai Port",
+        "CSL",
+        25,
+        5,
+        16,
+        7.62
+      ],
+      [
+        -3,
+        "2022/23",
+        "Shanghai Port",
+        "CSL",
+        6,
+        2,
+        2,
+        7.35
+      ],
+      [
+        -2,
+        "2023/24",
+        "Shanghai Port",
+        "CSL",
+        33,
+        9,
+        15,
+        7.58
+      ],
+      [
+        -1,
+        "2024/25",
+        "Shanghai Port",
+        "CSL",
+        39,
+        16,
+        29,
+        7.82
+      ]
+    ]
+  },
+  "FREE_AGENT:Coutinho": {
+    "h": 172,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "LW",
+      "CM"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Advanced Playmaker",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Aston Villa",
+        "Premier League",
+        19,
+        5,
+        3,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Aston Villa",
+        "Premier League",
+        22,
+        1,
+        0,
+        6.78
+      ],
+      [
+        -2,
+        "2023/24",
+        "Al-Duhail SC",
+        "Qatar Stars League",
+        23,
+        8,
+        4,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Vasco da Gama",
+        "Brasileirão",
+        22,
+        4,
+        2,
+        7.12
+      ]
+    ]
+  },
+  "FREE_AGENT:Yusuf Yazıcı": {
+    "h": 184,
+    "w": 79,
+    "f": "L",
+    "sec": [
+      "CM",
+      "ST"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "CSKA Moscow",
+        "Russian PL",
+        12,
+        8,
+        2,
+        7.34
+      ],
+      [
+        -3,
+        "2022/23",
+        "Trabzonspor",
+        "Süper Lig",
+        20,
+        5,
+        1,
+        7.06
+      ],
+      [
+        -2,
+        "2023/24",
+        "LOSC Lille",
+        "Ligue 1",
+        42,
+        12,
+        4,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "Olympiacos",
+        "Super League",
+        2,
+        0,
+        0,
+        6.75
+      ]
+    ]
+  },
+  "FREE_AGENT:Allan": {
+    "h": 175,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Everton FC",
+        "Premier League",
+        31,
+        0,
+        3,
+        7.02
+      ],
+      [
+        -3,
+        "2022/23",
+        "Al-Wahda FC",
+        "UAE Pro League",
+        25,
+        1,
+        2,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "Al-Wahda FC",
+        "UAE Pro League",
+        32,
+        0,
+        3,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Botafogo",
+        "Brasileirão",
+        27,
+        0,
+        0,
+        7.08
+      ]
+    ]
+  },
+  "FREE_AGENT:Tiemoué Bakayoko": {
+    "h": 189,
+    "w": 85,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AC Milan",
+        "Serie A",
+        18,
+        0,
+        0,
+        6.82
+      ],
+      [
+        -3,
+        "2022/23",
+        "AC Milan",
+        "Serie A",
+        3,
+        0,
+        0,
+        6.55
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Lorient",
+        "Ligue 1",
+        21,
+        2,
+        1,
+        6.96
+      ],
+      [
+        -1,
+        "2024/25",
+        "PAOK",
+        "Super League",
+        9,
+        0,
+        0,
+        6.72
+      ]
+    ]
+  },
+  "FREE_AGENT:Rafinha": {
+    "h": 174,
+    "w": 71,
+    "f": "L",
+    "sec": [
+      "AM",
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Sociedad",
+        "La Liga",
+        21,
+        1,
+        0,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Al-Arabi SC",
+        "Qatar Stars League",
+        26,
+        3,
+        7,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Al-Arabi SC",
+        "Qatar Stars League",
+        22,
+        4,
+        4,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        6.85
+      ]
+    ]
+  },
+  "FREE_AGENT:Moussa Sissoko": {
+    "h": 187,
+    "w": 91,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Watford FC",
+        "Premier League",
+        38,
+        2,
+        1,
+        6.96
+      ],
+      [
+        -3,
+        "2022/23",
+        "FC Nantes",
+        "Ligue 1",
+        44,
+        2,
+        1,
+        6.92
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Nantes",
+        "Ligue 1",
+        28,
+        0,
+        1,
+        6.88
+      ],
+      [
+        -1,
+        "2024/25",
+        "Watford FC",
+        "Championship",
+        40,
+        6,
+        2,
+        7.08
+      ]
+    ]
+  },
+  "FREE_AGENT:Olivier Giroud": {
+    "h": 192,
+    "w": 91,
+    "f": "L",
+    "r": "Target Forward",
+    "sr": [
+      "Complete Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AC Milan",
+        "Serie A",
+        38,
+        14,
+        4,
+        7.28
+      ],
+      [
+        -3,
+        "2022/23",
+        "AC Milan",
+        "Serie A",
+        47,
+        18,
+        7,
+        7.38
+      ],
+      [
+        -2,
+        "2023/24",
+        "AC Milan",
+        "Serie A",
+        47,
+        17,
+        9,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "LAFC",
+        "MLS",
+        19,
+        2,
+        1,
+        6.92
+      ]
+    ]
+  },
+  "FREE_AGENT:Joselu": {
+    "h": 191,
+    "w": 86,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Deportivo Alavés",
+        "La Liga",
+        38,
+        14,
+        4,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "RCD Espanyol",
+        "La Liga",
+        38,
+        17,
+        4,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Madrid",
+        "La Liga",
+        49,
+        17,
+        3,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Gharafa",
+        "Qatar Stars League",
+        34,
+        19,
+        2,
+        7.38
+      ]
+    ]
+  },
+  "FREE_AGENT:Michy Batshuayi": {
+    "h": 185,
+    "w": 86,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Beşiktaş",
+        "Süper Lig",
+        42,
+        14,
+        5,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Fenerbahçe",
+        "Süper Lig",
+        32,
+        20,
+        2,
+        7.42
+      ],
+      [
+        -2,
+        "2023/24",
+        "Fenerbahçe",
+        "Süper Lig",
+        43,
+        24,
+        3,
+        7.46
+      ],
+      [
+        -1,
+        "2024/25",
+        "Galatasaray",
+        "Süper Lig",
+        30,
+        7,
+        2,
+        7.04
+      ]
+    ]
+  },
+  "FREE_AGENT:Xherdan Shaqiri": {
+    "h": 169,
+    "w": 72,
+    "f": "L",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wide Playmaker",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Chicago Fire",
+        "MLS",
+        29,
+        7,
+        11,
+        7.32
+      ],
+      [
+        -3,
+        "2022/23",
+        "Chicago Fire",
+        "MLS",
+        31,
+        7,
+        5,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Chicago Fire",
+        "MLS",
+        12,
+        2,
+        2,
+        7.02
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Basel",
+        "Super League",
+        39,
+        21,
+        22,
+        7.78
+      ]
+    ]
+  },
+  "FREE_AGENT:Hulk": {
+    "h": 180,
+    "w": 85,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Complete Forward",
+    "sr": [
+      "Inside Forward",
+      "Target Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Atlético Mineiro",
+        "Brasileirão",
+        46,
+        29,
+        5,
+        7.62
+      ],
+      [
+        -3,
+        "2022/23",
+        "Atlético Mineiro",
+        "Brasileirão",
+        59,
+        30,
+        14,
+        7.68
+      ],
+      [
+        -2,
+        "2023/24",
+        "Atlético Mineiro",
+        "Brasileirão",
+        53,
+        19,
+        12,
+        7.54
+      ],
+      [
+        -1,
+        "2024/25",
+        "Atlético Mineiro",
+        "Brasileirão",
+        45,
+        17,
+        10,
+        7.42
+      ]
+    ]
+  },
+  "FREE_AGENT:Stevan Jovetić": {
+    "h": 183,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Hertha BSC",
+        "Bundesliga",
+        22,
+        7,
+        2,
+        7.04
+      ],
+      [
+        -3,
+        "2022/23",
+        "Hertha BSC",
+        "Bundesliga",
+        18,
+        4,
+        3,
+        6.96
+      ],
+      [
+        -2,
+        "2023/24",
+        "Olympiacos",
+        "Super League",
+        34,
+        8,
+        4,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Omonia Nicosia",
+        "Cypriot League",
+        28,
+        7,
+        6,
+        7.18
+      ]
+    ]
+  },
+  "FREE_AGENT:Maxi Gómez": {
+    "h": 186,
+    "w": 87,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Valencia CF",
+        "La Liga",
+        32,
+        5,
+        3,
+        6.92
+      ],
+      [
+        -3,
+        "2022/23",
+        "Trabzonspor",
+        "Süper Lig",
+        34,
+        7,
+        5,
+        6.98
+      ],
+      [
+        -2,
+        "2023/24",
+        "Cádiz CF",
+        "La Liga",
+        33,
+        0,
+        1,
+        6.56
+      ],
+      [
+        -1,
+        "2024/25",
+        "Defensor Sporting",
+        "Liga Uruguaya",
+        18,
+        4,
+        2,
+        6.88
+      ]
+    ]
+  },
+  "FREE_AGENT:Divock Origi": {
+    "h": 185,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool FC",
+        "Premier League",
+        18,
+        6,
+        4,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "AC Milan",
+        "Serie A",
+        36,
+        2,
+        1,
+        6.68
+      ],
+      [
+        -2,
+        "2023/24",
+        "Nottingham Forest",
+        "Premier League",
+        22,
+        1,
+        1,
+        6.62
+      ],
+      [
+        -1,
+        "2024/25",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        6.65
+      ]
+    ]
+  },
+  "FREE_AGENT:Keita Baldé": {
+    "h": 184,
+    "w": 77,
+    "f": "E",
+    "sec": [
+      "ST",
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Cagliari Calcio",
+        "Serie A",
+        26,
+        3,
+        2,
+        6.84
+      ],
+      [
+        -3,
+        "2022/23",
+        "Spartak Moscow",
+        "Russian PL",
+        16,
+        4,
+        1,
+        6.96
+      ],
+      [
+        -2,
+        "2023/24",
+        "RCD Espanyol",
+        "La Liga 2",
+        11,
+        0,
+        1,
+        6.65
+      ],
+      [
+        -1,
+        "2024/25",
+        "Sivasspor",
+        "Süper Lig",
+        11,
+        1,
+        0,
+        6.72
+      ]
+    ]
+  },
+  "FREE_AGENT:Asnawi Mangkualam": {
+    "h": 174,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Ansan Greeners",
+        "K League 2",
+        27,
+        2,
+        3,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Jeonnam Dragons",
+        "K League 2",
+        27,
+        0,
+        2,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "Port FC",
+        "Thai League 1",
+        24,
+        1,
+        2,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Port FC",
+        "Thai League 1",
+        28,
+        1,
+        4,
+        7.14
+      ]
+    ]
+  },
+  "FREE_AGENT:Shinji Kagawa": {
+    "h": 175,
+    "w": 68,
+    "f": "E",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Sint-Truiden",
+        "Pro League",
+        18,
+        2,
+        1,
+        6.92
+      ],
+      [
+        -3,
+        "2022/23",
+        "Cerezo Osaka",
+        "J1 League",
+        34,
+        2,
+        3,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Cerezo Osaka",
+        "J1 League",
+        10,
+        1,
+        1,
+        6.9
+      ],
+      [
+        -1,
+        "2024/25",
+        "Cerezo Osaka",
+        "J1 League",
+        18,
+        1,
+        2,
+        6.88
+      ]
+    ]
+  },
+  "FREE_AGENT:Chanathip Songkrasin": {
+    "h": 158,
+    "w": 56,
+    "f": "E",
+    "sec": [
+      "LW"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Kawasaki Frontale",
+        "J1 League",
+        21,
+        3,
+        3,
+        7.02
+      ],
+      [
+        -3,
+        "2022/23",
+        "BG Pathum United",
+        "Thai League 1",
+        26,
+        6,
+        8,
+        7.36
+      ],
+      [
+        -2,
+        "2023/24",
+        "BG Pathum United",
+        "Thai League 1",
+        28,
+        5,
+        7,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "BG Pathum United",
+        "Thai League 1",
+        27,
+        4,
+        6,
+        7.18
+      ]
+    ]
+  },
+  "FREE_AGENT:Evan Dimas": {
+    "h": 167,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Central Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Arema FC",
+        "Liga 1",
+        30,
+        2,
+        3,
+        6.88
+      ],
+      [
+        -3,
+        "2022/23",
+        "PSIS Semarang",
+        "Liga 1",
+        16,
+        1,
+        1,
+        6.74
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persik Kediri",
+        "Liga 1",
+        10,
+        0,
+        1,
+        6.62
+      ],
+      [
+        -1,
+        "2024/25",
+        "Free Agent",
+        "—",
+        0,
+        0,
+        0,
+        6.55
+      ]
+    ]
+  }
+}

@@ -1,0 +1,3013 @@
+{
+  "fra_psg:Gianluigi Donnarumma": {
+    "h": 196,
+    "w": 90,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        24,
+        0,
+        0,
+        7.1
+      ],
+      [
+        -3,
+        "2022/23",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        48,
+        0,
+        0,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        42,
+        0,
+        0,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        44,
+        0,
+        0,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        43,
+        0,
+        0,
+        7.34
+      ]
+    ]
+  },
+  "fra_psg:Marquinhos": {
+    "h": 183,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "DM",
+      "RB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        40,
+        5,
+        1,
+        7.32
+      ],
+      [
+        -3,
+        "2022/23",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        44,
+        2,
+        1,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        36,
+        0,
+        2,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        43,
+        3,
+        1,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        40,
+        2,
+        1,
+        7.36
+      ]
+    ]
+  },
+  "fra_psg:Achraf Hakimi": {
+    "h": 181,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "RW",
+      "LB"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Inverted Wing-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        41,
+        4,
+        6,
+        7.26
+      ],
+      [
+        -3,
+        "2022/23",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        39,
+        5,
+        6,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        40,
+        5,
+        7,
+        7.4
+      ],
+      [
+        -1,
+        "2024/25",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        50,
+        9,
+        14,
+        7.66
+      ],
+      [
+        0,
+        "2025/26",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        46,
+        7,
+        13,
+        7.6
+      ]
+    ]
+  },
+  "fra_psg:Nuno Mendes": {
+    "h": 180,
+    "w": 70,
+    "f": "L",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        37,
+        0,
+        2,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        32,
+        2,
+        7,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        14,
+        1,
+        2,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        46,
+        5,
+        8,
+        7.52
+      ],
+      [
+        0,
+        "2025/26",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        43,
+        4,
+        9,
+        7.5
+      ]
+    ]
+  },
+  "fra_psg:Vitinha": {
+    "h": 172,
+    "w": 64,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FC Porto",
+        "Primeira Liga",
+        47,
+        4,
+        5,
+        7.36
+      ],
+      [
+        -3,
+        "2022/23",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        48,
+        2,
+        4,
+        7.06
+      ],
+      [
+        -2,
+        "2023/24",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        46,
+        9,
+        5,
+        7.54
+      ],
+      [
+        -1,
+        "2024/25",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        53,
+        8,
+        6,
+        7.72
+      ],
+      [
+        0,
+        "2025/26",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        49,
+        7,
+        9,
+        7.68
+      ]
+    ]
+  },
+  "fra_psg:João Neves": {
+    "h": 174,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder",
+      "Deep-Lying Playmaker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "SL Benfica",
+        "Primeira Liga",
+        20,
+        1,
+        1,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "SL Benfica",
+        "Primeira Liga",
+        55,
+        3,
+        2,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        52,
+        5,
+        9,
+        7.6
+      ],
+      [
+        0,
+        "2025/26",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        48,
+        6,
+        10,
+        7.62
+      ]
+    ]
+  },
+  "fra_psg:Warren Zaïre-Emery": {
+    "h": 178,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Central Midfielder",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        31,
+        2,
+        0,
+        6.96
+      ],
+      [
+        -2,
+        "2023/24",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        43,
+        3,
+        7,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        45,
+        3,
+        3,
+        7.2
+      ],
+      [
+        0,
+        "2025/26",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        44,
+        5,
+        6,
+        7.36
+      ]
+    ]
+  },
+  "fra_psg:Désiré Doué": {
+    "h": 181,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "RW",
+      "AM",
+      "CM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Stade Rennais",
+        "Ligue 1",
+        34,
+        4,
+        1,
+        6.94
+      ],
+      [
+        -2,
+        "2023/24",
+        "Stade Rennais",
+        "Ligue 1",
+        43,
+        4,
+        6,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        52,
+        15,
+        14,
+        7.64
+      ],
+      [
+        0,
+        "2025/26",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        48,
+        17,
+        13,
+        7.66
+      ]
+    ]
+  },
+  "fra_psg:Khvicha Kvaratskhelia": {
+    "h": 183,
+    "w": 70,
+    "f": "E",
+    "sec": [
+      "RW",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Rubin Kazan / Dinamo Batumi",
+        "Erovnuli Liga",
+        33,
+        10,
+        7,
+        7.34
+      ],
+      [
+        -3,
+        "2022/23",
+        "Napoli",
+        "Serie A",
+        43,
+        14,
+        17,
+        7.72
+      ],
+      [
+        -2,
+        "2023/24",
+        "Napoli",
+        "Serie A",
+        45,
+        11,
+        9,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Napoli / PSG",
+        "Ligue 1",
+        47,
+        12,
+        12,
+        7.56
+      ],
+      [
+        0,
+        "2025/26",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        46,
+        15,
+        14,
+        7.64
+      ]
+    ]
+  },
+  "fra_psg:Ousmane Dembélé": {
+    "h": 178,
+    "w": 67,
+    "f": "E",
+    "sec": [
+      "ST",
+      "LW"
+    ],
+    "r": "False Nine",
+    "sr": [
+      "Inside Forward",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FC Barcelona",
+        "La Liga",
+        32,
+        2,
+        13,
+        7.34
+      ],
+      [
+        -3,
+        "2022/23",
+        "FC Barcelona",
+        "La Liga",
+        35,
+        8,
+        9,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        42,
+        6,
+        14,
+        7.46
+      ],
+      [
+        -1,
+        "2024/25",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        50,
+        33,
+        15,
+        7.98
+      ],
+      [
+        0,
+        "2025/26",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        45,
+        24,
+        14,
+        7.76
+      ]
+    ]
+  },
+  "fra_asm:Denis Zakaria": {
+    "h": 191,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "CB",
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man",
+      "Box-to-Box Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Mönchengladbach / Juventus",
+        "Serie A",
+        33,
+        3,
+        2,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Chelsea",
+        "Premier League",
+        11,
+        1,
+        0,
+        6.72
+      ],
+      [
+        -2,
+        "2023/24",
+        "AS Monaco",
+        "Ligue 1",
+        28,
+        4,
+        0,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "AS Monaco",
+        "Ligue 1",
+        34,
+        7,
+        4,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "AS Monaco",
+        "Ligue 1",
+        36,
+        5,
+        3,
+        7.38
+      ]
+    ]
+  },
+  "fra_om:Mason Greenwood": {
+    "h": 181,
+    "w": 70,
+    "f": "E",
+    "sec": [
+      "ST",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger",
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Getafe CF",
+        "La Liga",
+        36,
+        10,
+        6,
+        7.3
+      ],
+      [
+        -1,
+        "2024/25",
+        "Olympique Marseille",
+        "Ligue 1",
+        36,
+        22,
+        6,
+        7.56
+      ],
+      [
+        0,
+        "2025/26",
+        "Olympique Marseille",
+        "Ligue 1",
+        39,
+        20,
+        8,
+        7.52
+      ]
+    ]
+  },
+  "fra_los:Lucas Chevalier": {
+    "h": 189,
+    "w": 80,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "LOSC Lille",
+        "Ligue 1",
+        35,
+        0,
+        0,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "LOSC Lille",
+        "Ligue 1",
+        44,
+        0,
+        0,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "LOSC Lille",
+        "Ligue 1",
+        46,
+        0,
+        0,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "LOSC Lille",
+        "Ligue 1",
+        42,
+        0,
+        0,
+        7.4
+      ]
+    ]
+  },
+  "fra_los:Jonathan David": {
+    "h": 180,
+    "w": 70,
+    "f": "E",
+    "sec": [
+      "AM"
+    ],
+    "r": "Complete Forward",
+    "sr": [
+      "Advanced Forward",
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "LOSC Lille",
+        "Ligue 1",
+        48,
+        19,
+        0,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "LOSC Lille",
+        "Ligue 1",
+        40,
+        26,
+        4,
+        7.42
+      ],
+      [
+        -2,
+        "2023/24",
+        "LOSC Lille",
+        "Ligue 1",
+        47,
+        26,
+        9,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "LOSC Lille",
+        "Ligue 1",
+        49,
+        25,
+        12,
+        7.54
+      ],
+      [
+        0,
+        "2025/26",
+        "LOSC Lille",
+        "Ligue 1",
+        44,
+        22,
+        8,
+        7.46
+      ]
+    ]
+  },
+  "fra_ol:Rayan Cherki": {
+    "h": 177,
+    "w": 71,
+    "f": "E",
+    "sec": [
+      "RW",
+      "LW"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Advanced Playmaker",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Olympique Lyonnais",
+        "Ligue 1",
+        22,
+        2,
+        2,
+        6.86
+      ],
+      [
+        -3,
+        "2022/23",
+        "Olympique Lyonnais",
+        "Ligue 1",
+        39,
+        5,
+        6,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "Olympique Lyonnais",
+        "Ligue 1",
+        39,
+        3,
+        9,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Olympique Lyonnais",
+        "Ligue 1",
+        42,
+        12,
+        18,
+        7.68
+      ],
+      [
+        0,
+        "2025/26",
+        "Olympique Lyonnais",
+        "Ligue 1",
+        40,
+        11,
+        16,
+        7.62
+      ]
+    ]
+  },
+  "fra_ol:Alexandre Lacazette": {
+    "h": 175,
+    "w": 73,
+    "f": "R",
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "fra_ol:Nicolás Tagliafico": {
+    "h": 172,
+    "w": 65,
+    "f": "L",
+    "r": "Full-Back",
+    "sr": [
+      "Inverted Full-Back"
+    ]
+  },
+  "fra_ol:Lucas Perri": {
+    "h": 197,
+    "w": 94,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "fra_ogc:Marcin Bułka": {
+    "h": 199,
+    "w": 90,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "fra_ogc:Jonathan Clauss": {
+    "h": 178,
+    "w": 70,
+    "f": "R",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "fra_ogc:Evann Guessand": {
+    "h": 185,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "RW",
+      "LW"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "fra_rcl:Facundo Medina": {
+    "h": 184,
+    "w": 78,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "fra_rcl:Saud Abdulhamid": {
+    "h": 175,
+    "w": 68,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Complete Wing-Back",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Al-Hilal",
+        "Saudi Pro League",
+        38,
+        1,
+        5,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Al-Hilal",
+        "Saudi Pro League",
+        49,
+        4,
+        9,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "AS Roma",
+        "Serie A",
+        12,
+        1,
+        1,
+        6.84
+      ],
+      [
+        0,
+        "2025/26",
+        "RC Lens",
+        "Ligue 1",
+        28,
+        1,
+        5,
+        7.16
+      ]
+    ]
+  },
+  "fra_rcl:Mathew Ryan": {
+    "h": 184,
+    "w": 82,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "fra_srf:Brice Samba": {
+    "h": 186,
+    "w": 79,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "fra_srf:Adrien Truffert": {
+    "h": 176,
+    "w": 72,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "fra_srf:Seko Fofana": {
+    "h": 185,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "fra_sb29:Marco Bizot": {
+    "h": 193,
+    "w": 88,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "fra_sb29:Pierre Lees-Melou": {
+    "h": 185,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "fra_sb29:Ludovic Ajorque": {
+    "h": 196,
+    "w": 92,
+    "f": "L",
+    "r": "Target Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "fra_rcs:Đorđe Petrović": {
+    "h": 194,
+    "w": 88,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "fra_rcs:Valentín Barco": {
+    "h": 172,
+    "w": 69,
+    "f": "L",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "fra_rcs:Habib Diarra": {
+    "h": 179,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "fra_tfc:Guillaume Restes": {
+    "h": 186,
+    "w": 82,
+    "f": "L",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "fra_tfc:Gabriel Suazo": {
+    "h": 178,
+    "w": 75,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "fra_aja:Donovan Léon": {
+    "h": 185,
+    "w": 81,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "fra_aja:Hamed Junior Traorè": {
+    "h": 184,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "LW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ]
+  },
+  "fra_ang:Himad Abdelli": {
+    "h": 185,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "fra_ang:Yahia Fofana": {
+    "h": 194,
+    "w": 89,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "fra_hac:Arouna Sangante": {
+    "h": 189,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "fra_hac:Arthur Desmas": {
+    "h": 196,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "fra_psg:Matvey Safonov": {
+    "h": 192,
+    "w": 89,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "fra_psg:Willian Pacho": {
+    "h": 187,
+    "w": 81,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Royal Antwerp",
+        "Pro League",
+        50,
+        0,
+        1,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Eintracht Frankfurt",
+        "Bundesliga",
+        44,
+        0,
+        2,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        46,
+        0,
+        2,
+        7.32
+      ],
+      [
+        0,
+        "2025/26",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        38,
+        1,
+        1,
+        7.3
+      ]
+    ]
+  },
+  "fra_psg:Lucas Hernández": {
+    "h": 184,
+    "w": 79,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Wide Centre-Back",
+    "sr": [
+      "Ball-Playing Defender",
+      "Full-Back"
+    ]
+  },
+  "fra_psg:Lucas Beraldo": {
+    "h": 186,
+    "w": 80,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "fra_psg:Fabián Ruiz": {
+    "h": 189,
+    "w": 70,
+    "f": "L",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Box-to-Box Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SSC Napoli",
+        "Serie A",
+        38,
+        7,
+        5,
+        7.3
+      ],
+      [
+        -3,
+        "2022/23",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        37,
+        3,
+        3,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        35,
+        3,
+        7,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        45,
+        5,
+        9,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        37,
+        6,
+        7,
+        7.32
+      ]
+    ]
+  },
+  "fra_psg:Senny Mayulu": {
+    "h": 183,
+    "w": 74,
+    "f": "E",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "fra_psg:Lee Kang-in": {
+    "h": 174,
+    "w": 66,
+    "f": "L",
+    "sec": [
+      "AM",
+      "CM"
+    ],
+    "r": "Wide Playmaker",
+    "sr": [
+      "Advanced Playmaker",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "RCD Mallorca",
+        "La Liga",
+        34,
+        1,
+        3,
+        6.88
+      ],
+      [
+        -3,
+        "2022/23",
+        "RCD Mallorca",
+        "La Liga",
+        39,
+        6,
+        7,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        36,
+        5,
+        5,
+        7.2
+      ],
+      [
+        -1,
+        "2024/25",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        43,
+        6,
+        6,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        35,
+        7,
+        6,
+        7.22
+      ]
+    ]
+  },
+  "fra_psg:Ibrahim Mbaye": {
+    "h": 176,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "fra_psg:Yoram Zague": {
+    "h": 168,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "fra_asm:Philipp Köhn": {
+    "h": 190,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "fra_asm:Radosław Majecki": {
+    "h": 193,
+    "w": 87,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "fra_asm:Thilo Kehrer": {
+    "h": 186,
+    "w": 76,
+    "f": "E",
+    "sec": [
+      "RB"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Full-Back"
+    ]
+  },
+  "fra_asm:Wilfried Singo": {
+    "h": 190,
+    "w": 82,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Wide Centre-Back",
+    "sr": [
+      "Ball-Playing Defender",
+      "Wing-Back"
+    ]
+  },
+  "fra_asm:Mohammed Salisu": {
+    "h": 191,
+    "w": 82,
+    "f": "L",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "fra_asm:Christian Mawissa": {
+    "h": 185,
+    "w": 81,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "fra_asm:Vanderson": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "fra_asm:Caio Henrique": {
+    "h": 178,
+    "w": 72,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Complete Wing-Back"
+    ]
+  },
+  "fra_asm:Kassoum Ouattara": {
+    "h": 176,
+    "w": 70,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "fra_asm:Lamine Camara": {
+    "h": 173,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Carrilero",
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "fra_asm:Aleksandr Golovin": {
+    "h": 180,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "LW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Wide Playmaker",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AS Monaco",
+        "Ligue 1",
+        40,
+        4,
+        8,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "AS Monaco",
+        "Ligue 1",
+        45,
+        8,
+        8,
+        7.38
+      ],
+      [
+        -2,
+        "2023/24",
+        "AS Monaco",
+        "Ligue 1",
+        27,
+        6,
+        6,
+        7.46
+      ],
+      [
+        -1,
+        "2024/25",
+        "AS Monaco",
+        "Ligue 1",
+        30,
+        4,
+        2,
+        7.14
+      ],
+      [
+        0,
+        "2025/26",
+        "AS Monaco",
+        "Ligue 1",
+        32,
+        6,
+        7,
+        7.26
+      ]
+    ]
+  },
+  "fra_asm:Soungoutou Magassa": {
+    "h": 188,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man",
+      "Half-Back"
+    ]
+  },
+  "fra_asm:Maghnes Akliouche": {
+    "h": 183,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Wide Playmaker",
+    "sr": [
+      "Inverted Winger",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "AS Monaco",
+        "Ligue 1",
+        13,
+        1,
+        0,
+        6.88
+      ],
+      [
+        -2,
+        "2023/24",
+        "AS Monaco",
+        "Ligue 1",
+        31,
+        8,
+        4,
+        7.3
+      ],
+      [
+        -1,
+        "2024/25",
+        "AS Monaco",
+        "Ligue 1",
+        41,
+        7,
+        10,
+        7.4
+      ],
+      [
+        0,
+        "2025/26",
+        "AS Monaco",
+        "Ligue 1",
+        36,
+        9,
+        11,
+        7.44
+      ]
+    ]
+  },
+  "fra_asm:Eliesse Ben Seghir": {
+    "h": 178,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "AM",
+      "RW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward",
+      "Advanced Playmaker"
+    ]
+  },
+  "fra_asm:Takumi Minamino": {
+    "h": 174,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker",
+      "Inside Forward"
+    ]
+  },
+  "fra_asm:Folarin Balogun": {
+    "h": 178,
+    "w": 66,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Poacher",
+      "Pressing Forward"
+    ]
+  },
+  "fra_asm:Mika Biereth": {
+    "h": 187,
+    "w": 79,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward",
+      "Target Forward"
+    ]
+  },
+  "fra_om:Gerónimo Rulli": {
+    "h": 189,
+    "w": 84,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "fra_om:Jeffrey de Lange": {
+    "h": 190,
+    "w": 83,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "fra_om:Derek Cornelius": {
+    "h": 187,
+    "w": 86,
+    "f": "L",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "fra_om:Luiz Felipe": {
+    "h": 187,
+    "w": 80,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "fra_om:Amir Murillo": {
+    "h": 184,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back",
+      "Wide Centre-Back"
+    ]
+  },
+  "fra_om:Ulisses Garcia": {
+    "h": 185,
+    "w": 80,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "fra_om:Quentin Merlin": {
+    "h": 173,
+    "w": 71,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Inverted Wing-Back"
+    ]
+  },
+  "fra_om:Pol Lirola": {
+    "h": 183,
+    "w": 75,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "fra_om:Pierre-Emile Højbjerg": {
+    "h": 185,
+    "w": 84,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Ball-Winning Midfielder",
+      "Anchor Man"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Tottenham Hotspur",
+        "Premier League",
+        48,
+        3,
+        4,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "Tottenham Hotspur",
+        "Premier League",
+        44,
+        5,
+        7,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Tottenham Hotspur",
+        "Premier League",
+        39,
+        0,
+        0,
+        6.96
+      ],
+      [
+        -1,
+        "2024/25",
+        "Olympique Marseille",
+        "Ligue 1",
+        33,
+        3,
+        4,
+        7.3
+      ],
+      [
+        0,
+        "2025/26",
+        "Olympique Marseille",
+        "Ligue 1",
+        35,
+        2,
+        5,
+        7.26
+      ]
+    ]
+  },
+  "fra_om:Ismaël Bennacer": {
+    "h": 175,
+    "w": 70,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista",
+      "Carrilero"
+    ]
+  },
+  "fra_om:Adrien Rabiot": {
+    "h": 188,
+    "w": 71,
+    "f": "L",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Juventus",
+        "Serie A",
+        45,
+        0,
+        2,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Juventus",
+        "Serie A",
+        48,
+        11,
+        6,
+        7.42
+      ],
+      [
+        -2,
+        "2023/24",
+        "Juventus",
+        "Serie A",
+        35,
+        5,
+        3,
+        7.3
+      ],
+      [
+        -1,
+        "2024/25",
+        "Olympique Marseille",
+        "Ligue 1",
+        30,
+        7,
+        4,
+        7.34
+      ],
+      [
+        0,
+        "2025/26",
+        "Olympique Marseille",
+        "Ligue 1",
+        34,
+        6,
+        5,
+        7.28
+      ]
+    ]
+  },
+  "fra_om:Valentin Rongier": {
+    "h": 173,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Carrilero",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "fra_om:Geoffrey Kondogbia": {
+    "h": 188,
+    "w": 80,
+    "f": "L",
+    "sec": [
+      "CB"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder",
+      "Half-Back"
+    ]
+  },
+  "fra_om:Bilal Nadir": {
+    "h": 179,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Central Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "fra_om:Luis Henrique": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Winger",
+      "Inside Forward"
+    ]
+  },
+  "fra_om:Amine Gouiri": {
+    "h": 181,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "False Nine",
+      "Inside Forward"
+    ]
+  },
+  "fra_om:Neal Maupay": {
+    "h": 173,
+    "w": 69,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Deep-Lying Forward"
+    ]
+  },
+  "fra_los:Vito Mannone": {
+    "h": 188,
+    "w": 85,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "fra_los:Bafodé Diakité": {
+    "h": 185,
+    "w": 81,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Full-Back"
+    ]
+  },
+  "fra_los:Alexsandro": {
+    "h": 191,
+    "w": 85,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "fra_los:Aïssa Mandi": {
+    "h": 184,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "fra_los:Gabriel Gudmundsson": {
+    "h": 181,
+    "w": 74,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "fra_los:Thomas Meunier": {
+    "h": 191,
+    "w": 90,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "fra_los:Ismaily": {
+    "h": 177,
+    "w": 76,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "fra_los:Benjamin André": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "LOSC Lille",
+        "Ligue 1",
+        42,
+        2,
+        0,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "LOSC Lille",
+        "Ligue 1",
+        37,
+        1,
+        3,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "LOSC Lille",
+        "Ligue 1",
+        40,
+        5,
+        2,
+        7.3
+      ],
+      [
+        -1,
+        "2024/25",
+        "LOSC Lille",
+        "Ligue 1",
+        41,
+        0,
+        1,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "LOSC Lille",
+        "Ligue 1",
+        34,
+        1,
+        2,
+        7.18
+      ]
+    ]
+  },
+  "fra_los:André Gomes": {
+    "h": 188,
+    "w": 84,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "fra_los:Ngal’ayel Mukau": {
+    "h": 187,
+    "w": 76,
+    "f": "L",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Carrilero"
+    ]
+  },
+  "fra_los:Hákon Arnar Haraldsson": {
+    "h": 180,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "LW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker",
+      "Inverted Winger"
+    ]
+  },
+  "fra_los:Rémy Cabella": {
+    "h": 172,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "fra_los:Angel Gomes": {
+    "h": 168,
+    "w": 61,
+    "f": "R",
+    "sec": [
+      "CM",
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Advanced Playmaker",
+      "Regista"
+    ]
+  },
+  "fra_los:Edon Zhegrova": {
+    "h": 181,
+    "w": 70,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward",
+      "Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Basel / LOSC Lille",
+        "Ligue 1",
+        29,
+        6,
+        8,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "LOSC Lille",
+        "Ligue 1",
+        25,
+        4,
+        5,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "LOSC Lille",
+        "Ligue 1",
+        47,
+        12,
+        10,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "LOSC Lille",
+        "Ligue 1",
+        21,
+        8,
+        2,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "LOSC Lille",
+        "Ligue 1",
+        33,
+        9,
+        7,
+        7.36
+      ]
+    ]
+  },
+  "fra_los:Osame Sahraoui": {
+    "h": 170,
+    "w": 63,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "fra_los:Ethan Mbappé": {
+    "h": 176,
+    "w": 67,
+    "f": "L",
+    "sec": [
+      "RW",
+      "AM"
+    ],
+    "r": "Central Midfielder",
+    "sr": [
+      "Advanced Playmaker",
+      "Inverted Winger"
+    ]
+  },
+  "fra_ol:Thiago Almada": {
+    "h": 171,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "LW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Atlanta United",
+        "MLS",
+        31,
+        7,
+        7,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Atlanta United",
+        "MLS",
+        35,
+        12,
+        16,
+        7.62
+      ],
+      [
+        -2,
+        "2023/24",
+        "Botafogo",
+        "Brasileirão",
+        26,
+        3,
+        2,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "Olympique Lyonnais",
+        "Ligue 1",
+        20,
+        2,
+        5,
+        7.26
+      ]
+    ]
+  },
+  "fra_ol:Corentin Tolisso": {
+    "h": 181,
+    "w": 81,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayern Munich",
+        "Bundesliga",
+        22,
+        3,
+        3,
+        6.94
+      ],
+      [
+        -3,
+        "2022/23",
+        "Olympique Lyonnais",
+        "Ligue 1",
+        34,
+        1,
+        2,
+        6.96
+      ],
+      [
+        -2,
+        "2023/24",
+        "Olympique Lyonnais",
+        "Ligue 1",
+        30,
+        2,
+        2,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Olympique Lyonnais",
+        "Ligue 1",
+        46,
+        10,
+        9,
+        7.42
+      ]
+    ]
+  },
+  "fra_ol:Georges Mikautadze": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "fra_ol:Moussa Niakhaté": {
+    "h": 190,
+    "w": 82,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "fra_ol:Malick Fofana": {
+    "h": 169,
+    "w": 64,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "fra_ol:Duje Ćaleta-Car": {
+    "h": 192,
+    "w": 89,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "fra_ol:Ainsley Maitland-Niles": {
+    "h": 180,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "DM",
+      "CM"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "fra_ol:Ernest Nuamah": {
+    "h": 178,
+    "w": 72,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "fra_tfc:Zakaria Aboukhlal": {
+    "h": 179,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "RW",
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "fra_tfc:Charlie Cresswell": {
+    "h": 190,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "fra_tfc:Rasmus Nicolaisen": {
+    "h": 191,
+    "w": 84,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "fra_tfc:Yann Gboho": {
+    "h": 176,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "fra_tfc:Mark McKenzie": {
+    "h": 185,
+    "w": 81,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "fra_tfc:Aron Dønnum": {
+    "h": 179,
+    "w": 73,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "fra_tfc:Cristian Cásseres Jr.": {
+    "h": 177,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Carrilero"
+    ]
+  },
+  "fra_tfc:Vincent Sierro": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "fra_srf:Ludovic Blas": {
+    "h": 180,
+    "w": 74,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "fra_srf:Arnaud Kalimuendo": {
+    "h": 175,
+    "w": 72,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "fra_srf:Lilian Brassier": {
+    "h": 186,
+    "w": 81,
+    "f": "L",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "fra_srf:Azor Matusiwa": {
+    "h": 173,
+    "w": 72,
+    "f": "R",
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "fra_rcs:Dilane Bakwa": {
+    "h": 179,
+    "w": 71,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "fra_rcs:Guela Doué": {
+    "h": 187,
+    "w": 79,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "fra_rcs:Sebastian Nanasi": {
+    "h": 178,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Wide Playmaker",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "fra_ogc:Hicham Boudaoui": {
+    "h": 175,
+    "w": 66,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "fra_ogc:Moïse Bombito": {
+    "h": 190,
+    "w": 82,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "fra_ogc:Melvin Bard": {
+    "h": 173,
+    "w": 68,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "fra_ogc:Sofiane Diop": {
+    "h": 175,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "fra_rcl:Andy Diouf": {
+    "h": 187,
+    "w": 80,
+    "f": "L",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "fra_rcl:Neil El Aynaoui": {
+    "h": 185,
+    "w": 74,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "fra_rcl:Jonathan Gradit": {
+    "h": 180,
+    "w": 76,
+    "f": "R",
+    "r": "Wide Centre-Back",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "fra_sb29:Bradley Locko": {
+    "h": 180,
+    "w": 74,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "fra_sb29:Mahdi Camara": {
+    "h": 178,
+    "w": 72,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "fra_sb29:Romain Del Castillo": {
+    "h": 172,
+    "w": 66,
+    "f": "L",
+    "r": "Wide Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "fra_ol:Clinton Mata": {
+    "h": 180,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "fra_ol:Nemanja Matić": {
+    "h": 194,
+    "w": 85,
+    "f": "L",
+    "r": "Anchor Man",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "fra_aja:Gaëtan Perrin": {
+    "h": 169,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "fra_aja:Gideon Mensah": {
+    "h": 177,
+    "w": 72,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "fra_aja:Lassine Sinayoko": {
+    "h": 184,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "fra_hac:Abdoulaye Touré": {
+    "h": 188,
+    "w": 83,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "fra_ang:Esteban Lepaul": {
+    "h": 177,
+    "w": 71,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "fra_fcl:Eli Junior Kroupi": {
+    "h": 179,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Complete Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "FC Lorient",
+        "Ligue 1",
+        30,
+        5,
+        3,
+        6.96
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Lorient",
+        "Ligue 2",
+        31,
+        18,
+        3,
+        7.5
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Lorient",
+        "Ligue 2",
+        30,
+        17,
+        5,
+        7.46
+      ]
+    ]
+  },
+  "fra_fcl:Yvon Mvogo": {
+    "h": 190,
+    "w": 87,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "fra_fcl:Montassar Talbi": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "fra_pfc:Maxime López": {
+    "h": 167,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Regista",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "ACF Fiorentina",
+        "Serie A",
+        18,
+        0,
+        0,
+        6.72
+      ],
+      [
+        -1,
+        "2024/25",
+        "Paris FC",
+        "Ligue 2",
+        29,
+        3,
+        5,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "Paris FC",
+        "Ligue 2",
+        31,
+        4,
+        7,
+        7.4
+      ]
+    ]
+  },
+  "fra_pfc:Ilan Kebbal": {
+    "h": 169,
+    "w": 62,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "fra_pfc:Jean-Philippe Krasso": {
+    "h": 187,
+    "w": 82,
+    "f": "L",
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Target Forward"
+    ]
+  },
+  "fra_pfc:Obed Nkambadio": {
+    "h": 185,
+    "w": 76,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "fra_est:Cyriaque Irié": {
+    "h": 185,
+    "w": 76,
+    "f": "L",
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "fra_rcl:Juma Bah": {
+    "h": 186,
+    "w": 81,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "fra_srf:Mohamed Kader Meïté": {
+    "h": 184,
+    "w": 79,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "fra_rcs:Mamadou Sarr": {
+    "h": 188,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  }
+}

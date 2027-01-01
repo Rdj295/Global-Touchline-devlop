@@ -298,7 +298,7 @@ export const MedicalCenterView: React.FC<MedicalCenterViewProps> = ({
               <button
                 key={id}
                 onClick={() => setSubTab(id)}
-                className={`relative flex shrink-0 items-center gap-2 rounded-lg border px-3 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap ${
+                className={`relative flex min-h-[40px] shrink-0 items-center gap-2 rounded-lg border px-3 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap sm:min-h-0 ${
                   active
                     ? 'border-[#10B981]/50 text-[#10B981]'
                     : 'border-slate-800 bg-[#0E172A] text-slate-400 hover:border-slate-700 hover:text-slate-100'

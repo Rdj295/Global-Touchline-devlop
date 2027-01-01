@@ -1,0 +1,706 @@
+{
+  "esp_gir:Miguel Gutiérrez": {
+    "h": 180,
+    "w": 73,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Complete Wing-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Girona FC",
+        "La Liga",
+        36,
+        2,
+        4,
+        7.06
+      ],
+      [
+        -2,
+        "2023/24",
+        "Girona FC",
+        "La Liga",
+        40,
+        2,
+        9,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Girona FC",
+        "La Liga",
+        38,
+        2,
+        6,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Girona FC",
+        "La Liga",
+        36,
+        3,
+        7,
+        7.32
+      ]
+    ]
+  },
+  "esp_gir:Paulo Gazzaniga": {
+    "h": 195,
+    "w": 90,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "esp_gir:Daley Blind": {
+    "h": 180,
+    "w": 72,
+    "f": "L",
+    "sec": [
+      "LB",
+      "DM"
+    ],
+    "r": "Libero",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "esp_gir:Arnau Martínez": {
+    "h": 181,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Inverted Full-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "esp_mal:Pablo Maffeo": {
+    "h": 172,
+    "w": 70,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "esp_mal:Antonio Raíllo": {
+    "h": 187,
+    "w": 80,
+    "f": "R",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "esp_mal:Johan Mojica": {
+    "h": 185,
+    "w": 75,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "esp_lpa:Jasper Cillessen": {
+    "h": 185,
+    "w": 83,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "esp_lpa:Mika Mármol": {
+    "h": 181,
+    "w": 71,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "esp_lpa:Scott McKenna": {
+    "h": 189,
+    "w": 80,
+    "f": "L",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "esp_leg:Marko Dmitrović": {
+    "h": 194,
+    "w": 92,
+    "f": "L",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "esp_leg:Matija Nastasić": {
+    "h": 188,
+    "w": 83,
+    "f": "L",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "esp_leg:Valentin Rosier": {
+    "h": 175,
+    "w": 72,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "esp_vll:Karl Hein": {
+    "h": 193,
+    "w": 85,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "esp_vll:Javi Sánchez": {
+    "h": 189,
+    "w": 80,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "esp_vll:Eray Cömert": {
+    "h": 183,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "esp_mal:Samú Costa": {
+    "h": 184,
+    "w": 76,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "esp_mal:Sergi Darder": {
+    "h": 180,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "esp_mal:Vedat Muriqi": {
+    "h": 194,
+    "w": 92,
+    "f": "L",
+    "r": "Target Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "RCD Mallorca",
+        "La Liga",
+        17,
+        5,
+        3,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "RCD Mallorca",
+        "La Liga",
+        37,
+        16,
+        4,
+        7.36
+      ],
+      [
+        -2,
+        "2023/24",
+        "RCD Mallorca",
+        "La Liga",
+        33,
+        7,
+        2,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "RCD Mallorca",
+        "La Liga",
+        31,
+        7,
+        2,
+        7.08
+      ]
+    ]
+  },
+  "esp_mal:Dominik Greif": {
+    "h": 197,
+    "w": 88,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "esp_mal:Martin Valjent": {
+    "h": 187,
+    "w": 79,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "esp_gir:Viktor Tsygankov": {
+    "h": 178,
+    "w": 71,
+    "f": "L",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Dynamo Kyiv",
+        "UPL",
+        25,
+        11,
+        4,
+        7.48
+      ],
+      [
+        -3,
+        "2022/23",
+        "Girona FC",
+        "La Liga",
+        19,
+        3,
+        6,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "Girona FC",
+        "La Liga",
+        34,
+        8,
+        7,
+        7.46
+      ],
+      [
+        -1,
+        "2024/25",
+        "Girona FC",
+        "La Liga",
+        32,
+        2,
+        5,
+        7.08
+      ]
+    ]
+  },
+  "esp_gir:Yangel Herrera": {
+    "h": 184,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "esp_gir:Ladislav Krejčí": {
+    "h": 191,
+    "w": 84,
+    "f": "L",
+    "sec": [
+      "DM"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "esp_gir:Iván Martín": {
+    "h": 178,
+    "w": 70,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "esp_gir:Bryan Gil": {
+    "h": 175,
+    "w": 60,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "esp_alm:Sergio Arribas": {
+    "h": 174,
+    "w": 66,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "UD Almería",
+        "La Liga",
+        34,
+        9,
+        4,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "UD Almería",
+        "La Liga 2",
+        40,
+        8,
+        6,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "UD Almería",
+        "La Liga 2",
+        37,
+        10,
+        8,
+        7.38
+      ]
+    ]
+  },
+  "esp_alm:Marc Pubill": {
+    "h": 190,
+    "w": 82,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "esp_alm:Dion Lopy": {
+    "h": 184,
+    "w": 76,
+    "f": "R",
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "esp_alm:Lucas Robertone": {
+    "h": 173,
+    "w": 68,
+    "f": "R",
+    "r": "Mezzala",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "esp_gra:Lucas Boyé": {
+    "h": 183,
+    "w": 80,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Granada CF",
+        "La Liga",
+        31,
+        6,
+        3,
+        6.96
+      ],
+      [
+        -1,
+        "2024/25",
+        "Granada CF",
+        "La Liga 2",
+        33,
+        10,
+        5,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Granada CF",
+        "La Liga 2",
+        34,
+        11,
+        4,
+        7.24
+      ]
+    ]
+  },
+  "esp_gra:Martin Hongla": {
+    "h": 183,
+    "w": 80,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "esp_gra:Reinier": {
+    "h": 185,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ]
+  },
+  "esp_cad:Brian Ocampo": {
+    "h": 173,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "esp_cad:Javier Ontiveros": {
+    "h": 173,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "esp_ovi:Santi Cazorla": {
+    "h": 168,
+    "w": 66,
+    "f": "E",
+    "sec": [
+      "CM"
+    ],
+    "r": "Enganche",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Real Oviedo",
+        "La Liga 2",
+        26,
+        0,
+        4,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Oviedo",
+        "La Liga 2",
+        32,
+        3,
+        5,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Real Oviedo",
+        "La Liga 2",
+        28,
+        2,
+        4,
+        7.28
+      ]
+    ]
+  },
+  "esp_ovi:Santiago Colombatto": {
+    "h": 180,
+    "w": 73,
+    "f": "L",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "esp_ovi:Haissem Hassan": {
+    "h": 178,
+    "w": 69,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "esp_spo:Jonathan Dubasin": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "esp_zar:Francho Serrano": {
+    "h": 177,
+    "w": 71,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "esp_mir:Joaquín Panichelli": {
+    "h": 187,
+    "w": 81,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "esp_mir:Jon Gorrotxategi": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "esp_gir:Arnaut Danjuma": {
+    "h": 174,
+    "w": 69,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "RW",
+      "AM"
+    ]
+  },
+  "esp_lpa:Dário Essugo": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "esp_lpa:Kirian Rodríguez": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "esp_lpa:Alberto Moleiro": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  }
+}

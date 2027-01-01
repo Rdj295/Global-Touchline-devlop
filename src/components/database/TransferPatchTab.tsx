@@ -34,6 +34,7 @@ import type {
 } from '../../types/database';
 import type { CareerState, Language, Position } from '../../types/game';
 import { useMedia } from '../../context/MediaContext';
+import { JsonPatchPanel } from './JsonPatchPanel';
 
 interface TransferPatchTabProps {
   lang: Language;
@@ -193,6 +194,7 @@ export const TransferPatchTab: React.FC<TransferPatchTabProps> = ({
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null);
   const [history, setHistory] = useState<string[]>([]);
+  const [patchMode, setPatchMode] = useState<'QUICK' | 'JSON'>('QUICK');
 
   const handleAddSingle = () => {
     setNotice(null);
@@ -334,6 +336,40 @@ export const TransferPatchTab: React.FC<TransferPatchTabProps> = ({
 
   return (
     <div className="space-y-4">
+      {/* Mode Toggle */}
+      <div className="grid grid-cols-2 gap-1 rounded-lg border border-slate-800 bg-[#070D1A] p-1">
+        <button
+          type="button"
+          onClick={() => setPatchMode('QUICK')}
+          className={`min-h-[40px] rounded-md px-3 text-xs font-bold transition ${
+            patchMode === 'QUICK'
+              ? 'bg-[#0E172A] text-white border border-slate-700'
+              : 'text-slate-400 hover:text-slate-200 border border-transparent'
+          }`}
+        >
+          {lang === 'id' ? 'Transfer Cepat / CSV' : 'Quick Transfer / CSV'}
+        </button>
+        <button
+          type="button"
+          onClick={() => setPatchMode('JSON')}
+          className={`min-h-[40px] rounded-md px-3 text-xs font-bold transition ${
+            patchMode === 'JSON'
+              ? 'bg-[#0E172A] text-[#7DD3FC] border border-[#38BDF8]/40'
+              : 'text-slate-400 hover:text-slate-200 border border-transparent'
+          }`}
+        >
+          {lang === 'id' ? 'JSON Patch Lengkap' : 'Full JSON Patch'}
+        </button>
+      </div>
+
+      {patchMode === 'JSON' ? (
+        <JsonPatchPanel
+          lang={lang}
+          activePack={activePack}
+          onPackSaved={onPackSaved}
+        />
+      ) : (
+        <>
       {/* Stamp banner */}
       <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-slate-800 bg-[#0E172A] px-3.5 py-2.5">
         <div className="flex items-center gap-2.5 text-xs">
@@ -703,6 +739,8 @@ export const TransferPatchTab: React.FC<TransferPatchTabProps> = ({
             ))}
           </ul>
         </div>
+      )}
+        </>
       )}
     </div>
   );

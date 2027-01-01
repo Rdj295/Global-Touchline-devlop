@@ -1,0 +1,1418 @@
+[
+  {
+    "clubId": "qat_sad",
+    "clubName": "Al-Sadd SC",
+    "leagueId": "QAT_1",
+    "nationId": "QAT",
+    "players": [
+      [
+        "Meshaal Barsham",
+        "GK",
+        28,
+        "Qatar",
+        73,
+        76,
+        3.2,
+        22
+      ],
+      [
+        "Pedro Miguel",
+        "RB",
+        36,
+        "Qatar",
+        70,
+        70,
+        0.6,
+        2
+      ],
+      [
+        "Boualem Khoukhi",
+        "CB",
+        36,
+        "Qatar",
+        70,
+        70,
+        0.5,
+        16
+      ],
+      [
+        "Tarek Salman",
+        "CB",
+        29,
+        "Qatar",
+        71,
+        73,
+        2,
+        5
+      ],
+      [
+        "Paulo Otávio",
+        "LB",
+        32,
+        "Brazil",
+        73,
+        73,
+        2.8,
+        6
+      ],
+      [
+        "Guilherme Torres",
+        "DM",
+        35,
+        "Brazil",
+        73,
+        73,
+        1.5,
+        19
+      ],
+      [
+        "Mohamed Camara",
+        "DM",
+        26,
+        "Mali",
+        76,
+        80,
+        9.5,
+        4
+      ],
+      [
+        "Claudinho",
+        "AM",
+        29,
+        "Brazil",
+        78,
+        79,
+        12,
+        33
+      ],
+      [
+        "Akram Afif",
+        "LW",
+        30,
+        "Qatar",
+        78,
+        78,
+        8.5,
+        10
+      ],
+      [
+        "Giovani",
+        "RW",
+        22,
+        "Brazil",
+        73,
+        82,
+        7.5,
+        17
+      ],
+      [
+        "Rafa Mújica",
+        "ST",
+        28,
+        "Spain",
+        74,
+        76,
+        5.5,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "qat_duh",
+    "clubName": "Al-Duhail SC",
+    "leagueId": "QAT_1",
+    "nationId": "QAT",
+    "players": [
+      [
+        "Salah Zakaria",
+        "GK",
+        27,
+        "Qatar",
+        69,
+        73,
+        1.2,
+        21
+      ],
+      [
+        "Ibrahima Bamba",
+        "CB",
+        24,
+        "Italy",
+        73,
+        80,
+        6,
+        4
+      ],
+      [
+        "Lucas Veríssimo",
+        "CB",
+        31,
+        "Brazil",
+        75,
+        75,
+        4.5,
+        3
+      ],
+      [
+        "Sultan Al-Brake",
+        "LB",
+        30,
+        "Qatar",
+        68,
+        69,
+        0.85,
+        18
+      ],
+      [
+        "Homam Ahmed",
+        "RB",
+        27,
+        "Qatar",
+        69,
+        72,
+        1.3,
+        5
+      ],
+      [
+        "Benjamin Bourigeaud",
+        "CM",
+        32,
+        "France",
+        76,
+        76,
+        6.5,
+        14
+      ],
+      [
+        "Luis Alberto",
+        "AM",
+        34,
+        "Spain",
+        78,
+        78,
+        6,
+        10
+      ],
+      [
+        "Karim Boudiaf",
+        "DM",
+        36,
+        "Qatar",
+        69,
+        69,
+        0.45,
+        12
+      ],
+      [
+        "Edmílson Junior",
+        "RW",
+        32,
+        "Belgium",
+        73,
+        73,
+        2.5,
+        11
+      ],
+      [
+        "Almoez Ali",
+        "ST",
+        30,
+        "Qatar",
+        73,
+        73,
+        3.2,
+        19
+      ],
+      [
+        "Michael Olunga",
+        "ST",
+        32,
+        "Kenya",
+        76,
+        76,
+        5,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "qat_ray",
+    "clubName": "Al-Rayyan SC",
+    "leagueId": "QAT_1",
+    "nationId": "QAT",
+    "players": [
+      [
+        "Paulo Victor",
+        "GK",
+        39,
+        "Brazil",
+        69,
+        69,
+        0.35,
+        1
+      ],
+      [
+        "Murad Naji",
+        "RB",
+        35,
+        "Qatar",
+        66,
+        66,
+        0.35,
+        2
+      ],
+      [
+        "David García",
+        "CB",
+        32,
+        "Spain",
+        75,
+        75,
+        4.5,
+        5
+      ],
+      [
+        "André Amaro",
+        "CB",
+        24,
+        "Portugal",
+        71,
+        78,
+        3.8,
+        13
+      ],
+      [
+        "Hazem Shehata",
+        "LB",
+        28,
+        "Qatar",
+        67,
+        70,
+        0.8,
+        22
+      ],
+      [
+        "Julien De Sart",
+        "DM",
+        32,
+        "Belgium",
+        73,
+        73,
+        2.8,
+        20
+      ],
+      [
+        "Thiago Mendes",
+        "CM",
+        34,
+        "Brazil",
+        72,
+        72,
+        1.4,
+        23
+      ],
+      [
+        "Trézéguet",
+        "LW",
+        32,
+        "Egypt",
+        74,
+        74,
+        3.5,
+        7
+      ],
+      [
+        "Róger Guedes",
+        "RW",
+        30,
+        "Brazil",
+        77,
+        77,
+        8.5,
+        96
+      ],
+      [
+        "Gabriel Pereira",
+        "AM",
+        25,
+        "Brazil",
+        74,
+        79,
+        6,
+        10
+      ],
+      [
+        "Adam Bareiro",
+        "ST",
+        30,
+        "Paraguay",
+        72,
+        73,
+        2.8,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "qat_gha",
+    "clubName": "Al-Gharafa SC",
+    "leagueId": "QAT_1",
+    "nationId": "QAT",
+    "players": [
+      [
+        "Sergio Rico",
+        "GK",
+        33,
+        "Spain",
+        72,
+        72,
+        1.5,
+        15
+      ],
+      [
+        "Wajdi Kechrida",
+        "RB",
+        31,
+        "Tunisia",
+        69,
+        69,
+        1.2,
+        2
+      ],
+      [
+        "Jang Hyun-soo",
+        "CB",
+        35,
+        "South Korea",
+        71,
+        71,
+        0.7,
+        20
+      ],
+      [
+        "Seydou Sano",
+        "CB",
+        22,
+        "Senegal",
+        69,
+        78,
+        2.8,
+        42
+      ],
+      [
+        "Abdalla Yousif",
+        "LB",
+        24,
+        "Qatar",
+        66,
+        72,
+        0.75,
+        3
+      ],
+      [
+        "Ferjani Sassi",
+        "CM",
+        34,
+        "Tunisia",
+        72,
+        72,
+        1.3,
+        31
+      ],
+      [
+        "Fabricio Díaz",
+        "DM",
+        23,
+        "Uruguay",
+        72,
+        81,
+        5.5,
+        29
+      ],
+      [
+        "Yacine Brahimi",
+        "LW",
+        36,
+        "Algeria",
+        74,
+        74,
+        1.4,
+        8
+      ],
+      [
+        "Florinel Coman",
+        "RW",
+        28,
+        "Romania",
+        74,
+        76,
+        4.8,
+        7
+      ],
+      [
+        "Rodrigo",
+        "AM",
+        35,
+        "Spain",
+        73,
+        73,
+        1.1,
+        19
+      ],
+      [
+        "Ahmed Al-Ganehi",
+        "ST",
+        26,
+        "Qatar",
+        69,
+        74,
+        1.3,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "qat_wak",
+    "clubName": "Al-Wakrah SC",
+    "leagueId": "QAT_1",
+    "nationId": "QAT",
+    "players": [
+      [
+        "Mohammed Al-Bakri",
+        "GK",
+        29,
+        "Qatar",
+        66,
+        68,
+        0.65,
+        1
+      ],
+      [
+        "Lucas Mendes",
+        "CB",
+        36,
+        "Qatar",
+        69,
+        69,
+        0.45,
+        2
+      ],
+      [
+        "Alexander Scholz",
+        "CB",
+        34,
+        "Denmark",
+        72,
+        72,
+        1.2,
+        28
+      ],
+      [
+        "Abdelkarim Hassan",
+        "LB",
+        33,
+        "Qatar",
+        70,
+        70,
+        0.85,
+        3
+      ],
+      [
+        "Nabil Irfan",
+        "RB",
+        22,
+        "Qatar",
+        65,
+        73,
+        0.65,
+        15
+      ],
+      [
+        "Hamdy Fathy",
+        "DM",
+        32,
+        "Egypt",
+        72,
+        72,
+        2,
+        8
+      ],
+      [
+        "Aïssa Laïdouni",
+        "CM",
+        30,
+        "Tunisia",
+        73,
+        73,
+        3.2,
+        20
+      ],
+      [
+        "Gelson Dala",
+        "LW",
+        30,
+        "Angola",
+        72,
+        72,
+        2.5,
+        10
+      ],
+      [
+        "Jacinto Muondo",
+        "RW",
+        30,
+        "Angola",
+        69,
+        70,
+        1.2,
+        7
+      ],
+      [
+        "Farid Boulaya",
+        "AM",
+        33,
+        "Algeria",
+        71,
+        71,
+        1.2,
+        27
+      ],
+      [
+        "Ricardo Gomes",
+        "ST",
+        35,
+        "Cape Verde",
+        70,
+        70,
+        0.7,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "qat_ara",
+    "clubName": "Al-Arabi SC",
+    "leagueId": "QAT_1",
+    "nationId": "QAT",
+    "players": [
+      [
+        "Jassim Al-Hail",
+        "GK",
+        34,
+        "Qatar",
+        66,
+        66,
+        0.35,
+        31
+      ],
+      [
+        "Abdou Diallo",
+        "CB",
+        30,
+        "Senegal",
+        74,
+        75,
+        4.5,
+        22
+      ],
+      [
+        "Simo",
+        "CB",
+        21,
+        "Spain",
+        68,
+        79,
+        2.5,
+        5
+      ],
+      [
+        "Hilal Mohammed",
+        "RB",
+        33,
+        "Qatar",
+        65,
+        65,
+        0.35,
+        2
+      ],
+      [
+        "Yousuf Muftah",
+        "LB",
+        38,
+        "Qatar",
+        63,
+        63,
+        0.15,
+        3
+      ],
+      [
+        "Marco Verratti",
+        "CM",
+        34,
+        "Italy",
+        79,
+        79,
+        6.5,
+        7
+      ],
+      [
+        "Rodri Sánchez",
+        "AM",
+        26,
+        "Spain",
+        73,
+        78,
+        4.8,
+        10
+      ],
+      [
+        "Isaac Lihadji",
+        "RW",
+        24,
+        "France",
+        70,
+        78,
+        3,
+        27
+      ],
+      [
+        "Luiz Ceará",
+        "DM",
+        27,
+        "Brazil",
+        68,
+        72,
+        1.2,
+        6
+      ],
+      [
+        "Youssef Msakni",
+        "LW",
+        36,
+        "Tunisia",
+        72,
+        72,
+        0.75,
+        28
+      ],
+      [
+        "Alaaeddine",
+        "ST",
+        27,
+        "Qatar",
+        67,
+        71,
+        0.9,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "qat_umm",
+    "clubName": "Umm Salal SC",
+    "leagueId": "QAT_1",
+    "nationId": "QAT",
+    "players": [
+      [
+        "Landing Badji",
+        "GK",
+        23,
+        "Senegal",
+        65,
+        73,
+        0.7,
+        1
+      ],
+      [
+        "Marouane Louadni",
+        "CB",
+        32,
+        "Morocco",
+        67,
+        67,
+        0.65,
+        4
+      ],
+      [
+        "Naïm Laidouni",
+        "CB",
+        24,
+        "Algeria",
+        65,
+        72,
+        0.65,
+        5
+      ],
+      [
+        "Ali Afif",
+        "LB",
+        38,
+        "Qatar",
+        63,
+        63,
+        0.15,
+        3
+      ],
+      [
+        "Omar Yahya",
+        "RB",
+        27,
+        "Qatar",
+        64,
+        67,
+        0.45,
+        2
+      ],
+      [
+        "Victor Lekhal",
+        "DM",
+        32,
+        "Algeria",
+        69,
+        69,
+        1.1,
+        8
+      ],
+      [
+        "Kenji Gorré",
+        "LW",
+        32,
+        "Curaçao",
+        68,
+        68,
+        0.9,
+        11
+      ],
+      [
+        "Oussama Tannane",
+        "AM",
+        32,
+        "Morocco",
+        71,
+        71,
+        1.5,
+        10
+      ],
+      [
+        "Antonio Mance",
+        "ST",
+        31,
+        "Croatia",
+        69,
+        69,
+        1.1,
+        9
+      ],
+      [
+        "Edidiong Essien",
+        "CM",
+        25,
+        "Nigeria",
+        66,
+        72,
+        0.85,
+        6
+      ],
+      [
+        "Khaled Al-Zereiqi",
+        "RW",
+        27,
+        "Qatar",
+        64,
+        67,
+        0.45,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "qat_sha",
+    "clubName": "Al-Shamal SC",
+    "leagueId": "QAT_1",
+    "nationId": "QAT",
+    "players": [
+      [
+        "Babacar Seck",
+        "GK",
+        32,
+        "Senegal",
+        65,
+        65,
+        0.4,
+        1
+      ],
+      [
+        "Jeison Murillo",
+        "CB",
+        34,
+        "Colombia",
+        70,
+        70,
+        0.8,
+        22
+      ],
+      [
+        "Matías Nani",
+        "CB",
+        28,
+        "Argentina",
+        66,
+        69,
+        0.65,
+        4
+      ],
+      [
+        "Musaab Khidir",
+        "RB",
+        33,
+        "Qatar",
+        65,
+        65,
+        0.35,
+        2
+      ],
+      [
+        "Mohammed Al-Naimi",
+        "LB",
+        27,
+        "Qatar",
+        64,
+        67,
+        0.45,
+        3
+      ],
+      [
+        "Younès Belhanda",
+        "AM",
+        36,
+        "Morocco",
+        71,
+        71,
+        0.7,
+        10
+      ],
+      [
+        "Omid Ebrahimi",
+        "DM",
+        39,
+        "Iran",
+        67,
+        67,
+        0.25,
+        6
+      ],
+      [
+        "Mohamed Naceur",
+        "CM",
+        27,
+        "Tunisia",
+        65,
+        69,
+        0.6,
+        8
+      ],
+      [
+        "Baghdad Bounedjah",
+        "ST",
+        35,
+        "Algeria",
+        74,
+        74,
+        1.4,
+        11
+      ],
+      [
+        "Fahad Waad",
+        "RW",
+        26,
+        "Qatar",
+        67,
+        72,
+        0.65,
+        7
+      ],
+      [
+        "Mohamed Rafik Omar",
+        "LW",
+        22,
+        "Egypt",
+        65,
+        74,
+        0.75,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "qat_qsc",
+    "clubName": "Qatar SC",
+    "leagueId": "QAT_1",
+    "nationId": "QAT",
+    "players": [
+      [
+        "Motasem Majed",
+        "GK",
+        27,
+        "Qatar",
+        64,
+        68,
+        0.45,
+        1
+      ],
+      [
+        "Presnel Kimpembe",
+        "CB",
+        31,
+        "France",
+        77,
+        77,
+        4,
+        4
+      ],
+      [
+        "Javi Martínez",
+        "CB",
+        38,
+        "Spain",
+        69,
+        69,
+        0.35,
+        8
+      ],
+      [
+        "Nasir Baksh",
+        "RB",
+        27,
+        "Qatar",
+        64,
+        67,
+        0.45,
+        2
+      ],
+      [
+        "Badr Benoun",
+        "CB",
+        33,
+        "Morocco",
+        69,
+        69,
+        0.85,
+        13
+      ],
+      [
+        "Ali Awad",
+        "DM",
+        28,
+        "Qatar",
+        64,
+        67,
+        0.45,
+        6
+      ],
+      [
+        "Carlinhos",
+        "AM",
+        32,
+        "Brazil",
+        69,
+        69,
+        1.1,
+        10
+      ],
+      [
+        "Sebastian Soria",
+        "ST",
+        43,
+        "Qatar",
+        64,
+        64,
+        0.1,
+        23
+      ],
+      [
+        "Ben Malango",
+        "ST",
+        33,
+        "DR Congo",
+        70,
+        70,
+        1.1,
+        9
+      ],
+      [
+        "Percy Tau",
+        "RW",
+        32,
+        "South Africa",
+        72,
+        72,
+        2,
+        11
+      ],
+      [
+        "Ahmed Al-Rawi",
+        "LW",
+        22,
+        "Qatar",
+        66,
+        75,
+        0.9,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "qat_ahl",
+    "clubName": "Al-Ahli SC Doha",
+    "leagueId": "QAT_1",
+    "nationId": "QAT",
+    "players": [
+      [
+        "Marwan Badreldin",
+        "GK",
+        27,
+        "Qatar",
+        65,
+        69,
+        0.55,
+        1
+      ],
+      [
+        "Matej Mitrović",
+        "CB",
+        33,
+        "Croatia",
+        68,
+        68,
+        0.7,
+        4
+      ],
+      [
+        "Robin Tihi",
+        "CB",
+        24,
+        "Finland",
+        67,
+        74,
+        1.1,
+        5
+      ],
+      [
+        "Islam Yassine",
+        "RB",
+        29,
+        "Qatar",
+        64,
+        66,
+        0.45,
+        2
+      ],
+      [
+        "Jassem Mohammed",
+        "LB",
+        27,
+        "Qatar",
+        64,
+        67,
+        0.45,
+        3
+      ],
+      [
+        "Idrissa Doumbia",
+        "DM",
+        28,
+        "Ivory Coast",
+        70,
+        72,
+        1.6,
+        8
+      ],
+      [
+        "Julian Draxler",
+        "AM",
+        33,
+        "Germany",
+        75,
+        75,
+        3.2,
+        7
+      ],
+      [
+        "Erik Expósito",
+        "ST",
+        30,
+        "Spain",
+        71,
+        72,
+        2,
+        9
+      ],
+      [
+        "Sekou Yansané",
+        "RW",
+        23,
+        "France",
+        68,
+        76,
+        1.5,
+        11
+      ],
+      [
+        "Driss Fettouhi",
+        "CM",
+        37,
+        "Morocco",
+        66,
+        66,
+        0.25,
+        10
+      ],
+      [
+        "Omar Sekou",
+        "LW",
+        26,
+        "Mali",
+        65,
+        70,
+        0.65,
+        17
+      ]
+    ]
+  },
+  {
+    "clubId": "qat_sha2",
+    "clubName": "Al-Shahaniya SC",
+    "leagueId": "QAT_1",
+    "nationId": "QAT",
+    "players": [
+      [
+        "Bautista Burke",
+        "GK",
+        25,
+        "Qatar",
+        62,
+        68,
+        0.35,
+        1
+      ],
+      [
+        "Marc Muniesa",
+        "CB",
+        34,
+        "Spain",
+        66,
+        66,
+        0.45,
+        4
+      ],
+      [
+        "Sven van Beek",
+        "CB",
+        32,
+        "Netherlands",
+        67,
+        67,
+        0.75,
+        5
+      ],
+      [
+        "Hussam Kamal",
+        "RB",
+        30,
+        "Qatar",
+        62,
+        63,
+        0.3,
+        2
+      ],
+      [
+        "Saleh Al-Yahri",
+        "LB",
+        28,
+        "Qatar",
+        62,
+        65,
+        0.35,
+        3
+      ],
+      [
+        "Francesco Antonucci",
+        "AM",
+        27,
+        "Belgium",
+        66,
+        71,
+        0.85,
+        10
+      ],
+      [
+        "Alhassan Koroma",
+        "LW",
+        26,
+        "Sierra Leone",
+        66,
+        71,
+        0.8,
+        11
+      ],
+      [
+        "Pelle van Amersfoort",
+        "ST",
+        30,
+        "Netherlands",
+        68,
+        69,
+        1.1,
+        9
+      ],
+      [
+        "Lotfi Madjer",
+        "RW",
+        24,
+        "Algeria",
+        64,
+        72,
+        0.55,
+        7
+      ],
+      [
+        "Mustafa Mashal",
+        "CM",
+        25,
+        "Qatar",
+        63,
+        69,
+        0.45,
+        8
+      ],
+      [
+        "Mohammed Ibrahim",
+        "DM",
+        27,
+        "Qatar",
+        62,
+        65,
+        0.35,
+        6
+      ]
+    ]
+  },
+  {
+    "clubId": "qat_kho",
+    "clubName": "Al-Khor SC",
+    "leagueId": "QAT_1",
+    "nationId": "QAT",
+    "players": [
+      [
+        "Ahmed Kone",
+        "GK",
+        29,
+        "Qatar",
+        62,
+        65,
+        0.3,
+        1
+      ],
+      [
+        "Rúben Semedo",
+        "CB",
+        32,
+        "Portugal",
+        69,
+        69,
+        1,
+        4
+      ],
+      [
+        "Yohan Boli",
+        "ST",
+        33,
+        "Ivory Coast",
+        67,
+        67,
+        0.55,
+        9
+      ],
+      [
+        "Sofiane Hanni",
+        "AM",
+        36,
+        "Algeria",
+        67,
+        67,
+        0.35,
+        10
+      ],
+      [
+        "Ayman Hussein",
+        "ST",
+        30,
+        "Iraq",
+        70,
+        71,
+        1.5,
+        18
+      ],
+      [
+        "Adil Rhaili",
+        "CB",
+        35,
+        "Morocco",
+        63,
+        63,
+        0.2,
+        5
+      ],
+      [
+        "Khalid Radwan",
+        "RB",
+        28,
+        "Qatar",
+        62,
+        64,
+        0.3,
+        2
+      ],
+      [
+        "Nayef Mubarak",
+        "LB",
+        27,
+        "Qatar",
+        62,
+        65,
+        0.3,
+        3
+      ],
+      [
+        "Saifeldeen Hassan",
+        "CM",
+        27,
+        "Qatar",
+        62,
+        65,
+        0.35,
+        8
+      ],
+      [
+        "Abdullah Al-Muraisi",
+        "DM",
+        28,
+        "Qatar",
+        62,
+        64,
+        0.3,
+        6
+      ],
+      [
+        "Abdulrahman Al-Harazi",
+        "RW",
+        32,
+        "Qatar",
+        63,
+        63,
+        0.35,
+        7
+      ]
+    ]
+  }
+]

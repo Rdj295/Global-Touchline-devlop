@@ -1,0 +1,9285 @@
+{
+  "eng_mci:Ederson": {
+    "h": 188,
+    "w": 86,
+    "f": "L",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester City",
+        "Premier League",
+        49,
+        0,
+        0,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester City",
+        "Premier League",
+        48,
+        0,
+        1,
+        7.21
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        43,
+        0,
+        0,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        40,
+        0,
+        4,
+        7.1
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        38,
+        0,
+        2,
+        7.06
+      ]
+    ]
+  },
+  "eng_mci:Stefan Ortega": {
+    "h": 185,
+    "w": 88,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Arminia Bielefeld",
+        "Bundesliga",
+        35,
+        0,
+        0,
+        7.05
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester City",
+        "Premier League",
+        14,
+        0,
+        0,
+        7.02
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        20,
+        0,
+        0,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        22,
+        0,
+        0,
+        6.96
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        16,
+        0,
+        0,
+        6.98
+      ]
+    ]
+  },
+  "eng_mci:Rúben Dias": {
+    "h": 187,
+    "w": 82,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester City",
+        "Premier League",
+        40,
+        2,
+        5,
+        7.28
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester City",
+        "Premier League",
+        43,
+        1,
+        0,
+        7.31
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        45,
+        0,
+        0,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        38,
+        1,
+        1,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        44,
+        2,
+        1,
+        7.24
+      ]
+    ]
+  },
+  "eng_mci:Joško Gvardiol": {
+    "h": 185,
+    "w": 80,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Wide Centre-Back",
+    "sr": [
+      "Ball-Playing Defender",
+      "Inverted Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "RB Leipzig",
+        "Bundesliga",
+        46,
+        2,
+        3,
+        7.15
+      ],
+      [
+        -3,
+        "2022/23",
+        "RB Leipzig",
+        "Bundesliga",
+        41,
+        3,
+        0,
+        7.19
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        42,
+        5,
+        2,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        48,
+        6,
+        3,
+        7.3
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        46,
+        4,
+        4,
+        7.28
+      ]
+    ]
+  },
+  "eng_mci:John Stones": {
+    "h": 188,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "DM",
+      "RB"
+    ],
+    "r": "Libero",
+    "sr": [
+      "Ball-Playing Defender",
+      "Half-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester City",
+        "Premier League",
+        27,
+        2,
+        0,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester City",
+        "Premier League",
+        34,
+        3,
+        3,
+        7.42
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        28,
+        1,
+        2,
+        7.15
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        22,
+        3,
+        1,
+        7.05
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        30,
+        2,
+        2,
+        7.12
+      ]
+    ]
+  },
+  "eng_mci:Nathan Aké": {
+    "h": 180,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Wide Centre-Back",
+    "sr": [
+      "Central Defender",
+      "Inverted Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester City",
+        "Premier League",
+        27,
+        3,
+        0,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester City",
+        "Premier League",
+        41,
+        3,
+        0,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        44,
+        3,
+        2,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        26,
+        0,
+        1,
+        6.98
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        31,
+        1,
+        1,
+        7.08
+      ]
+    ]
+  },
+  "eng_mci:Rico Lewis": {
+    "h": 169,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "DM",
+      "CM",
+      "LB"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Inverted Full-Back",
+      "Central Midfielder"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Manchester City",
+        "Premier League",
+        23,
+        1,
+        0,
+        7
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        27,
+        2,
+        4,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        40,
+        2,
+        5,
+        7.06
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        39,
+        3,
+        6,
+        7.18
+      ]
+    ]
+  },
+  "eng_mci:Rodri": {
+    "h": 191,
+    "w": 82,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man",
+      "Regista",
+      "Half-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester City",
+        "Premier League",
+        46,
+        7,
+        2,
+        7.45
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester City",
+        "Premier League",
+        56,
+        4,
+        7,
+        7.56
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        50,
+        9,
+        14,
+        7.82
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        10,
+        0,
+        0,
+        7.2
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        44,
+        5,
+        9,
+        7.64
+      ]
+    ]
+  },
+  "eng_mci:Enzo Fernández": {
+    "h": 178,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "River Plate",
+        "Liga Profesional",
+        28,
+        10,
+        7,
+        7.44
+      ],
+      [
+        -3,
+        "2022/23",
+        "SL Benfica / Chelsea",
+        "Premier League",
+        51,
+        4,
+        9,
+        7.25
+      ],
+      [
+        -2,
+        "2023/24",
+        "Chelsea",
+        "Premier League",
+        40,
+        7,
+        3,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Chelsea",
+        "Premier League",
+        44,
+        8,
+        12,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Chelsea",
+        "Premier League",
+        43,
+        6,
+        11,
+        7.38
+      ]
+    ]
+  },
+  "eng_mci:Bernardo Silva": {
+    "h": 173,
+    "w": 64,
+    "f": "L",
+    "sec": [
+      "RW",
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Advanced Playmaker",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester City",
+        "Premier League",
+        50,
+        13,
+        7,
+        7.42
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester City",
+        "Premier League",
+        55,
+        7,
+        8,
+        7.34
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        49,
+        11,
+        10,
+        7.46
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        46,
+        5,
+        7,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        44,
+        7,
+        9,
+        7.26
+      ]
+    ]
+  },
+  "eng_mci:Phil Foden": {
+    "h": 171,
+    "w": 69,
+    "f": "L",
+    "sec": [
+      "RW",
+      "LW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inside Forward",
+      "Inverted Winger",
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester City",
+        "Premier League",
+        45,
+        14,
+        11,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester City",
+        "Premier League",
+        48,
+        15,
+        8,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        53,
+        27,
+        12,
+        7.71
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        44,
+        11,
+        7,
+        7.14
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        46,
+        16,
+        10,
+        7.42
+      ]
+    ]
+  },
+  "eng_mci:Jérémy Doku": {
+    "h": 173,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inverted Winger",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Stade Rennais",
+        "Ligue 1",
+        18,
+        2,
+        2,
+        6.88
+      ],
+      [
+        -3,
+        "2022/23",
+        "Stade Rennais",
+        "Ligue 1",
+        35,
+        7,
+        4,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        43,
+        6,
+        10,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        38,
+        7,
+        9,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        41,
+        8,
+        11,
+        7.3
+      ]
+    ]
+  },
+  "eng_mci:Erling Haaland": {
+    "h": 194,
+    "w": 88,
+    "f": "L",
+    "r": "Complete Forward",
+    "sr": [
+      "Advanced Forward",
+      "Poacher",
+      "Target Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Borussia Dortmund",
+        "Bundesliga",
+        30,
+        29,
+        8,
+        7.74
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester City",
+        "Premier League",
+        53,
+        52,
+        9,
+        7.89
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        45,
+        38,
+        6,
+        7.62
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        46,
+        33,
+        5,
+        7.5
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        48,
+        39,
+        7,
+        7.68
+      ]
+    ]
+  },
+  "eng_ars:David Raya": {
+    "h": 183,
+    "w": 80,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Brentford",
+        "Premier League",
+        25,
+        0,
+        0,
+        7.04
+      ],
+      [
+        -3,
+        "2022/23",
+        "Brentford",
+        "Premier League",
+        39,
+        0,
+        0,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Arsenal",
+        "Premier League",
+        41,
+        0,
+        0,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Arsenal",
+        "Premier League",
+        52,
+        0,
+        0,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        49,
+        0,
+        0,
+        7.26
+      ]
+    ]
+  },
+  "eng_ars:William Saliba": {
+    "h": 192,
+    "w": 92,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Olympique Marseille",
+        "Ligue 1",
+        52,
+        0,
+        0,
+        7.3
+      ],
+      [
+        -3,
+        "2022/23",
+        "Arsenal",
+        "Premier League",
+        33,
+        3,
+        1,
+        7.34
+      ],
+      [
+        -2,
+        "2023/24",
+        "Arsenal",
+        "Premier League",
+        50,
+        2,
+        1,
+        7.45
+      ],
+      [
+        -1,
+        "2024/25",
+        "Arsenal",
+        "Premier League",
+        48,
+        2,
+        0,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        47,
+        3,
+        1,
+        7.48
+      ]
+    ]
+  },
+  "eng_ars:Gabriel Magalhães": {
+    "h": 190,
+    "w": 87,
+    "f": "L",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender",
+      "No-Nonsense Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Arsenal",
+        "Premier League",
+        38,
+        5,
+        0,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Arsenal",
+        "Premier League",
+        48,
+        3,
+        0,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Arsenal",
+        "Premier League",
+        50,
+        4,
+        1,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Arsenal",
+        "Premier League",
+        44,
+        5,
+        2,
+        7.4
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        46,
+        6,
+        1,
+        7.44
+      ]
+    ]
+  },
+  "eng_ars:Ben White": {
+    "h": 186,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Inverted Full-Back",
+      "Wing-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Arsenal",
+        "Premier League",
+        37,
+        0,
+        0,
+        7.08
+      ],
+      [
+        -3,
+        "2022/23",
+        "Arsenal",
+        "Premier League",
+        46,
+        2,
+        5,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Arsenal",
+        "Premier League",
+        51,
+        4,
+        5,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Arsenal",
+        "Premier League",
+        28,
+        0,
+        3,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        36,
+        1,
+        5,
+        7.2
+      ]
+    ]
+  },
+  "eng_ars:Jurriën Timber": {
+    "h": 179,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "LB",
+      "CB"
+    ],
+    "r": "Inverted Full-Back",
+    "sr": [
+      "Full-Back",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Ajax",
+        "Eredivisie",
+        43,
+        3,
+        2,
+        7.3
+      ],
+      [
+        -3,
+        "2022/23",
+        "Ajax",
+        "Eredivisie",
+        47,
+        2,
+        2,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "Arsenal",
+        "Premier League",
+        3,
+        0,
+        0,
+        6.9
+      ],
+      [
+        -1,
+        "2024/25",
+        "Arsenal",
+        "Premier League",
+        44,
+        2,
+        4,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        42,
+        3,
+        5,
+        7.32
+      ]
+    ]
+  },
+  "eng_ars:Martín Zubimendi": {
+    "h": 181,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista",
+      "Anchor Man"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Sociedad",
+        "La Liga",
+        47,
+        3,
+        2,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Sociedad",
+        "La Liga",
+        44,
+        1,
+        4,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Sociedad",
+        "La Liga",
+        45,
+        4,
+        1,
+        7.3
+      ],
+      [
+        -1,
+        "2024/25",
+        "Real Sociedad",
+        "La Liga",
+        46,
+        2,
+        3,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        45,
+        3,
+        6,
+        7.38
+      ]
+    ]
+  },
+  "eng_ars:Bruno Guimarães": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Olympique Lyonnais / Newcastle",
+        "Premier League",
+        42,
+        5,
+        6,
+        7.28
+      ],
+      [
+        -3,
+        "2022/23",
+        "Newcastle United",
+        "Premier League",
+        40,
+        5,
+        5,
+        7.38
+      ],
+      [
+        -2,
+        "2023/24",
+        "Newcastle United",
+        "Premier League",
+        50,
+        7,
+        10,
+        7.46
+      ],
+      [
+        -1,
+        "2024/25",
+        "Newcastle United",
+        "Premier League",
+        44,
+        5,
+        8,
+        7.4
+      ],
+      [
+        0,
+        "2025/26",
+        "Newcastle United",
+        "Premier League",
+        42,
+        6,
+        9,
+        7.42
+      ]
+    ]
+  },
+  "eng_ars:Declan Rice": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "DM",
+      "CB"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder",
+      "Anchor Man"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "West Ham United",
+        "Premier League",
+        50,
+        5,
+        4,
+        7.36
+      ],
+      [
+        -3,
+        "2022/23",
+        "West Ham United",
+        "Premier League",
+        50,
+        5,
+        4,
+        7.42
+      ],
+      [
+        -2,
+        "2023/24",
+        "Arsenal",
+        "Premier League",
+        51,
+        7,
+        10,
+        7.56
+      ],
+      [
+        -1,
+        "2024/25",
+        "Arsenal",
+        "Premier League",
+        48,
+        8,
+        9,
+        7.52
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        49,
+        7,
+        10,
+        7.58
+      ]
+    ]
+  },
+  "eng_ars:Martin Ødegaard": {
+    "h": 178,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "CM",
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala",
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Arsenal",
+        "Premier League",
+        40,
+        7,
+        5,
+        7.28
+      ],
+      [
+        -3,
+        "2022/23",
+        "Arsenal",
+        "Premier League",
+        45,
+        15,
+        8,
+        7.54
+      ],
+      [
+        -2,
+        "2023/24",
+        "Arsenal",
+        "Premier League",
+        48,
+        11,
+        11,
+        7.64
+      ],
+      [
+        -1,
+        "2024/25",
+        "Arsenal",
+        "Premier League",
+        40,
+        6,
+        12,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        46,
+        10,
+        14,
+        7.56
+      ]
+    ]
+  },
+  "eng_ars:Bukayo Saka": {
+    "h": 178,
+    "w": 72,
+    "f": "L",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Arsenal",
+        "Premier League",
+        43,
+        12,
+        7,
+        7.36
+      ],
+      [
+        -3,
+        "2022/23",
+        "Arsenal",
+        "Premier League",
+        48,
+        15,
+        11,
+        7.48
+      ],
+      [
+        -2,
+        "2023/24",
+        "Arsenal",
+        "Premier League",
+        47,
+        20,
+        14,
+        7.66
+      ],
+      [
+        -1,
+        "2024/25",
+        "Arsenal",
+        "Premier League",
+        37,
+        12,
+        14,
+        7.62
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        48,
+        18,
+        15,
+        7.68
+      ]
+    ]
+  },
+  "eng_ars:Viktor Gyökeres": {
+    "h": 187,
+    "w": 90,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Advanced Forward",
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Coventry City",
+        "Championship",
+        47,
+        18,
+        5,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Coventry City",
+        "Championship",
+        50,
+        22,
+        12,
+        7.42
+      ],
+      [
+        -2,
+        "2023/24",
+        "Sporting CP",
+        "Primeira Liga",
+        50,
+        43,
+        15,
+        7.82
+      ],
+      [
+        -1,
+        "2024/25",
+        "Sporting CP",
+        "Primeira Liga",
+        52,
+        54,
+        13,
+        7.95
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        46,
+        29,
+        9,
+        7.56
+      ]
+    ]
+  },
+  "eng_ars:Kai Havertz": {
+    "h": 193,
+    "w": 83,
+    "f": "L",
+    "sec": [
+      "AM",
+      "CM"
+    ],
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "False Nine",
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Chelsea",
+        "Premier League",
+        47,
+        14,
+        6,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Chelsea",
+        "Premier League",
+        47,
+        9,
+        1,
+        6.88
+      ],
+      [
+        -2,
+        "2023/24",
+        "Arsenal",
+        "Premier League",
+        51,
+        14,
+        7,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "Arsenal",
+        "Premier League",
+        36,
+        15,
+        5,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        38,
+        12,
+        6,
+        7.18
+      ]
+    ]
+  },
+  "eng_liv:Alisson Becker": {
+    "h": 193,
+    "w": 91,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool",
+        "Premier League",
+        54,
+        0,
+        1,
+        7.36
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool",
+        "Premier League",
+        47,
+        0,
+        1,
+        7.34
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        32,
+        0,
+        0,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        35,
+        0,
+        0,
+        7.32
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        38,
+        0,
+        1,
+        7.3
+      ]
+    ]
+  },
+  "eng_liv:Virgil van Dijk": {
+    "h": 195,
+    "w": 92,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool",
+        "Premier League",
+        51,
+        3,
+        5,
+        7.46
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool",
+        "Premier League",
+        41,
+        3,
+        1,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        48,
+        4,
+        2,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        49,
+        4,
+        1,
+        7.52
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        46,
+        5,
+        2,
+        7.48
+      ]
+    ]
+  },
+  "eng_liv:Ibrahima Konaté": {
+    "h": 194,
+    "w": 95,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool",
+        "Premier League",
+        29,
+        3,
+        1,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool",
+        "Premier League",
+        24,
+        0,
+        0,
+        7.06
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        37,
+        0,
+        1,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        42,
+        2,
+        2,
+        7.3
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        40,
+        2,
+        1,
+        7.26
+      ]
+    ]
+  },
+  "eng_liv:Milos Kerkez": {
+    "h": 180,
+    "w": 71,
+    "f": "L",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "AZ Alkmaar",
+        "Eredivisie",
+        52,
+        5,
+        7,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "AFC Bournemouth",
+        "Premier League",
+        33,
+        0,
+        1,
+        6.94
+      ],
+      [
+        -1,
+        "2024/25",
+        "AFC Bournemouth",
+        "Premier League",
+        40,
+        2,
+        6,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        41,
+        2,
+        7,
+        7.28
+      ]
+    ]
+  },
+  "eng_liv:Ryan Gravenberch": {
+    "h": 190,
+    "w": 83,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Ajax",
+        "Eredivisie",
+        42,
+        3,
+        6,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayern Munich",
+        "Bundesliga",
+        33,
+        1,
+        1,
+        6.72
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        38,
+        4,
+        2,
+        6.98
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        46,
+        0,
+        4,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        45,
+        2,
+        5,
+        7.38
+      ]
+    ]
+  },
+  "eng_liv:Alexis Mac Allister": {
+    "h": 176,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Box-to-Box Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Brighton",
+        "Premier League",
+        36,
+        5,
+        4,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Brighton",
+        "Premier League",
+        40,
+        12,
+        3,
+        7.36
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        46,
+        7,
+        7,
+        7.4
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        47,
+        7,
+        6,
+        7.44
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        45,
+        6,
+        8,
+        7.42
+      ]
+    ]
+  },
+  "eng_liv:Dominik Szoboszlai": {
+    "h": 186,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM",
+      "RW"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Advanced Playmaker",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "RB Leipzig",
+        "Bundesliga",
+        45,
+        10,
+        9,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "RB Leipzig",
+        "Bundesliga",
+        46,
+        10,
+        13,
+        7.34
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        45,
+        7,
+        4,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        46,
+        8,
+        9,
+        7.3
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        44,
+        9,
+        10,
+        7.34
+      ]
+    ]
+  },
+  "eng_liv:Florian Wirtz": {
+    "h": 177,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "LW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista",
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        31,
+        10,
+        14,
+        7.5
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        25,
+        4,
+        8,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        49,
+        18,
+        20,
+        7.86
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        45,
+        16,
+        15,
+        7.72
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        47,
+        15,
+        18,
+        7.74
+      ]
+    ]
+  },
+  "eng_liv:Bradley Barcola": {
+    "h": 182,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Olympique Lyonnais",
+        "Ligue 1",
+        31,
+        7,
+        10,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        39,
+        5,
+        9,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        54,
+        21,
+        17,
+        7.58
+      ],
+      [
+        0,
+        "2025/26",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        46,
+        16,
+        13,
+        7.46
+      ]
+    ]
+  },
+  "eng_liv:Cody Gakpo": {
+    "h": 193,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "ST",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Wide Target Forward",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "PSV Eindhoven",
+        "Eredivisie",
+        47,
+        21,
+        15,
+        7.64
+      ],
+      [
+        -3,
+        "2022/23",
+        "PSV Eindhoven / Liverpool",
+        "Premier League",
+        50,
+        20,
+        20,
+        7.52
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        53,
+        16,
+        6,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        46,
+        18,
+        7,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        44,
+        15,
+        8,
+        7.3
+      ]
+    ]
+  },
+  "eng_liv:Mohamed Salah": {
+    "h": 175,
+    "w": 71,
+    "f": "L",
+    "sec": [
+      "ST",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger",
+      "Raumdeuter"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool",
+        "Premier League",
+        51,
+        31,
+        16,
+        7.68
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool",
+        "Premier League",
+        51,
+        30,
+        16,
+        7.54
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        44,
+        25,
+        14,
+        7.46
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        52,
+        34,
+        23,
+        7.92
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        46,
+        26,
+        16,
+        7.62
+      ]
+    ]
+  },
+  "eng_liv:Alexander Isak": {
+    "h": 192,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Complete Forward",
+    "sr": [
+      "Advanced Forward",
+      "Deep-Lying Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Sociedad",
+        "La Liga",
+        41,
+        10,
+        3,
+        6.96
+      ],
+      [
+        -3,
+        "2022/23",
+        "Newcastle United",
+        "Premier League",
+        27,
+        10,
+        3,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Newcastle United",
+        "Premier League",
+        40,
+        25,
+        2,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Newcastle United",
+        "Premier League",
+        42,
+        27,
+        6,
+        7.58
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        45,
+        28,
+        7,
+        7.6
+      ]
+    ]
+  },
+  "eng_che:Emiliano Martínez": {
+    "h": 195,
+    "w": 88,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Aston Villa",
+        "Premier League",
+        37,
+        0,
+        0,
+        7.08
+      ],
+      [
+        -3,
+        "2022/23",
+        "Aston Villa",
+        "Premier League",
+        37,
+        0,
+        0,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Aston Villa",
+        "Premier League",
+        47,
+        0,
+        0,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "Aston Villa",
+        "Premier League",
+        50,
+        0,
+        0,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Aston Villa",
+        "Premier League",
+        42,
+        0,
+        0,
+        7.24
+      ]
+    ]
+  },
+  "eng_che:Levi Colwill": {
+    "h": 187,
+    "w": 80,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Brighton",
+        "Premier League",
+        22,
+        0,
+        2,
+        7.1
+      ],
+      [
+        -2,
+        "2023/24",
+        "Chelsea",
+        "Premier League",
+        32,
+        1,
+        1,
+        7.02
+      ],
+      [
+        -1,
+        "2024/25",
+        "Chelsea",
+        "Premier League",
+        39,
+        2,
+        1,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "Chelsea",
+        "Premier League",
+        43,
+        2,
+        2,
+        7.24
+      ]
+    ]
+  },
+  "eng_che:Reece James": {
+    "h": 180,
+    "w": 86,
+    "f": "R",
+    "sec": [
+      "CB",
+      "DM"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Inverted Full-Back",
+      "Wing-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Chelsea",
+        "Premier League",
+        39,
+        6,
+        10,
+        7.46
+      ],
+      [
+        -3,
+        "2022/23",
+        "Chelsea",
+        "Premier League",
+        24,
+        2,
+        2,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Chelsea",
+        "Premier League",
+        11,
+        0,
+        2,
+        6.96
+      ],
+      [
+        -1,
+        "2024/25",
+        "Chelsea",
+        "Premier League",
+        26,
+        2,
+        2,
+        7.1
+      ],
+      [
+        0,
+        "2025/26",
+        "Chelsea",
+        "Premier League",
+        34,
+        3,
+        6,
+        7.22
+      ]
+    ]
+  },
+  "eng_che:Marc Cucurella": {
+    "h": 173,
+    "w": 66,
+    "f": "L",
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Full-Back",
+      "Wing-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Brighton",
+        "Premier League",
+        38,
+        1,
+        2,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "Chelsea",
+        "Premier League",
+        33,
+        0,
+        2,
+        6.84
+      ],
+      [
+        -2,
+        "2023/24",
+        "Chelsea",
+        "Premier League",
+        26,
+        1,
+        2,
+        7.04
+      ],
+      [
+        -1,
+        "2024/25",
+        "Chelsea",
+        "Premier League",
+        47,
+        5,
+        4,
+        7.34
+      ],
+      [
+        0,
+        "2025/26",
+        "Chelsea",
+        "Premier League",
+        44,
+        3,
+        5,
+        7.28
+      ]
+    ]
+  },
+  "eng_che:Moisés Caicedo": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "CM",
+      "RB"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man",
+      "Box-to-Box Midfielder"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Brighton",
+        "Premier League",
+        43,
+        1,
+        1,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Chelsea",
+        "Premier League",
+        48,
+        1,
+        4,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Chelsea",
+        "Premier League",
+        49,
+        2,
+        4,
+        7.46
+      ],
+      [
+        0,
+        "2025/26",
+        "Chelsea",
+        "Premier League",
+        46,
+        3,
+        5,
+        7.48
+      ]
+    ]
+  },
+  "eng_che:Cole Palmer": {
+    "h": 185,
+    "w": 76,
+    "f": "L",
+    "sec": [
+      "RW",
+      "CM"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Advanced Playmaker",
+      "Inside Forward",
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Manchester City",
+        "Premier League",
+        25,
+        1,
+        1,
+        6.82
+      ],
+      [
+        -2,
+        "2023/24",
+        "Chelsea",
+        "Premier League",
+        45,
+        25,
+        15,
+        7.68
+      ],
+      [
+        -1,
+        "2024/25",
+        "Chelsea",
+        "Premier League",
+        46,
+        16,
+        12,
+        7.56
+      ],
+      [
+        0,
+        "2025/26",
+        "Chelsea",
+        "Premier League",
+        47,
+        22,
+        14,
+        7.66
+      ]
+    ]
+  },
+  "eng_che:Morgan Rogers": {
+    "h": 188,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "LW",
+      "CM",
+      "ST"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Middlesbrough / Aston Villa",
+        "Premier League",
+        49,
+        10,
+        10,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Aston Villa",
+        "Premier League",
+        52,
+        14,
+        15,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "Aston Villa",
+        "Premier League",
+        47,
+        13,
+        12,
+        7.44
+      ]
+    ]
+  },
+  "eng_che:Pedro Neto": {
+    "h": 173,
+    "w": 62,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Wolves",
+        "Premier League",
+        19,
+        0,
+        1,
+        6.76
+      ],
+      [
+        -2,
+        "2023/24",
+        "Wolves",
+        "Premier League",
+        24,
+        3,
+        11,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Chelsea",
+        "Premier League",
+        45,
+        8,
+        9,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Chelsea",
+        "Premier League",
+        42,
+        9,
+        11,
+        7.28
+      ]
+    ]
+  },
+  "eng_che:Estêvão": {
+    "h": 176,
+    "w": 62,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Palmeiras",
+        "Brasileirão",
+        45,
+        15,
+        10,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "Palmeiras",
+        "Brasileirão",
+        32,
+        12,
+        6,
+        7.4
+      ],
+      [
+        0,
+        "2025/26",
+        "Chelsea",
+        "Premier League",
+        38,
+        10,
+        9,
+        7.28
+      ]
+    ]
+  },
+  "eng_mun:André Onana": {
+    "h": 190,
+    "w": 93,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Inter Milan",
+        "Serie A",
+        41,
+        0,
+        0,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        51,
+        0,
+        0,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        47,
+        0,
+        0,
+        7.02
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        44,
+        0,
+        0,
+        7.08
+      ]
+    ]
+  },
+  "eng_mun:Lisandro Martínez": {
+    "h": 175,
+    "w": 77,
+    "f": "L",
+    "sec": [
+      "DM",
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Ajax",
+        "Eredivisie",
+        37,
+        1,
+        4,
+        7.36
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester United",
+        "Premier League",
+        45,
+        1,
+        0,
+        7.34
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        14,
+        0,
+        1,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        32,
+        2,
+        2,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        38,
+        1,
+        2,
+        7.22
+      ]
+    ]
+  },
+  "eng_mun:Matthijs de Ligt": {
+    "h": 189,
+    "w": 89,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender",
+      "No-Nonsense Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Juventus",
+        "Serie A",
+        42,
+        3,
+        1,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayern Munich",
+        "Bundesliga",
+        43,
+        3,
+        1,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayern Munich",
+        "Bundesliga",
+        30,
+        2,
+        1,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        42,
+        2,
+        0,
+        7.1
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        41,
+        3,
+        1,
+        7.18
+      ]
+    ]
+  },
+  "eng_mun:Leny Yoro": {
+    "h": 190,
+    "w": 83,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "LOSC Lille",
+        "Ligue 1",
+        15,
+        0,
+        0,
+        6.84
+      ],
+      [
+        -2,
+        "2023/24",
+        "LOSC Lille",
+        "Ligue 1",
+        44,
+        3,
+        0,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        28,
+        1,
+        0,
+        7.02
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        39,
+        2,
+        1,
+        7.2
+      ]
+    ]
+  },
+  "eng_mun:Kobbie Mainoo": {
+    "h": 175,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Deep-Lying Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        32,
+        5,
+        1,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        35,
+        2,
+        1,
+        7.04
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        42,
+        4,
+        5,
+        7.24
+      ]
+    ]
+  },
+  "eng_mun:Carlos Baleba": {
+    "h": 179,
+    "w": 76,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Segundo Volante"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "LOSC Lille",
+        "Ligue 1",
+        21,
+        0,
+        2,
+        6.86
+      ],
+      [
+        -2,
+        "2023/24",
+        "Brighton",
+        "Premier League",
+        37,
+        0,
+        0,
+        6.98
+      ],
+      [
+        -1,
+        "2024/25",
+        "Brighton",
+        "Premier League",
+        40,
+        4,
+        2,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Brighton",
+        "Premier League",
+        42,
+        4,
+        4,
+        7.42
+      ]
+    ]
+  },
+  "eng_mun:Bruno Fernandes": {
+    "h": 179,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "CM",
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista",
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester United",
+        "Premier League",
+        46,
+        10,
+        14,
+        7.34
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester United",
+        "Premier League",
+        59,
+        14,
+        15,
+        7.52
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        48,
+        15,
+        13,
+        7.56
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        52,
+        19,
+        18,
+        7.64
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        48,
+        15,
+        16,
+        7.58
+      ]
+    ]
+  },
+  "eng_mun:Amad Diallo": {
+    "h": 173,
+    "w": 72,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Sunderland",
+        "Championship",
+        42,
+        14,
+        4,
+        7.28
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        12,
+        2,
+        1,
+        7.04
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        38,
+        11,
+        8,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        42,
+        12,
+        10,
+        7.42
+      ]
+    ]
+  },
+  "eng_mun:Marcus Rashford": {
+    "h": 185,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Forward",
+      "Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester United",
+        "Premier League",
+        32,
+        5,
+        2,
+        6.72
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester United",
+        "Premier League",
+        56,
+        30,
+        11,
+        7.52
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        43,
+        8,
+        5,
+        6.84
+      ],
+      [
+        -1,
+        "2024/25",
+        "Man Utd / Aston Villa",
+        "Premier League",
+        41,
+        11,
+        9,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        39,
+        13,
+        7,
+        7.16
+      ]
+    ]
+  },
+  "eng_tot:Micky van de Ven": {
+    "h": 193,
+    "w": 81,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "VfL Wolfsburg",
+        "Bundesliga",
+        36,
+        1,
+        2,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Tottenham Hotspur",
+        "Premier League",
+        29,
+        3,
+        0,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Tottenham Hotspur",
+        "Premier League",
+        24,
+        0,
+        2,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Tottenham Hotspur",
+        "Premier League",
+        38,
+        2,
+        1,
+        7.3
+      ]
+    ]
+  },
+  "eng_tot:Pedro Porro": {
+    "h": 173,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Inverted Wing-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Sporting CP",
+        "Primeira Liga",
+        35,
+        5,
+        7,
+        7.3
+      ],
+      [
+        -3,
+        "2022/23",
+        "Sporting CP / Tottenham",
+        "Premier League",
+        43,
+        6,
+        14,
+        7.28
+      ],
+      [
+        -2,
+        "2023/24",
+        "Tottenham Hotspur",
+        "Premier League",
+        37,
+        4,
+        7,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "Tottenham Hotspur",
+        "Premier League",
+        48,
+        4,
+        9,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "Tottenham Hotspur",
+        "Premier League",
+        44,
+        3,
+        10,
+        7.28
+      ]
+    ]
+  },
+  "eng_tot:Sandro Tonali": {
+    "h": 181,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AC Milan",
+        "Serie A",
+        45,
+        5,
+        3,
+        7.34
+      ],
+      [
+        -3,
+        "2022/23",
+        "AC Milan",
+        "Serie A",
+        48,
+        2,
+        10,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Newcastle United",
+        "Premier League",
+        12,
+        1,
+        0,
+        6.96
+      ],
+      [
+        -1,
+        "2024/25",
+        "Newcastle United",
+        "Premier League",
+        42,
+        5,
+        3,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Newcastle United",
+        "Premier League",
+        44,
+        6,
+        6,
+        7.42
+      ]
+    ]
+  },
+  "eng_tot:James Maddison": {
+    "h": 175,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Leicester City",
+        "Premier League",
+        53,
+        18,
+        12,
+        7.44
+      ],
+      [
+        -3,
+        "2022/23",
+        "Leicester City",
+        "Premier League",
+        32,
+        10,
+        9,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Tottenham Hotspur",
+        "Premier League",
+        30,
+        4,
+        9,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Tottenham Hotspur",
+        "Premier League",
+        44,
+        12,
+        11,
+        7.34
+      ],
+      [
+        0,
+        "2025/26",
+        "Tottenham Hotspur",
+        "Premier League",
+        40,
+        10,
+        12,
+        7.36
+      ]
+    ]
+  },
+  "eng_tot:Dejan Kulusevski": {
+    "h": 186,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "AM",
+      "CM"
+    ],
+    "r": "Wide Playmaker",
+    "sr": [
+      "Inverted Winger",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Juventus / Tottenham",
+        "Premier League",
+        47,
+        7,
+        11,
+        7.24
+      ],
+      [
+        -3,
+        "2022/23",
+        "Tottenham Hotspur",
+        "Premier League",
+        37,
+        2,
+        8,
+        7.04
+      ],
+      [
+        -2,
+        "2023/24",
+        "Tottenham Hotspur",
+        "Premier League",
+        39,
+        8,
+        3,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Tottenham Hotspur",
+        "Premier League",
+        49,
+        10,
+        11,
+        7.4
+      ],
+      [
+        0,
+        "2025/26",
+        "Tottenham Hotspur",
+        "Premier League",
+        46,
+        11,
+        10,
+        7.38
+      ]
+    ]
+  },
+  "eng_tot:Omar Marmoush": {
+    "h": 183,
+    "w": 81,
+    "f": "R",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Complete Forward",
+    "sr": [
+      "Advanced Forward",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "VfL Wolfsburg",
+        "Bundesliga",
+        36,
+        6,
+        1,
+        6.88
+      ],
+      [
+        -2,
+        "2023/24",
+        "Eintracht Frankfurt",
+        "Bundesliga",
+        41,
+        17,
+        6,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "Frankfurt / Man City",
+        "Premier League",
+        48,
+        28,
+        16,
+        7.64
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        43,
+        18,
+        11,
+        7.42
+      ]
+    ]
+  },
+  "eng_tot:Sávio": {
+    "h": 176,
+    "w": 71,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Girona FC",
+        "La Liga",
+        41,
+        11,
+        10,
+        7.46
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        45,
+        3,
+        12,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        42,
+        7,
+        11,
+        7.28
+      ]
+    ]
+  },
+  "eng_tot:Dominic Solanke": {
+    "h": 187,
+    "w": 80,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward",
+      "Target Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AFC Bournemouth",
+        "Championship",
+        48,
+        30,
+        7,
+        7.48
+      ],
+      [
+        -3,
+        "2022/23",
+        "AFC Bournemouth",
+        "Premier League",
+        35,
+        7,
+        7,
+        7.02
+      ],
+      [
+        -2,
+        "2023/24",
+        "AFC Bournemouth",
+        "Premier League",
+        42,
+        21,
+        4,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Tottenham Hotspur",
+        "Premier League",
+        43,
+        16,
+        8,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "Tottenham Hotspur",
+        "Premier League",
+        41,
+        17,
+        6,
+        7.28
+      ]
+    ]
+  },
+  "eng_new:Sven Botman": {
+    "h": 193,
+    "w": 81,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "LOSC Lille",
+        "Ligue 1",
+        32,
+        3,
+        1,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Newcastle United",
+        "Premier League",
+        44,
+        0,
+        2,
+        7.34
+      ],
+      [
+        -2,
+        "2023/24",
+        "Newcastle United",
+        "Premier League",
+        22,
+        2,
+        2,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Newcastle United",
+        "Premier League",
+        26,
+        0,
+        1,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Newcastle United",
+        "Premier League",
+        38,
+        2,
+        1,
+        7.26
+      ]
+    ]
+  },
+  "eng_new:Joelinton": {
+    "h": 186,
+    "w": 81,
+    "f": "R",
+    "sec": [
+      "DM",
+      "LW"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Newcastle United",
+        "Premier League",
+        36,
+        4,
+        1,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Newcastle United",
+        "Premier League",
+        40,
+        8,
+        3,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Newcastle United",
+        "Premier League",
+        27,
+        3,
+        4,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Newcastle United",
+        "Premier League",
+        37,
+        4,
+        3,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "Newcastle United",
+        "Premier League",
+        40,
+        5,
+        4,
+        7.26
+      ]
+    ]
+  },
+  "eng_avl:Pau Torres": {
+    "h": 191,
+    "w": 80,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Villarreal CF",
+        "La Liga",
+        47,
+        6,
+        1,
+        7.24
+      ],
+      [
+        -3,
+        "2022/23",
+        "Villarreal CF",
+        "La Liga",
+        39,
+        1,
+        0,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Aston Villa",
+        "Premier League",
+        39,
+        2,
+        0,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Aston Villa",
+        "Premier League",
+        38,
+        1,
+        2,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Aston Villa",
+        "Premier League",
+        41,
+        2,
+        2,
+        7.24
+      ]
+    ]
+  },
+  "eng_avl:Zion Suzuki": {
+    "h": 190,
+    "w": 93,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Urawa Red Diamonds",
+        "J1 League",
+        16,
+        0,
+        0,
+        6.96
+      ],
+      [
+        -2,
+        "2023/24",
+        "Sint-Truiden",
+        "Pro League",
+        32,
+        0,
+        0,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Parma Calcio",
+        "Serie A",
+        37,
+        0,
+        0,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Parma Calcio",
+        "Serie A",
+        38,
+        0,
+        0,
+        7.28
+      ]
+    ]
+  },
+  "eng_avl:Alejandro Garnacho": {
+    "h": 180,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger",
+      "Winger"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Manchester United",
+        "Premier League",
+        34,
+        5,
+        5,
+        7.04
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        50,
+        10,
+        5,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        52,
+        11,
+        10,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        44,
+        12,
+        9,
+        7.28
+      ]
+    ]
+  },
+  "eng_avl:Nicolas Jackson": {
+    "h": 187,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward",
+      "Deep-Lying Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Villarreal CF",
+        "La Liga",
+        38,
+        13,
+        5,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "Chelsea",
+        "Premier League",
+        44,
+        17,
+        6,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Chelsea",
+        "Premier League",
+        37,
+        13,
+        6,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Chelsea",
+        "Premier League",
+        40,
+        15,
+        7,
+        7.22
+      ]
+    ]
+  },
+  "eng_bha:Kaoru Mitoma": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Union SG",
+        "Pro League",
+        29,
+        8,
+        4,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Brighton",
+        "Premier League",
+        41,
+        10,
+        8,
+        7.42
+      ],
+      [
+        -2,
+        "2023/24",
+        "Brighton",
+        "Premier League",
+        26,
+        3,
+        5,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Brighton",
+        "Premier League",
+        40,
+        10,
+        6,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Brighton",
+        "Premier League",
+        41,
+        11,
+        8,
+        7.38
+      ]
+    ]
+  },
+  "eng_ful:Bernd Leno": {
+    "h": 190,
+    "w": 83,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Arsenal",
+        "Premier League",
+        8,
+        0,
+        0,
+        6.72
+      ],
+      [
+        -3,
+        "2022/23",
+        "Fulham",
+        "Premier League",
+        37,
+        0,
+        0,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "Fulham",
+        "Premier League",
+        41,
+        0,
+        0,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Fulham",
+        "Premier League",
+        39,
+        0,
+        0,
+        7.14
+      ],
+      [
+        0,
+        "2025/26",
+        "Fulham",
+        "Premier League",
+        38,
+        0,
+        0,
+        7.12
+      ]
+    ]
+  },
+  "eng_ful:Joachim Andersen": {
+    "h": 192,
+    "w": 90,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Crystal Palace",
+        "Premier League",
+        39,
+        0,
+        4,
+        7.04
+      ],
+      [
+        -3,
+        "2022/23",
+        "Crystal Palace",
+        "Premier League",
+        33,
+        1,
+        0,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "Crystal Palace",
+        "Premier League",
+        40,
+        2,
+        3,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Fulham",
+        "Premier League",
+        32,
+        0,
+        2,
+        7.1
+      ],
+      [
+        0,
+        "2025/26",
+        "Fulham",
+        "Premier League",
+        36,
+        1,
+        2,
+        7.14
+      ]
+    ]
+  },
+  "eng_ful:Antonee Robinson": {
+    "h": 183,
+    "w": 70,
+    "f": "L",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Fulham",
+        "Championship",
+        37,
+        3,
+        4,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "Fulham",
+        "Premier League",
+        38,
+        0,
+        1,
+        6.96
+      ],
+      [
+        -2,
+        "2023/24",
+        "Fulham",
+        "Premier League",
+        44,
+        0,
+        6,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Fulham",
+        "Premier League",
+        38,
+        0,
+        10,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "Fulham",
+        "Premier League",
+        36,
+        1,
+        8,
+        7.36
+      ]
+    ]
+  },
+  "eng_ful:Calvin Bassey": {
+    "h": 185,
+    "w": 85,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "eng_ful:Timothy Castagne": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "eng_bre:Mark Flekken": {
+    "h": 195,
+    "w": 86,
+    "f": "E",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SC Freiburg",
+        "Bundesliga",
+        37,
+        0,
+        0,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "SC Freiburg",
+        "Bundesliga",
+        44,
+        0,
+        0,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Brentford",
+        "Premier League",
+        38,
+        0,
+        1,
+        7.02
+      ],
+      [
+        -1,
+        "2024/25",
+        "Brentford",
+        "Premier League",
+        39,
+        0,
+        2,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "Brentford",
+        "Premier League",
+        36,
+        0,
+        1,
+        7.14
+      ]
+    ]
+  },
+  "eng_bre:Nathan Collins": {
+    "h": 193,
+    "w": 87,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "eng_bre:Sepp van den Berg": {
+    "h": 192,
+    "w": 84,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "eng_bre:El Hadji Malick Diouf": {
+    "h": 190,
+    "w": 82,
+    "f": "L",
+    "sec": [
+      "CB"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Slavia Prague",
+        "Czech Liga",
+        15,
+        2,
+        1,
+        7.04
+      ],
+      [
+        -1,
+        "2024/25",
+        "Slavia Prague",
+        "Czech Liga",
+        38,
+        7,
+        4,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "West Ham United",
+        "Premier League",
+        32,
+        3,
+        5,
+        7.22
+      ]
+    ]
+  },
+  "eng_bre:Rico Henry": {
+    "h": 170,
+    "w": 66,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "eng_cry:Dean Henderson": {
+    "h": 188,
+    "w": 85,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Nottingham Forest",
+        "Premier League",
+        20,
+        0,
+        0,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "Crystal Palace",
+        "Premier League",
+        20,
+        0,
+        0,
+        6.96
+      ],
+      [
+        -1,
+        "2024/25",
+        "Crystal Palace",
+        "Premier League",
+        40,
+        0,
+        0,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Crystal Palace",
+        "Premier League",
+        38,
+        0,
+        0,
+        7.2
+      ]
+    ]
+  },
+  "eng_cry:Marc Guéhi": {
+    "h": 182,
+    "w": 82,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Crystal Palace",
+        "Premier League",
+        42,
+        4,
+        1,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Crystal Palace",
+        "Premier League",
+        40,
+        1,
+        0,
+        7.1
+      ],
+      [
+        -2,
+        "2023/24",
+        "Crystal Palace",
+        "Premier League",
+        29,
+        0,
+        1,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Crystal Palace",
+        "Premier League",
+        42,
+        3,
+        2,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Crystal Palace",
+        "Premier League",
+        40,
+        2,
+        1,
+        7.3
+      ]
+    ]
+  },
+  "eng_cry:Daniel Muñoz": {
+    "h": 181,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "eng_cry:Tyrick Mitchell": {
+    "h": 175,
+    "w": 70,
+    "f": "L",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "eng_nfo:Matz Sels": {
+    "h": 188,
+    "w": 75,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "RC Strasbourg",
+        "Ligue 1",
+        38,
+        0,
+        0,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "RC Strasbourg",
+        "Ligue 1",
+        38,
+        0,
+        0,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Strasbourg / Nottm Forest",
+        "Premier League",
+        35,
+        0,
+        0,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Nottingham Forest",
+        "Premier League",
+        39,
+        0,
+        0,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "Nottingham Forest",
+        "Premier League",
+        38,
+        0,
+        0,
+        7.28
+      ]
+    ]
+  },
+  "eng_nfo:Murillo": {
+    "h": 184,
+    "w": 79,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Nottingham Forest",
+        "Premier League",
+        36,
+        0,
+        2,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Nottingham Forest",
+        "Premier League",
+        38,
+        2,
+        0,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "Nottingham Forest",
+        "Premier League",
+        37,
+        2,
+        1,
+        7.36
+      ]
+    ]
+  },
+  "eng_nfo:Nikola Milenković": {
+    "h": 195,
+    "w": 90,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "eng_nfo:Ola Aina": {
+    "h": 184,
+    "w": 78,
+    "f": "E",
+    "sec": [
+      "LB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "eng_bou:Michele Di Gregorio": {
+    "h": 187,
+    "w": 80,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "AC Monza",
+        "Serie A",
+        37,
+        0,
+        0,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "AC Monza",
+        "Serie A",
+        34,
+        0,
+        0,
+        7.4
+      ],
+      [
+        -1,
+        "2024/25",
+        "Juventus",
+        "Serie A",
+        40,
+        0,
+        0,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "Juventus",
+        "Serie A",
+        38,
+        0,
+        0,
+        7.28
+      ]
+    ]
+  },
+  "eng_bou:António Silva": {
+    "h": 187,
+    "w": 78,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "SL Benfica",
+        "Primeira Liga",
+        44,
+        5,
+        0,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "SL Benfica",
+        "Primeira Liga",
+        50,
+        2,
+        0,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "SL Benfica",
+        "Primeira Liga",
+        42,
+        2,
+        1,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "SL Benfica",
+        "Primeira Liga",
+        40,
+        3,
+        1,
+        7.28
+      ]
+    ]
+  },
+  "eng_bou:Illia Zabarnyi": {
+    "h": 189,
+    "w": 81,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "eng_bou:Dean Huijsen": {
+    "h": 197,
+    "w": 87,
+    "f": "E",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Libero",
+      "Central Defender"
+    ]
+  },
+  "eng_bou:Juanlu Sánchez": {
+    "h": 186,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "RW",
+      "CM"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "eng_eve:Jordan Pickford": {
+    "h": 185,
+    "w": 77,
+    "f": "L",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Everton",
+        "Premier League",
+        37,
+        0,
+        0,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Everton",
+        "Premier League",
+        38,
+        0,
+        0,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "Everton",
+        "Premier League",
+        42,
+        0,
+        0,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "Everton",
+        "Premier League",
+        39,
+        0,
+        1,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "Everton",
+        "Premier League",
+        38,
+        0,
+        0,
+        7.22
+      ]
+    ]
+  },
+  "eng_eve:Jarrad Branthwaite": {
+    "h": 195,
+    "w": 84,
+    "f": "E",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "PSV Eindhoven",
+        "Eredivisie",
+        36,
+        4,
+        2,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Everton",
+        "Premier League",
+        41,
+        3,
+        0,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "Everton",
+        "Premier League",
+        34,
+        1,
+        1,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "Everton",
+        "Premier League",
+        38,
+        2,
+        1,
+        7.3
+      ]
+    ]
+  },
+  "eng_eve:James Tarkowski": {
+    "h": 185,
+    "w": 81,
+    "f": "R",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "eng_eve:Vitalii Mykolenko": {
+    "h": 180,
+    "w": 71,
+    "f": "L",
+    "r": "Full-Back",
+    "sr": [
+      "Inverted Full-Back"
+    ]
+  },
+  "eng_ips:Leif Davis": {
+    "h": 182,
+    "w": 77,
+    "f": "L",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Ipswich Town",
+        "League One",
+        46,
+        3,
+        14,
+        7.42
+      ],
+      [
+        -2,
+        "2023/24",
+        "Ipswich Town",
+        "Championship",
+        44,
+        2,
+        18,
+        7.56
+      ],
+      [
+        -1,
+        "2024/25",
+        "Ipswich Town",
+        "Premier League",
+        35,
+        1,
+        4,
+        6.94
+      ],
+      [
+        0,
+        "2025/26",
+        "Ipswich Town",
+        "Championship",
+        38,
+        2,
+        11,
+        7.34
+      ]
+    ]
+  },
+  "eng_ips:Jacob Greaves": {
+    "h": 193,
+    "w": 83,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "eng_ips:Arijanet Muric": {
+    "h": 198,
+    "w": 98,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "eng_mci:Manuel Akanji": {
+    "h": 188,
+    "w": 91,
+    "f": "R",
+    "sec": [
+      "RB",
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Inverted Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Borussia Dortmund",
+        "Bundesliga",
+        36,
+        1,
+        0,
+        7.08
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester City",
+        "Premier League",
+        48,
+        1,
+        1,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        48,
+        4,
+        0,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        38,
+        0,
+        2,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        35,
+        2,
+        1,
+        7.18
+      ]
+    ]
+  },
+  "eng_mci:Matheus Nunes": {
+    "h": 183,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "RB",
+      "LW",
+      "DM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Inverted Wing-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Sporting CP",
+        "Primeira Liga",
+        50,
+        4,
+        5,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Wolverhampton",
+        "Premier League",
+        39,
+        1,
+        1,
+        6.92
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        30,
+        0,
+        5,
+        6.98
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        37,
+        3,
+        8,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        34,
+        2,
+        6,
+        7.08
+      ]
+    ]
+  },
+  "eng_mci:Elliot Anderson": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Central Midfielder"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Newcastle United",
+        "Premier League",
+        27,
+        0,
+        0,
+        6.72
+      ],
+      [
+        -2,
+        "2023/24",
+        "Newcastle United",
+        "Premier League",
+        26,
+        0,
+        2,
+        6.88
+      ],
+      [
+        -1,
+        "2024/25",
+        "Nottingham Forest",
+        "Premier League",
+        41,
+        2,
+        6,
+        7.14
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        32,
+        4,
+        5,
+        7.12
+      ]
+    ]
+  },
+  "eng_mci:Ayyoub Bouaddi": {
+    "h": 186,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Central Midfielder",
+      "Carrilero"
+    ]
+  },
+  "eng_mci:Mateo Kovačić": {
+    "h": 177,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Chelsea",
+        "Premier League",
+        44,
+        2,
+        6,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "Chelsea",
+        "Premier League",
+        37,
+        2,
+        2,
+        6.96
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester City",
+        "Premier League",
+        46,
+        3,
+        1,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester City",
+        "Premier League",
+        38,
+        6,
+        2,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        31,
+        3,
+        3,
+        7.1
+      ]
+    ]
+  },
+  "eng_mci:Nico González": {
+    "h": 188,
+    "w": 86,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Valencia CF",
+        "La Liga",
+        26,
+        1,
+        1,
+        6.82
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Porto",
+        "Primeira Liga",
+        39,
+        2,
+        3,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Porto / Man City",
+        "Premier League",
+        42,
+        7,
+        5,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        34,
+        3,
+        4,
+        7.16
+      ]
+    ]
+  },
+  "eng_mci:Iliman Ndiaye": {
+    "h": 180,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "AM",
+      "RW",
+      "ST"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Sheffield United",
+        "Championship",
+        52,
+        15,
+        12,
+        7.42
+      ],
+      [
+        -2,
+        "2023/24",
+        "Olympique Marseille",
+        "Ligue 1",
+        46,
+        4,
+        5,
+        6.84
+      ],
+      [
+        -1,
+        "2024/25",
+        "Everton",
+        "Premier League",
+        37,
+        11,
+        0,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester City",
+        "Premier League",
+        33,
+        8,
+        6,
+        7.2
+      ]
+    ]
+  },
+  "eng_ars:Neto": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FC Barcelona",
+        "La Liga",
+        4,
+        0,
+        0,
+        6.88
+      ],
+      [
+        -3,
+        "2022/23",
+        "AFC Bournemouth",
+        "Premier League",
+        28,
+        0,
+        0,
+        7.02
+      ],
+      [
+        -2,
+        "2023/24",
+        "AFC Bournemouth",
+        "Premier League",
+        32,
+        0,
+        0,
+        6.96
+      ],
+      [
+        -1,
+        "2024/25",
+        "Arsenal",
+        "Premier League",
+        5,
+        0,
+        0,
+        6.92
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        8,
+        0,
+        0,
+        6.98
+      ]
+    ]
+  },
+  "eng_ars:Ezri Konsa": {
+    "h": 183,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Aston Villa",
+        "Premier League",
+        31,
+        2,
+        0,
+        6.94
+      ],
+      [
+        -3,
+        "2022/23",
+        "Aston Villa",
+        "Premier League",
+        39,
+        0,
+        0,
+        7.04
+      ],
+      [
+        -2,
+        "2023/24",
+        "Aston Villa",
+        "Premier League",
+        50,
+        1,
+        0,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Aston Villa",
+        "Premier League",
+        45,
+        2,
+        1,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        34,
+        1,
+        1,
+        7.2
+      ]
+    ]
+  },
+  "eng_ars:Riccardo Calafiori": {
+    "h": 188,
+    "w": 86,
+    "f": "L",
+    "sec": [
+      "CB"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Ball-Playing Defender",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "FC Basel",
+        "Super League",
+        34,
+        1,
+        3,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bologna FC",
+        "Serie A",
+        33,
+        2,
+        5,
+        7.44
+      ],
+      [
+        -1,
+        "2024/25",
+        "Arsenal",
+        "Premier League",
+        29,
+        3,
+        2,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        32,
+        2,
+        4,
+        7.24
+      ]
+    ]
+  },
+  "eng_ars:Myles Lewis-Skelly": {
+    "h": 178,
+    "w": 71,
+    "f": "L",
+    "sec": [
+      "DM",
+      "CM"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Full-Back",
+      "Central Midfielder"
+    ]
+  },
+  "eng_ars:Mikel Merino": {
+    "h": 189,
+    "w": 83,
+    "f": "L",
+    "sec": [
+      "DM",
+      "ST"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Real Sociedad",
+        "La Liga",
+        43,
+        4,
+        4,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Real Sociedad",
+        "La Liga",
+        43,
+        3,
+        9,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Real Sociedad",
+        "La Liga",
+        45,
+        8,
+        5,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "Arsenal",
+        "Premier League",
+        40,
+        8,
+        4,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        36,
+        6,
+        5,
+        7.18
+      ]
+    ]
+  },
+  "eng_ars:Eberechi Eze": {
+    "h": 178,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Crystal Palace",
+        "Premier League",
+        17,
+        1,
+        1,
+        6.88
+      ],
+      [
+        -3,
+        "2022/23",
+        "Crystal Palace",
+        "Premier League",
+        40,
+        10,
+        4,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "Crystal Palace",
+        "Premier League",
+        31,
+        11,
+        6,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Crystal Palace",
+        "Premier League",
+        41,
+        11,
+        10,
+        7.46
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        37,
+        10,
+        8,
+        7.38
+      ]
+    ]
+  },
+  "eng_ars:Ethan Nwaneri": {
+    "h": 176,
+    "w": 70,
+    "f": "L",
+    "sec": [
+      "RW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger",
+      "Shadow Striker"
+    ]
+  },
+  "eng_ars:Leandro Trossard": {
+    "h": 172,
+    "w": 61,
+    "f": "E",
+    "sec": [
+      "ST",
+      "AM",
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "False Nine",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Brighton",
+        "Premier League",
+        35,
+        8,
+        3,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "Brighton / Arsenal",
+        "Premier League",
+        39,
+        8,
+        12,
+        7.28
+      ],
+      [
+        -2,
+        "2023/24",
+        "Arsenal",
+        "Premier League",
+        46,
+        17,
+        2,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Arsenal",
+        "Premier League",
+        48,
+        10,
+        8,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Arsenal",
+        "Premier League",
+        38,
+        9,
+        7,
+        7.16
+      ]
+    ]
+  },
+  "eng_liv:Giorgi Mamardashvili": {
+    "h": 197,
+    "w": 89,
+    "f": "L",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Valencia CF",
+        "La Liga",
+        21,
+        0,
+        0,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Valencia CF",
+        "La Liga",
+        42,
+        0,
+        0,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Valencia CF",
+        "La Liga",
+        37,
+        0,
+        0,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "Valencia CF",
+        "La Liga",
+        34,
+        0,
+        0,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        22,
+        0,
+        0,
+        7.2
+      ]
+    ]
+  },
+  "eng_liv:Joe Gomez": {
+    "h": 188,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "RB",
+      "LB"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "Full-Back",
+      "Inverted Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool",
+        "Premier League",
+        21,
+        0,
+        1,
+        6.96
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool",
+        "Premier League",
+        31,
+        0,
+        0,
+        6.88
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        51,
+        0,
+        3,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        19,
+        0,
+        0,
+        6.98
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        26,
+        0,
+        1,
+        7.04
+      ]
+    ]
+  },
+  "eng_liv:Jarell Quansah": {
+    "h": 190,
+    "w": 80,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Wide Centre-Back"
+    ]
+  },
+  "eng_liv:Conor Bradley": {
+    "h": 181,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back",
+      "Complete Wing-Back"
+    ]
+  },
+  "eng_liv:Kostas Tsimikas": {
+    "h": 178,
+    "w": 77,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool",
+        "Premier League",
+        26,
+        0,
+        6,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool",
+        "Premier League",
+        28,
+        0,
+        6,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        25,
+        0,
+        4,
+        7.04
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        27,
+        0,
+        2,
+        7.02
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        21,
+        0,
+        3,
+        7
+      ]
+    ]
+  },
+  "eng_liv:Curtis Jones": {
+    "h": 185,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM",
+      "LW"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool",
+        "Premier League",
+        27,
+        1,
+        4,
+        6.98
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool",
+        "Premier League",
+        23,
+        3,
+        1,
+        6.96
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        36,
+        5,
+        3,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        42,
+        3,
+        6,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        35,
+        5,
+        5,
+        7.2
+      ]
+    ]
+  },
+  "eng_liv:Wataru Endo": {
+    "h": 178,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder",
+      "Half-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "VfB Stuttgart",
+        "Bundesliga",
+        34,
+        4,
+        2,
+        7.08
+      ],
+      [
+        -3,
+        "2022/23",
+        "VfB Stuttgart",
+        "Bundesliga",
+        40,
+        6,
+        5,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        43,
+        2,
+        1,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        29,
+        0,
+        0,
+        6.96
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        24,
+        1,
+        1,
+        6.98
+      ]
+    ]
+  },
+  "eng_liv:Harvey Elliott": {
+    "h": 170,
+    "w": 64,
+    "f": "L",
+    "sec": [
+      "CM",
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool",
+        "Premier League",
+        11,
+        1,
+        0,
+        6.94
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool",
+        "Premier League",
+        46,
+        5,
+        2,
+        7.02
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        53,
+        4,
+        11,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        26,
+        4,
+        3,
+        7.06
+      ],
+      [
+        0,
+        "2025/26",
+        "Liverpool",
+        "Premier League",
+        32,
+        5,
+        7,
+        7.14
+      ]
+    ]
+  },
+  "eng_che:Filip Jörgensen": {
+    "h": 190,
+    "w": 81,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "eng_che:Maxence Lacroix": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "VfL Wolfsburg",
+        "Bundesliga",
+        34,
+        0,
+        0,
+        6.92
+      ],
+      [
+        -3,
+        "2022/23",
+        "VfL Wolfsburg",
+        "Bundesliga",
+        24,
+        1,
+        0,
+        6.98
+      ],
+      [
+        -2,
+        "2023/24",
+        "VfL Wolfsburg",
+        "Bundesliga",
+        31,
+        4,
+        1,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Crystal Palace",
+        "Premier League",
+        40,
+        1,
+        1,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Chelsea",
+        "Premier League",
+        32,
+        2,
+        0,
+        7.16
+      ]
+    ]
+  },
+  "eng_che:Wesley Fofana": {
+    "h": 190,
+    "w": 76,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Leicester City",
+        "Premier League",
+        12,
+        1,
+        0,
+        7.04
+      ],
+      [
+        -3,
+        "2022/23",
+        "Chelsea",
+        "Premier League",
+        20,
+        2,
+        0,
+        6.96
+      ],
+      [
+        -2,
+        "2023/24",
+        "Chelsea",
+        "Premier League",
+        0,
+        0,
+        0,
+        6.8
+      ],
+      [
+        -1,
+        "2024/25",
+        "Chelsea",
+        "Premier League",
+        18,
+        0,
+        0,
+        7.02
+      ],
+      [
+        0,
+        "2025/26",
+        "Chelsea",
+        "Premier League",
+        26,
+        1,
+        1,
+        7.1
+      ]
+    ]
+  },
+  "eng_che:Malo Gusto": {
+    "h": 179,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Inverted Wing-Back",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Olympique Lyonnais",
+        "Ligue 1",
+        22,
+        0,
+        1,
+        6.94
+      ],
+      [
+        -2,
+        "2023/24",
+        "Chelsea",
+        "Premier League",
+        37,
+        0,
+        9,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Chelsea",
+        "Premier League",
+        35,
+        0,
+        4,
+        7.08
+      ],
+      [
+        0,
+        "2025/26",
+        "Chelsea",
+        "Premier League",
+        34,
+        1,
+        6,
+        7.18
+      ]
+    ]
+  },
+  "eng_che:Marco Palestra": {
+    "h": 185,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "eng_che:Roméo Lavia": {
+    "h": 181,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man",
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "eng_che:Kiernan Dewsbury-Hall": {
+    "h": 178,
+    "w": 70,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Central Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Leicester City",
+        "Premier League",
+        44,
+        3,
+        3,
+        7.04
+      ],
+      [
+        -3,
+        "2022/23",
+        "Leicester City",
+        "Premier League",
+        34,
+        2,
+        2,
+        6.86
+      ],
+      [
+        -2,
+        "2023/24",
+        "Leicester City",
+        "Championship",
+        49,
+        12,
+        15,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "Chelsea",
+        "Premier League",
+        28,
+        4,
+        3,
+        6.96
+      ],
+      [
+        0,
+        "2025/26",
+        "Chelsea",
+        "Premier League",
+        24,
+        3,
+        4,
+        7.02
+      ]
+    ]
+  },
+  "eng_che:Noni Madueke": {
+    "h": 182,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "PSV Eindhoven",
+        "Eredivisie",
+        35,
+        9,
+        6,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "PSV / Chelsea",
+        "Premier League",
+        21,
+        3,
+        0,
+        6.92
+      ],
+      [
+        -2,
+        "2023/24",
+        "Chelsea",
+        "Premier League",
+        34,
+        8,
+        3,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Chelsea",
+        "Premier League",
+        38,
+        10,
+        5,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Chelsea",
+        "Premier League",
+        35,
+        9,
+        6,
+        7.2
+      ]
+    ]
+  },
+  "eng_che:Geovany Quenda": {
+    "h": 172,
+    "w": 66,
+    "f": "L",
+    "sec": [
+      "RB",
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wing-Back",
+      "Inside Forward"
+    ]
+  },
+  "eng_che:Emanuel Emegha": {
+    "h": 195,
+    "w": 81,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward",
+      "Target Forward"
+    ]
+  },
+  "eng_che:Danny Welbeck": {
+    "h": 185,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Pressing Forward",
+      "Complete Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Brighton",
+        "Premier League",
+        27,
+        6,
+        3,
+        6.92
+      ],
+      [
+        -3,
+        "2022/23",
+        "Brighton",
+        "Premier League",
+        37,
+        7,
+        3,
+        6.98
+      ],
+      [
+        -2,
+        "2023/24",
+        "Brighton",
+        "Premier League",
+        37,
+        7,
+        2,
+        6.94
+      ],
+      [
+        -1,
+        "2024/25",
+        "Brighton",
+        "Premier League",
+        32,
+        10,
+        4,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Chelsea",
+        "Premier League",
+        24,
+        6,
+        2,
+        6.96
+      ]
+    ]
+  },
+  "eng_mun:Altay Bayındır": {
+    "h": 198,
+    "w": 88,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "eng_mun:Harry Maguire": {
+    "h": 194,
+    "w": 100,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back",
+      "Ball-Playing Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester United",
+        "Premier League",
+        37,
+        2,
+        0,
+        6.76
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester United",
+        "Premier League",
+        31,
+        0,
+        0,
+        6.88
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        31,
+        4,
+        2,
+        7.1
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        34,
+        3,
+        0,
+        7.06
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        28,
+        2,
+        1,
+        7.04
+      ]
+    ]
+  },
+  "eng_mun:Diogo Dalot": {
+    "h": 183,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Inverted Full-Back",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester United",
+        "Premier League",
+        30,
+        0,
+        0,
+        6.86
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester United",
+        "Premier League",
+        42,
+        2,
+        3,
+        7.06
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        50,
+        3,
+        5,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        47,
+        3,
+        4,
+        7.04
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        38,
+        2,
+        5,
+        7.12
+      ]
+    ]
+  },
+  "eng_mun:Noussair Mazraoui": {
+    "h": 183,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "LB",
+      "CB"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Full-Back",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "AFC Ajax",
+        "Eredivisie",
+        35,
+        5,
+        4,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayern Munich",
+        "Bundesliga",
+        26,
+        1,
+        4,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayern Munich",
+        "Bundesliga",
+        29,
+        0,
+        4,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        48,
+        0,
+        2,
+        7.14
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        36,
+        1,
+        3,
+        7.16
+      ]
+    ]
+  },
+  "eng_mun:Patrick Dorgu": {
+    "h": 187,
+    "w": 80,
+    "f": "L",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Inverted Winger"
+    ]
+  },
+  "eng_mun:Luke Shaw": {
+    "h": 185,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester United",
+        "Premier League",
+        27,
+        0,
+        5,
+        6.98
+      ],
+      [
+        -3,
+        "2022/23",
+        "Manchester United",
+        "Premier League",
+        47,
+        1,
+        6,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        15,
+        0,
+        1,
+        7.04
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        12,
+        0,
+        0,
+        6.88
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        24,
+        0,
+        3,
+        7.02
+      ]
+    ]
+  },
+  "eng_mun:Manuel Ugarte": {
+    "h": 182,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man",
+      "Half-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Sporting CP",
+        "Primeira Liga",
+        38,
+        1,
+        2,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Sporting CP",
+        "Primeira Liga",
+        47,
+        0,
+        1,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        37,
+        0,
+        3,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        39,
+        2,
+        3,
+        7.08
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        34,
+        1,
+        2,
+        7.14
+      ]
+    ]
+  },
+  "eng_mun:Andrey Santos": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Carrilero",
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "eng_mun:Youri Tielemans": {
+    "h": 176,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala",
+      "Central Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Leicester City",
+        "Premier League",
+        50,
+        7,
+        5,
+        7.08
+      ],
+      [
+        -3,
+        "2022/23",
+        "Leicester City",
+        "Premier League",
+        37,
+        4,
+        2,
+        6.94
+      ],
+      [
+        -2,
+        "2023/24",
+        "Aston Villa",
+        "Premier League",
+        46,
+        3,
+        7,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Aston Villa",
+        "Premier League",
+        49,
+        4,
+        9,
+        7.32
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        35,
+        5,
+        7,
+        7.24
+      ]
+    ]
+  },
+  "eng_mun:Mason Mount": {
+    "h": 181,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Chelsea",
+        "Premier League",
+        53,
+        13,
+        16,
+        7.42
+      ],
+      [
+        -3,
+        "2022/23",
+        "Chelsea",
+        "Premier League",
+        35,
+        3,
+        6,
+        6.92
+      ],
+      [
+        -2,
+        "2023/24",
+        "Manchester United",
+        "Premier League",
+        20,
+        1,
+        1,
+        6.76
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        21,
+        2,
+        0,
+        6.84
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        26,
+        4,
+        3,
+        6.98
+      ]
+    ]
+  },
+  "eng_mun:Joshua Zirkzee": {
+    "h": 193,
+    "w": 84,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "False Nine",
+    "sr": [
+      "Deep-Lying Forward",
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "RSC Anderlecht",
+        "Pro League",
+        47,
+        18,
+        13,
+        7.36
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bologna FC",
+        "Serie A",
+        21,
+        2,
+        2,
+        6.82
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bologna FC",
+        "Serie A",
+        37,
+        12,
+        7,
+        7.38
+      ],
+      [
+        -1,
+        "2024/25",
+        "Manchester United",
+        "Premier League",
+        45,
+        7,
+        2,
+        6.94
+      ],
+      [
+        0,
+        "2025/26",
+        "Manchester United",
+        "Premier League",
+        36,
+        9,
+        5,
+        7.1
+      ]
+    ]
+  },
+  "eng_tot:Antonín Kinský": {
+    "h": 190,
+    "w": 82,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "eng_tot:Brandon Austin": {
+    "h": 188,
+    "w": 80,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "eng_tot:Jan Paul van Hecke": {
+    "h": 189,
+    "w": 82,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Brighton",
+        "Premier League",
+        13,
+        0,
+        0,
+        6.86
+      ],
+      [
+        -2,
+        "2023/24",
+        "Brighton",
+        "Premier League",
+        39,
+        0,
+        0,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Brighton",
+        "Premier League",
+        37,
+        1,
+        1,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Tottenham Hotspur",
+        "Premier League",
+        33,
+        2,
+        1,
+        7.16
+      ]
+    ]
+  },
+  "eng_tot:Tosin Adarabioyo": {
+    "h": 196,
+    "w": 80,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "eng_tot:Marcos Senesi": {
+    "h": 185,
+    "w": 82,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "eng_tot:Destiny Udogie": {
+    "h": 187,
+    "w": 80,
+    "f": "L",
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Complete Wing-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Udinese",
+        "Serie A",
+        37,
+        5,
+        3,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Udinese",
+        "Serie A",
+        34,
+        3,
+        4,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "Tottenham Hotspur",
+        "Premier League",
+        30,
+        2,
+        3,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Tottenham Hotspur",
+        "Premier League",
+        32,
+        0,
+        1,
+        7.02
+      ],
+      [
+        0,
+        "2025/26",
+        "Tottenham Hotspur",
+        "Premier League",
+        34,
+        1,
+        4,
+        7.14
+      ]
+    ]
+  },
+  "eng_tot:Andy Robertson": {
+    "h": 178,
+    "w": 64,
+    "f": "L",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool",
+        "Premier League",
+        47,
+        3,
+        15,
+        7.48
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool",
+        "Premier League",
+        43,
+        0,
+        11,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        30,
+        3,
+        2,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        40,
+        0,
+        2,
+        7.08
+      ],
+      [
+        0,
+        "2025/26",
+        "Tottenham Hotspur",
+        "Premier League",
+        29,
+        0,
+        5,
+        7.06
+      ]
+    ]
+  },
+  "eng_tot:Rodrigo Bentancur": {
+    "h": 187,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Juventus / Spurs",
+        "Premier League",
+        44,
+        0,
+        7,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Tottenham Hotspur",
+        "Premier League",
+        26,
+        6,
+        2,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "Tottenham Hotspur",
+        "Premier League",
+        25,
+        1,
+        1,
+        6.96
+      ],
+      [
+        -1,
+        "2024/25",
+        "Tottenham Hotspur",
+        "Premier League",
+        35,
+        2,
+        1,
+        7.08
+      ],
+      [
+        0,
+        "2025/26",
+        "Tottenham Hotspur",
+        "Premier League",
+        33,
+        3,
+        4,
+        7.12
+      ]
+    ]
+  },
+  "eng_tot:Lucas Bergvall": {
+    "h": 187,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "AM",
+      "DM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Advanced Playmaker"
+    ]
+  },
+  "eng_tot:Archie Gray": {
+    "h": 187,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "RB",
+      "CB",
+      "DM"
+    ],
+    "r": "Inverted Full-Back",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Central Midfielder"
+    ]
+  },
+  "eng_tot:Mateus Fernandes": {
+    "h": 178,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Carrilero"
+    ]
+  },
+  "eng_tot:Mykhailo Mudryk": {
+    "h": 175,
+    "w": 61,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward",
+      "Inverted Winger"
+    ]
+  },
+  "eng_tot:Brennan Johnson": {
+    "h": 186,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward",
+      "Raumdeuter"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Nottingham Forest",
+        "Championship",
+        53,
+        19,
+        9,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Nottingham Forest",
+        "Premier League",
+        44,
+        10,
+        3,
+        6.96
+      ],
+      [
+        -2,
+        "2023/24",
+        "Tottenham Hotspur",
+        "Premier League",
+        34,
+        5,
+        10,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Tottenham Hotspur",
+        "Premier League",
+        45,
+        15,
+        5,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Tottenham Hotspur",
+        "Premier League",
+        37,
+        11,
+        6,
+        7.16
+      ]
+    ]
+  },
+  "eng_bha:João Pedro": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Complete Forward",
+    "sr": [
+      "Deep-Lying Forward",
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Watford FC",
+        "Premier League",
+        29,
+        4,
+        1,
+        6.88
+      ],
+      [
+        -3,
+        "2022/23",
+        "Watford FC",
+        "Championship",
+        35,
+        11,
+        4,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Brighton",
+        "Premier League",
+        40,
+        20,
+        3,
+        7.38
+      ],
+      [
+        -1,
+        "2024/25",
+        "Brighton",
+        "Premier League",
+        30,
+        10,
+        6,
+        7.34
+      ]
+    ]
+  },
+  "eng_bha:Bart Verbruggen": {
+    "h": 194,
+    "w": 87,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "eng_bha:Pervis Estupiñán": {
+    "h": 175,
+    "w": 73,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "eng_bha:Ferdi Kadıoğlu": {
+    "h": 174,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "RB",
+      "LW"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "eng_bha:Lewis Dunk": {
+    "h": 192,
+    "w": 88,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "eng_bha:Mats Wieffer": {
+    "h": 188,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "eng_bha:Matt O’Riley": {
+    "h": 187,
+    "w": 80,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "eng_bha:Georginio Rutter": {
+    "h": 182,
+    "w": 78,
+    "f": "E",
+    "sec": [
+      "ST",
+      "RW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Deep-Lying Forward",
+      "Trequartista"
+    ]
+  },
+  "eng_new:Tino Livramento": {
+    "h": 180,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Southampton FC",
+        "Premier League",
+        32,
+        1,
+        2,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Southampton FC",
+        "Premier League",
+        2,
+        0,
+        0,
+        6.65
+      ],
+      [
+        -2,
+        "2023/24",
+        "Newcastle United",
+        "Premier League",
+        35,
+        1,
+        1,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Newcastle United",
+        "Premier League",
+        45,
+        0,
+        1,
+        7.28
+      ]
+    ]
+  },
+  "eng_new:Nick Pope": {
+    "h": 191,
+    "w": 76,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "eng_new:Harvey Barnes": {
+    "h": 174,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "eng_new:Fabian Schär": {
+    "h": 188,
+    "w": 84,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "eng_new:Lewis Hall": {
+    "h": 179,
+    "w": 71,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "eng_new:Lukas Hornicek": {
+    "h": 196,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "eng_new:Kieran Trippier": {
+    "h": 173,
+    "w": 71,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "eng_new:Joe Willock": {
+    "h": 186,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "eng_lee:Illan Meslier": {
+    "h": 197,
+    "w": 74,
+    "f": "L",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Leeds United",
+        "Championship",
+        44,
+        0,
+        0,
+        7.02
+      ],
+      [
+        -1,
+        "2024/25",
+        "Leeds United",
+        "Championship",
+        42,
+        0,
+        0,
+        7.08
+      ],
+      [
+        0,
+        "2025/26",
+        "Leeds United",
+        "Championship",
+        39,
+        0,
+        0,
+        7.05
+      ]
+    ]
+  },
+  "eng_lee:Ethan Ampadu": {
+    "h": 182,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man",
+      "Ball-Playing Defender"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Leeds United",
+        "Championship",
+        46,
+        0,
+        2,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "Leeds United",
+        "Championship",
+        38,
+        1,
+        2,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "Leeds United",
+        "Championship",
+        36,
+        2,
+        3,
+        7.26
+      ]
+    ]
+  },
+  "eng_lee:Ao Tanaka": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Fortuna Düsseldorf",
+        "2. Bundesliga",
+        30,
+        7,
+        4,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Leeds United",
+        "Championship",
+        40,
+        5,
+        3,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Leeds United",
+        "Championship",
+        37,
+        4,
+        5,
+        7.32
+      ]
+    ]
+  },
+  "eng_lee:Wilfried Gnonto": {
+    "h": 170,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "RW",
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Leeds United",
+        "Championship",
+        36,
+        8,
+        2,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Leeds United",
+        "Championship",
+        41,
+        9,
+        6,
+        7.32
+      ],
+      [
+        0,
+        "2025/26",
+        "Leeds United",
+        "Championship",
+        35,
+        10,
+        7,
+        7.34
+      ]
+    ]
+  },
+  "eng_lee:Joel Piroe": {
+    "h": 185,
+    "w": 76,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Leeds United",
+        "Championship",
+        42,
+        13,
+        3,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Leeds United",
+        "Championship",
+        44,
+        19,
+        7,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "Leeds United",
+        "Championship",
+        38,
+        15,
+        5,
+        7.26
+      ]
+    ]
+  },
+  "eng_lee:Daniel James": {
+    "h": 171,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "eng_lee:Joe Rodon": {
+    "h": 193,
+    "w": 80,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "eng_sun:Jobe Bellingham": {
+    "h": 191,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "AM",
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Sunderland",
+        "Championship",
+        45,
+        7,
+        1,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Sunderland",
+        "Championship",
+        40,
+        4,
+        3,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Sunderland",
+        "Championship",
+        39,
+        6,
+        5,
+        7.42
+      ]
+    ]
+  },
+  "eng_sun:Chris Rigg": {
+    "h": 177,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "CM",
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Sunderland",
+        "Championship",
+        21,
+        2,
+        0,
+        6.84
+      ],
+      [
+        -1,
+        "2024/25",
+        "Sunderland",
+        "Championship",
+        42,
+        4,
+        1,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Sunderland",
+        "Championship",
+        38,
+        6,
+        4,
+        7.2
+      ]
+    ]
+  },
+  "eng_sun:Dan Neil": {
+    "h": 178,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "eng_sun:Anthony Patterson": {
+    "h": 188,
+    "w": 80,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "eng_cov:Haji Wright": {
+    "h": 193,
+    "w": 85,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Target Forward"
+    ]
+  },
+  "eng_cov:Milan van Ewijk": {
+    "h": 175,
+    "w": 72,
+    "f": "R",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "eng_cov:Jack Rudoni": {
+    "h": 185,
+    "w": 76,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "eng_cov:Ben Sheaf": {
+    "h": 185,
+    "w": 75,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "eng_hul:Mohamed Belloumi": {
+    "h": 173,
+    "w": 65,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "eng_new:Dan Burn": {
+    "h": 201,
+    "w": 87,
+    "f": "L",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Wide Centre-Back"
+    ],
+    "sec": [
+      "LB"
+    ]
+  },
+  "eng_new:Lewis Miley": {
+    "h": 189,
+    "w": 77,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ],
+    "sec": [
+      "DM"
+    ]
+  },
+  "eng_new:Matias Fernandez-Pardo": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "RW",
+      "AM"
+    ]
+  },
+  "eng_avl:Taylor Harwood-Bellis": {
+    "h": 188,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "eng_avl:Tyrone Mings": {
+    "h": 196,
+    "w": 89,
+    "f": "L",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "eng_avl:Matty Cash": {
+    "h": 185,
+    "w": 76,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ],
+    "sec": [
+      "RW"
+    ]
+  },
+  "eng_avl:Aaron Wan-Bissaka": {
+    "h": 183,
+    "w": 72,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Inverted Full-Back"
+    ]
+  },
+  "eng_avl:Lucas Digne": {
+    "h": 178,
+    "w": 74,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "eng_avl:Matteo Ruggeri": {
+    "h": 178,
+    "w": 73,
+    "f": "L",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ],
+    "sec": [
+      "RB"
+    ]
+  },
+  "eng_avl:Boubacar Kamara": {
+    "h": 184,
+    "w": 74,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Half-Back"
+    ],
+    "sec": [
+      "CB"
+    ]
+  },
+  "eng_avl:Amadou Onana": {
+    "h": 195,
+    "w": 86,
+    "f": "R",
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "eng_avl:Leon Goretzka": {
+    "h": 189,
+    "w": 82,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Central Midfielder"
+    ],
+    "sec": [
+      "DM"
+    ]
+  },
+  "eng_avl:João Gomes": {
+    "h": 176,
+    "w": 73,
+    "f": "R",
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM"
+    ]
+  },
+  "eng_avl:John McGinn": {
+    "h": 178,
+    "w": 74,
+    "f": "L",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ],
+    "sec": [
+      "AM"
+    ]
+  },
+  "eng_avl:Johan Manzambi": {
+    "h": 175,
+    "w": 70,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "eng_avl:Jacob Ramsey": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "eng_avl:Leon Bailey": {
+    "h": 178,
+    "w": 77,
+    "f": "L",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "eng_bha:Pascal Struijk": {
+    "h": 188,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "eng_bha:Luka Vuskovic": {
+    "h": 189,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "eng_bha:Igor Julio": {
+    "h": 190,
+    "w": 85,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "eng_bha:Jack Hinshelwood": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "eng_bha:Yankuba Minteh": {
+    "h": 175,
+    "w": 70,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "LW",
+      "AM"
+    ]
+  },
+  "eng_bha:Simon Adingra": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "RW",
+      "AM"
+    ]
+  },
+  "eng_ful:Kenny Tete": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ],
+    "sec": [
+      "LB"
+    ]
+  },
+  "eng_ful:Sander Berge": {
+    "h": 183,
+    "w": 78,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "eng_ful:Saša Lukić": {
+    "h": 182,
+    "w": 77,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "eng_ful:Emile Smith Rowe": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "eng_ful:Alex Iwobi": {
+    "h": 174,
+    "w": 69,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "RW",
+      "AM"
+    ]
+  },
+  "eng_ful:Harry Wilson": {
+    "h": 175,
+    "w": 70,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "LW",
+      "AM"
+    ]
+  },
+  "eng_ful:Rodrigo Muniz": {
+    "h": 183,
+    "w": 78,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "eng_bre:Ethan Pinnock": {
+    "h": 187,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "eng_bre:Christian Nørgaard": {
+    "h": 183,
+    "w": 78,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "eng_bre:Vitaly Janelt": {
+    "h": 182,
+    "w": 77,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "eng_bre:Mathias Jensen": {
+    "h": 183,
+    "w": 78,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "eng_bre:Mikkel Damsgaard": {
+    "h": 174,
+    "w": 69,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "eng_bre:Bryan Mbeumo": {
+    "h": 171,
+    "w": 73,
+    "f": "L",
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "sec": [
+      "ST"
+    ]
+  },
+  "eng_bre:Kevin Schade": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "RW",
+      "AM"
+    ]
+  },
+  "eng_bre:Yoane Wissa": {
+    "h": 184,
+    "w": 79,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "eng_bre:Igor Thiago": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "eng_cry:Adam Wharton": {
+    "h": 182,
+    "w": 73,
+    "f": "L",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "eng_cry:Cheick Doucouré": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "eng_cry:Jefferson Lerma": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "eng_cry:Daichi Kamada": {
+    "h": 175,
+    "w": 70,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "eng_cry:Ismaïla Sarr": {
+    "h": 176,
+    "w": 71,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "LW",
+      "AM"
+    ]
+  },
+  "eng_cry:Romain Esse": {
+    "h": 177,
+    "w": 72,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "LW",
+      "AM"
+    ]
+  },
+  "eng_cry:Jean-Philippe Mateta": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "eng_cry:Eddie Nketiah": {
+    "h": 186,
+    "w": 81,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "eng_nfo:Neco Williams": {
+    "h": 182,
+    "w": 77,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ],
+    "sec": [
+      "LB"
+    ]
+  },
+  "eng_nfo:Ibrahim Sangaré": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "eng_nfo:Nicolás Domínguez": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "eng_nfo:Danilo": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "eng_nfo:Morgan Gibbs-White": {
+    "h": 178,
+    "w": 70,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "RW"
+    ]
+  },
+  "eng_nfo:Anthony Elanga": {
+    "h": 178,
+    "w": 73,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "LW",
+      "AM"
+    ]
+  },
+  "eng_nfo:Callum Hudson-Odoi": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "RW",
+      "AM"
+    ]
+  },
+  "eng_nfo:Chris Wood": {
+    "h": 187,
+    "w": 82,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "eng_bou:Ryan Christie": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "eng_bou:Tyler Adams": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "sec": [
+      "CM"
+    ]
+  },
+  "eng_bou:Lewis Cook": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "eng_bou:Alex Scott": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "eng_bou:Justin Kluivert": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "eng_bou:Marcus Tavernier": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "eng_bou:Antoine Semenyo": {
+    "h": 185,
+    "w": 84,
+    "f": "E",
+    "r": "Inside Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "ST"
+    ]
+  },
+  "eng_bou:Dango Ouattara": {
+    "h": 174,
+    "w": 69,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "RW",
+      "AM"
+    ]
+  },
+  "eng_bou:Evanilson": {
+    "h": 182,
+    "w": 77,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "eng_bou:Álvaro Rodríguez": {
+    "h": 183,
+    "w": 78,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "eng_eve:James Garner": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Central Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "sec": [
+      "DM",
+      "AM"
+    ]
+  },
+  "eng_eve:Dwight McNeil": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "sec": [
+      "RW",
+      "AM"
+    ]
+  },
+  "eng_eve:Dominic Calvert-Lewin": {
+    "h": 186,
+    "w": 81,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  },
+  "eng_ips:Omari Hutchinson": {
+    "h": 174,
+    "w": 69,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "eng_ips:Liam Delap": {
+    "h": 182,
+    "w": 77,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  }
+}

@@ -1,0 +1,591 @@
+{
+  "kor_fcs:Jesse Lingard": {
+    "h": 175,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester United",
+        "Premier League",
+        22,
+        2,
+        1,
+        6.82
+      ],
+      [
+        -3,
+        "2022/23",
+        "Nottingham Forest",
+        "Premier League",
+        20,
+        2,
+        2,
+        6.74
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Seoul",
+        "K League 1",
+        26,
+        6,
+        3,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Seoul",
+        "K League 1",
+        32,
+        10,
+        5,
+        7.26
+      ]
+    ]
+  },
+  "kor_uls:Jo Hyeon-woo": {
+    "h": 189,
+    "w": 78,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Ulsan HD FC",
+        "K League 1",
+        36,
+        0,
+        0,
+        7.28
+      ],
+      [
+        -2,
+        "2024",
+        "Ulsan HD FC",
+        "K League 1",
+        38,
+        0,
+        0,
+        7.42
+      ],
+      [
+        -1,
+        "2025",
+        "Ulsan HD FC",
+        "K League 1",
+        35,
+        0,
+        0,
+        7.36
+      ]
+    ]
+  },
+  "kor_uls:Seol Young-woo": {
+    "h": 182,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Ulsan HD FC",
+        "K League 1",
+        32,
+        3,
+        4,
+        7.12
+      ],
+      [
+        -2,
+        "2024",
+        "Red Star Belgrade",
+        "Serbian SuperLiga",
+        28,
+        3,
+        5,
+        7.16
+      ],
+      [
+        -1,
+        "2025",
+        "Ulsan HD FC",
+        "K League 1",
+        30,
+        2,
+        5,
+        7.18
+      ]
+    ]
+  },
+  "kor_uls:Kim Young-gwon": {
+    "h": 186,
+    "w": 78,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Ulsan HD FC",
+        "K League 1",
+        32,
+        1,
+        1,
+        7.08
+      ],
+      [
+        -2,
+        "2024",
+        "Ulsan HD FC",
+        "K League 1",
+        30,
+        2,
+        0,
+        7.04
+      ],
+      [
+        -1,
+        "2025",
+        "Ulsan HD FC",
+        "K League 1",
+        26,
+        0,
+        1,
+        6.96
+      ]
+    ]
+  },
+  "kor_uls:Jung Woo-young": {
+    "h": 186,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Al-Khaleej FC",
+        "Saudi Pro League",
+        27,
+        0,
+        2,
+        6.84
+      ],
+      [
+        -2,
+        "2024",
+        "Ulsan HD FC",
+        "K League 1",
+        28,
+        1,
+        3,
+        6.95
+      ],
+      [
+        -1,
+        "2025",
+        "Ulsan HD FC",
+        "K League 1",
+        25,
+        0,
+        2,
+        6.88
+      ]
+    ]
+  },
+  "kor_fcs:Lee Tae-seok": {
+    "h": 173,
+    "w": 66,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "kor_jnb:Kim Jin-su": {
+    "h": 177,
+    "w": 70,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Jeonbuk Hyundai Motors",
+        "K League 1",
+        26,
+        1,
+        3,
+        6.92
+      ],
+      [
+        -2,
+        "2024",
+        "Jeonbuk Hyundai Motors",
+        "K League 1",
+        22,
+        0,
+        2,
+        6.85
+      ],
+      [
+        -1,
+        "2025",
+        "Jeonbuk Hyundai Motors",
+        "K League 1",
+        29,
+        1,
+        4,
+        6.96
+      ]
+    ]
+  },
+  "kor_fcs:Ki Sung-yueng": {
+    "h": 189,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "FC Seoul",
+        "K League 1",
+        33,
+        2,
+        5,
+        7.04
+      ],
+      [
+        -2,
+        "2024",
+        "FC Seoul",
+        "K League 1",
+        28,
+        1,
+        4,
+        6.96
+      ],
+      [
+        -1,
+        "2025",
+        "FC Seoul",
+        "K League 1",
+        24,
+        1,
+        3,
+        6.88
+      ]
+    ]
+  },
+  "kor_fcs:Stanislav Iljutcenko": {
+    "h": 189,
+    "w": 82,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "FC Seoul",
+        "K League 1",
+        26,
+        7,
+        2,
+        6.84
+      ],
+      [
+        -2,
+        "2024",
+        "FC Seoul",
+        "K League 1",
+        35,
+        14,
+        5,
+        7.12
+      ],
+      [
+        -1,
+        "2025",
+        "FC Seoul",
+        "K League 1",
+        32,
+        11,
+        3,
+        6.98
+      ]
+    ]
+  },
+  "kor_jnb:Lee Seung-woo": {
+    "h": 170,
+    "w": 63,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Suwon FC",
+        "K League 1",
+        36,
+        10,
+        3,
+        7.06
+      ],
+      [
+        -2,
+        "2024",
+        "Jeonbuk Hyundai Motors",
+        "K League 1",
+        30,
+        12,
+        4,
+        7.14
+      ],
+      [
+        -1,
+        "2025",
+        "Jeonbuk Hyundai Motors",
+        "K League 1",
+        33,
+        11,
+        6,
+        7.16
+      ]
+    ]
+  },
+  "kor_poh:Oberdan": {
+    "h": 178,
+    "w": 74,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "kor_poh:Jorge Teixeira": {
+    "h": 186,
+    "w": 81,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Target Forward"
+    ]
+  },
+  "kor_gan:Yang Min-hyeok": {
+    "h": 176,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Gangwon FC U-18",
+        "K League Youth",
+        24,
+        9,
+        6,
+        7.08
+      ],
+      [
+        -2,
+        "2024",
+        "Gangwon FC",
+        "K League 1",
+        38,
+        12,
+        6,
+        7.26
+      ],
+      [
+        -1,
+        "2025",
+        "Gangwon FC",
+        "K League 1",
+        31,
+        9,
+        7,
+        7.18
+      ]
+    ]
+  },
+  "kor_gwa:Jasir Asani": {
+    "h": 176,
+    "w": 69,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "kor_dgu:Cesinha": {
+    "h": 177,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "ST",
+      "LW"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Daegu FC",
+        "K League 1",
+        27,
+        10,
+        7,
+        7.22
+      ],
+      [
+        -2,
+        "2024",
+        "Daegu FC",
+        "K League 1",
+        30,
+        11,
+        8,
+        7.28
+      ],
+      [
+        -1,
+        "2025",
+        "Daegu FC",
+        "K League 1",
+        28,
+        10,
+        6,
+        7.18
+      ]
+    ]
+  },
+  "kor_dae:Vladislavs Gutkovskis": {
+    "h": 187,
+    "w": 82,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Daejeon Hana Citizen",
+        "K League 1",
+        12,
+        3,
+        1,
+        6.82
+      ],
+      [
+        -2,
+        "2024",
+        "Daejeon Hana Citizen",
+        "K League 1",
+        24,
+        7,
+        2,
+        6.94
+      ],
+      [
+        -1,
+        "2025",
+        "Daejeon Hana Citizen",
+        "K League 1",
+        26,
+        9,
+        3,
+        7.02
+      ]
+    ]
+  },
+  "kor_suw:Andersson Oliveira": {
+    "h": 175,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "kor_jej:Yuri Jonathan": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ]
+  }
+}

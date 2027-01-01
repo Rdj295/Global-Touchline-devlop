@@ -1,0 +1,1910 @@
+[
+  {
+    "clubId": "tha_bur",
+    "clubName": "Buriram United",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Neil Etheridge",
+        "GK",
+        36,
+        "Philippines",
+        70,
+        70,
+        0.45,
+        13
+      ],
+      [
+        "Dion Cools",
+        "RB",
+        30,
+        "Malaysia",
+        71,
+        72,
+        1.3,
+        11
+      ],
+      [
+        "Curtis Good",
+        "CB",
+        33,
+        "Australia",
+        69,
+        69,
+        0.6,
+        4
+      ],
+      [
+        "Marcelo Djaló",
+        "CB",
+        33,
+        "Guinea-Bissau",
+        69,
+        69,
+        0.65,
+        5
+      ],
+      [
+        "Theerathon Bunmathan",
+        "LB",
+        36,
+        "Thailand",
+        71,
+        71,
+        0.45,
+        3
+      ],
+      [
+        "Goran Čaušić",
+        "CM",
+        34,
+        "Serbia",
+        71,
+        71,
+        0.75,
+        20
+      ],
+      [
+        "Lucas Crispim",
+        "AM",
+        32,
+        "Brazil",
+        72,
+        72,
+        1.2,
+        10
+      ],
+      [
+        "Suphanat Mueanta",
+        "RW",
+        24,
+        "Thailand",
+        70,
+        78,
+        1.8,
+        54
+      ],
+      [
+        "Supachai Chaided",
+        "ST",
+        28,
+        "Thailand",
+        69,
+        72,
+        1.1,
+        9
+      ],
+      [
+        "Guilherme Bissoli",
+        "ST",
+        28,
+        "Brazil",
+        73,
+        75,
+        2.2,
+        7
+      ],
+      [
+        "Martin Boakye",
+        "LW",
+        31,
+        "Italy",
+        69,
+        69,
+        0.8,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "tha_bku",
+    "clubName": "True Bangkok United",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Patiwat Khammai",
+        "GK",
+        32,
+        "Thailand",
+        67,
+        67,
+        0.5,
+        1
+      ],
+      [
+        "Nitipong Selanon",
+        "RB",
+        33,
+        "Thailand",
+        65,
+        65,
+        0.3,
+        6
+      ],
+      [
+        "Everton Gonçalves",
+        "CB",
+        36,
+        "Brazil",
+        68,
+        68,
+        0.35,
+        3
+      ],
+      [
+        "Manuel Bihr",
+        "CB",
+        33,
+        "Thailand",
+        67,
+        67,
+        0.45,
+        4
+      ],
+      [
+        "Peerapat Notchaiya",
+        "LB",
+        33,
+        "Thailand",
+        65,
+        65,
+        0.3,
+        2
+      ],
+      [
+        "Thitiphan Puangchan",
+        "CM",
+        33,
+        "Thailand",
+        67,
+        67,
+        0.4,
+        18
+      ],
+      [
+        "Weerathep Pomphan",
+        "DM",
+        30,
+        "Thailand",
+        67,
+        68,
+        0.6,
+        27
+      ],
+      [
+        "Pokklaw Anan",
+        "AM",
+        35,
+        "Thailand",
+        66,
+        66,
+        0.25,
+        39
+      ],
+      [
+        "Rungrath Poomchantuek",
+        "RW",
+        34,
+        "Thailand",
+        66,
+        66,
+        0.3,
+        11
+      ],
+      [
+        "Mahmoud Eid",
+        "LW",
+        33,
+        "Palestine",
+        69,
+        69,
+        0.75,
+        93
+      ],
+      [
+        "Muhsen Al-Ghassani",
+        "ST",
+        29,
+        "Oman",
+        69,
+        71,
+        1.1,
+        16
+      ]
+    ]
+  },
+  {
+    "clubId": "tha_bgp",
+    "clubName": "BG Pathum United",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Saranon Anuin",
+        "GK",
+        32,
+        "Thailand",
+        65,
+        65,
+        0.35,
+        28
+      ],
+      [
+        "Santiphap Channgom",
+        "RB",
+        30,
+        "Thailand",
+        65,
+        66,
+        0.4,
+        33
+      ],
+      [
+        "Kritsada Kaman",
+        "CB",
+        27,
+        "Thailand",
+        67,
+        72,
+        0.85,
+        5
+      ],
+      [
+        "Christian Gomis",
+        "CB",
+        28,
+        "Senegal",
+        67,
+        70,
+        0.75,
+        2
+      ],
+      [
+        "Sanchai Nontasila",
+        "LB",
+        30,
+        "Thailand",
+        64,
+        65,
+        0.35,
+        81
+      ],
+      [
+        "Sarach Yooyen",
+        "DM",
+        34,
+        "Thailand",
+        68,
+        68,
+        0.4,
+        6
+      ],
+      [
+        "Gakuto Notsuda",
+        "CM",
+        32,
+        "Japan",
+        69,
+        69,
+        0.75,
+        7
+      ],
+      [
+        "Freddy Álvarez",
+        "AM",
+        31,
+        "Costa Rica",
+        68,
+        68,
+        0.7,
+        10
+      ],
+      [
+        "Jaroensak Wonggorn",
+        "RW",
+        29,
+        "Thailand",
+        67,
+        69,
+        0.75,
+        20
+      ],
+      [
+        "Raniel Santana",
+        "ST",
+        30,
+        "Brazil",
+        68,
+        69,
+        0.9,
+        9
+      ],
+      [
+        "Teerasil Dangda",
+        "ST",
+        38,
+        "Thailand",
+        66,
+        66,
+        0.2,
+        22
+      ],
+      [
+        "Chanathip Songkrasin",
+        "AM",
+        33,
+        "Thailand",
+        68,
+        68,
+        0.85,
+        18
+      ]
+    ]
+  },
+  {
+    "clubId": "tha_prt",
+    "clubName": "Port FC",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Worawut Srisupha",
+        "GK",
+        34,
+        "Thailand",
+        64,
+        64,
+        0.25,
+        36
+      ],
+      [
+        "Suphanan Bureerat",
+        "RB",
+        33,
+        "Thailand",
+        66,
+        66,
+        0.35,
+        4
+      ],
+      [
+        "Frans Putros",
+        "CB",
+        33,
+        "Iraq",
+        67,
+        67,
+        0.5,
+        5
+      ],
+      [
+        "Chalermsak Aukkee",
+        "CB",
+        32,
+        "Thailand",
+        65,
+        65,
+        0.35,
+        16
+      ],
+      [
+        "Kevin Deeromram",
+        "LB",
+        29,
+        "Thailand",
+        67,
+        69,
+        0.75,
+        23
+      ],
+      [
+        "Peeradol Chamrasamee",
+        "CM",
+        34,
+        "Thailand",
+        66,
+        66,
+        0.35,
+        8
+      ],
+      [
+        "Tanaboon Kesarat",
+        "DM",
+        33,
+        "Thailand",
+        65,
+        65,
+        0.3,
+        17
+      ],
+      [
+        "Worachit Kanitsribampen",
+        "AM",
+        29,
+        "Thailand",
+        67,
+        69,
+        0.75,
+        44
+      ],
+      [
+        "Bordin Phala",
+        "LW",
+        32,
+        "Thailand",
+        66,
+        66,
+        0.45,
+        10
+      ],
+      [
+        "Lonsana Doumbouya",
+        "ST",
+        36,
+        "Guinea",
+        67,
+        67,
+        0.3,
+        29
+      ],
+      [
+        "Felipe Amorim",
+        "RW",
+        35,
+        "Brazil",
+        67,
+        67,
+        0.35,
+        7
+      ],
+      [
+        "Asnawi Mangkualam",
+        "RB",
+        27,
+        "Indonesia",
+        68,
+        72,
+        0.45,
+        14
+      ]
+    ]
+  },
+  {
+    "clubId": "tha_mtu",
+    "clubName": "Muangthong United",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Kittipong Phoothawchuek",
+        "GK",
+        37,
+        "Thailand",
+        63,
+        63,
+        0.15,
+        1
+      ],
+      [
+        "Tristan Do",
+        "RB",
+        33,
+        "Thailand",
+        65,
+        65,
+        0.3,
+        19
+      ],
+      [
+        "Aly Cissokho",
+        "CB",
+        39,
+        "Senegal",
+        65,
+        65,
+        0.15,
+        4
+      ],
+      [
+        "Abbos Otakhonov",
+        "CB",
+        31,
+        "Uzbekistan",
+        66,
+        66,
+        0.5,
+        5
+      ],
+      [
+        "John-Patrick Strauß",
+        "LB",
+        30,
+        "Philippines",
+        65,
+        66,
+        0.5,
+        23
+      ],
+      [
+        "Picha Autra",
+        "CM",
+        30,
+        "Thailand",
+        66,
+        67,
+        0.55,
+        37
+      ],
+      [
+        "Purachet Thodsanit",
+        "CM",
+        25,
+        "Thailand",
+        65,
+        72,
+        0.6,
+        20
+      ],
+      [
+        "Kakana Khamyok",
+        "AM",
+        22,
+        "Thailand",
+        65,
+        74,
+        0.7,
+        34
+      ],
+      [
+        "Poramet Arjvirai",
+        "ST",
+        28,
+        "Thailand",
+        67,
+        70,
+        0.8,
+        10
+      ],
+      [
+        "Emil Roback",
+        "RW",
+        23,
+        "Sweden",
+        64,
+        73,
+        0.55,
+        11
+      ],
+      [
+        "Melvyn Lorenzen",
+        "LW",
+        32,
+        "Uganda",
+        66,
+        66,
+        0.45,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "tha_rat",
+    "clubName": "Ratchaburi FC",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Kampol Pathomakkakul",
+        "GK",
+        34,
+        "Thailand",
+        64,
+        64,
+        0.25,
+        99
+      ],
+      [
+        "Jesse Curran",
+        "RB",
+        30,
+        "Philippines",
+        63,
+        64,
+        0.35,
+        14
+      ],
+      [
+        "Jonathan Khemdee",
+        "CB",
+        24,
+        "Thailand",
+        66,
+        75,
+        0.9,
+        4
+      ],
+      [
+        "Park Jun-heong",
+        "CB",
+        33,
+        "South Korea",
+        66,
+        66,
+        0.4,
+        2
+      ],
+      [
+        "Kiatisak Jiam-udom",
+        "LB",
+        31,
+        "Thailand",
+        62,
+        62,
+        0.25,
+        19
+      ],
+      [
+        "Tana",
+        "AM",
+        36,
+        "Spain",
+        66,
+        66,
+        0.3,
+        10
+      ],
+      [
+        "Kritsanon Srisuwan",
+        "CM",
+        31,
+        "Thailand",
+        63,
+        63,
+        0.28,
+        16
+      ],
+      [
+        "Jakkaphan Kaewprom",
+        "CM",
+        38,
+        "Thailand",
+        62,
+        62,
+        0.12,
+        37
+      ],
+      [
+        "Njiva Rakotoharimalala",
+        "RW",
+        34,
+        "Madagascar",
+        65,
+        65,
+        0.3,
+        11
+      ],
+      [
+        "Tatsuya Tanaka",
+        "LW",
+        34,
+        "Japan",
+        65,
+        65,
+        0.3,
+        7
+      ],
+      [
+        "Clément Depres",
+        "ST",
+        32,
+        "France",
+        65,
+        65,
+        0.4,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "tha_cri",
+    "clubName": "Chiangrai United",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Apirak Woravong",
+        "GK",
+        30,
+        "Thailand",
+        62,
+        64,
+        0.28,
+        1
+      ],
+      [
+        "Santipap Yaemsaen",
+        "CB",
+        26,
+        "Thailand",
+        62,
+        67,
+        0.32,
+        4
+      ],
+      [
+        "Victor Cardozo",
+        "CB",
+        37,
+        "Brazil",
+        64,
+        64,
+        0.18,
+        5
+      ],
+      [
+        "Tanasak Srisai",
+        "CB",
+        37,
+        "Thailand",
+        60,
+        60,
+        0.12,
+        3
+      ],
+      [
+        "Atikhun Meethoum",
+        "DM",
+        31,
+        "Thailand",
+        62,
+        62,
+        0.25,
+        16
+      ],
+      [
+        "Ralph Machado",
+        "CM",
+        28,
+        "Brazil",
+        64,
+        67,
+        0.48,
+        8
+      ],
+      [
+        "Lee Seung-won",
+        "AM",
+        23,
+        "South Korea",
+        63,
+        72,
+        0.5,
+        10
+      ],
+      [
+        "Sittichok Kannoo",
+        "LW",
+        30,
+        "Thailand",
+        62,
+        63,
+        0.28,
+        11
+      ],
+      [
+        "Haris Vučkić",
+        "ST",
+        34,
+        "Slovenia",
+        66,
+        66,
+        0.3,
+        9
+      ],
+      [
+        "Montree Promsawat",
+        "RW",
+        31,
+        "Thailand",
+        62,
+        62,
+        0.25,
+        7
+      ],
+      [
+        "Thakdanai Jaihan",
+        "CM",
+        24,
+        "Thailand",
+        62,
+        69,
+        0.35,
+        18
+      ]
+    ]
+  },
+  {
+    "clubId": "tha_utd",
+    "clubName": "Uthai Thani FC",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Boonyakait Wongsajaem",
+        "GK",
+        32,
+        "Thailand",
+        61,
+        61,
+        0.2,
+        1
+      ],
+      [
+        "James Beresford",
+        "RB",
+        24,
+        "Thailand",
+        62,
+        69,
+        0.38,
+        2
+      ],
+      [
+        "Julio César",
+        "CB",
+        30,
+        "Brazil",
+        64,
+        65,
+        0.42,
+        4
+      ],
+      [
+        "Wattana Playnum",
+        "CB",
+        37,
+        "Thailand",
+        60,
+        60,
+        0.12,
+        5
+      ],
+      [
+        "Titus",
+        "LB",
+        27,
+        "Thailand",
+        60,
+        64,
+        0.25,
+        3
+      ],
+      [
+        "William Weidersjö",
+        "CM",
+        25,
+        "Thailand",
+        63,
+        70,
+        0.48,
+        8
+      ],
+      [
+        "Ben Davis",
+        "AM",
+        26,
+        "Thailand",
+        65,
+        71,
+        0.65,
+        10
+      ],
+      [
+        "Terry Antonis",
+        "DM",
+        33,
+        "Australia",
+        65,
+        65,
+        0.3,
+        6
+      ],
+      [
+        "Lucas Dias",
+        "LW",
+        29,
+        "Brazil",
+        64,
+        66,
+        0.45,
+        11
+      ],
+      [
+        "Ricardo Santos",
+        "ST",
+        39,
+        "Brazil",
+        63,
+        63,
+        0.15,
+        9
+      ],
+      [
+        "Jiloan Hamad",
+        "RW",
+        36,
+        "Iraq",
+        64,
+        64,
+        0.2,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "tha_lam",
+    "clubName": "Lamphun Warriors",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Nont Muangngam",
+        "GK",
+        29,
+        "Thailand",
+        62,
+        64,
+        0.28,
+        1
+      ],
+      [
+        "Tossaporn Srireung",
+        "RB",
+        36,
+        "Thailand",
+        60,
+        60,
+        0.12,
+        2
+      ],
+      [
+        "Kikë Linares",
+        "CB",
+        27,
+        "Philippines",
+        62,
+        66,
+        0.35,
+        4
+      ],
+      [
+        "Sarawut Inpaen",
+        "CB",
+        34,
+        "Thailand",
+        61,
+        61,
+        0.18,
+        5
+      ],
+      [
+        "Chaiyawat Buran",
+        "LB",
+        30,
+        "Thailand",
+        62,
+        63,
+        0.28,
+        3
+      ],
+      [
+        "Oskari Kekkonen",
+        "CM",
+        27,
+        "Philippines",
+        62,
+        66,
+        0.35,
+        8
+      ],
+      [
+        "Mohammed Osman",
+        "AM",
+        32,
+        "Syria",
+        65,
+        65,
+        0.45,
+        10
+      ],
+      [
+        "Akarapong Pumwisat",
+        "DM",
+        31,
+        "Thailand",
+        62,
+        62,
+        0.28,
+        6
+      ],
+      [
+        "Negueba",
+        "RW",
+        34,
+        "Brazil",
+        65,
+        65,
+        0.32,
+        7
+      ],
+      [
+        "Anan Yodsangwal",
+        "LW",
+        25,
+        "Thailand",
+        63,
+        70,
+        0.45,
+        11
+      ],
+      [
+        "Jefferson Assis",
+        "ST",
+        32,
+        "Brazil",
+        65,
+        65,
+        0.45,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "tha_pra",
+    "clubName": "PT Prachuap FC",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Rattanai Songsangchan",
+        "GK",
+        31,
+        "Thailand",
+        61,
+        61,
+        0.2,
+        1
+      ],
+      [
+        "Jiraphan Phasukkhan",
+        "RB",
+        32,
+        "Thailand",
+        60,
+        60,
+        0.18,
+        2
+      ],
+      [
+        "Airton",
+        "CB",
+        36,
+        "Brazil",
+        63,
+        63,
+        0.16,
+        4
+      ],
+      [
+        "Amir Ali Chegini",
+        "CB",
+        31,
+        "Iran",
+        63,
+        63,
+        0.32,
+        5
+      ],
+      [
+        "Saharat Pongsuwan",
+        "LB",
+        30,
+        "Thailand",
+        61,
+        62,
+        0.24,
+        3
+      ],
+      [
+        "Prasit Jantum",
+        "DM",
+        31,
+        "Thailand",
+        61,
+        61,
+        0.22,
+        6
+      ],
+      [
+        "Kasidech Wettayawong",
+        "CM",
+        32,
+        "Thailand",
+        61,
+        61,
+        0.2,
+        8
+      ],
+      [
+        "Wanchai Jarunongkran",
+        "AM",
+        30,
+        "Thailand",
+        61,
+        62,
+        0.24,
+        10
+      ],
+      [
+        "Tauã",
+        "RW",
+        31,
+        "Brazil",
+        63,
+        63,
+        0.35,
+        7
+      ],
+      [
+        "Jeong Woo-geun",
+        "LW",
+        35,
+        "South Korea",
+        62,
+        62,
+        0.18,
+        11
+      ],
+      [
+        "Chrigor",
+        "ST",
+        26,
+        "Brazil",
+        64,
+        69,
+        0.5,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "tha_suk",
+    "clubName": "Sukhothai FC",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Kittipun Saensuk",
+        "GK",
+        32,
+        "Thailand",
+        60,
+        60,
+        0.18,
+        1
+      ],
+      [
+        "Sarawut Kanlayanabandit",
+        "CB",
+        35,
+        "Thailand",
+        60,
+        60,
+        0.12,
+        4
+      ],
+      [
+        "Claudio Rafael",
+        "CB",
+        29,
+        "Brazil",
+        63,
+        65,
+        0.35,
+        5
+      ],
+      [
+        "Surawich Logarwit",
+        "RB",
+        33,
+        "Thailand",
+        60,
+        60,
+        0.16,
+        2
+      ],
+      [
+        "Piyarat Lajungreed",
+        "LB",
+        35,
+        "Thailand",
+        59,
+        59,
+        0.12,
+        3
+      ],
+      [
+        "Lursan Thiamrat",
+        "DM",
+        35,
+        "Thailand",
+        60,
+        60,
+        0.14,
+        6
+      ],
+      [
+        "Hikaru Matsui",
+        "CM",
+        28,
+        "Japan",
+        63,
+        66,
+        0.4,
+        8
+      ],
+      [
+        "John Baggio",
+        "AM",
+        35,
+        "Madagascar",
+        65,
+        65,
+        0.28,
+        10
+      ],
+      [
+        "Siroch Chatthong",
+        "LW",
+        34,
+        "Thailand",
+        61,
+        61,
+        0.18,
+        11
+      ],
+      [
+        "Abdulhafiz Bueraheng",
+        "RW",
+        31,
+        "Thailand",
+        61,
+        61,
+        0.22,
+        7
+      ],
+      [
+        "Matheus Fornazari",
+        "ST",
+        31,
+        "Brazil",
+        63,
+        63,
+        0.35,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "tha_nkr",
+    "clubName": "Nakhon Ratchasima",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Thanakorn",
+        "GK",
+        27,
+        "Thailand",
+        59,
+        63,
+        0.2,
+        1
+      ],
+      [
+        "Anusak Jaiphet",
+        "RB",
+        27,
+        "Thailand",
+        59,
+        63,
+        0.22,
+        2
+      ],
+      [
+        "Nick Ansell",
+        "CB",
+        32,
+        "Australia",
+        63,
+        63,
+        0.32,
+        4
+      ],
+      [
+        "Nattapong Sayriya",
+        "CB",
+        34,
+        "Thailand",
+        59,
+        59,
+        0.14,
+        5
+      ],
+      [
+        "Waron",
+        "LB",
+        28,
+        "Thailand",
+        59,
+        61,
+        0.2,
+        3
+      ],
+      [
+        "Nattawut",
+        "DM",
+        29,
+        "Thailand",
+        60,
+        61,
+        0.22,
+        6
+      ],
+      [
+        "Greg Houla",
+        "LW",
+        38,
+        "France",
+        62,
+        62,
+        0.12,
+        11
+      ],
+      [
+        "Siam Yapp",
+        "RW",
+        22,
+        "Thailand",
+        61,
+        71,
+        0.4,
+        7
+      ],
+      [
+        "Deyvison Fernandes",
+        "ST",
+        35,
+        "Brazil",
+        62,
+        62,
+        0.16,
+        9
+      ],
+      [
+        "Dennis Murillo",
+        "ST",
+        34,
+        "Brazil",
+        63,
+        63,
+        0.2,
+        19
+      ],
+      [
+        "Somkaet Kunmee",
+        "CM",
+        28,
+        "Thailand",
+        60,
+        62,
+        0.22,
+        8
+      ]
+    ]
+  },
+  {
+    "clubId": "tha_ray",
+    "clubName": "Rayong FC",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Korrakot Pipatnadda",
+        "GK",
+        27,
+        "Thailand",
+        59,
+        63,
+        0.2,
+        1
+      ],
+      [
+        "Katano Hiromichi",
+        "CB",
+        44,
+        "Japan",
+        58,
+        58,
+        0.06,
+        4
+      ],
+      [
+        "Diego Landis",
+        "CB",
+        28,
+        "Brazil",
+        62,
+        65,
+        0.35,
+        5
+      ],
+      [
+        "Pongsakorn Takum",
+        "RB",
+        34,
+        "Thailand",
+        58,
+        58,
+        0.12,
+        2
+      ],
+      [
+        "Uthen Samarnthai",
+        "LB",
+        28,
+        "Thailand",
+        59,
+        61,
+        0.18,
+        3
+      ],
+      [
+        "Ryoma Ito",
+        "AM",
+        27,
+        "Japan",
+        63,
+        66,
+        0.4,
+        10
+      ],
+      [
+        "Amani Aguinaldo",
+        "CB",
+        31,
+        "Philippines",
+        62,
+        62,
+        0.28,
+        12
+      ],
+      [
+        "Lwin Moe Aung",
+        "CM",
+        27,
+        "Myanmar",
+        62,
+        66,
+        0.38,
+        8
+      ],
+      [
+        "Yashir Islame",
+        "RW",
+        35,
+        "Palestine",
+        61,
+        61,
+        0.15,
+        7
+      ],
+      [
+        "Stenio Junior",
+        "ST",
+        35,
+        "Brazil",
+        62,
+        62,
+        0.16,
+        9
+      ],
+      [
+        "Bruno Cantanhede",
+        "ST",
+        33,
+        "Brazil",
+        63,
+        63,
+        0.22,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "tha_nbp",
+    "clubName": "Nongbua Pitchaya",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Kittikun Jamsuwan",
+        "GK",
+        42,
+        "Thailand",
+        57,
+        57,
+        0.08,
+        1
+      ],
+      [
+        "Jorge Fellipe",
+        "CB",
+        38,
+        "Brazil",
+        61,
+        61,
+        0.12,
+        4
+      ],
+      [
+        "Wutthichai Marom",
+        "CB",
+        32,
+        "Thailand",
+        59,
+        59,
+        0.16,
+        5
+      ],
+      [
+        "Adisak Waenlor",
+        "RB",
+        27,
+        "Thailand",
+        59,
+        62,
+        0.2,
+        2
+      ],
+      [
+        "Anawin Jujeen",
+        "LB",
+        39,
+        "Thailand",
+        57,
+        57,
+        0.08,
+        3
+      ],
+      [
+        "Park Jong-woo",
+        "DM",
+        37,
+        "South Korea",
+        61,
+        61,
+        0.12,
+        6
+      ],
+      [
+        "Conrado",
+        "LW",
+        35,
+        "Brazil",
+        62,
+        62,
+        0.15,
+        11
+      ],
+      [
+        "Abo Eisa",
+        "RW",
+        30,
+        "Sudan",
+        63,
+        64,
+        0.38,
+        7
+      ],
+      [
+        "Marcus Haber",
+        "ST",
+        37,
+        "Canada",
+        61,
+        61,
+        0.12,
+        9
+      ],
+      [
+        "Paulo Conrado",
+        "ST",
+        35,
+        "Brazil",
+        62,
+        62,
+        0.15,
+        19
+      ],
+      [
+        "Chawin Thirawatsri",
+        "CM",
+        34,
+        "Thailand",
+        59,
+        59,
+        0.14,
+        8
+      ]
+    ]
+  },
+  {
+    "clubId": "tha_kkd",
+    "clubName": "Khon Kaen United",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Jirawat Wangthaphan",
+        "GK",
+        28,
+        "Thailand",
+        59,
+        63,
+        0.2,
+        1
+      ],
+      [
+        "Diego Bardanca",
+        "CB",
+        33,
+        "Philippines",
+        63,
+        63,
+        0.3,
+        4
+      ],
+      [
+        "Shinnaphat Leeaoh",
+        "CB",
+        29,
+        "Thailand",
+        60,
+        61,
+        0.22,
+        5
+      ],
+      [
+        "Wasan Homsan",
+        "RB",
+        35,
+        "Thailand",
+        58,
+        58,
+        0.1,
+        2
+      ],
+      [
+        "Tinnakorn Asurin",
+        "LB",
+        36,
+        "Thailand",
+        58,
+        58,
+        0.1,
+        3
+      ],
+      [
+        "Lossemy Karaboué",
+        "CM",
+        38,
+        "Ivory Coast",
+        60,
+        60,
+        0.1,
+        8
+      ],
+      [
+        "Ryu Seung-woo",
+        "AM",
+        33,
+        "South Korea",
+        62,
+        62,
+        0.22,
+        10
+      ],
+      [
+        "Chitsanupong Choti",
+        "RW",
+        25,
+        "Thailand",
+        61,
+        68,
+        0.35,
+        7
+      ],
+      [
+        "Jakkit Palapon",
+        "LW",
+        27,
+        "Thailand",
+        60,
+        64,
+        0.25,
+        11
+      ],
+      [
+        "Ibson Melo",
+        "ST",
+        36,
+        "Brazil",
+        63,
+        63,
+        0.2,
+        9
+      ],
+      [
+        "Saksit",
+        "DM",
+        28,
+        "Thailand",
+        59,
+        62,
+        0.2,
+        6
+      ]
+    ]
+  },
+  {
+    "clubId": "tha_nkp",
+    "clubName": "Nakhon Pathom United",
+    "leagueId": "THA_1",
+    "nationId": "THA",
+    "players": [
+      [
+        "Wattanachai Srathongjan",
+        "GK",
+        33,
+        "Thailand",
+        58,
+        58,
+        0.14,
+        1
+      ],
+      [
+        "Amirhossein Nemati",
+        "CB",
+        30,
+        "Iran",
+        61,
+        62,
+        0.26,
+        4
+      ],
+      [
+        "Veljko Filipović",
+        "CB",
+        27,
+        "Serbia",
+        61,
+        65,
+        0.3,
+        5
+      ],
+      [
+        "Nakin Wisetchat",
+        "RB",
+        27,
+        "Thailand",
+        59,
+        63,
+        0.22,
+        2
+      ],
+      [
+        "Ernesto Phumipha",
+        "LB",
+        36,
+        "Thailand",
+        58,
+        58,
+        0.1,
+        3
+      ],
+      [
+        "Lesley Ablorh",
+        "DM",
+        38,
+        "Ghana",
+        59,
+        59,
+        0.1,
+        6
+      ],
+      [
+        "Jennarong Phupha",
+        "CM",
+        29,
+        "Thailand",
+        58,
+        60,
+        0.16,
+        8
+      ],
+      [
+        "Taku Ito",
+        "RW",
+        33,
+        "Japan",
+        62,
+        62,
+        0.22,
+        7
+      ],
+      [
+        "Valdo",
+        "ST",
+        34,
+        "Guinea-Bissau",
+        61,
+        61,
+        0.16,
+        9
+      ],
+      [
+        "Sajjad",
+        "AM",
+        28,
+        "Iran",
+        60,
+        63,
+        0.24,
+        10
+      ],
+      [
+        "Nattawut Namthip",
+        "LW",
+        29,
+        "Thailand",
+        58,
+        60,
+        0.16,
+        11
+      ]
+    ]
+  }
+]

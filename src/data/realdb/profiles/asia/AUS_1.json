@@ -1,0 +1,505 @@
+{
+  "aus_wsw:Juan Mata": {
+    "h": 170,
+    "w": 63,
+    "f": "L",
+    "sec": [
+      "RW",
+      "CM"
+    ],
+    "r": "Enganche",
+    "sr": [
+      "Advanced Playmaker",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Manchester United",
+        "Premier League",
+        12,
+        0,
+        0,
+        6.88
+      ],
+      [
+        -3,
+        "2022/23",
+        "Galatasaray SK",
+        "Süper Lig",
+        18,
+        3,
+        2,
+        7.06
+      ],
+      [
+        -2,
+        "2023/24",
+        "Vissel Kobe",
+        "J1 League",
+        1,
+        0,
+        0,
+        6.72
+      ],
+      [
+        -1,
+        "2024/25",
+        "Western Sydney",
+        "A-League",
+        23,
+        1,
+        3,
+        6.94
+      ]
+    ]
+  },
+  "aus_syd:Douglas Costa": {
+    "h": 172,
+    "w": 70,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "LA Galaxy",
+        "MLS",
+        29,
+        4,
+        1,
+        6.94
+      ],
+      [
+        -3,
+        "2022/23",
+        "LA Galaxy",
+        "MLS",
+        22,
+        4,
+        12,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Fluminense",
+        "Brasileirão",
+        22,
+        0,
+        1,
+        6.78
+      ],
+      [
+        -1,
+        "2024/25",
+        "Sydney FC",
+        "A-League",
+        25,
+        6,
+        8,
+        7.24
+      ]
+    ]
+  },
+  "aus_mcy:Marco Tilio": {
+    "h": 170,
+    "w": 65,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Melbourne City FC",
+        "A-League Men",
+        11,
+        2,
+        2,
+        6.92
+      ],
+      [
+        -2,
+        "2024/25",
+        "Melbourne City FC",
+        "A-League Men",
+        22,
+        6,
+        7,
+        7.16
+      ],
+      [
+        -1,
+        "2025/26",
+        "Melbourne City FC",
+        "A-League Men",
+        24,
+        7,
+        8,
+        7.22
+      ]
+    ]
+  },
+  "aus_mcy:Mathew Leckie": {
+    "h": 181,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "aus_mcy:Aziz Behich": {
+    "h": 170,
+    "w": 66,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "aus_mcy:Steven Ugarkovic": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "aus_syd:Joe Lolley": {
+    "h": 179,
+    "w": 77,
+    "f": "L",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Sydney FC",
+        "A-League Men",
+        26,
+        12,
+        7,
+        7.34
+      ],
+      [
+        -2,
+        "2024/25",
+        "Sydney FC",
+        "A-League Men",
+        25,
+        11,
+        6,
+        7.26
+      ],
+      [
+        -1,
+        "2025/26",
+        "Sydney FC",
+        "A-League Men",
+        26,
+        10,
+        8,
+        7.24
+      ]
+    ]
+  },
+  "aus_syd:Rhyan Grant": {
+    "h": 177,
+    "w": 73,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "aus_syd:Patryk Klimala": {
+    "h": 183,
+    "w": 76,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "aus_mvc:Daniel Arzani": {
+    "h": 171,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "aus_mvc:Ryan Teague": {
+    "h": 179,
+    "w": 73,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "aus_mvc:Zinedine Machach": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "CM",
+      "RW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "aus_wsw:Nicolas Milanovic": {
+    "h": 185,
+    "w": 78,
+    "f": "L",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "aus_wsw:Brandon Borrello": {
+    "h": 178,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "RW",
+      "LW"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "aus_adl:Stefan Mauk": {
+    "h": 175,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "aus_adl:Archie Goodwin": {
+    "h": 185,
+    "w": 76,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "aus_auc:Hiroki Sakai": {
+    "h": 185,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Urawa Red Diamonds",
+        "J1 League",
+        25,
+        2,
+        3,
+        7.04
+      ],
+      [
+        -2,
+        "2024/25",
+        "Auckland FC",
+        "A-League Men",
+        25,
+        3,
+        5,
+        7.22
+      ],
+      [
+        -1,
+        "2025/26",
+        "Auckland FC",
+        "A-League Men",
+        24,
+        2,
+        4,
+        7.14
+      ]
+    ]
+  },
+  "aus_auc:Alex Paulsen": {
+    "h": 186,
+    "w": 80,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Wellington Phoenix",
+        "A-League Men",
+        29,
+        0,
+        0,
+        7.42
+      ],
+      [
+        -2,
+        "2024/25",
+        "Auckland FC",
+        "A-League Men",
+        26,
+        0,
+        0,
+        7.36
+      ],
+      [
+        -1,
+        "2025/26",
+        "Auckland FC",
+        "A-League Men",
+        27,
+        0,
+        0,
+        7.34
+      ]
+    ]
+  },
+  "aus_auc:Louis Verstraete": {
+    "h": 184,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "aus_wel:Kosta Barbarouses": {
+    "h": 171,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "aus_per:Adam Taggart": {
+    "h": 183,
+    "w": 78,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Perth Glory",
+        "A-League Men",
+        25,
+        20,
+        4,
+        7.44
+      ],
+      [
+        -2,
+        "2024/25",
+        "Perth Glory",
+        "A-League Men",
+        24,
+        13,
+        2,
+        7.12
+      ],
+      [
+        -1,
+        "2025/26",
+        "Perth Glory",
+        "A-League Men",
+        25,
+        14,
+        3,
+        7.16
+      ]
+    ]
+  },
+  "aus_ccm:Brian Kaltak": {
+    "h": 186,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "aus_wun:Hiroshi Ibusuki": {
+    "h": 196,
+    "w": 92,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ]
+  }
+}

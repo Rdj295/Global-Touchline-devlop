@@ -80,6 +80,16 @@ interface MatchdayViewProps {
   onMatchFullTimeActionChange?: (action: (() => void) | null) => void;
   onExecuteStaffBriefing?: (action: StaffBriefingAction) => void;
   onDismissStaffBriefing?: (actionId: string) => void;
+  onTeamTalkSocialReaction?: (payload: {
+    context: 'PRE_MATCH' | 'HALF_TIME';
+    moraleDelta: number;
+    focusDelta: number;
+    branchLabelId?: string;
+    branchLabelEn?: string;
+    positiveCount?: number;
+    negativeCount?: number;
+    oppName?: string;
+  }) => void;
 }
 
 import {
@@ -88,6 +98,7 @@ import {
   SHOUT_OPTIONS,
   eventLabel,
 } from './matchday/matchdayConstants';
+import { MatchdayTouchShoutBar } from './matchday/MatchdayTouchShoutBar';
 import { MatchdayErrorBoundary } from './matchday/MatchdayErrorBoundary';
 
 const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
@@ -103,6 +114,7 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
   onMatchFullTimeActionChange,
   onExecuteStaffBriefing,
   onDismissStaffBriefing,
+  onTeamTalkSocialReaction,
 }) => {
   const { isCompactViewport, isLandscapeMobile, isTablet, effectiveDensity } =
     useAdaptiveDisplay();
@@ -756,6 +768,7 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
         onInspectClub={onInspectClub}
         onExecuteStaffBriefing={onExecuteStaffBriefing}
         onDismissStaffBriefing={onDismissStaffBriefing}
+        onTeamTalkSocialReaction={onTeamTalkSocialReaction}
       />
     );
   }
@@ -2088,6 +2101,20 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
               {lang === 'id' ? 'Tmb' : 'Sh'} {homeStats?.shots ?? 0}-{awayStats?.shots ?? 0}
             </span>
           </div>
+
+          {/* Portrait-Mobile Momentum Balance & 1-Tap Touch Shouts */}
+          <MatchdayTouchShoutBar
+            lang={lang}
+            disabled={!snapshot || snapshot.phase === 'PRE_MATCH' || snapshot.phase === 'FULL_TIME'}
+            cooldownMin={userSide === 'home' ? snapshot?.homeShoutCooldown ?? 0 : 0}
+            homeDangerousCount={homeDangerousCount}
+            awayDangerousCount={awayDangerousCount}
+            homeColor={homeClub.primaryColor || '#1d63dc'}
+            awayColor={awayClub.primaryColor || '#F59E0B'}
+            homeShortName={homeClub.shortName}
+            awayShortName={awayClub.shortName}
+            onApplyShout={handleApplyShout}
+          />
         </div>
 
         {/* RIGHT: Collapsible Tabbed Tactical Drawer (Stats / Players / Subs / Feed / Coach) */}
@@ -2164,10 +2191,10 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
       </div>
 
       {/* 3. Bottom Control Dock */}
-      <footer className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-800/90 bg-[#0B1426] px-3 py-2.5 pb-[max(0.625rem,env(safe-area-inset-bottom))]">
+      <footer className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-800/90 bg-[#0B1426] px-2.5 py-2.5 pb-[max(0.625rem,env(safe-area-inset-bottom))] sm:px-3">
         {/* Left: MENTALITAS Selector + TAYANGAN 2D Filter */}
-        <div className="flex shrink-0 items-center gap-1.5">
-          <label className="flex items-center gap-1">
+        <div className="flex w-full items-center justify-between gap-1.5 sm:w-auto sm:justify-start">
+          <label className="flex min-w-0 flex-1 items-center gap-1 sm:flex-none">
             <span className="hidden font-display text-[9px] font-bold uppercase tracking-wider text-slate-400 lg:inline whitespace-nowrap">
               {lang === 'id' ? 'MENTALITAS' : 'MENTALITY'}
             </span>
@@ -2175,7 +2202,7 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
               disabled={snapshot?.phase === 'FULL_TIME'}
               value={userTacticsNow.teamInstructions.mentality}
               onChange={(e) => handleSetMentality(e.target.value as Mentality)}
-              className="h-7 rounded border border-slate-700 bg-[#070D1A] px-2 text-[10.5px] font-semibold text-slate-100 focus:border-[#1d63dc] focus:outline-none disabled:opacity-40"
+              className="min-h-[38px] w-full rounded-lg border border-slate-700 bg-[#070D1A] px-2 text-[11px] font-semibold text-slate-100 focus:border-[#1d63dc] focus:outline-none disabled:opacity-40 sm:h-8 sm:min-h-0 sm:w-auto sm:text-[10.5px]"
             >
               {MENTALITY_OPTIONS.map((m) => (
                 <option key={m.id} value={m.id}>
@@ -2186,7 +2213,7 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
           </label>
 
           {/* TAYANGAN 2D Filter (SOROTAN PENTING / LENGKAP) */}
-          <div className="flex h-7 items-center rounded border border-slate-700/80 bg-[#070D1A] p-0.5">
+          <div className="flex min-h-[38px] shrink-0 items-center rounded-lg border border-slate-700/80 bg-[#070D1A] p-0.5 sm:h-8 sm:min-h-0">
             <button
               type="button"
               onClick={() => setHighlightMode('KEY')}
@@ -2194,7 +2221,7 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
                 highlightMode === 'KEY' ? 'bg-[#1d63dc] text-white' : 'text-slate-400 hover:text-white'
               }`}
             >
-              {lang === 'id' ? 'SOROTAN PENTING' : 'KEY HIGHLIGHTS'}
+              {lang === 'id' ? 'SOROTAN' : 'KEY'}
             </button>
             <button
               type="button"
@@ -2213,15 +2240,15 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
         </div>
 
         {/* Right: Speed (x1/x2/x3) + TAKTIK (X/5) + SIM CEPAT + JEDA / LANJUT */}
-        <div className="flex shrink-0 items-center gap-1.5">
+        <div className="flex w-full flex-wrap items-center justify-between gap-1.5 sm:w-auto sm:justify-end">
           {/* Speed Buttons (x1, x2, x3) */}
-          <div className="flex h-7 items-center rounded border border-slate-700/80 bg-[#070D1A] p-0.5">
+          <div className="flex min-h-[38px] items-center rounded-lg border border-slate-700/80 bg-[#070D1A] p-0.5 sm:h-8 sm:min-h-0">
             {([1, 2, 3] as const).map((sp) => (
               <button
                 key={sp}
                 type="button"
                 onClick={() => setSpeed(sp)}
-                className={`h-full rounded px-1.5 font-mono text-[10px] font-bold transition-colors ${
+                className={`h-full min-w-[30px] rounded px-1.5 font-mono text-[10.5px] font-bold transition-colors ${
                   speed === sp ? 'bg-[#1d63dc] text-white' : 'text-slate-400 hover:text-white'
                 }`}
               >
@@ -2235,7 +2262,7 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
             type="button"
             disabled={snapshot?.phase === 'FULL_TIME'}
             onClick={() => openSubsDrawer()}
-            className={`relative flex h-7 items-center gap-1 rounded border px-2 font-display text-[10px] font-bold tracking-wider transition-colors disabled:opacity-40 whitespace-nowrap ${
+            className={`relative flex min-h-[38px] items-center gap-1 rounded-lg border px-2.5 font-display text-[10.5px] font-bold tracking-wider transition-colors disabled:opacity-40 whitespace-nowrap sm:h-8 sm:min-h-0 sm:px-2 sm:text-[10px] ${
               starterHasInjuryAlert
                 ? 'border-rose-500 bg-rose-500/20 text-rose-200'
                 : starterHasFatigueOrCardAlert
@@ -2243,9 +2270,9 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
                 : 'border-slate-700 bg-[#111D34] text-slate-100 hover:border-[#38BDF8]'
             }`}
           >
-            <Users className="h-3 w-3 shrink-0" />
+            <Users className="h-3.5 w-3.5 shrink-0" />
             <span>
-              {lang === 'id' ? 'TAKTIK' : 'TACTICS'} ({userSubsUsed}/{userMaxSubs})
+              {lang === 'id' ? 'TAKTIK' : 'SUBS'} ({userSubsUsed}/{userMaxSubs})
             </span>
             {hasQuickSubAlert && (
               <span
@@ -2271,7 +2298,7 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
                   ? 'Auto-Sub Asisten MATI (klik untuk aktifkan)'
                   : 'Assistant Auto-Sub OFF (click to enable)'
               }
-              className={`flex h-7 items-center gap-1 rounded border px-2 font-display text-[10px] font-bold tracking-wider transition-colors whitespace-nowrap ${
+              className={`flex min-h-[38px] items-center gap-1 rounded-lg border px-2 font-display text-[10px] font-bold tracking-wider transition-colors whitespace-nowrap sm:h-8 sm:min-h-0 ${
                 currentAutoSubConfig.enabled
                   ? 'border-emerald-500/70 bg-emerald-500/15 text-emerald-200 hover:bg-emerald-500/25'
                   : 'border-slate-700 bg-[#111D34] text-slate-400 hover:border-slate-500 hover:text-slate-200'
@@ -2287,10 +2314,10 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
             <button
               type="button"
               onClick={handleInstantFullTime}
-              className="flex h-7 items-center gap-1 rounded border border-slate-700 bg-[#111D34] px-2 font-display text-[10px] font-bold tracking-wider text-slate-200 hover:border-amber-400 hover:text-amber-200 whitespace-nowrap"
+              className="flex min-h-[38px] items-center gap-1 rounded-lg border border-slate-700 bg-[#111D34] px-2 font-display text-[10px] font-bold tracking-wider text-slate-200 hover:border-amber-400 hover:text-amber-200 whitespace-nowrap sm:h-8 sm:min-h-0"
             >
               <SkipForward className="h-3 w-3" />
-              <span>{lang === 'id' ? 'SIM CEPAT' : 'QUICK SIM'}</span>
+              <span className="hidden xs:inline">{lang === 'id' ? 'SIM' : 'SIM'}</span>
             </button>
           )}
 
@@ -2300,7 +2327,7 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
               type="button"
               disabled={finishingMatch}
               onClick={() => handleExitMatch(false)}
-              className="flex h-7 items-center gap-1 rounded bg-emerald-600 px-3 font-display text-[10.5px] font-bold tracking-wider text-white hover:bg-emerald-500 whitespace-nowrap"
+              className="flex min-h-[38px] items-center gap-1 rounded-lg bg-emerald-600 px-3.5 font-display text-[11px] font-bold tracking-wider text-white hover:bg-emerald-500 whitespace-nowrap sm:h-8 sm:min-h-0"
             >
               <span>{lang === 'id' ? 'LANJUT' : 'CONTINUE'}</span>
             </button>
@@ -2308,9 +2335,9 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
             <button
               type="button"
               onClick={handleKickOffOrSecondHalf}
-              className="flex h-7 items-center gap-1 rounded bg-emerald-600 px-3 font-display text-[10.5px] font-bold tracking-wider text-white hover:bg-emerald-500 whitespace-nowrap"
+              className="flex min-h-[38px] items-center gap-1 rounded-lg bg-emerald-600 px-3.5 font-display text-[11px] font-bold tracking-wider text-white hover:bg-emerald-500 whitespace-nowrap sm:h-8 sm:min-h-0"
             >
-              <Play className="h-3 w-3 fill-current" />
+              <Play className="h-3.5 w-3.5 fill-current" />
               <span>
                 {snapshot.phase === 'PRE_MATCH'
                   ? 'KICK-OFF'
@@ -2323,11 +2350,11 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
             <button
               type="button"
               onClick={() => setPaused((p) => !p)}
-              className={`flex h-7 items-center gap-1 rounded px-2.5 font-display text-[10.5px] font-bold tracking-wider text-white whitespace-nowrap ${
+              className={`flex min-h-[38px] items-center gap-1 rounded-lg px-3.5 font-display text-[11px] font-bold tracking-wider text-white whitespace-nowrap sm:h-8 sm:min-h-0 ${
                 paused ? 'bg-emerald-600 hover:bg-emerald-500' : 'bg-[#1d63dc] hover:bg-[#256ee8]'
               }`}
             >
-              {paused ? <Play className="h-3 w-3 fill-current" /> : <Pause className="h-3 w-3" />}
+              {paused ? <Play className="h-3.5 w-3.5 fill-current" /> : <Pause className="h-3.5 w-3.5" />}
               <span>{paused ? (lang === 'id' ? 'LANJUT' : 'RESUME') : lang === 'id' ? 'JEDA' : 'PAUSE'}</span>
             </button>
           )}
@@ -3063,6 +3090,17 @@ const MatchdayViewInner: React.FC<MatchdayViewProps> = ({
             );
             setHalfTimeTalkDone(true);
             setHalfTimeTalkOpen(false);
+            const oppClubObj = userSide === 'home' ? awayClub : homeClub;
+            onTeamTalkSocialReaction?.({
+              context: 'HALF_TIME',
+              moraleDelta: payload.moraleDelta,
+              focusDelta: payload.focusDelta,
+              branchLabelId: payload.branchLabelId,
+              branchLabelEn: payload.branchLabelEn,
+              positiveCount: payload.positiveCount,
+              negativeCount: payload.negativeCount,
+              oppName: oppClubObj?.shortName,
+            });
             syncSnapshotNow();
           }}
         />

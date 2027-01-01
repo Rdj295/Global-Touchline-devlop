@@ -1,0 +1,1654 @@
+[
+  {
+    "clubId": "vie_nam",
+    "clubName": "Thép Xanh Nam Định",
+    "leagueId": "VIE_1",
+    "nationId": "VIE",
+    "players": [
+      [
+        "Trần Nguyên Mạnh",
+        "GK",
+        35,
+        "Vietnam",
+        63,
+        63,
+        0.2,
+        26
+      ],
+      [
+        "Nguyễn Phong Hồng Duy",
+        "LB",
+        30,
+        "Vietnam",
+        62,
+        63,
+        0.28,
+        7
+      ],
+      [
+        "Lucas Alves",
+        "CB",
+        34,
+        "Brazil",
+        65,
+        65,
+        0.35,
+        4
+      ],
+      [
+        "Walber Mota",
+        "CB",
+        29,
+        "Brazil",
+        65,
+        67,
+        0.45,
+        3
+      ],
+      [
+        "Tô Văn Vũ",
+        "RB",
+        33,
+        "Vietnam",
+        62,
+        62,
+        0.22,
+        28
+      ],
+      [
+        "Caio César",
+        "CM",
+        31,
+        "Brazil",
+        66,
+        66,
+        0.5,
+        10
+      ],
+      [
+        "Joseph Mpande",
+        "AM",
+        32,
+        "Uganda",
+        65,
+        65,
+        0.4,
+        18
+      ],
+      [
+        "Hêndrio",
+        "RW",
+        32,
+        "Brazil",
+        67,
+        67,
+        0.65,
+        77
+      ],
+      [
+        "Nguyễn Văn Toàn",
+        "LW",
+        30,
+        "Vietnam",
+        64,
+        65,
+        0.4,
+        9
+      ],
+      [
+        "Rafaelson",
+        "ST",
+        29,
+        "Vietnam",
+        70,
+        72,
+        1.1,
+        14
+      ],
+      [
+        "Lý Công Hoàng Anh",
+        "CM",
+        27,
+        "Vietnam",
+        61,
+        65,
+        0.28,
+        88
+      ]
+    ]
+  },
+  {
+    "clubId": "vie_hnf",
+    "clubName": "Hà Nội FC",
+    "leagueId": "VIE_1",
+    "nationId": "VIE",
+    "players": [
+      [
+        "Quan Văn Chuẩn",
+        "GK",
+        25,
+        "Vietnam",
+        61,
+        69,
+        0.3,
+        1
+      ],
+      [
+        "Đỗ Duy Mạnh",
+        "CB",
+        30,
+        "Vietnam",
+        63,
+        64,
+        0.32,
+        2
+      ],
+      [
+        "Nguyễn Thành Chung",
+        "CB",
+        29,
+        "Vietnam",
+        64,
+        66,
+        0.38,
+        16
+      ],
+      [
+        "Phạm Xuân Mạnh",
+        "RB",
+        30,
+        "Vietnam",
+        63,
+        64,
+        0.32,
+        7
+      ],
+      [
+        "Đào Văn Nam",
+        "LB",
+        30,
+        "Vietnam",
+        60,
+        61,
+        0.2,
+        3
+      ],
+      [
+        "Đỗ Hùng Dũng",
+        "CM",
+        33,
+        "Vietnam",
+        64,
+        64,
+        0.28,
+        88
+      ],
+      [
+        "Luka Bobičanec",
+        "AM",
+        33,
+        "Croatia",
+        65,
+        65,
+        0.4,
+        10
+      ],
+      [
+        "Nguyễn Hai Long",
+        "CM",
+        26,
+        "Vietnam",
+        63,
+        69,
+        0.4,
+        14
+      ],
+      [
+        "Nguyễn Văn Quyết",
+        "LW",
+        35,
+        "Vietnam",
+        64,
+        64,
+        0.22,
+        11
+      ],
+      [
+        "Phạm Tuấn Hải",
+        "RW",
+        28,
+        "Vietnam",
+        65,
+        69,
+        0.55,
+        9
+      ],
+      [
+        "Daniel Passira",
+        "ST",
+        30,
+        "Brazil",
+        65,
+        66,
+        0.45,
+        99
+      ]
+    ]
+  },
+  {
+    "clubId": "vie_cah",
+    "clubName": "Công An Hà Nội",
+    "leagueId": "VIE_1",
+    "nationId": "VIE",
+    "players": [
+      [
+        "Filip Nguyễn",
+        "GK",
+        34,
+        "Vietnam",
+        67,
+        67,
+        0.55,
+        1
+      ],
+      [
+        "Vũ Văn Thanh",
+        "RB",
+        30,
+        "Vietnam",
+        63,
+        64,
+        0.35,
+        17
+      ],
+      [
+        "Bùi Hoàng Việt Anh",
+        "CB",
+        27,
+        "Vietnam",
+        65,
+        70,
+        0.55,
+        68
+      ],
+      [
+        "Trần Đình Trọng",
+        "CB",
+        29,
+        "Vietnam",
+        64,
+        65,
+        0.35,
+        21
+      ],
+      [
+        "Jason Pendant",
+        "LB",
+        29,
+        "Vietnam",
+        65,
+        67,
+        0.5,
+        7
+      ],
+      [
+        "Lê Phạm Thành Long",
+        "DM",
+        30,
+        "Vietnam",
+        62,
+        63,
+        0.28,
+        11
+      ],
+      [
+        "Nguyễn Quang Hải",
+        "AM",
+        29,
+        "Vietnam",
+        66,
+        68,
+        0.65,
+        19
+      ],
+      [
+        "Vitor Gonçalves",
+        "CM",
+        28,
+        "Brazil",
+        64,
+        66,
+        0.4,
+        8
+      ],
+      [
+        "Léo Artur",
+        "LW",
+        31,
+        "Brazil",
+        67,
+        67,
+        0.6,
+        10
+      ],
+      [
+        "Phan Văn Đức",
+        "RW",
+        30,
+        "Vietnam",
+        62,
+        63,
+        0.28,
+        20
+      ],
+      [
+        "Alan Grafite",
+        "ST",
+        28,
+        "Brazil",
+        67,
+        70,
+        0.7,
+        72
+      ]
+    ]
+  },
+  {
+    "clubId": "vie_vtl",
+    "clubName": "Thể Công - Viettel",
+    "leagueId": "VIE_1",
+    "nationId": "VIE",
+    "players": [
+      [
+        "Phạm Văn Phong",
+        "GK",
+        33,
+        "Vietnam",
+        61,
+        61,
+        0.18,
+        36
+      ],
+      [
+        "Phan Tuấn Tài",
+        "LB",
+        25,
+        "Vietnam",
+        62,
+        69,
+        0.38,
+        12
+      ],
+      [
+        "Bùi Tiến Dũng",
+        "CB",
+        31,
+        "Vietnam",
+        63,
+        63,
+        0.28,
+        4
+      ],
+      [
+        "Nguyễn Thanh Bình",
+        "CB",
+        26,
+        "Vietnam",
+        63,
+        69,
+        0.42,
+        3
+      ],
+      [
+        "Trương Tiến Anh",
+        "RB",
+        27,
+        "Vietnam",
+        62,
+        66,
+        0.32,
+        86
+      ],
+      [
+        "Nguyễn Đức Chiến",
+        "DM",
+        28,
+        "Vietnam",
+        63,
+        66,
+        0.35,
+        21
+      ],
+      [
+        "Wesley Natã",
+        "CM",
+        31,
+        "Brazil",
+        64,
+        64,
+        0.38,
+        25
+      ],
+      [
+        "Khuất Văn Khang",
+        "LW",
+        23,
+        "Vietnam",
+        63,
+        73,
+        0.5,
+        11
+      ],
+      [
+        "Wesley Rodrigues",
+        "ST",
+        29,
+        "Brazil",
+        65,
+        66,
+        0.5,
+        10
+      ],
+      [
+        "Amarildo",
+        "RW",
+        27,
+        "Brazil",
+        63,
+        67,
+        0.38,
+        9
+      ],
+      [
+        "Nhâm Mạnh Dũng",
+        "ST",
+        26,
+        "Vietnam",
+        62,
+        68,
+        0.32,
+        23
+      ]
+    ]
+  },
+  {
+    "clubId": "vie_thh",
+    "clubName": "Đông Á Thanh Hóa",
+    "leagueId": "VIE_1",
+    "nationId": "VIE",
+    "players": [
+      [
+        "Trịnh Xuân Hoàng",
+        "GK",
+        26,
+        "Vietnam",
+        60,
+        66,
+        0.22,
+        67
+      ],
+      [
+        "Gustavo Santos",
+        "CB",
+        31,
+        "Brazil",
+        64,
+        64,
+        0.35,
+        95
+      ],
+      [
+        "Nguyễn Thanh Long",
+        "CB",
+        33,
+        "Vietnam",
+        60,
+        60,
+        0.16,
+        7
+      ],
+      [
+        "Hoàng Thái Bình",
+        "LB",
+        28,
+        "Vietnam",
+        60,
+        63,
+        0.2,
+        28
+      ],
+      [
+        "Đoàn Ngọc Tân",
+        "DM",
+        32,
+        "Vietnam",
+        62,
+        62,
+        0.25,
+        34
+      ],
+      [
+        "Luiz Antônio",
+        "CM",
+        35,
+        "Brazil",
+        65,
+        65,
+        0.28,
+        88
+      ],
+      [
+        "Nguyễn Thái Sơn",
+        "CM",
+        23,
+        "Vietnam",
+        62,
+        72,
+        0.45,
+        12
+      ],
+      [
+        "A Mít",
+        "RW",
+        29,
+        "Vietnam",
+        60,
+        61,
+        0.2,
+        27
+      ],
+      [
+        "Yago Ramos",
+        "ST",
+        30,
+        "Brazil",
+        63,
+        64,
+        0.35,
+        9
+      ],
+      [
+        "Lucas Ribamar",
+        "ST",
+        29,
+        "Brazil",
+        64,
+        66,
+        0.42,
+        20
+      ],
+      [
+        "Võ Nguyên Hoàng",
+        "LW",
+        24,
+        "Vietnam",
+        59,
+        67,
+        0.24,
+        24
+      ]
+    ]
+  },
+  {
+    "clubId": "vie_bdg",
+    "clubName": "Becamex Bình Dương",
+    "leagueId": "VIE_1",
+    "nationId": "VIE",
+    "players": [
+      [
+        "Trần Minh Toàn",
+        "GK",
+        30,
+        "Vietnam",
+        60,
+        61,
+        0.2,
+        25
+      ],
+      [
+        "Quế Ngọc Hải",
+        "CB",
+        33,
+        "Vietnam",
+        63,
+        63,
+        0.25,
+        3
+      ],
+      [
+        "Janclesio",
+        "CB",
+        33,
+        "Brazil",
+        63,
+        63,
+        0.28,
+        4
+      ],
+      [
+        "Hồ Tấn Tài",
+        "RB",
+        29,
+        "Vietnam",
+        63,
+        65,
+        0.35,
+        44
+      ],
+      [
+        "Võ Minh Trọng",
+        "LB",
+        25,
+        "Vietnam",
+        61,
+        68,
+        0.3,
+        17
+      ],
+      [
+        "Nguyễn Hải Huy",
+        "CM",
+        35,
+        "Vietnam",
+        61,
+        61,
+        0.15,
+        14
+      ],
+      [
+        "Odiljon Abdurakhmanov",
+        "DM",
+        30,
+        "Kyrgyzstan",
+        62,
+        63,
+        0.3,
+        77
+      ],
+      [
+        "Bùi Vĩ Hào",
+        "LW",
+        23,
+        "Vietnam",
+        62,
+        72,
+        0.42,
+        11
+      ],
+      [
+        "Nguyễn Tiến Linh",
+        "ST",
+        29,
+        "Vietnam",
+        65,
+        67,
+        0.55,
+        22
+      ],
+      [
+        "Charly",
+        "RW",
+        28,
+        "Ivory Coast",
+        62,
+        65,
+        0.3,
+        7
+      ],
+      [
+        "Trần Trung Hiếu",
+        "CM",
+        33,
+        "Vietnam",
+        59,
+        59,
+        0.14,
+        8
+      ]
+    ]
+  },
+  {
+    "clubId": "vie_hph",
+    "clubName": "Hải Phòng FC",
+    "leagueId": "VIE_1",
+    "nationId": "VIE",
+    "players": [
+      [
+        "Nguyễn Đình Triệu",
+        "GK",
+        35,
+        "Vietnam",
+        63,
+        63,
+        0.18,
+        1
+      ],
+      [
+        "Đặng Văn Tới",
+        "CB",
+        27,
+        "Vietnam",
+        60,
+        64,
+        0.22,
+        5
+      ],
+      [
+        "Bicou Bissainthe",
+        "DM",
+        27,
+        "Haiti",
+        63,
+        67,
+        0.38,
+        66
+      ],
+      [
+        "Triệu Việt Hưng",
+        "CM",
+        29,
+        "Vietnam",
+        62,
+        64,
+        0.3,
+        97
+      ],
+      [
+        "Phạm Trung Hiếu",
+        "RB",
+        28,
+        "Vietnam",
+        60,
+        63,
+        0.22,
+        17
+      ],
+      [
+        "Nguyễn Nhật Minh",
+        "LB",
+        23,
+        "Vietnam",
+        59,
+        68,
+        0.25,
+        3
+      ],
+      [
+        "Lương Hoàng Nam",
+        "CM",
+        29,
+        "Vietnam",
+        60,
+        61,
+        0.2,
+        8
+      ],
+      [
+        "Miche-Naider Chéry",
+        "RW",
+        29,
+        "Haiti",
+        62,
+        64,
+        0.3,
+        10
+      ],
+      [
+        "Lucão do Break",
+        "ST",
+        35,
+        "Brazil",
+        63,
+        63,
+        0.22,
+        9
+      ],
+      [
+        "Nguyễn Hữu Sơn",
+        "LW",
+        30,
+        "Vietnam",
+        60,
+        61,
+        0.2,
+        77
+      ],
+      [
+        "Lê Mạnh Dũng",
+        "CB",
+        32,
+        "Vietnam",
+        59,
+        59,
+        0.14,
+        4
+      ]
+    ]
+  },
+  {
+    "clubId": "vie_hgl",
+    "clubName": "Hoàng Anh Gia Lai",
+    "leagueId": "VIE_1",
+    "nationId": "VIE",
+    "players": [
+      [
+        "Trần Trung Kiên",
+        "GK",
+        23,
+        "Vietnam",
+        59,
+        69,
+        0.25,
+        25
+      ],
+      [
+        "Jairo Rodrigues",
+        "CB",
+        34,
+        "Brazil",
+        62,
+        62,
+        0.22,
+        33
+      ],
+      [
+        "Phạm Lý Đức",
+        "CB",
+        23,
+        "Vietnam",
+        58,
+        68,
+        0.22,
+        3
+      ],
+      [
+        "Lê Văn Sơn",
+        "RB",
+        30,
+        "Vietnam",
+        59,
+        60,
+        0.18,
+        2
+      ],
+      [
+        "Phan Du Học",
+        "LB",
+        25,
+        "Vietnam",
+        59,
+        65,
+        0.22,
+        66
+      ],
+      [
+        "Trần Minh Vương",
+        "CM",
+        31,
+        "Vietnam",
+        62,
+        62,
+        0.25,
+        8
+      ],
+      [
+        "Châu Ngọc Quang",
+        "AM",
+        30,
+        "Vietnam",
+        62,
+        63,
+        0.28,
+        24
+      ],
+      [
+        "Marciel Silva",
+        "CM",
+        31,
+        "Brazil",
+        63,
+        63,
+        0.32,
+        22
+      ],
+      [
+        "Dụng Quang Nho",
+        "DM",
+        26,
+        "Vietnam",
+        59,
+        65,
+        0.22,
+        86
+      ],
+      [
+        "Nguyễn Quốc Việt",
+        "ST",
+        23,
+        "Vietnam",
+        59,
+        69,
+        0.28,
+        9
+      ],
+      [
+        "Đinh Thanh Bình",
+        "RW",
+        28,
+        "Vietnam",
+        62,
+        64,
+        0.25,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "vie_hcm",
+    "clubName": "TP. Hồ Chí Minh FC",
+    "leagueId": "VIE_1",
+    "nationId": "VIE",
+    "players": [
+      [
+        "Patrik Lê Giang",
+        "GK",
+        34,
+        "Slovakia",
+        64,
+        64,
+        0.28,
+        89
+      ],
+      [
+        "Matheus Duarte",
+        "CB",
+        31,
+        "Brazil",
+        61,
+        61,
+        0.22,
+        4
+      ],
+      [
+        "Adriano Schmidt",
+        "CB",
+        32,
+        "Vietnam",
+        61,
+        61,
+        0.2,
+        16
+      ],
+      [
+        "Trần Mạnh Cường",
+        "RB",
+        33,
+        "Vietnam",
+        58,
+        58,
+        0.12,
+        2
+      ],
+      [
+        "Võ Huy Toàn",
+        "LB",
+        33,
+        "Vietnam",
+        59,
+        59,
+        0.14,
+        3
+      ],
+      [
+        "Endrick dos Santos",
+        "CM",
+        31,
+        "Malaysia",
+        63,
+        63,
+        0.35,
+        10
+      ],
+      [
+        "Đào Quốc Gia",
+        "DM",
+        27,
+        "Vietnam",
+        58,
+        62,
+        0.16,
+        6
+      ],
+      [
+        "Nguyễn Thanh Khôi",
+        "CM",
+        25,
+        "Vietnam",
+        58,
+        65,
+        0.18,
+        8
+      ],
+      [
+        "Erik Sorga",
+        "ST",
+        27,
+        "Estonia",
+        62,
+        66,
+        0.35,
+        9
+      ],
+      [
+        "Patryck Ferreira",
+        "LW",
+        29,
+        "Brazil",
+        61,
+        62,
+        0.24,
+        11
+      ],
+      [
+        "Bùi Ngọc Long",
+        "RW",
+        25,
+        "Vietnam",
+        58,
+        65,
+        0.18,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "vie_bdi",
+    "clubName": "Quy Nhơn Bình Định",
+    "leagueId": "VIE_1",
+    "nationId": "VIE",
+    "players": [
+      [
+        "Huỳnh Tuấn Linh",
+        "GK",
+        35,
+        "Vietnam",
+        59,
+        59,
+        0.12,
+        26
+      ],
+      [
+        "Lục Xuân Hưng",
+        "CB",
+        31,
+        "Vietnam",
+        58,
+        58,
+        0.14,
+        4
+      ],
+      [
+        "Luis Salazar",
+        "CB",
+        32,
+        "Colombia",
+        61,
+        61,
+        0.22,
+        5
+      ],
+      [
+        "Dương Văn Khoa",
+        "RB",
+        32,
+        "Vietnam",
+        58,
+        58,
+        0.14,
+        2
+      ],
+      [
+        "Đỗ Thanh Thịnh",
+        "LB",
+        28,
+        "Vietnam",
+        59,
+        62,
+        0.2,
+        3
+      ],
+      [
+        "Cao Văn Triền",
+        "DM",
+        33,
+        "Vietnam",
+        59,
+        59,
+        0.15,
+        23
+      ],
+      [
+        "Leonardo Santo",
+        "AM",
+        30,
+        "Brazil",
+        62,
+        63,
+        0.28,
+        10
+      ],
+      [
+        "Alisson Farias",
+        "LW",
+        30,
+        "Brazil",
+        62,
+        63,
+        0.28,
+        11
+      ],
+      [
+        "Nguyễn Đức Hoàng",
+        "CM",
+        28,
+        "Vietnam",
+        58,
+        61,
+        0.16,
+        8
+      ],
+      [
+        "Mạc Hồng Quân",
+        "CM",
+        34,
+        "Vietnam",
+        59,
+        59,
+        0.14,
+        17
+      ],
+      [
+        "Rodrigo Rivas",
+        "ST",
+        29,
+        "Colombia",
+        62,
+        64,
+        0.3,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "vie_htg",
+    "clubName": "Hồng Lĩnh Hà Tĩnh",
+    "leagueId": "VIE_1",
+    "nationId": "VIE",
+    "players": [
+      [
+        "Nguyễn Thanh Tùng",
+        "GK",
+        28,
+        "Vietnam",
+        58,
+        61,
+        0.16,
+        1
+      ],
+      [
+        "Helerson",
+        "CB",
+        29,
+        "Brazil",
+        62,
+        64,
+        0.3,
+        4
+      ],
+      [
+        "Adou Minh",
+        "CB",
+        29,
+        "France",
+        61,
+        63,
+        0.26,
+        5
+      ],
+      [
+        "Mai Sỹ Hoàng",
+        "LB",
+        27,
+        "Vietnam",
+        58,
+        62,
+        0.16,
+        3
+      ],
+      [
+        "Bùi Duy Thường",
+        "RB",
+        30,
+        "Vietnam",
+        58,
+        59,
+        0.16,
+        2
+      ],
+      [
+        "Viktor Lê",
+        "AM",
+        23,
+        "Vietnam",
+        60,
+        71,
+        0.35,
+        10
+      ],
+      [
+        "Nguyễn Trọng Hoàng",
+        "RW",
+        37,
+        "Vietnam",
+        59,
+        59,
+        0.1,
+        8
+      ],
+      [
+        "Trần Đình Tiến",
+        "CM",
+        28,
+        "Vietnam",
+        58,
+        61,
+        0.16,
+        6
+      ],
+      [
+        "Geovane Magno",
+        "ST",
+        32,
+        "Brazil",
+        63,
+        63,
+        0.3,
+        94
+      ],
+      [
+        "Noel Mbo",
+        "ST",
+        27,
+        "DR Congo",
+        61,
+        65,
+        0.28,
+        9
+      ],
+      [
+        "Lương Xuân Trường",
+        "CM",
+        31,
+        "Vietnam",
+        60,
+        60,
+        0.18,
+        21
+      ]
+    ]
+  },
+  {
+    "clubId": "vie_sln",
+    "clubName": "Sông Lam Nghệ An",
+    "leagueId": "VIE_1",
+    "nationId": "VIE",
+    "players": [
+      [
+        "Nguyễn Văn Việt",
+        "GK",
+        24,
+        "Vietnam",
+        58,
+        67,
+        0.22,
+        1
+      ],
+      [
+        "Trần Nam Hải",
+        "CB",
+        22,
+        "Vietnam",
+        57,
+        67,
+        0.2,
+        4
+      ],
+      [
+        "Sebastián Zaracho",
+        "CB",
+        27,
+        "Paraguay",
+        61,
+        65,
+        0.28,
+        5
+      ],
+      [
+        "Vương Văn Huy",
+        "LB",
+        25,
+        "Vietnam",
+        57,
+        63,
+        0.16,
+        3
+      ],
+      [
+        "Hồ Khắc Lương",
+        "RB",
+        25,
+        "Vietnam",
+        57,
+        63,
+        0.16,
+        2
+      ],
+      [
+        "Hồ Khắc Ngọc",
+        "CM",
+        34,
+        "Vietnam",
+        59,
+        59,
+        0.14,
+        12
+      ],
+      [
+        "Nguyễn Quang Vinh",
+        "DM",
+        21,
+        "Vietnam",
+        56,
+        67,
+        0.18,
+        6
+      ],
+      [
+        "Đinh Xuân Tiến",
+        "AM",
+        23,
+        "Vietnam",
+        58,
+        68,
+        0.24,
+        10
+      ],
+      [
+        "Michael Olaha",
+        "ST",
+        29,
+        "Nigeria",
+        62,
+        64,
+        0.32,
+        7
+      ],
+      [
+        "Benjamin Kuku",
+        "ST",
+        31,
+        "Nigeria",
+        61,
+        61,
+        0.22,
+        9
+      ],
+      [
+        "Trần Mạnh Quỳnh",
+        "LW",
+        25,
+        "Vietnam",
+        57,
+        64,
+        0.16,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "vie_qnm",
+    "clubName": "Quảng Nam FC",
+    "leagueId": "VIE_1",
+    "nationId": "VIE",
+    "players": [
+      [
+        "Nguyễn Văn Công",
+        "GK",
+        34,
+        "Vietnam",
+        58,
+        58,
+        0.12,
+        1
+      ],
+      [
+        "Alain Eyenga",
+        "CB",
+        31,
+        "Cameroon",
+        60,
+        60,
+        0.2,
+        4
+      ],
+      [
+        "Hoàng Hưng",
+        "CB",
+        29,
+        "Vietnam",
+        57,
+        59,
+        0.14,
+        5
+      ],
+      [
+        "Vũ Tiến Long",
+        "RB",
+        24,
+        "Vietnam",
+        57,
+        65,
+        0.18,
+        2
+      ],
+      [
+        "Nguyễn Duy Dương",
+        "LB",
+        26,
+        "Vietnam",
+        57,
+        61,
+        0.14,
+        3
+      ],
+      [
+        "Hoàng Vũ Samson",
+        "ST",
+        38,
+        "Vietnam",
+        59,
+        59,
+        0.1,
+        39
+      ],
+      [
+        "Hyuri",
+        "RW",
+        35,
+        "Brazil",
+        60,
+        60,
+        0.14,
+        7
+      ],
+      [
+        "Atshimene Charles",
+        "ST",
+        25,
+        "Nigeria",
+        61,
+        67,
+        0.28,
+        9
+      ],
+      [
+        "Nguyễn Văn Trạng",
+        "CM",
+        27,
+        "Vietnam",
+        57,
+        61,
+        0.14,
+        8
+      ],
+      [
+        "Phan Thanh Hậu",
+        "AM",
+        29,
+        "Vietnam",
+        57,
+        59,
+        0.14,
+        10
+      ],
+      [
+        "Uğur",
+        "DM",
+        28,
+        "Turkey",
+        58,
+        61,
+        0.16,
+        6
+      ]
+    ]
+  },
+  {
+    "clubId": "vie_dng",
+    "clubName": "SHB Đà Nẵng",
+    "leagueId": "VIE_1",
+    "nationId": "VIE",
+    "players": [
+      [
+        "Phan Văn Biểu",
+        "GK",
+        28,
+        "Vietnam",
+        59,
+        62,
+        0.15,
+        1
+      ],
+      [
+        "Marlon Rangel",
+        "CB",
+        30,
+        "Brazil",
+        62,
+        63,
+        0.25,
+        4
+      ],
+      [
+        "Lương Duy Cương",
+        "CB",
+        25,
+        "Vietnam",
+        59,
+        67,
+        0.25,
+        20
+      ],
+      [
+        "Lê Quang Hùng",
+        "RB",
+        34,
+        "Vietnam",
+        57,
+        57,
+        0.1,
+        2
+      ],
+      [
+        "Nguyễn Công Nhật",
+        "LB",
+        33,
+        "Vietnam",
+        57,
+        57,
+        0.12,
+        3
+      ],
+      [
+        "Emerson Souza",
+        "CM",
+        29,
+        "Brazil",
+        61,
+        63,
+        0.26,
+        8
+      ],
+      [
+        "Đặng Anh Tuấn",
+        "DM",
+        32,
+        "Vietnam",
+        58,
+        58,
+        0.14,
+        6
+      ],
+      [
+        "Phan Văn Long",
+        "LW",
+        30,
+        "Vietnam",
+        59,
+        60,
+        0.18,
+        11
+      ],
+      [
+        "Phạm Đình Duy",
+        "RW",
+        24,
+        "Vietnam",
+        58,
+        66,
+        0.22,
+        18
+      ],
+      [
+        "Thiago Henrique",
+        "ST",
+        31,
+        "Brazil",
+        61,
+        61,
+        0.24,
+        9
+      ],
+      [
+        "Nguyễn Minh Quang",
+        "AM",
+        25,
+        "Vietnam",
+        58,
+        65,
+        0.18,
+        10
+      ]
+    ]
+  }
+]

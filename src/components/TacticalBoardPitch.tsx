@@ -20,6 +20,11 @@ import { ROLE_SIMPLE_LABELS } from '../data/philosophies';
 import { FORMATIONS, getPositionSuitability } from '../data/formations';
 import { TacticalLinkCategory } from '../engine/fmEngine';
 import {
+  computeDualShapeSummary,
+  computeOpponentGhostOverlay,
+} from '../engine/tacticsIntelligenceEngine';
+import {
+  Club,
   Language,
   Player,
   PlayerTacticalSlot,
@@ -54,6 +59,8 @@ interface TacticalBoardPitchProps {
     strength: 'STRONG' | 'GOOD' | 'DEVELOPING';
     category: TacticalLinkCategory;
   }>;
+  oppClub?: Club | null;
+  oppThreatIds?: string[];
 }
 
 const PHASE_OPTIONS: Array<{
@@ -134,6 +141,8 @@ export const TacticalBoardPitch: React.FC<TacticalBoardPitchProps> = ({
   showTacticalLinks,
   onToggleTacticalLinks,
   activeTacticalLinks,
+  oppClub,
+  oppThreatIds = [],
 }) => {
   const pitchRef = useRef<HTMLDivElement | null>(null);
 
@@ -142,6 +151,8 @@ export const TacticalBoardPitch: React.FC<TacticalBoardPitchProps> = ({
   const [showPassingLanes, setShowPassingLanes] = useState(true);
   const [showMovementZones, setShowMovementZones] = useState(true);
   const [showCorridors, setShowCorridors] = useState(false);
+  const [compareDualShape, setCompareDualShape] = useState(false);
+  const [showOppGhost, setShowOppGhost] = useState(false);
 
   const [draggingState, setDraggingState] = useState<{
     slotIdx: number;
@@ -163,6 +174,11 @@ export const TacticalBoardPitch: React.FC<TacticalBoardPitchProps> = ({
   );
 
   const shapeReport = useMemo(() => analyzeTacticalShape(tactics), [tactics]);
+  const dualShape = useMemo(() => computeDualShapeSummary(tactics), [tactics]);
+  const oppGhostNodes = useMemo(() => {
+    if (!showOppGhost || !oppClub) return [];
+    return computeOpponentGhostOverlay(oppClub, players, new Set(oppThreatIds));
+  }, [showOppGhost, oppClub, players, oppThreatIds]);
 
   const activeCoordKey = getPhaseCoordKey(pitchPhase);
   const hasCustomCoordsInPhase = useMemo(() => {
@@ -269,16 +285,75 @@ export const TacticalBoardPitch: React.FC<TacticalBoardPitchProps> = ({
 
   return (
     <div className="space-y-3">
-      {/* Phase Selector Strip (4 Tactical Phases + Base Shape) */}
+      {/* Prominent Dual-Shape Toggle: In Possession / Out of Possession / Compare Both */}
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="grid w-full grid-cols-3 gap-1 rounded-lg border border-slate-800 bg-[#070D1A] p-1 sm:w-auto sm:min-w-[340px]">
+          <button
+            type="button"
+            onClick={() => {
+              setCompareDualShape(false);
+              onChangePitchPhase('IN_POSSESSION');
+            }}
+            className={`min-h-[38px] rounded-md px-2 text-[11px] font-bold transition-colors whitespace-nowrap ${
+              !compareDualShape && pitchPhase === 'IN_POSSESSION'
+                ? 'border border-[#10B981]/50 bg-[#0E172A] text-[#10B981]'
+                : 'border border-transparent text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            {lang === 'id' ? 'Saat Menyerang' : 'In Poss.'}
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              setCompareDualShape(false);
+              onChangePitchPhase('OUT_OF_POSSESSION');
+            }}
+            className={`min-h-[38px] rounded-md px-2 text-[11px] font-bold transition-colors whitespace-nowrap ${
+              !compareDualShape && pitchPhase === 'OUT_OF_POSSESSION'
+                ? 'border border-[#38BDF8]/50 bg-[#0E172A] text-[#38BDF8]'
+                : 'border border-transparent text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            {lang === 'id' ? 'Saat Bertahan' : 'Out Poss.'}
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              setCompareDualShape(true);
+              onChangePitchPhase('IN_POSSESSION');
+            }}
+            className={`min-h-[38px] rounded-md px-2 text-[11px] font-bold transition-colors whitespace-nowrap ${
+              compareDualShape
+                ? 'border border-amber-400/50 bg-[#0E172A] text-amber-300'
+                : 'border border-transparent text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            {lang === 'id' ? 'Bandingkan' : 'Compare'}
+          </button>
+        </div>
+
+        <div className="flex items-center gap-2 font-mono text-[11px] text-slate-300 tabular-nums">
+          <span className="text-[#10B981] font-semibold">{dualShape.inPossLabel}</span>
+          <span className="text-slate-500">→</span>
+          <span className="text-[#38BDF8] font-semibold">{dualShape.outPossLabel}</span>
+          <span className="text-slate-600">·</span>
+          <span className="text-slate-400">{tactics.formation}</span>
+        </div>
+      </div>
+
+      {/* Phase Selector Strip (All 4 Tactical Phases + Base Shape) */}
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800/80 pb-2.5">
         <div className="flex w-full items-center gap-1 overflow-x-auto pb-0.5 sm:w-auto">
           {PHASE_OPTIONS.map((ph) => {
-            const active = pitchPhase === ph.id;
+            const active = !compareDualShape && pitchPhase === ph.id;
             return (
               <button
                 key={ph.id}
                 type="button"
-                onClick={() => onChangePitchPhase(ph.id)}
+                onClick={() => {
+                  setCompareDualShape(false);
+                  onChangePitchPhase(ph.id);
+                }}
                 className={`min-h-[36px] shrink-0 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-colors ${
                   active
                     ? 'border-[#10B981]/70 bg-[#10B981]/14 text-[#10B981]'
@@ -384,6 +459,20 @@ export const TacticalBoardPitch: React.FC<TacticalBoardPitchProps> = ({
             <Link2 className="h-3.5 w-3.5" />
             <span>{lang === 'id' ? 'Tautan' : 'Links'}</span>
           </button>
+
+          {oppClub && (
+            <button
+              type="button"
+              onClick={() => setShowOppGhost((v) => !v)}
+              className={`inline-flex min-h-[34px] items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-medium transition-colors whitespace-nowrap ${
+                showOppGhost
+                  ? 'border-rose-400/60 bg-rose-500/15 text-rose-200'
+                  : 'border-slate-800 bg-[#0A1222] text-slate-400 hover:text-rose-200'
+              }`}
+            >
+              <span>vs {oppClub.shortName}</span>
+            </button>
+          )}
 
           {hasCustomCoordsInPhase && (
             <button
@@ -638,6 +727,61 @@ export const TacticalBoardPitch: React.FC<TacticalBoardPitchProps> = ({
                 </g>
               );
             })}
+          {/* Dual-Shape Morph Vectors (Out-of-Possession Ghost -> In-Possession Active) */}
+          {compareDualShape &&
+            dualShape.vectors.map((vec) => {
+              const showLine = vec.dist > 1.8;
+              return (
+                <g key={`dual_${vec.slotIdx}`}>
+                  <circle
+                    cx={vec.outX}
+                    cy={100 - vec.outY}
+                    r="2.1"
+                    fill="rgba(56, 189, 248, 0.22)"
+                    stroke="rgba(56, 189, 248, 0.85)"
+                    strokeWidth="0.45"
+                    strokeDasharray="0.9 0.7"
+                  />
+                  {showLine && (
+                    <line
+                      x1={vec.outX}
+                      y1={100 - vec.outY}
+                      x2={vec.inX}
+                      y2={100 - vec.inY}
+                      stroke="rgba(251, 191, 36, 0.85)"
+                      strokeWidth="0.6"
+                      strokeDasharray="1.5 1"
+                      markerEnd="url(#tacMoveArrow)"
+                    />
+                  )}
+                </g>
+              );
+            })}
+
+          {/* Opponent Ghost Overlay Nodes */}
+          {showOppGhost &&
+            oppGhostNodes.map((node) => (
+              <g key={`opp_ghost_${node.playerId}`}>
+                <circle
+                  cx={node.x}
+                  cy={100 - node.y}
+                  r={node.isThreat ? 3.2 : 2.3}
+                  fill={node.isThreat ? 'rgba(244, 63, 94, 0.28)' : 'rgba(148, 163, 184, 0.16)'}
+                  stroke={node.isThreat ? 'rgba(244, 63, 94, 0.9)' : 'rgba(244, 63, 94, 0.5)'}
+                  strokeWidth={node.isThreat ? '0.6' : '0.4'}
+                />
+                <text
+                  x={node.x}
+                  y={100 - node.y + 0.9}
+                  fill={node.isThreat ? '#FFE4E6' : 'rgba(254, 205, 211, 0.85)'}
+                  fontSize="1.9"
+                  fontWeight="700"
+                  textAnchor="middle"
+                >
+                  {node.position}
+                </text>
+              </g>
+            ))}
         </svg>
 
         {/* Interactive Player Tokens */}
@@ -699,10 +843,10 @@ export const TacticalBoardPitch: React.FC<TacticalBoardPitchProps> = ({
                 left: `${pos.x}%`,
                 top: `${100 - pos.y}%`,
               }}
-              className={`group absolute flex -translate-x-1/2 -translate-y-1/2 flex-col items-center focus:outline-none ${
+              className={`group absolute flex -translate-x-1/2 -translate-y-1/2 flex-col items-center focus:outline-none transition-[left,top] duration-200 ${
                 interactionMode === 'DRAG' ? 'cursor-grab active:cursor-grabbing' : 'cursor-pointer'
               } ${
-                isDragging ? 'z-30 scale-110' : isSelected ? 'z-20' : 'z-10'
+                isDragging ? 'z-30 scale-110 transition-none' : isSelected ? 'z-20' : 'z-10'
               }`}
             >
               <div
@@ -750,8 +894,14 @@ export const TacticalBoardPitch: React.FC<TacticalBoardPitchProps> = ({
         })}
 
         {/* Corner Phase Watermark */}
-        <div className="pointer-events-none absolute left-2.5 top-2.5 rounded bg-[#070D1A]/75 px-2 py-0.5 text-[10px] font-medium text-slate-300">
-          {lang === 'id' ? activePhaseMeta.labelId : activePhaseMeta.labelEn}
+        <div className="pointer-events-none absolute left-2.5 top-2.5 rounded bg-[#070D1A]/80 px-2 py-0.5 text-[10px] font-medium text-slate-300">
+          {compareDualShape
+            ? lang === 'id'
+              ? `Perbandingan: ${dualShape.outPossLabel} Bertahan → ${dualShape.inPossLabel} Menyerang`
+              : `Compare: ${dualShape.outPossLabel} Block → ${dualShape.inPossLabel} Attack`
+            : lang === 'id'
+            ? activePhaseMeta.labelId
+            : activePhaseMeta.labelEn}
         </div>
         <div className="pointer-events-none absolute bottom-2.5 right-2.5 font-mono text-[10px] text-slate-400 tabular-nums">
           {tactics.formation}

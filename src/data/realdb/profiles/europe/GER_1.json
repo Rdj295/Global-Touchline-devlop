@@ -1,0 +1,3980 @@
+{
+  "ger_bay:Manuel Neuer": {
+    "h": 193,
+    "w": 93,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayern Munich",
+        "Bundesliga",
+        39,
+        0,
+        0,
+        7.26
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayern Munich",
+        "Bundesliga",
+        16,
+        0,
+        0,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayern Munich",
+        "Bundesliga",
+        33,
+        0,
+        0,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayern Munich",
+        "Bundesliga",
+        36,
+        0,
+        0,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayern Munich",
+        "Bundesliga",
+        32,
+        0,
+        0,
+        7.14
+      ]
+    ]
+  },
+  "ger_bay:Dayot Upamecano": {
+    "h": 186,
+    "w": 90,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayern Munich",
+        "Bundesliga",
+        38,
+        1,
+        6,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayern Munich",
+        "Bundesliga",
+        43,
+        1,
+        1,
+        7.2
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayern Munich",
+        "Bundesliga",
+        33,
+        1,
+        0,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayern Munich",
+        "Bundesliga",
+        37,
+        2,
+        1,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayern Munich",
+        "Bundesliga",
+        41,
+        2,
+        2,
+        7.38
+      ]
+    ]
+  },
+  "ger_bay:Kim Min-jae": {
+    "h": 190,
+    "w": 81,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender",
+      "No-Nonsense Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Fenerbahçe",
+        "Süper Lig",
+        40,
+        1,
+        0,
+        7.34
+      ],
+      [
+        -3,
+        "2022/23",
+        "Napoli",
+        "Serie A",
+        45,
+        2,
+        2,
+        7.52
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayern Munich",
+        "Bundesliga",
+        36,
+        1,
+        2,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayern Munich",
+        "Bundesliga",
+        42,
+        3,
+        0,
+        7.3
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayern Munich",
+        "Bundesliga",
+        40,
+        2,
+        1,
+        7.28
+      ]
+    ]
+  },
+  "ger_bay:Alphonso Davies": {
+    "h": 183,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayern Munich",
+        "Bundesliga",
+        31,
+        0,
+        6,
+        7.36
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayern Munich",
+        "Bundesliga",
+        38,
+        3,
+        8,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayern Munich",
+        "Bundesliga",
+        42,
+        3,
+        6,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayern Munich",
+        "Bundesliga",
+        32,
+        3,
+        3,
+        7.34
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayern Munich",
+        "Bundesliga",
+        39,
+        3,
+        7,
+        7.38
+      ]
+    ]
+  },
+  "ger_bay:Joshua Kimmich": {
+    "h": 177,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "CM",
+      "RB"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista",
+      "Inverted Wing-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayern Munich",
+        "Bundesliga",
+        39,
+        3,
+        12,
+        7.62
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayern Munich",
+        "Bundesliga",
+        47,
+        7,
+        11,
+        7.56
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayern Munich",
+        "Bundesliga",
+        43,
+        2,
+        10,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayern Munich",
+        "Bundesliga",
+        48,
+        3,
+        13,
+        7.64
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayern Munich",
+        "Bundesliga",
+        46,
+        4,
+        15,
+        7.66
+      ]
+    ]
+  },
+  "ger_bay:Jamal Musiala": {
+    "h": 184,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "LW",
+      "CM"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Advanced Playmaker",
+      "Shadow Striker",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayern Munich",
+        "Bundesliga",
+        40,
+        8,
+        6,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayern Munich",
+        "Bundesliga",
+        47,
+        16,
+        16,
+        7.58
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayern Munich",
+        "Bundesliga",
+        38,
+        12,
+        8,
+        7.56
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayern Munich",
+        "Bundesliga",
+        43,
+        18,
+        8,
+        7.72
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayern Munich",
+        "Bundesliga",
+        46,
+        20,
+        14,
+        7.82
+      ]
+    ]
+  },
+  "ger_bay:Michael Olise": {
+    "h": 184,
+    "w": 73,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wide Playmaker",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Crystal Palace",
+        "Premier League",
+        31,
+        4,
+        8,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Crystal Palace",
+        "Premier League",
+        40,
+        2,
+        11,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Crystal Palace",
+        "Premier League",
+        19,
+        10,
+        6,
+        7.52
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayern Munich",
+        "Bundesliga",
+        48,
+        17,
+        19,
+        7.76
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayern Munich",
+        "Bundesliga",
+        47,
+        19,
+        20,
+        7.8
+      ]
+    ]
+  },
+  "ger_bay:Luis Díaz": {
+    "h": 180,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "RW",
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FC Porto / Liverpool",
+        "Premier League",
+        54,
+        22,
+        11,
+        7.46
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool",
+        "Premier League",
+        21,
+        5,
+        3,
+        7.04
+      ],
+      [
+        -2,
+        "2023/24",
+        "Liverpool",
+        "Premier League",
+        51,
+        13,
+        5,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Liverpool",
+        "Premier League",
+        48,
+        17,
+        8,
+        7.46
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayern Munich",
+        "Bundesliga",
+        44,
+        16,
+        11,
+        7.5
+      ]
+    ]
+  },
+  "ger_bay:Harry Kane": {
+    "h": 188,
+    "w": 86,
+    "f": "E",
+    "sec": [
+      "AM"
+    ],
+    "r": "Complete Forward",
+    "sr": [
+      "Deep-Lying Forward",
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Tottenham Hotspur",
+        "Premier League",
+        50,
+        27,
+        10,
+        7.54
+      ],
+      [
+        -3,
+        "2022/23",
+        "Tottenham Hotspur",
+        "Premier League",
+        49,
+        32,
+        5,
+        7.58
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayern Munich",
+        "Bundesliga",
+        45,
+        44,
+        12,
+        7.86
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayern Munich",
+        "Bundesliga",
+        47,
+        38,
+        13,
+        7.82
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayern Munich",
+        "Bundesliga",
+        46,
+        36,
+        11,
+        7.78
+      ]
+    ]
+  },
+  "ger_lev:Jeremie Frimpong": {
+    "h": 171,
+    "w": 63,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        34,
+        2,
+        8,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        48,
+        9,
+        11,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        47,
+        14,
+        12,
+        7.56
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        46,
+        5,
+        11,
+        7.34
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        42,
+        7,
+        10,
+        7.36
+      ]
+    ]
+  },
+  "ger_lev:Alejandro Grimaldo": {
+    "h": 171,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wide Playmaker",
+      "Inverted Wing-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SL Benfica",
+        "Primeira Liga",
+        48,
+        6,
+        9,
+        7.32
+      ],
+      [
+        -3,
+        "2022/23",
+        "SL Benfica",
+        "Primeira Liga",
+        54,
+        8,
+        16,
+        7.46
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        51,
+        12,
+        20,
+        7.78
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        48,
+        4,
+        12,
+        7.46
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        44,
+        6,
+        13,
+        7.48
+      ]
+    ]
+  },
+  "ger_lev:Granit Xhaka": {
+    "h": 186,
+    "w": 80,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista",
+      "Box-to-Box Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Arsenal",
+        "Premier League",
+        30,
+        1,
+        2,
+        6.96
+      ],
+      [
+        -3,
+        "2022/23",
+        "Arsenal",
+        "Premier League",
+        47,
+        9,
+        7,
+        7.34
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        50,
+        4,
+        2,
+        7.66
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        48,
+        2,
+        7,
+        7.46
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        42,
+        3,
+        6,
+        7.36
+      ]
+    ]
+  },
+  "ger_lev:Jonathan Tah": {
+    "h": 195,
+    "w": 94,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender",
+      "No-Nonsense Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        42,
+        2,
+        1,
+        7.08
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        47,
+        1,
+        0,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        48,
+        6,
+        1,
+        7.44
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        46,
+        3,
+        1,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        42,
+        2,
+        1,
+        7.3
+      ]
+    ]
+  },
+  "ger_bvb:Gregor Kobel": {
+    "h": 195,
+    "w": 88,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Borussia Dortmund",
+        "Bundesliga",
+        40,
+        0,
+        0,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "Borussia Dortmund",
+        "Bundesliga",
+        35,
+        0,
+        0,
+        7.34
+      ],
+      [
+        -2,
+        "2023/24",
+        "Borussia Dortmund",
+        "Bundesliga",
+        42,
+        0,
+        0,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Borussia Dortmund",
+        "Bundesliga",
+        44,
+        0,
+        0,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Borussia Dortmund",
+        "Bundesliga",
+        41,
+        0,
+        0,
+        7.3
+      ]
+    ]
+  },
+  "ger_bvb:Nico Schlotterbeck": {
+    "h": 191,
+    "w": 86,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "SC Freiburg",
+        "Bundesliga",
+        38,
+        4,
+        1,
+        7.36
+      ],
+      [
+        -3,
+        "2022/23",
+        "Borussia Dortmund",
+        "Bundesliga",
+        39,
+        4,
+        5,
+        7.16
+      ],
+      [
+        -2,
+        "2023/24",
+        "Borussia Dortmund",
+        "Bundesliga",
+        48,
+        2,
+        5,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "Borussia Dortmund",
+        "Bundesliga",
+        37,
+        0,
+        6,
+        7.34
+      ],
+      [
+        0,
+        "2025/26",
+        "Borussia Dortmund",
+        "Bundesliga",
+        40,
+        2,
+        4,
+        7.32
+      ]
+    ]
+  },
+  "ger_bvb:Serhou Guirassy": {
+    "h": 187,
+    "w": 82,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Poacher",
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Stade Rennais",
+        "Ligue 1",
+        48,
+        12,
+        3,
+        6.96
+      ],
+      [
+        -3,
+        "2022/23",
+        "VfB Stuttgart",
+        "Bundesliga",
+        28,
+        14,
+        2,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "VfB Stuttgart",
+        "Bundesliga",
+        30,
+        30,
+        3,
+        7.72
+      ],
+      [
+        -1,
+        "2024/25",
+        "Borussia Dortmund",
+        "Bundesliga",
+        44,
+        34,
+        6,
+        7.64
+      ],
+      [
+        0,
+        "2025/26",
+        "Borussia Dortmund",
+        "Bundesliga",
+        42,
+        27,
+        5,
+        7.52
+      ]
+    ]
+  },
+  "ger_rbl:Xavi Simons": {
+    "h": 179,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "PSV Eindhoven",
+        "Eredivisie",
+        48,
+        22,
+        12,
+        7.62
+      ],
+      [
+        -2,
+        "2023/24",
+        "RB Leipzig",
+        "Bundesliga",
+        43,
+        10,
+        15,
+        7.54
+      ],
+      [
+        -1,
+        "2024/25",
+        "RB Leipzig",
+        "Bundesliga",
+        33,
+        11,
+        8,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "RB Leipzig",
+        "Bundesliga",
+        40,
+        13,
+        12,
+        7.52
+      ]
+    ]
+  },
+  "ger_rbl:Benjamin Šeško": {
+    "h": 195,
+    "w": 86,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Advanced Forward",
+      "Target Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "RB Salzburg",
+        "Austrian BL",
+        37,
+        11,
+        7,
+        7.04
+      ],
+      [
+        -3,
+        "2022/23",
+        "RB Salzburg",
+        "Austrian BL",
+        41,
+        18,
+        4,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "RB Leipzig",
+        "Bundesliga",
+        42,
+        18,
+        2,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "RB Leipzig",
+        "Bundesliga",
+        44,
+        21,
+        6,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "RB Leipzig",
+        "Bundesliga",
+        43,
+        24,
+        5,
+        7.44
+      ]
+    ]
+  },
+  "ger_sge:Hugo Ekitiké": {
+    "h": 189,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Complete Forward",
+    "sr": [
+      "Advanced Forward",
+      "Deep-Lying Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        32,
+        4,
+        4,
+        6.86
+      ],
+      [
+        -2,
+        "2023/24",
+        "PSG / Frankfurt",
+        "Bundesliga",
+        17,
+        4,
+        2,
+        6.96
+      ],
+      [
+        -1,
+        "2024/25",
+        "Eintracht Frankfurt",
+        "Bundesliga",
+        44,
+        22,
+        10,
+        7.52
+      ],
+      [
+        0,
+        "2025/26",
+        "Eintracht Frankfurt",
+        "Bundesliga",
+        42,
+        20,
+        9,
+        7.48
+      ]
+    ]
+  },
+  "ger_sge:Kevin Trapp": {
+    "h": 189,
+    "w": 83,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ger_sge:Robin Koch": {
+    "h": 191,
+    "w": 85,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ger_sge:Arthur Theate": {
+    "h": 185,
+    "w": 80,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Wide Centre-Back",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ger_vfb:Angelo Stiller": {
+    "h": 183,
+    "w": 76,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "TSG Hoffenheim",
+        "Bundesliga",
+        21,
+        1,
+        1,
+        6.86
+      ],
+      [
+        -2,
+        "2023/24",
+        "VfB Stuttgart",
+        "Bundesliga",
+        36,
+        1,
+        6,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "VfB Stuttgart",
+        "Bundesliga",
+        44,
+        4,
+        9,
+        7.46
+      ],
+      [
+        0,
+        "2025/26",
+        "VfB Stuttgart",
+        "Bundesliga",
+        41,
+        3,
+        10,
+        7.48
+      ]
+    ]
+  },
+  "ger_vfb:Maximilian Mittelstädt": {
+    "h": 180,
+    "w": 72,
+    "f": "L",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ger_vfb:Deniz Undav": {
+    "h": 179,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Complete Forward"
+    ]
+  },
+  "ger_vfb:Chris Führich": {
+    "h": 181,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ger_scf:Ritsu Doan": {
+    "h": 172,
+    "w": 70,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "PSV Eindhoven",
+        "Eredivisie",
+        39,
+        11,
+        3,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "SC Freiburg",
+        "Bundesliga",
+        45,
+        7,
+        7,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "SC Freiburg",
+        "Bundesliga",
+        42,
+        9,
+        7,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "SC Freiburg",
+        "Bundesliga",
+        36,
+        10,
+        8,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "SC Freiburg",
+        "Bundesliga",
+        38,
+        11,
+        9,
+        7.4
+      ]
+    ]
+  },
+  "ger_scf:Noah Atubolu": {
+    "h": 190,
+    "w": 80,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ger_scf:Matthias Ginter": {
+    "h": 191,
+    "w": 86,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ger_bmg:Ko Itakura": {
+    "h": 188,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ger_bmg:Tim Kleindienst": {
+    "h": 194,
+    "w": 85,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "ger_bmg:Julian Weigl": {
+    "h": 186,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista"
+    ]
+  },
+  "ger_svw:Marco Friedl": {
+    "h": 187,
+    "w": 81,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "ger_svw:Mitchell Weiser": {
+    "h": 177,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ger_svw:Marvin Ducksch": {
+    "h": 188,
+    "w": 76,
+    "f": "R",
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Complete Forward"
+    ]
+  },
+  "ger_m05:Jonathan Burkardt": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "1. FSV Mainz 05",
+        "Bundesliga",
+        37,
+        14,
+        5,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "1. FSV Mainz 05",
+        "Bundesliga",
+        21,
+        8,
+        2,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "1. FSV Mainz 05",
+        "Bundesliga",
+        29,
+        18,
+        3,
+        7.46
+      ],
+      [
+        0,
+        "2025/26",
+        "1. FSV Mainz 05",
+        "Bundesliga",
+        31,
+        16,
+        4,
+        7.4
+      ]
+    ]
+  },
+  "ger_m05:Robin Zentner": {
+    "h": 194,
+    "w": 94,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ger_tsg:Oliver Baumann": {
+    "h": 187,
+    "w": 82,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ger_tsg:Andrej Kramarić": {
+    "h": 177,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "ST",
+      "LW"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Shadow Striker",
+      "Deep-Lying Forward"
+    ]
+  },
+  "ger_fcu:Frederik Rønnow": {
+    "h": 188,
+    "w": 79,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ger_fcu:Danilho Doekhi": {
+    "h": 190,
+    "w": 85,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ger_fca:Finn Dahmen": {
+    "h": 188,
+    "w": 80,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ger_fca:Jeffrey Gouweleeuw": {
+    "h": 187,
+    "w": 80,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ger_bay:Jonas Urbig": {
+    "h": 189,
+    "w": 82,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ger_bay:Hiroki Itō": {
+    "h": 188,
+    "w": 84,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Full-Back",
+      "Wide Centre-Back"
+    ]
+  },
+  "ger_bay:Josip Stanišić": {
+    "h": 187,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "CB",
+      "LB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Inverted Full-Back",
+      "Wide Centre-Back"
+    ]
+  },
+  "ger_bay:Nathaniel Brown": {
+    "h": 182,
+    "w": 76,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ger_bay:Konrad Laimer": {
+    "h": 180,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "RB",
+      "DM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "RB Leipzig",
+        "Bundesliga",
+        43,
+        5,
+        6,
+        7.24
+      ],
+      [
+        -3,
+        "2022/23",
+        "RB Leipzig",
+        "Bundesliga",
+        29,
+        4,
+        1,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayern Munich",
+        "Bundesliga",
+        43,
+        1,
+        3,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayern Munich",
+        "Bundesliga",
+        41,
+        3,
+        3,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayern Munich",
+        "Bundesliga",
+        36,
+        2,
+        4,
+        7.14
+      ]
+    ]
+  },
+  "ger_bay:Aleksandar Pavlović": {
+    "h": 188,
+    "w": 76,
+    "f": "E",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Half-Back",
+      "Regista"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Bayern Munich",
+        "Bundesliga",
+        22,
+        2,
+        2,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayern Munich",
+        "Bundesliga",
+        28,
+        1,
+        1,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayern Munich",
+        "Bundesliga",
+        34,
+        3,
+        4,
+        7.32
+      ]
+    ]
+  },
+  "ger_bay:Ismael Saibari": {
+    "h": 185,
+    "w": 81,
+    "f": "R",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Shadow Striker"
+    ]
+  },
+  "ger_bay:Tom Bischof": {
+    "h": 176,
+    "w": 70,
+    "f": "L",
+    "sec": [
+      "AM",
+      "DM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala",
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "ger_bay:Serge Gnabry": {
+    "h": 176,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "LW",
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger",
+      "Raumdeuter"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayern Munich",
+        "Bundesliga",
+        45,
+        17,
+        10,
+        7.36
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayern Munich",
+        "Bundesliga",
+        47,
+        17,
+        12,
+        7.34
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayern Munich",
+        "Bundesliga",
+        20,
+        5,
+        2,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayern Munich",
+        "Bundesliga",
+        36,
+        6,
+        6,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayern Munich",
+        "Bundesliga",
+        32,
+        7,
+        5,
+        7.14
+      ]
+    ]
+  },
+  "ger_bay:Sacha Boey": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ger_bay:Mathys Tel": {
+    "h": 183,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Forward",
+      "Poacher"
+    ]
+  },
+  "ger_lev:Lukáš Hrádecký": {
+    "h": 192,
+    "w": 85,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        41,
+        0,
+        0,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        48,
+        0,
+        0,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        33,
+        0,
+        0,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        34,
+        0,
+        0,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        28,
+        0,
+        0,
+        7.12
+      ]
+    ]
+  },
+  "ger_lev:Matěj Kovář": {
+    "h": 196,
+    "w": 88,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ger_lev:Edmond Tapsoba": {
+    "h": 194,
+    "w": 89,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        29,
+        1,
+        0,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        47,
+        2,
+        1,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        46,
+        3,
+        1,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        42,
+        0,
+        2,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        36,
+        2,
+        1,
+        7.2
+      ]
+    ]
+  },
+  "ger_lev:Piero Hincapié": {
+    "h": 184,
+    "w": 77,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Wide Centre-Back",
+    "sr": [
+      "Ball-Playing Defender",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        33,
+        2,
+        1,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        43,
+        1,
+        1,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        43,
+        1,
+        1,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        42,
+        3,
+        2,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        35,
+        2,
+        2,
+        7.22
+      ]
+    ]
+  },
+  "ger_lev:Mario Hermoso": {
+    "h": 184,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "ger_lev:Nordi Mukiele": {
+    "h": 187,
+    "w": 84,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back",
+      "Wide Centre-Back"
+    ]
+  },
+  "ger_lev:Exequiel Palacios": {
+    "h": 177,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        32,
+        3,
+        2,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        34,
+        5,
+        3,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        36,
+        6,
+        5,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        35,
+        1,
+        6,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        33,
+        3,
+        5,
+        7.22
+      ]
+    ]
+  },
+  "ger_lev:Robert Andrich": {
+    "h": 187,
+    "w": 83,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man",
+      "Half-Back"
+    ]
+  },
+  "ger_lev:Aleix García": {
+    "h": 173,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista"
+    ]
+  },
+  "ger_lev:Jonas Hofmann": {
+    "h": 176,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Wide Playmaker",
+      "Raumdeuter"
+    ]
+  },
+  "ger_lev:Martin Terrier": {
+    "h": 184,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "ger_lev:Nathan Tella": {
+    "h": 173,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Wing-Back",
+      "Inside Forward"
+    ]
+  },
+  "ger_lev:Amine Adli": {
+    "h": 174,
+    "w": 71,
+    "f": "L",
+    "sec": [
+      "AM",
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "ger_lev:Victor Boniface": {
+    "h": 190,
+    "w": 91,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Advanced Forward",
+      "Target Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Union SG",
+        "Pro League",
+        51,
+        17,
+        12,
+        7.42
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        34,
+        21,
+        10,
+        7.58
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        27,
+        11,
+        2,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        32,
+        16,
+        5,
+        7.32
+      ]
+    ]
+  },
+  "ger_lev:Patrik Schick": {
+    "h": 191,
+    "w": 77,
+    "f": "L",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward",
+      "Target Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        31,
+        24,
+        5,
+        7.56
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        23,
+        4,
+        1,
+        6.88
+      ],
+      [
+        -2,
+        "2023/24",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        33,
+        13,
+        3,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        41,
+        23,
+        1,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        34,
+        17,
+        2,
+        7.26
+      ]
+    ]
+  },
+  "ger_bvb:Alexander Meyer": {
+    "h": 195,
+    "w": 87,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "ger_bvb:Waldemar Anton": {
+    "h": 189,
+    "w": 86,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "VfB Stuttgart",
+        "Bundesliga",
+        30,
+        2,
+        0,
+        6.96
+      ],
+      [
+        -3,
+        "2022/23",
+        "VfB Stuttgart",
+        "Bundesliga",
+        37,
+        0,
+        0,
+        7.02
+      ],
+      [
+        -2,
+        "2023/24",
+        "VfB Stuttgart",
+        "Bundesliga",
+        37,
+        1,
+        4,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "Borussia Dortmund",
+        "Bundesliga",
+        34,
+        0,
+        0,
+        7.04
+      ],
+      [
+        0,
+        "2025/26",
+        "Borussia Dortmund",
+        "Bundesliga",
+        32,
+        1,
+        1,
+        7.1
+      ]
+    ]
+  },
+  "ger_bvb:Niklas Süle": {
+    "h": 195,
+    "w": 99,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ger_bvb:Julian Ryerson": {
+    "h": 183,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ger_bvb:Daniel Svensson": {
+    "h": 183,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ger_bvb:Ramy Bensebaini": {
+    "h": 187,
+    "w": 82,
+    "f": "L",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "ger_bvb:Yan Couto": {
+    "h": 168,
+    "w": 60,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ger_bvb:Felix Nmecha": {
+    "h": 190,
+    "w": 82,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "ger_bvb:Pascal Groß": {
+    "h": 181,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "DM",
+      "RB",
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Carrilero",
+      "Central Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Brighton",
+        "Premier League",
+        33,
+        2,
+        4,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Brighton",
+        "Premier League",
+        44,
+        10,
+        10,
+        7.38
+      ],
+      [
+        -2,
+        "2023/24",
+        "Brighton",
+        "Premier League",
+        47,
+        5,
+        13,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Borussia Dortmund",
+        "Bundesliga",
+        42,
+        1,
+        13,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "Borussia Dortmund",
+        "Bundesliga",
+        34,
+        3,
+        9,
+        7.18
+      ]
+    ]
+  },
+  "ger_bvb:Marcel Sabitzer": {
+    "h": 178,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "AM",
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Carrilero"
+    ]
+  },
+  "ger_bvb:Emre Can": {
+    "h": 186,
+    "w": 86,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man",
+      "Half-Back"
+    ]
+  },
+  "ger_bvb:Julian Brandt": {
+    "h": 185,
+    "w": 83,
+    "f": "E",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala",
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Borussia Dortmund",
+        "Bundesliga",
+        40,
+        9,
+        11,
+        7.24
+      ],
+      [
+        -3,
+        "2022/23",
+        "Borussia Dortmund",
+        "Bundesliga",
+        42,
+        10,
+        9,
+        7.34
+      ],
+      [
+        -2,
+        "2023/24",
+        "Borussia Dortmund",
+        "Bundesliga",
+        47,
+        10,
+        16,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Borussia Dortmund",
+        "Bundesliga",
+        44,
+        6,
+        13,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Borussia Dortmund",
+        "Bundesliga",
+        37,
+        7,
+        11,
+        7.2
+      ]
+    ]
+  },
+  "ger_bvb:Giovanni Reyna": {
+    "h": 185,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ]
+  },
+  "ger_bvb:Jamie Gittens": {
+    "h": 177,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ger_bvb:Karim Adeyemi": {
+    "h": 180,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "RW",
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger",
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "RB Salzburg",
+        "Bundesliga AT",
+        44,
+        23,
+        9,
+        7.46
+      ],
+      [
+        -3,
+        "2022/23",
+        "Borussia Dortmund",
+        "Bundesliga",
+        32,
+        9,
+        6,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "Borussia Dortmund",
+        "Bundesliga",
+        34,
+        5,
+        2,
+        6.98
+      ],
+      [
+        -1,
+        "2024/25",
+        "Borussia Dortmund",
+        "Bundesliga",
+        33,
+        10,
+        8,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Borussia Dortmund",
+        "Bundesliga",
+        35,
+        11,
+        7,
+        7.2
+      ]
+    ]
+  },
+  "ger_bvb:Maximilian Beier": {
+    "h": 185,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward",
+      "Raumdeuter"
+    ]
+  },
+  "ger_rbl:Péter Gulácsi": {
+    "h": 191,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "RB Leipzig",
+        "Bundesliga",
+        49,
+        0,
+        0,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "RB Leipzig",
+        "Bundesliga",
+        10,
+        0,
+        0,
+        6.98
+      ],
+      [
+        -2,
+        "2023/24",
+        "RB Leipzig",
+        "Bundesliga",
+        18,
+        0,
+        0,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "RB Leipzig",
+        "Bundesliga",
+        35,
+        0,
+        0,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "RB Leipzig",
+        "Bundesliga",
+        26,
+        0,
+        0,
+        7.14
+      ]
+    ]
+  },
+  "ger_rbl:Maarten Vandevoordt": {
+    "h": 192,
+    "w": 82,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ger_rbl:Willi Orbán": {
+    "h": 186,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ger_rbl:Castello Lukeba": {
+    "h": 184,
+    "w": 73,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Olympique Lyonnais",
+        "Ligue 1",
+        30,
+        2,
+        0,
+        7.08
+      ],
+      [
+        -3,
+        "2022/23",
+        "Olympique Lyonnais",
+        "Ligue 1",
+        38,
+        4,
+        0,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "RB Leipzig",
+        "Bundesliga",
+        41,
+        1,
+        0,
+        7.2
+      ],
+      [
+        -1,
+        "2024/25",
+        "RB Leipzig",
+        "Bundesliga",
+        31,
+        0,
+        0,
+        7.14
+      ],
+      [
+        0,
+        "2025/26",
+        "RB Leipzig",
+        "Bundesliga",
+        34,
+        2,
+        1,
+        7.22
+      ]
+    ]
+  },
+  "ger_rbl:El Chadaille Bitshiabu": {
+    "h": 196,
+    "w": 90,
+    "f": "L",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ger_rbl:Lutsharel Geertruida": {
+    "h": 185,
+    "w": 82,
+    "f": "R",
+    "sec": [
+      "CB",
+      "DM"
+    ],
+    "r": "Inverted Full-Back",
+    "sr": [
+      "Wide Centre-Back",
+      "Full-Back"
+    ]
+  },
+  "ger_rbl:Benjamin Henrichs": {
+    "h": 185,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "LB",
+      "DM"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ger_rbl:David Raum": {
+    "h": 180,
+    "w": 75,
+    "f": "L",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "TSG Hoffenheim",
+        "Bundesliga",
+        35,
+        3,
+        13,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "RB Leipzig",
+        "Bundesliga",
+        40,
+        0,
+        5,
+        7.06
+      ],
+      [
+        -2,
+        "2023/24",
+        "RB Leipzig",
+        "Bundesliga",
+        40,
+        3,
+        10,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "RB Leipzig",
+        "Bundesliga",
+        32,
+        1,
+        6,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "RB Leipzig",
+        "Bundesliga",
+        33,
+        2,
+        9,
+        7.24
+      ]
+    ]
+  },
+  "ger_rbl:Arthur Vermeeren": {
+    "h": 180,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Carrilero"
+    ]
+  },
+  "ger_rbl:Amadou Haidara": {
+    "h": 175,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ger_rbl:Nicolas Seiwald": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Carrilero",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ger_rbl:Xaver Schlager": {
+    "h": 174,
+    "w": 74,
+    "f": "L",
+    "sec": [
+      "DM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "ger_rbl:Kevin Kampl": {
+    "h": 178,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista"
+    ]
+  },
+  "ger_rbl:Christoph Baumgartner": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker",
+      "Mezzala"
+    ]
+  },
+  "ger_rbl:Antonio Nusa": {
+    "h": 180,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward",
+      "Winger"
+    ]
+  },
+  "ger_rbl:Ridle Baku": {
+    "h": 176,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back",
+      "Winger"
+    ]
+  },
+  "ger_rbl:Yussuf Poulsen": {
+    "h": 192,
+    "w": 84,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Target Forward"
+    ]
+  },
+  "ger_m05:Nadiem Amiri": {
+    "h": 180,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "AM",
+      "DM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Genoa CFC",
+        "Serie A",
+        13,
+        0,
+        2,
+        6.88
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bayer Leverkusen",
+        "Bundesliga",
+        36,
+        4,
+        2,
+        6.96
+      ],
+      [
+        -2,
+        "2023/24",
+        "Mainz 05",
+        "Bundesliga",
+        15,
+        1,
+        4,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Mainz 05",
+        "Bundesliga",
+        31,
+        8,
+        5,
+        7.42
+      ]
+    ]
+  },
+  "ger_m05:Kaishu Sano": {
+    "h": 176,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "ger_m05:Moritz Jenz": {
+    "h": 190,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ger_m05:Anthony Caci": {
+    "h": 184,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ger_m05:Paul Nebel": {
+    "h": 169,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "ger_m05:Lee Jae-sung": {
+    "h": 180,
+    "w": 70,
+    "f": "L",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ger_m05:Dominik Kohr": {
+    "h": 183,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ger_m05:Phillipp Mwene": {
+    "h": 170,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ger_tsg:Anton Stach": {
+    "h": 194,
+    "w": 86,
+    "f": "R",
+    "sec": [
+      "CM",
+      "CB"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ger_tsg:Adam Hložek": {
+    "h": 188,
+    "w": 86,
+    "f": "R",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Deep-Lying Forward"
+    ]
+  },
+  "ger_tsg:Leo Østigård": {
+    "h": 182,
+    "w": 81,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ger_tsg:Alexander Prass": {
+    "h": 180,
+    "w": 74,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ger_tsg:Grischa Prömel": {
+    "h": 184,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Carrilero"
+    ]
+  },
+  "ger_tsg:Gift Orban": {
+    "h": 178,
+    "w": 74,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ger_tsg:Kevin Akpoguma": {
+    "h": 192,
+    "w": 87,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "ger_tsg:Arthur Chaves": {
+    "h": 188,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "ger_fcu:Diogo Leite": {
+    "h": 188,
+    "w": 80,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ger_fcu:Rani Khedira": {
+    "h": 188,
+    "w": 81,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "ger_fcu:Leopold Querfeld": {
+    "h": 190,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ger_fcu:Josip Juranović": {
+    "h": 173,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ger_fcu:Tom Rothe": {
+    "h": 193,
+    "w": 85,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ger_fcu:András Schäfer": {
+    "h": 179,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Carrilero"
+    ]
+  },
+  "ger_fcu:Woo-yeong Jeong": {
+    "h": 179,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "ger_fcu:Benedict Hollerbach": {
+    "h": 181,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ger_vfb:Enzo Millot": {
+    "h": 175,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "VfB Stuttgart",
+        "Bundesliga",
+        35,
+        6,
+        10,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "VfB Stuttgart",
+        "Bundesliga",
+        37,
+        8,
+        7,
+        7.2
+      ],
+      [
+        0,
+        "2025/26",
+        "VfB Stuttgart",
+        "Bundesliga",
+        34,
+        7,
+        9,
+        7.24
+      ]
+    ]
+  },
+  "ger_vfb:Jamie Leweling": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ger_vfb:Ermedin Demirović": {
+    "h": 185,
+    "w": 84,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Complete Forward"
+    ]
+  },
+  "ger_vfb:Atakan Karazor": {
+    "h": 191,
+    "w": 83,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "ger_sge:Hugo Larsson": {
+    "h": 187,
+    "w": 77,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Eintracht Frankfurt",
+        "Bundesliga",
+        38,
+        2,
+        2,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Eintracht Frankfurt",
+        "Bundesliga",
+        40,
+        5,
+        3,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "Eintracht Frankfurt",
+        "Bundesliga",
+        36,
+        6,
+        4,
+        7.24
+      ]
+    ]
+  },
+  "ger_sge:Ellyes Skhiri": {
+    "h": 185,
+    "w": 75,
+    "f": "R",
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "ger_sge:Mario Götze": {
+    "h": 176,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ]
+  },
+  "ger_sge:Rasmus Kristensen": {
+    "h": 187,
+    "w": 82,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ger_scf:Philipp Lienhart": {
+    "h": 189,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ger_scf:Vincenzo Grifo": {
+    "h": 180,
+    "w": 78,
+    "f": "R",
+    "r": "Wide Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "ger_scf:Maximilian Eggestein": {
+    "h": 181,
+    "w": 74,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "ger_svw:Romano Schmid": {
+    "h": 168,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ]
+  },
+  "ger_svw:Jens Stage": {
+    "h": 187,
+    "w": 81,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ger_bmg:Nico Elvedi": {
+    "h": 189,
+    "w": 79,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ger_bmg:Rocco Reitz": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ger_bmg:Franck Honorat": {
+    "h": 180,
+    "w": 73,
+    "f": "R",
+    "r": "Winger",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "ger_fca:Kristijan Jakić": {
+    "h": 181,
+    "w": 75,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ger_fca:Alexis Claude-Maurice": {
+    "h": 175,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ger_hsv:Ludovit Reis": {
+    "h": 178,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Hamburger SV",
+        "2. Bundesliga",
+        25,
+        3,
+        2,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Hamburger SV",
+        "2. Bundesliga",
+        31,
+        4,
+        5,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Hamburger SV",
+        "2. Bundesliga",
+        30,
+        5,
+        6,
+        7.34
+      ]
+    ]
+  },
+  "ger_hsv:Davie Selke": {
+    "h": 195,
+    "w": 84,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "1. FC Köln",
+        "Bundesliga",
+        19,
+        6,
+        0,
+        6.88
+      ],
+      [
+        -1,
+        "2024/25",
+        "Hamburger SV",
+        "2. Bundesliga",
+        31,
+        18,
+        2,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "Hamburger SV",
+        "2. Bundesliga",
+        29,
+        15,
+        3,
+        7.28
+      ]
+    ]
+  },
+  "ger_hsv:Jean-Luc Dompé": {
+    "h": 170,
+    "w": 66,
+    "f": "R",
+    "r": "Winger",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "ger_hsv:Miro Muheim": {
+    "h": 182,
+    "w": 76,
+    "f": "L",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ger_koe:Marvin Schwäbe": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "1. FC Köln",
+        "Bundesliga",
+        34,
+        0,
+        0,
+        6.96
+      ],
+      [
+        -1,
+        "2024/25",
+        "1. FC Köln",
+        "2. Bundesliga",
+        28,
+        0,
+        0,
+        7.3
+      ],
+      [
+        0,
+        "2025/26",
+        "1. FC Köln",
+        "2. Bundesliga",
+        32,
+        0,
+        0,
+        7.28
+      ]
+    ]
+  },
+  "ger_koe:Eric Martel": {
+    "h": 188,
+    "w": 82,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "1. FC Köln",
+        "Bundesliga",
+        30,
+        1,
+        0,
+        6.86
+      ],
+      [
+        -1,
+        "2024/25",
+        "1. FC Köln",
+        "2. Bundesliga",
+        31,
+        3,
+        2,
+        7.34
+      ],
+      [
+        0,
+        "2025/26",
+        "1. FC Köln",
+        "2. Bundesliga",
+        32,
+        4,
+        2,
+        7.32
+      ]
+    ]
+  },
+  "ger_koe:Timo Hübers": {
+    "h": 190,
+    "w": 86,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ger_koe:Dejan Ljubičić": {
+    "h": 187,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ger_koe:Tim Lemperle": {
+    "h": 187,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ger_s04:Moussa Sylla": {
+    "h": 181,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Pau FC",
+        "Ligue 2",
+        35,
+        15,
+        7,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Schalke 04",
+        "2. Bundesliga",
+        28,
+        16,
+        2,
+        7.3
+      ],
+      [
+        0,
+        "2025/26",
+        "FC Schalke 04",
+        "2. Bundesliga",
+        30,
+        14,
+        4,
+        7.24
+      ]
+    ]
+  },
+  "ger_s04:Kenan Karaman": {
+    "h": 189,
+    "w": 82,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Deep-Lying Forward"
+    ]
+  },
+  "ger_s04:Taylan Bulut": {
+    "h": 188,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ger_sve:Fisnik Asllani": {
+    "h": 191,
+    "w": 82,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Target Forward"
+    ]
+  },
+  "ger_sge:Tuta": {
+    "h": 189,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ger_sge:Can Uzun": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "sec": [
+      "CM",
+      "RW"
+    ]
+  },
+  "ger_vfb:Jeff Chabot": {
+    "h": 184,
+    "w": 79,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ger_m05:Nelson Weiper": {
+    "h": 182,
+    "w": 77,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "sec": [
+      "LW"
+    ]
+  }
+}

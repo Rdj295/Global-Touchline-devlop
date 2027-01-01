@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "patchId": "sample_window_2027_01",
+  "name": "Contoh Patch Transfer & Rating Jan 2027",
+  "version": "1.0.0",
+  "date": "2027-01-15",
+  "description": "Template lengkap untuk transfer, update rating CA/PA, update bio/role, tambah pemain baru, pensiun, dan promosi klub. Hanya berlaku untuk karier baru.",
+  "author": "Community Editor",
+  "operations": [
+    {
+      "op": "TRANSFER",
+      "playerName": "Jadon Sancho",
+      "fromClubId": "FREE_AGENT",
+      "toClubId": "eng_avl",
+      "transferType": "FREE",
+      "shirtNumber": 25,
+      "contractYears": 3,
+      "note": "Contoh transfer bebas ke Aston Villa"
+    },
+    {
+      "op": "UPDATE_RATING",
+      "playerName": "Lamine Yamal",
+      "clubId": "esp_bar",
+      "ca": 91,
+      "dynamicPa": 97,
+      "marketValueEur": 200000000,
+      "note": "Contoh kenaikan rating performa"
+    },
+    {
+      "op": "UPDATE_PROFILE",
+      "playerName": "Cole Palmer",
+      "clubId": "eng_che",
+      "heightCm": 185,
+      "preferredFoot": "Left",
+      "primaryRole": "Trequartista",
+      "note": "Contoh pembaruan profil pemain"
+    },
+    {
+      "op": "ADD_PLAYER",
+      "name": "Wonderkid Contoh",
+      "clubId": "idn_psb",
+      "position": "AM",
+      "age": 18,
+      "nationality": "Indonesia",
+      "ca": 63,
+      "dynamicPa": 82,
+      "marketValueEur": 450000,
+      "shirtNumber": 99,
+      "contractYears": 4
+    },
+    {
+      "op": "REMOVE_PLAYER",
+      "playerName": "Evan Dimas",
+      "clubId": "FREE_AGENT",
+      "reason": "RETIRED"
+    },
+    {
+      "op": "PROMOTE_RELEGATE_CLUB",
+      "clubId": "eng_lei",
+      "toLeagueId": "ENG_1",
+      "note": "Contoh promosi klub ke divisi utama"
+    }
+  ]
+}

@@ -29,6 +29,11 @@ import {
   resolveAndApplyMatchMotm,
 } from './awardsEngine';
 import { safeNonNegMoney, safeSignedMoney, sanitizeClubFinances } from './clubSystemsEngine';
+import {
+  findNextNonFifaWeekdayISO,
+  getFifaBreakForDate,
+  getSeasonAnchorYear,
+} from './fmEngine';
 
 export const MIN_FIXTURE_GAP_DAYS = 3;
 
@@ -109,25 +114,27 @@ export function findNextSpacedDateForMatch(
   const homeDays = occupiedByClub.get(homeClubId);
   const awayDays = occupiedByClub.get(awayClubId);
 
-  if (!hasDayConflict(homeDays, startDay, minGapDays) && !hasDayConflict(awayDays, startDay, minGapDays)) {
+  const isDayClean = (candidateDay: number): boolean => {
+    const iso = epochDayToISO(candidateDay);
+    if (getFifaBreakForDate(iso)) return false;
+    return !hasDayConflict(homeDays, candidateDay, minGapDays) && !hasDayConflict(awayDays, candidateDay, minGapDays);
+  };
+
+  if (isDayClean(startDay)) {
     return epochDayToISO(startDay);
   }
 
-  for (let offset = 1; offset <= 90; offset++) {
+  for (let offset = 1; offset <= 120; offset++) {
     const forward = startDay + offset;
-    if (!hasDayConflict(homeDays, forward, minGapDays) && !hasDayConflict(awayDays, forward, minGapDays)) {
+    if (isDayClean(forward)) {
       return epochDayToISO(forward);
     }
     const backward = startDay - offset;
-    if (
-      backward >= floorDay &&
-      !hasDayConflict(homeDays, backward, minGapDays) &&
-      !hasDayConflict(awayDays, backward, minGapDays)
-    ) {
+    if (backward >= floorDay && isDayClean(backward)) {
       return epochDayToISO(backward);
     }
   }
-  return epochDayToISO(startDay + 3);
+  return findNextNonFifaWeekdayISO(epochDayToISO(startDay + 3));
 }
 
 /**
@@ -513,56 +520,77 @@ function getNextRound(cup: CupTournament): CupRoundName | null {
 }
 
 function getRoundDate(seasonStartISO: string, cupId: CupCompetitionId, round: CupRoundName): string {
+  const anchorYear = getSeasonAnchorYear(seasonStartISO);
+  const nextYear = anchorYear + 1;
+  const iso = (y: number, m: number, d: number) =>
+    `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+
   if (cupId === 'FIFA_WORLD_CUP') {
-    const wcOffsets: Record<CupRoundName, number> = {
-      LEAGUE_PHASE: 300,
-      GROUP_STAGE: 302,
-      KNOCKOUT_PLAYOFF: 314,
-      R32: 316,
-      R16: 321,
-      QF: 326,
-      SF: 330,
-      FINAL: 335,
+    const wcDates: Record<CupRoundName, string> = {
+      LEAGUE_PHASE: iso(nextYear, 6, 11),
+      GROUP_STAGE: iso(nextYear, 6, 13),
+      KNOCKOUT_PLAYOFF: iso(nextYear, 6, 25),
+      R32: iso(nextYear, 6, 28),
+      R16: iso(nextYear, 7, 3),
+      QF: iso(nextYear, 7, 8),
+      SF: iso(nextYear, 7, 13),
+      FINAL: iso(nextYear, 7, 18),
     };
-    return addDaysLocal(seasonStartISO, wcOffsets[round]);
+    return wcDates[round];
   }
   if (cupId === 'CLUB_WORLD_CUP') {
-    const cwcOffsets: Record<CupRoundName, number> = {
-      LEAGUE_PHASE: 280,
-      GROUP_STAGE: 285,
-      KNOCKOUT_PLAYOFF: 295,
-      R32: 298,
-      R16: 300,
-      QF: 305,
-      SF: 310,
-      FINAL: 315,
+    const cwcDates: Record<CupRoundName, string> = {
+      LEAGUE_PHASE: iso(nextYear, 6, 1),
+      GROUP_STAGE: iso(nextYear, 6, 2),
+      KNOCKOUT_PLAYOFF: iso(nextYear, 6, 12),
+      R32: iso(nextYear, 6, 14),
+      R16: iso(nextYear, 6, 16),
+      QF: iso(nextYear, 6, 21),
+      SF: iso(nextYear, 6, 26),
+      FINAL: iso(nextYear, 7, 1),
     };
-    return addDaysLocal(seasonStartISO, cwcOffsets[round]);
+    return cwcDates[round];
   }
+  // Domestic Cups: Wednesday midweek strictly between UCL/ACLE weeks & outside FIFA breaks
   if (cupId === 'DOMESTIC_CUP' || cupId === 'PIALA_INDONESIA') {
-    const offsets: Record<CupRoundName, number> = {
-      LEAGUE_PHASE: 20,
-      GROUP_STAGE: 20,
-      KNOCKOUT_PLAYOFF: 45,
-      R32: 24,
-      R16: 66,
-      QF: 115,
-      SF: 164,
-      FINAL: 213,
+    const domDates: Record<CupRoundName, string> = {
+      LEAGUE_PHASE: iso(anchorYear, 9, 21),
+      GROUP_STAGE: iso(anchorYear, 9, 21),
+      KNOCKOUT_PLAYOFF: iso(anchorYear, 10, 26),
+      R32: iso(anchorYear, 9, 21),
+      R16: iso(anchorYear, 10, 26),
+      QF: iso(anchorYear, 11, 30),
+      SF: iso(nextYear, 2, 1),
+      FINAL: iso(nextYear, 5, 10),
     };
-    return addDaysLocal(seasonStartISO, offsets[round]);
+    return findNextNonFifaWeekdayISO(domDates[round], 3); // Wednesday
   }
-  const contOffsets: Record<CupRoundName, number> = {
-    LEAGUE_PHASE: 38,
-    GROUP_STAGE: 38,
-    KNOCKOUT_PLAYOFF: 185,
-    R32: 192,
-    R16: 206,
-    QF: 227,
-    SF: 248,
-    FINAL: 272,
+  // Secondary Continental (UEL / ACL Two): Wednesday midweek outside FIFA breaks
+  if (cupId === 'EURO_CONTINENTAL' || cupId === 'ACL_TWO') {
+    const secDates: Record<CupRoundName, string> = {
+      LEAGUE_PHASE: iso(anchorYear, 9, 14),
+      GROUP_STAGE: iso(anchorYear, 9, 14),
+      KNOCKOUT_PLAYOFF: iso(nextYear, 2, 15),
+      R32: iso(nextYear, 2, 22),
+      R16: iso(nextYear, 3, 8),
+      QF: iso(nextYear, 4, 5),
+      SF: iso(nextYear, 4, 26),
+      FINAL: iso(nextYear, 5, 17),
+    };
+    return findNextNonFifaWeekdayISO(secDates[round], 3); // Wednesday
+  }
+  // Primary Continental (UCL / ACL Elite): Tuesday midweek Sep-Jan (LP) & Feb-May (KO)
+  const contDates: Record<CupRoundName, string> = {
+    LEAGUE_PHASE: iso(anchorYear, 9, 13),
+    GROUP_STAGE: iso(anchorYear, 9, 13),
+    KNOCKOUT_PLAYOFF: iso(nextYear, 2, 14),
+    R32: iso(nextYear, 2, 21),
+    R16: iso(nextYear, 3, 7),
+    QF: iso(nextYear, 4, 4),
+    SF: iso(nextYear, 4, 25),
+    FINAL: iso(nextYear, 5, 23),
   };
-  return addDaysLocal(seasonStartISO, contOffsets[round]);
+  return findNextNonFifaWeekdayISO(contDates[round], 2); // Tuesday
 }
 
 function buildBracketMatches(
@@ -608,7 +636,21 @@ function buildSwissLeaguePhaseFixtures(
   if (n < 2) return [];
   const half = n / 2;
   const maxRounds = Math.min(matchdays, n - 1);
-  const mdOffsets = [38, 52, 73, 87, 108, 122, 164, 171];
+  const anchorYear = getSeasonAnchorYear(seasonStartISO);
+  const nextYear = anchorYear + 1;
+  const iso = (y: number, m: number, d: number) =>
+    `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+  // Real-world UCL / ACL Elite League Phase schedule: 8 Tuesday matchdays from Sep to Jan, all outside FIFA breaks
+  const mdBaseDates = [
+    iso(anchorYear, 9, 13),  // MD1: mid-Sep (after Sep 1-9 FIFA)
+    iso(anchorYear, 9, 27),  // MD2: late Sep (before Oct 6-14 FIFA)
+    iso(anchorYear, 10, 18), // MD3: mid-Oct (after Oct 6-14 FIFA)
+    iso(anchorYear, 11, 1),  // MD4: early Nov (before Nov 10-18 FIFA)
+    iso(anchorYear, 11, 22), // MD5: late Nov (after Nov 10-18 FIFA)
+    iso(anchorYear, 12, 6),  // MD6: early Dec
+    iso(nextYear, 1, 17),    // MD7: mid-Jan
+    iso(nextYear, 1, 24),    // MD8: late Jan
+  ];
 
   const arr = [...ordered];
   const matches: CupMatch[] = [];
@@ -618,7 +660,8 @@ function buildSwissLeaguePhaseFixtures(
 
   for (let r = 0; r < maxRounds; r++) {
     const md = r + 1;
-    const matchDate = addDaysLocal(seasonStartISO, mdOffsets[r] ?? 38 + r * 14);
+    const rawMdDate = mdBaseDates[r] ?? addDaysLocal(mdBaseDates[mdBaseDates.length - 1], (r - mdBaseDates.length + 1) * 7);
+    const matchDate = findNextNonFifaWeekdayISO(rawMdDate, 2); // Tuesday, strictly non-FIFA
     for (let i = 0; i < half; i++) {
       const a = arr[i];
       const b = arr[n - 1 - i];
@@ -1603,7 +1646,17 @@ function advanceCupRoundIfComplete(
   );
   const minRoundFloorISO = addDaysLocal(lastPlayedDate, MIN_FIXTURE_GAP_DAYS);
   const rawNextDate = getRoundDate(seasonStartISO, cup.id, nextRound);
-  const nextDate = rawNextDate >= minRoundFloorISO ? rawNextDate : minRoundFloorISO;
+  const preferredWeekday =
+    cup.id === 'FIFA_WORLD_CUP' || cup.id === 'CLUB_WORLD_CUP'
+      ? undefined
+      : cup.id === 'DOMESTIC_CUP' || cup.id === 'PIALA_INDONESIA' || cup.id === 'EURO_CONTINENTAL' || cup.id === 'ACL_TWO'
+      ? 3
+      : 2;
+  const flooredDate = rawNextDate >= minRoundFloorISO ? rawNextDate : minRoundFloorISO;
+  const nextDate =
+    preferredWeekday !== undefined
+      ? findNextNonFifaWeekdayISO(flooredDate, preferredWeekday)
+      : flooredDate;
 
   // Format-specific progression transitions:
   // 1) UCL SWISS_36: LEAGUE_PHASE -> 2-legged KNOCKOUT_PLAYOFF (ranks 9..24)

@@ -1,0 +1,3113 @@
+{
+  "idn_psb:Teja Paku Alam": {
+    "h": 177,
+    "w": 73,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Persib Bandung",
+        "Liga 1",
+        24,
+        0,
+        0,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Persib Bandung",
+        "Liga 1",
+        25,
+        0,
+        0,
+        7.04
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persib Bandung",
+        "Liga 1",
+        18,
+        0,
+        0,
+        6.96
+      ],
+      [
+        -1,
+        "2024/25",
+        "Persib Bandung",
+        "Liga 1",
+        14,
+        0,
+        0,
+        6.98
+      ],
+      [
+        0,
+        "2025/26",
+        "Persib Bandung",
+        "Liga 1",
+        28,
+        0,
+        0,
+        7.12
+      ]
+    ]
+  },
+  "idn_psb:Nick Kuipers": {
+    "h": 193,
+    "w": 86,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back",
+      "Ball-Playing Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Persib Bandung",
+        "Liga 1",
+        30,
+        2,
+        1,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Persib Bandung",
+        "Liga 1",
+        28,
+        1,
+        1,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persib Bandung",
+        "Liga 1",
+        32,
+        1,
+        2,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Persib Bandung",
+        "Liga 1",
+        29,
+        3,
+        1,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Persib Bandung",
+        "Liga 1",
+        28,
+        2,
+        1,
+        7.2
+      ]
+    ]
+  },
+  "idn_psb:Thom Haye": {
+    "h": 187,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista",
+      "Central Midfielder"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "NAC Breda / SC Heerenveen",
+        "Eredivisie",
+        38,
+        6,
+        13,
+        7.36
+      ],
+      [
+        -3,
+        "2022/23",
+        "SC Heerenveen",
+        "Eredivisie",
+        36,
+        3,
+        5,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "SC Heerenveen",
+        "Eredivisie",
+        34,
+        4,
+        5,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "Almere City",
+        "Eredivisie",
+        30,
+        0,
+        2,
+        6.96
+      ],
+      [
+        0,
+        "2025/26",
+        "Persib Bandung",
+        "Liga 1",
+        29,
+        4,
+        10,
+        7.52
+      ]
+    ]
+  },
+  "idn_psb:Marc Klok": {
+    "h": 177,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Persib Bandung",
+        "Liga 1",
+        27,
+        3,
+        4,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Persib Bandung",
+        "Liga 1",
+        25,
+        4,
+        5,
+        7.24
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persib Bandung",
+        "Liga 1",
+        34,
+        5,
+        8,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "Persib Bandung",
+        "Liga 1",
+        28,
+        2,
+        6,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "Persib Bandung",
+        "Liga 1",
+        27,
+        3,
+        6,
+        7.18
+      ]
+    ]
+  },
+  "idn_psb:Beckham Putra": {
+    "h": 168,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "RW",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Persib Bandung",
+        "Liga 1",
+        22,
+        5,
+        3,
+        6.96
+      ],
+      [
+        -3,
+        "2022/23",
+        "Persib Bandung",
+        "Liga 1",
+        25,
+        1,
+        3,
+        6.88
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persib Bandung",
+        "Liga 1",
+        31,
+        3,
+        4,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Persib Bandung",
+        "Liga 1",
+        29,
+        6,
+        5,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Persib Bandung",
+        "Liga 1",
+        30,
+        7,
+        8,
+        7.32
+      ]
+    ]
+  },
+  "idn_psb:Ragnar Oratmangoen": {
+    "h": 181,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "ST",
+      "AM",
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger",
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Go Ahead Eagles",
+        "Eredivisie",
+        38,
+        0,
+        5,
+        6.82
+      ],
+      [
+        -3,
+        "2022/23",
+        "FC Groningen",
+        "Eredivisie",
+        22,
+        0,
+        2,
+        6.68
+      ],
+      [
+        -2,
+        "2023/24",
+        "Fortuna Sittard",
+        "Eredivisie",
+        32,
+        0,
+        1,
+        6.86
+      ],
+      [
+        -1,
+        "2024/25",
+        "FCV Dender",
+        "Pro League",
+        24,
+        2,
+        1,
+        6.9
+      ],
+      [
+        0,
+        "2025/26",
+        "Persib Bandung",
+        "Liga 1",
+        28,
+        9,
+        7,
+        7.36
+      ]
+    ]
+  },
+  "idn_psb:Uilliam Barros": {
+    "h": 182,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Complete Forward",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Al-Kholood",
+        "First Division",
+        30,
+        14,
+        4,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Al-Fahaheel",
+        "Kuwait PL",
+        26,
+        17,
+        5,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Al-Fahaheel",
+        "Kuwait PL",
+        25,
+        16,
+        4,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Persib Bandung",
+        "Liga 1",
+        30,
+        18,
+        6,
+        7.42
+      ]
+    ]
+  },
+  "idn_psb:Ciro Alves": {
+    "h": 175,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "ST",
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger",
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Persikabo 1973",
+        "Liga 1",
+        32,
+        20,
+        7,
+        7.56
+      ],
+      [
+        -3,
+        "2022/23",
+        "Persib Bandung",
+        "Liga 1",
+        31,
+        10,
+        5,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persib Bandung",
+        "Liga 1",
+        35,
+        16,
+        12,
+        7.52
+      ],
+      [
+        -1,
+        "2024/25",
+        "Persib Bandung",
+        "Liga 1",
+        30,
+        7,
+        11,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "Persib Bandung",
+        "Liga 1",
+        26,
+        8,
+        7,
+        7.18
+      ]
+    ]
+  },
+  "idn_psb:David da Silva": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Target Forward",
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Terengganu / Persib",
+        "Liga 1",
+        30,
+        14,
+        2,
+        7.24
+      ],
+      [
+        -3,
+        "2022/23",
+        "Persib Bandung",
+        "Liga 1",
+        33,
+        24,
+        5,
+        7.58
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persib Bandung",
+        "Liga 1",
+        34,
+        30,
+        9,
+        7.76
+      ],
+      [
+        -1,
+        "2024/25",
+        "Persib Bandung",
+        "Liga 1",
+        22,
+        9,
+        3,
+        7.08
+      ],
+      [
+        0,
+        "2025/26",
+        "Persib Bandung",
+        "Liga 1",
+        24,
+        11,
+        3,
+        7.12
+      ]
+    ]
+  },
+  "idn_prj:Rizky Ridho": {
+    "h": 183,
+    "w": 76,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Persebaya Surabaya",
+        "Liga 1",
+        18,
+        0,
+        0,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Persebaya Surabaya",
+        "Liga 1",
+        19,
+        3,
+        0,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persija Jakarta",
+        "Liga 1",
+        24,
+        1,
+        1,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "Persija Jakarta",
+        "Liga 1",
+        31,
+        1,
+        1,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "Persija Jakarta",
+        "Liga 1",
+        32,
+        2,
+        2,
+        7.42
+      ]
+    ]
+  },
+  "idn_prj:Pratama Arhan": {
+    "h": 172,
+    "w": 66,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Complete Wing-Back",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "PSIS Semarang",
+        "Liga 1",
+        9,
+        2,
+        1,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "Tokyo Verdy",
+        "J2 League",
+        4,
+        0,
+        0,
+        6.6
+      ],
+      [
+        -2,
+        "2023/24",
+        "Suwon FC",
+        "K League 1",
+        2,
+        0,
+        0,
+        6.5
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bangkok United",
+        "Thai League 1",
+        18,
+        0,
+        3,
+        7.04
+      ],
+      [
+        0,
+        "2025/26",
+        "Persija Jakarta",
+        "Liga 1",
+        28,
+        1,
+        7,
+        7.26
+      ]
+    ]
+  },
+  "idn_prj:Marselino Ferdinan": {
+    "h": 176,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "CM",
+      "RW",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Persebaya Surabaya",
+        "Liga 1",
+        23,
+        4,
+        7,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "Persebaya / KMSK Deinze",
+        "Challenger PL",
+        11,
+        4,
+        2,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "KMSK Deinze",
+        "Challenger PL",
+        3,
+        0,
+        0,
+        6.6
+      ],
+      [
+        -1,
+        "2024/25",
+        "Oxford United",
+        "Championship",
+        4,
+        0,
+        0,
+        6.72
+      ],
+      [
+        0,
+        "2025/26",
+        "Persija Jakarta",
+        "Liga 1",
+        29,
+        9,
+        10,
+        7.46
+      ]
+    ]
+  },
+  "idn_prj:Ryo Matsumura": {
+    "h": 168,
+    "w": 63,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista",
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Persis Solo",
+        "Liga 1",
+        28,
+        11,
+        6,
+        7.42
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persija Jakarta",
+        "Liga 1",
+        31,
+        10,
+        9,
+        7.36
+      ],
+      [
+        -1,
+        "2024/25",
+        "Persija Jakarta",
+        "Liga 1",
+        30,
+        8,
+        8,
+        7.32
+      ],
+      [
+        0,
+        "2025/26",
+        "Persija Jakarta",
+        "Liga 1",
+        29,
+        9,
+        9,
+        7.36
+      ]
+    ]
+  },
+  "idn_prj:Witan Sulaeman": {
+    "h": 170,
+    "w": 62,
+    "f": "L",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "AS Trenčín / Persija",
+        "Liga 1",
+        24,
+        6,
+        3,
+        7.02
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persija / Bhayangkara",
+        "Liga 1",
+        26,
+        4,
+        5,
+        6.96
+      ],
+      [
+        -1,
+        "2024/25",
+        "Persija Jakarta",
+        "Liga 1",
+        28,
+        5,
+        7,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Persija Jakarta",
+        "Liga 1",
+        30,
+        6,
+        8,
+        7.18
+      ]
+    ]
+  },
+  "idn_dwa:Ivar Jenner": {
+    "h": 186,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Jong FC Utrecht",
+        "Eerste Divisie",
+        18,
+        0,
+        1,
+        6.76
+      ],
+      [
+        -2,
+        "2023/24",
+        "Jong FC Utrecht",
+        "Eerste Divisie",
+        11,
+        0,
+        0,
+        6.82
+      ],
+      [
+        -1,
+        "2024/25",
+        "Jong FC Utrecht",
+        "Eerste Divisie",
+        24,
+        1,
+        2,
+        6.94
+      ],
+      [
+        0,
+        "2025/26",
+        "Dewa United",
+        "Liga 1",
+        28,
+        3,
+        6,
+        7.34
+      ]
+    ]
+  },
+  "idn_dwa:Egy Maulana Vikri": {
+    "h": 170,
+    "w": 64,
+    "f": "L",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FK Senica",
+        "Fortuna Liga",
+        26,
+        2,
+        4,
+        6.92
+      ],
+      [
+        -3,
+        "2022/23",
+        "Zlaté Moravce / Dewa Utd",
+        "Liga 1",
+        19,
+        1,
+        2,
+        6.84
+      ],
+      [
+        -2,
+        "2023/24",
+        "Dewa United",
+        "Liga 1",
+        30,
+        8,
+        7,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Dewa United",
+        "Liga 1",
+        30,
+        12,
+        7,
+        7.42
+      ],
+      [
+        0,
+        "2025/26",
+        "Dewa United",
+        "Liga 1",
+        31,
+        11,
+        9,
+        7.44
+      ]
+    ]
+  },
+  "idn_dwa:Alexis Messidoro": {
+    "h": 174,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Persis Solo",
+        "Liga 1",
+        33,
+        8,
+        9,
+        7.42
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persis Solo",
+        "Liga 1",
+        32,
+        6,
+        12,
+        7.4
+      ],
+      [
+        -1,
+        "2024/25",
+        "Dewa United",
+        "Liga 1",
+        31,
+        5,
+        11,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "Dewa United",
+        "Liga 1",
+        30,
+        6,
+        13,
+        7.44
+      ]
+    ]
+  },
+  "idn_prs:Ernando Ari": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Persebaya Surabaya",
+        "Liga 1",
+        19,
+        0,
+        0,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Persebaya Surabaya",
+        "Liga 1",
+        21,
+        0,
+        0,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persebaya Surabaya",
+        "Liga 1",
+        19,
+        0,
+        0,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Persebaya Surabaya",
+        "Liga 1",
+        24,
+        0,
+        0,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Persebaya Surabaya",
+        "Liga 1",
+        30,
+        0,
+        0,
+        7.28
+      ]
+    ]
+  },
+  "idn_prs:Saddil Ramdani": {
+    "h": 172,
+    "w": 67,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward",
+      "Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Sabah FC",
+        "Malaysia SL",
+        20,
+        4,
+        5,
+        7.2
+      ],
+      [
+        -3,
+        "2022/23",
+        "Sabah FC",
+        "Malaysia SL",
+        22,
+        7,
+        10,
+        7.36
+      ],
+      [
+        -2,
+        "2023/24",
+        "Sabah FC",
+        "Malaysia SL",
+        24,
+        6,
+        9,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "Sabah FC",
+        "Malaysia SL",
+        20,
+        6,
+        6,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Persebaya Surabaya",
+        "Liga 1",
+        28,
+        8,
+        9,
+        7.34
+      ]
+    ]
+  },
+  "idn_prs:Bruno Moreira": {
+    "h": 178,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "AM",
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Persebaya Surabaya",
+        "Liga 1",
+        29,
+        7,
+        3,
+        7.18
+      ],
+      [
+        -3,
+        "2022/23",
+        "Niki Volos",
+        "Super League 2",
+        18,
+        2,
+        2,
+        6.84
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persebaya Surabaya",
+        "Liga 1",
+        31,
+        10,
+        4,
+        7.3
+      ],
+      [
+        -1,
+        "2024/25",
+        "Persebaya Surabaya",
+        "Liga 1",
+        30,
+        10,
+        6,
+        7.34
+      ],
+      [
+        0,
+        "2025/26",
+        "Persebaya Surabaya",
+        "Liga 1",
+        29,
+        9,
+        7,
+        7.32
+      ]
+    ]
+  },
+  "idn_brn:Nadeo Argawinata": {
+    "h": 187,
+    "w": 78,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bali United",
+        "Liga 1",
+        17,
+        0,
+        0,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bali United",
+        "Liga 1",
+        17,
+        0,
+        0,
+        7.06
+      ],
+      [
+        -2,
+        "2023/24",
+        "Borneo FC",
+        "Liga 1",
+        35,
+        0,
+        0,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "Borneo FC",
+        "Liga 1",
+        31,
+        0,
+        0,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Borneo FC",
+        "Liga 1",
+        30,
+        0,
+        0,
+        7.24
+      ]
+    ]
+  },
+  "idn_brn:Stefano Lilipaly": {
+    "h": 175,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "AM",
+      "RW"
+    ],
+    "r": "Wide Playmaker",
+    "sr": [
+      "Inverted Winger",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bali United",
+        "Liga 1",
+        30,
+        6,
+        6,
+        7.28
+      ],
+      [
+        -3,
+        "2022/23",
+        "Borneo FC",
+        "Liga 1",
+        32,
+        8,
+        10,
+        7.4
+      ],
+      [
+        -2,
+        "2023/24",
+        "Borneo FC",
+        "Liga 1",
+        36,
+        11,
+        17,
+        7.56
+      ],
+      [
+        -1,
+        "2024/25",
+        "Borneo FC",
+        "Liga 1",
+        28,
+        6,
+        7,
+        7.2
+      ],
+      [
+        0,
+        "2025/26",
+        "Borneo FC",
+        "Liga 1",
+        24,
+        5,
+        6,
+        7.14
+      ]
+    ]
+  },
+  "idn_blu:Alexander Jeremejeff": {
+    "h": 192,
+    "w": 85,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher",
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "BK Häcken",
+        "Allsvenskan",
+        31,
+        22,
+        4,
+        7.48
+      ],
+      [
+        -3,
+        "2022/23",
+        "Levadiakos / Panathinaikos",
+        "Super League",
+        14,
+        1,
+        0,
+        6.72
+      ],
+      [
+        -2,
+        "2023/24",
+        "Panathinaikos",
+        "Super League",
+        18,
+        7,
+        1,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "Panathinaikos",
+        "Super League",
+        24,
+        5,
+        1,
+        6.86
+      ],
+      [
+        0,
+        "2025/26",
+        "Bali United",
+        "Liga 1",
+        26,
+        15,
+        3,
+        7.36
+      ]
+    ]
+  },
+  "idn_blu:Kadek Arel": {
+    "h": 185,
+    "w": 76,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Bali United",
+        "Liga 1",
+        15,
+        0,
+        0,
+        6.88
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bali United",
+        "Liga 1",
+        21,
+        1,
+        0,
+        7.06
+      ],
+      [
+        0,
+        "2025/26",
+        "Bali United",
+        "Liga 1",
+        28,
+        2,
+        1,
+        7.22
+      ]
+    ]
+  },
+  "idn_mlt:Yakob Sayuri": {
+    "h": 168,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "RB",
+      "LW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward",
+      "Wing-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "PSM Makassar",
+        "Liga 1",
+        28,
+        6,
+        4,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "PSM Makassar",
+        "Liga 1",
+        22,
+        7,
+        7,
+        7.36
+      ],
+      [
+        -2,
+        "2023/24",
+        "PSM Makassar",
+        "Liga 1",
+        23,
+        3,
+        4,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "Malut United",
+        "Liga 1",
+        28,
+        10,
+        6,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Malut United",
+        "Liga 1",
+        30,
+        9,
+        7,
+        7.38
+      ]
+    ]
+  },
+  "idn_mlt:Yance Sayuri": {
+    "h": 168,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back",
+      "Winger"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "PSM Makassar",
+        "Liga 1",
+        20,
+        1,
+        2,
+        6.92
+      ],
+      [
+        -3,
+        "2022/23",
+        "PSM Makassar",
+        "Liga 1",
+        31,
+        5,
+        6,
+        7.28
+      ],
+      [
+        -2,
+        "2023/24",
+        "PSM Makassar",
+        "Liga 1",
+        27,
+        2,
+        3,
+        7.08
+      ],
+      [
+        -1,
+        "2024/25",
+        "Malut United",
+        "Liga 1",
+        29,
+        4,
+        5,
+        7.2
+      ],
+      [
+        0,
+        "2025/26",
+        "Malut United",
+        "Liga 1",
+        30,
+        3,
+        6,
+        7.24
+      ]
+    ]
+  },
+  "idn_are:Arkhan Fikri": {
+    "h": 165,
+    "w": 60,
+    "f": "R",
+    "sec": [
+      "AM",
+      "DM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Arema FC",
+        "Liga 1",
+        16,
+        0,
+        1,
+        6.82
+      ],
+      [
+        -2,
+        "2023/24",
+        "Arema FC",
+        "Liga 1",
+        26,
+        0,
+        4,
+        7.04
+      ],
+      [
+        -1,
+        "2024/25",
+        "Arema FC",
+        "Liga 1",
+        29,
+        2,
+        5,
+        7.26
+      ],
+      [
+        0,
+        "2025/26",
+        "Arema FC",
+        "Liga 1",
+        30,
+        4,
+        7,
+        7.36
+      ]
+    ]
+  },
+  "idn_psm:Reza Arya Pratama": {
+    "h": 187,
+    "w": 79,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "PSM Makassar",
+        "Liga 1",
+        33,
+        0,
+        0,
+        7.26
+      ],
+      [
+        -2,
+        "2023/24",
+        "PSM Makassar",
+        "Liga 1",
+        28,
+        0,
+        0,
+        7.12
+      ],
+      [
+        -1,
+        "2024/25",
+        "PSM Makassar",
+        "Liga 1",
+        26,
+        0,
+        0,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "PSM Makassar",
+        "Liga 1",
+        28,
+        0,
+        0,
+        7.18
+      ]
+    ]
+  },
+  "idn_psm:Yuran Fernandes": {
+    "h": 198,
+    "w": 88,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back",
+      "Ball-Playing Defender"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "PSM Makassar",
+        "Liga 1",
+        28,
+        5,
+        1,
+        7.36
+      ],
+      [
+        -2,
+        "2023/24",
+        "PSM Makassar",
+        "Liga 1",
+        27,
+        3,
+        0,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "PSM Makassar",
+        "Liga 1",
+        29,
+        4,
+        1,
+        7.32
+      ],
+      [
+        0,
+        "2025/26",
+        "PSM Makassar",
+        "Liga 1",
+        30,
+        4,
+        0,
+        7.3
+      ]
+    ]
+  },
+  "idn_psm:Victor Dethan": {
+    "h": 175,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "idn_psm:Ananda Raehan": {
+    "h": 173,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Carrilero"
+    ]
+  },
+  "idn_psm:Akbar Tanjung": {
+    "h": 172,
+    "w": 66,
+    "f": "R",
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "idn_psm:Nermin Haljeta": {
+    "h": 195,
+    "w": 88,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "idn_mdu:Jordy Wehrmann": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "ADO Den Haag",
+        "Eerste Divisie",
+        29,
+        2,
+        1,
+        6.92
+      ],
+      [
+        -2,
+        "2023/24",
+        "NK Vukovar 1991",
+        "Prva NL",
+        24,
+        2,
+        2,
+        6.98
+      ],
+      [
+        -1,
+        "2024/25",
+        "Madura United",
+        "Liga 1",
+        28,
+        2,
+        3,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "Madura United",
+        "Liga 1",
+        29,
+        3,
+        4,
+        7.2
+      ]
+    ]
+  },
+  "idn_mdu:Lulinha": {
+    "h": 171,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "AM",
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "idn_mdu:Koko Ari Araya": {
+    "h": 172,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "idn_mdu:Pedro Monteiro": {
+    "h": 189,
+    "w": 80,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "idn_mdu:Riski Afrisal": {
+    "h": 168,
+    "w": 60,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "idn_pst:Muhammad Toha": {
+    "h": 167,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Persita Tangerang",
+        "Liga 1",
+        31,
+        0,
+        2,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "Persita Tangerang",
+        "Liga 1",
+        31,
+        0,
+        3,
+        7.08
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persita Tangerang",
+        "Liga 1",
+        30,
+        0,
+        2,
+        7.04
+      ],
+      [
+        -1,
+        "2024/25",
+        "Persita Tangerang",
+        "Liga 1",
+        29,
+        1,
+        3,
+        7.12
+      ],
+      [
+        0,
+        "2025/26",
+        "Persita Tangerang",
+        "Liga 1",
+        28,
+        0,
+        3,
+        7.1
+      ]
+    ]
+  },
+  "idn_pst:Javlon Guseynov": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "idn_pst:Igor Rodrigues": {
+    "h": 193,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "idn_pst:Eber Bessa": {
+    "h": 171,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ]
+  },
+  "idn_prk:Zé Valente": {
+    "h": 179,
+    "w": 72,
+    "f": "L",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Enganche",
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "PSS / Persebaya",
+        "Liga 1",
+        30,
+        6,
+        8,
+        7.36
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persebaya / Persik",
+        "Liga 1",
+        27,
+        4,
+        5,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "Persik Kediri",
+        "Liga 1",
+        28,
+        7,
+        8,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "Persik Kediri",
+        "Liga 1",
+        29,
+        8,
+        9,
+        7.42
+      ]
+    ]
+  },
+  "idn_prk:Ezra Walian": {
+    "h": 185,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "ST",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Deep-Lying Forward"
+    ]
+  },
+  "idn_prk:Hamra Hehanussa": {
+    "h": 178,
+    "w": 71,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "idn_prk:Ramiro Fergonzi": {
+    "h": 182,
+    "w": 77,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "idn_pss:Hokky Caraka": {
+    "h": 177,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "PSS Sleman",
+        "Liga 1",
+        11,
+        0,
+        0,
+        6.68
+      ],
+      [
+        -2,
+        "2023/24",
+        "PSS Sleman",
+        "Liga 1",
+        27,
+        4,
+        2,
+        6.94
+      ],
+      [
+        -1,
+        "2024/25",
+        "PSS Sleman",
+        "Liga 1",
+        25,
+        6,
+        3,
+        7.08
+      ],
+      [
+        0,
+        "2025/26",
+        "PSS Sleman",
+        "Liga 1",
+        27,
+        8,
+        3,
+        7.16
+      ]
+    ]
+  },
+  "idn_pss:Fachruddin Aryanto": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "idn_pss:Cleberson": {
+    "h": 189,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "idn_pss:Gustavo Tocantins": {
+    "h": 176,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "idn_psb:Gabriel Mutombo": {
+    "h": 189,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "idn_psb:Tyronne del Pino": {
+    "h": 179,
+    "w": 72,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ]
+  },
+  "idn_psb:Kevin Ray Mendoza": {
+    "h": 188,
+    "w": 82,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "idn_psb:Gustavo Franca": {
+    "h": 188,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "idn_psb:Dimas Drajad": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "idn_psb:Edo Febriansah": {
+    "h": 174,
+    "w": 69,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "idn_psb:Kakang Rudianto": {
+    "h": 183,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Central Defender"
+  },
+  "idn_psb:Henhen Herdiana": {
+    "h": 172,
+    "w": 66,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "idn_are:Dalberto": {
+    "h": 184,
+    "w": 80,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Target Forward"
+    ]
+  },
+  "idn_are:Wiliam Marcílio": {
+    "h": 177,
+    "w": 72,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ]
+  },
+  "idn_are:Thales Lira": {
+    "h": 189,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "idn_are:Pablo Oliveira": {
+    "h": 183,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "idn_are:Charles Lokolingoy": {
+    "h": 182,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "idn_are:Lucas Frigeri": {
+    "h": 192,
+    "w": 87,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "idn_are:Julián Guevara": {
+    "h": 189,
+    "w": 82,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Anchor Man"
+  },
+  "idn_are:Choi Bo-kyung": {
+    "h": 184,
+    "w": 80,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "idn_brn:Juan Felipe Villa": {
+    "h": 176,
+    "w": 70,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "idn_brn:Berguinho": {
+    "h": 173,
+    "w": 67,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "idn_brn:Mariano Peralta": {
+    "h": 174,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "idn_brn:Christophe Nduwarugira": {
+    "h": 186,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Central Defender"
+  },
+  "idn_brn:Gabriel Furtado": {
+    "h": 187,
+    "w": 81,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "idn_brn:Kei Hirose": {
+    "h": 168,
+    "w": 64,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "idn_brn:Fajar Fathur Rahman": {
+    "h": 172,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "idn_brn:Daniel Mikolajewski": {
+    "h": 190,
+    "w": 82,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "idn_blu:Privat Mbarga": {
+    "h": 174,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "idn_blu:Adilson Maringá": {
+    "h": 195,
+    "w": 89,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "idn_blu:Elias Dolah": {
+    "h": 196,
+    "w": 88,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "idn_blu:Brandon Wilson": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "idn_blu:Mitsuru Maruoka": {
+    "h": 173,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Central Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "idn_blu:Ricky Fajrin": {
+    "h": 179,
+    "w": 73,
+    "f": "L",
+    "sec": [
+      "CB"
+    ],
+    "r": "Full-Back"
+  },
+  "idn_blu:Everton Nascimento": {
+    "h": 189,
+    "w": 83,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "idn_blu:Kadek Agung": {
+    "h": 172,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder"
+  },
+  "idn_mlt:Wbeymar Angulo": {
+    "h": 179,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Central Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "idn_mlt:Jonathan Bustos": {
+    "h": 171,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ]
+  },
+  "idn_mlt:Diego Martínez": {
+    "h": 184,
+    "w": 79,
+    "f": "R",
+    "r": "Advanced Forward"
+  },
+  "idn_mlt:Wahyu Prasetyo": {
+    "h": 180,
+    "w": 75,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "idn_mlt:Cássio Scheid": {
+    "h": 186,
+    "w": 81,
+    "f": "L",
+    "r": "Central Defender"
+  },
+  "idn_mlt:Chechu Meneses": {
+    "h": 191,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "idn_mlt:Adriano Castanheira": {
+    "h": 178,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Wide Playmaker"
+  },
+  "idn_mlt:Junior Brandão": {
+    "h": 187,
+    "w": 81,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "idn_dwa:Alex Martins": {
+    "h": 187,
+    "w": 81,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bhayangkara FC",
+        "Liga 1",
+        13,
+        11,
+        0,
+        7.58
+      ],
+      [
+        -3,
+        "2022/23",
+        "Dewa United",
+        "Liga 1",
+        33,
+        21,
+        4,
+        7.62
+      ],
+      [
+        -2,
+        "2023/24",
+        "Dewa United",
+        "Liga 1",
+        33,
+        21,
+        4,
+        7.58
+      ],
+      [
+        -1,
+        "2024/25",
+        "Dewa United",
+        "Liga 1",
+        25,
+        26,
+        4,
+        7.78
+      ]
+    ]
+  },
+  "idn_dwa:Hugo Gomes": {
+    "h": 179,
+    "w": 74,
+    "f": "L",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "idn_dwa:Taisei Marukawa": {
+    "h": 169,
+    "w": 60,
+    "f": "R",
+    "sec": [
+      "RW",
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "idn_dwa:Sonny Stevens": {
+    "h": 194,
+    "w": 87,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "idn_dwa:Ricky Kambuaya": {
+    "h": 177,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "idn_dwa:Angelo Meneses": {
+    "h": 189,
+    "w": 82,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "idn_dwa:Risto Mitrevski": {
+    "h": 187,
+    "w": 81,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "idn_dwa:Reva Adi Utama": {
+    "h": 170,
+    "w": 65,
+    "f": "L",
+    "r": "Full-Back"
+  },
+  "idn_prs:Francisco Rivera": {
+    "h": 171,
+    "w": 66,
+    "f": "L",
+    "sec": [
+      "CM",
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "KF Llapi",
+        "Superliga",
+        30,
+        8,
+        10,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Madura United",
+        "Liga 1",
+        36,
+        9,
+        15,
+        7.68
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persebaya Surabaya",
+        "Liga 1",
+        30,
+        8,
+        7,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "Persebaya Surabaya",
+        "Liga 1",
+        28,
+        9,
+        8,
+        7.52
+      ]
+    ]
+  },
+  "idn_prs:Mohammed Rashid": {
+    "h": 183,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "idn_prs:Flávio Silva": {
+    "h": 184,
+    "w": 80,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Target Forward"
+    ]
+  },
+  "idn_prs:Slavko Damjanović": {
+    "h": 189,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "idn_prs:Gilson Costa": {
+    "h": 184,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Half-Back",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "idn_prj:Gustavo Almeida": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Negeri Sembilan",
+        "Malaysia SL",
+        15,
+        11,
+        1,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Arema FC",
+        "Liga 1",
+        16,
+        14,
+        1,
+        7.56
+      ],
+      [
+        -2,
+        "2023/24",
+        "Persija Jakarta",
+        "Liga 1",
+        23,
+        16,
+        1,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "Persija Jakarta",
+        "Liga 1",
+        28,
+        18,
+        2,
+        7.58
+      ]
+    ]
+  },
+  "idn_prj:Maciej Gajos": {
+    "h": 174,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "idn_prj:Muhammad Ferarri": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "idn_prj:Ramón Bueno": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "idn_prj:Andritany Ardhiyasa": {
+    "h": 178,
+    "w": 77,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "idn_pst:Marios Ogkmpoe": {
+    "h": 192,
+    "w": 88,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "idn_pst:Bae Sin-yeong": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "idn_pst:Sandro Embaló": {
+    "h": 186,
+    "w": 80,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "idn_pst:Gian Zola": {
+    "h": 172,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Central Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "idn_pst:Mario Jardel": {
+    "h": 172,
+    "w": 66,
+    "f": "L",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "idn_prk:Kiko Carneiro": {
+    "h": 187,
+    "w": 81,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "idn_prk:Leonardo Navacchio": {
+    "h": 193,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "idn_prk:Brendon Lucas": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "idn_prk:Ousmane Fané": {
+    "h": 185,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "idn_prk:Rohit Chand": {
+    "h": 182,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "CB",
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "idn_pss:Alan Bernardon": {
+    "h": 201,
+    "w": 93,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "idn_pss:Vico Duarte": {
+    "h": 177,
+    "w": 72,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ]
+  },
+  "idn_pss:Betinho": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "idn_pss:Marcelo Cirino": {
+    "h": 182,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "idn_pss:Nicolao Cardoso": {
+    "h": 183,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "idn_bhy:Awan Setho": {
+    "h": 175,
+    "w": 72,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Bhayangkara FC",
+        "BRI Liga 1",
+        28,
+        0,
+        0,
+        6.88
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bhayangkara Presisi",
+        "Liga 2 IDN",
+        22,
+        0,
+        0,
+        7.2
+      ],
+      [
+        0,
+        "2025/26",
+        "Bhayangkara Presisi",
+        "Liga 2 IDN",
+        24,
+        0,
+        0,
+        7.18
+      ]
+    ]
+  },
+  "idn_bhy:Ilija Spasojević": {
+    "h": 187,
+    "w": 83,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Bali United",
+        "BRI Liga 1",
+        26,
+        8,
+        1,
+        6.92
+      ],
+      [
+        -1,
+        "2024/25",
+        "Bhayangkara Presisi",
+        "Liga 2 IDN",
+        21,
+        10,
+        2,
+        7.16
+      ],
+      [
+        0,
+        "2025/26",
+        "Bhayangkara Presisi",
+        "Liga 2 IDN",
+        22,
+        9,
+        2,
+        7.12
+      ]
+    ]
+  },
+  "idn_bhy:Dendy Sulistyawan": {
+    "h": 176,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "idn_bhy:Putu Gede": {
+    "h": 174,
+    "w": 69,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "idn_psim:Yusaku Yamadera": {
+    "h": 184,
+    "w": 78,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "idn_prj3:Rahmatsho Rahmatzoda": {
+    "h": 179,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man"
+    ]
+  }
+}

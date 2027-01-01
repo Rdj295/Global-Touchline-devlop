@@ -1,0 +1,3602 @@
+[
+  {
+    "clubId": "usa_mia",
+    "clubName": "Inter Miami CF",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Dayne St. Clair",
+        "GK",
+        29,
+        "Canada",
+        74,
+        75,
+        4.5,
+        1
+      ],
+      [
+        "Tomás Avilés",
+        "CB",
+        22,
+        "Argentina",
+        73,
+        81,
+        6,
+        6
+      ],
+      [
+        "Sergio Reguilón",
+        "LB",
+        30,
+        "Spain",
+        77,
+        77,
+        9,
+        3
+      ],
+      [
+        "Marcelo Weigandt",
+        "RB",
+        26,
+        "Argentina",
+        72,
+        74,
+        4,
+        57
+      ],
+      [
+        "Casemiro",
+        "DM",
+        34,
+        "Brazil",
+        80,
+        80,
+        12,
+        5
+      ],
+      [
+        "Sergio Busquets",
+        "DM",
+        38,
+        "Spain",
+        78,
+        78,
+        2,
+        18
+      ],
+      [
+        "Rodrigo De Paul",
+        "CM",
+        32,
+        "Argentina",
+        82,
+        82,
+        22,
+        7
+      ],
+      [
+        "Federico Redondo",
+        "DM",
+        23,
+        "Argentina",
+        74,
+        83,
+        8,
+        55
+      ],
+      [
+        "Tadeo Allende",
+        "RW",
+        27,
+        "Argentina",
+        73,
+        76,
+        5,
+        21
+      ],
+      [
+        "Luis Suárez",
+        "ST",
+        39,
+        "Uruguay",
+        78,
+        78,
+        4,
+        9
+      ],
+      [
+        "Lionel Messi",
+        "AM",
+        39,
+        "Argentina",
+        88,
+        88,
+        28,
+        10
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_clb",
+    "clubName": "Columbus Crew",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Patrick Schulte",
+        "GK",
+        25,
+        "USA",
+        74,
+        80,
+        5,
+        28
+      ],
+      [
+        "Steven Moreira",
+        "CB",
+        32,
+        "Cape Verde",
+        74,
+        74,
+        3.5,
+        31
+      ],
+      [
+        "Rudy Camacho",
+        "CB",
+        35,
+        "France",
+        72,
+        72,
+        1.5,
+        4
+      ],
+      [
+        "Yevhen Cheberko",
+        "CB",
+        28,
+        "Ukraine",
+        72,
+        74,
+        2.8,
+        18
+      ],
+      [
+        "Mohamed Farsi",
+        "RB",
+        27,
+        "Algeria",
+        73,
+        76,
+        4,
+        23
+      ],
+      [
+        "Max Arfsten",
+        "LB",
+        25,
+        "USA",
+        72,
+        78,
+        4,
+        27
+      ],
+      [
+        "Darlington Nagbe",
+        "CM",
+        36,
+        "USA",
+        73,
+        73,
+        1.5,
+        6
+      ],
+      [
+        "Sean Zawadzki",
+        "DM",
+        26,
+        "USA",
+        72,
+        76,
+        3.5,
+        25
+      ],
+      [
+        "Daniel Gazdag",
+        "AM",
+        30,
+        "Hungary",
+        76,
+        76,
+        7,
+        10
+      ],
+      [
+        "Diego Rossi",
+        "LW",
+        28,
+        "Uruguay",
+        77,
+        78,
+        8.5,
+        11
+      ],
+      [
+        "Jacen Russell-Rowe",
+        "ST",
+        24,
+        "Canada",
+        71,
+        78,
+        3.5,
+        19
+      ],
+      [
+        "Ibrahim Aliyu",
+        "RW",
+        24,
+        "Nigeria",
+        70,
+        77,
+        2.8,
+        14
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_cin",
+    "clubName": "FC Cincinnati",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Roman Celentano",
+        "GK",
+        26,
+        "USA",
+        74,
+        79,
+        5,
+        18
+      ],
+      [
+        "Matt Miazga",
+        "CB",
+        31,
+        "USA",
+        75,
+        75,
+        4,
+        21
+      ],
+      [
+        "Miles Robinson",
+        "CB",
+        29,
+        "USA",
+        76,
+        77,
+        6,
+        12
+      ],
+      [
+        "Nick Hagglund",
+        "CB",
+        34,
+        "USA",
+        70,
+        70,
+        1,
+        4
+      ],
+      [
+        "DeAndre Yedlin",
+        "RB",
+        33,
+        "USA",
+        72,
+        72,
+        1.8,
+        91
+      ],
+      [
+        "Luca Orellano",
+        "LB",
+        26,
+        "Argentina",
+        75,
+        80,
+        6.5,
+        23
+      ],
+      [
+        "Obi Nwobodo",
+        "DM",
+        29,
+        "Nigeria",
+        75,
+        76,
+        5,
+        5
+      ],
+      [
+        "Pavel Bucha",
+        "CM",
+        28,
+        "Czechia",
+        74,
+        76,
+        4.5,
+        20
+      ],
+      [
+        "Evander",
+        "AM",
+        28,
+        "Brazil",
+        78,
+        80,
+        12,
+        10
+      ],
+      [
+        "Kévin Denkey",
+        "ST",
+        26,
+        "Togo",
+        78,
+        83,
+        14,
+        9
+      ],
+      [
+        "Sergio Santos",
+        "ST",
+        32,
+        "Brazil",
+        71,
+        71,
+        1.8,
+        17
+      ],
+      [
+        "Yuya Kubo",
+        "CM",
+        33,
+        "Japan",
+        72,
+        72,
+        1.8,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_atl",
+    "clubName": "Atlanta United FC",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Brad Guzan",
+        "GK",
+        42,
+        "USA",
+        68,
+        68,
+        0.4,
+        1
+      ],
+      [
+        "Stian Gregersen",
+        "CB",
+        31,
+        "Norway",
+        74,
+        74,
+        3,
+        5
+      ],
+      [
+        "Derrick Williams",
+        "CB",
+        33,
+        "Ireland",
+        70,
+        70,
+        1.2,
+        4
+      ],
+      [
+        "Brooks Lennon",
+        "RB",
+        29,
+        "USA",
+        73,
+        74,
+        3.5,
+        11
+      ],
+      [
+        "Pedro Amador",
+        "LB",
+        28,
+        "Portugal",
+        72,
+        74,
+        2.5,
+        18
+      ],
+      [
+        "Bartosz Slisz",
+        "DM",
+        27,
+        "Poland",
+        74,
+        76,
+        4.5,
+        6
+      ],
+      [
+        "Mateusz Klich",
+        "CM",
+        36,
+        "Poland",
+        72,
+        72,
+        1.2,
+        43
+      ],
+      [
+        "Tristan Muyumba",
+        "CM",
+        29,
+        "France",
+        72,
+        73,
+        2.5,
+        8
+      ],
+      [
+        "Aleksei Miranchuk",
+        "AM",
+        31,
+        "Russia",
+        77,
+        77,
+        8,
+        59
+      ],
+      [
+        "Saba Lobjanidze",
+        "RW",
+        32,
+        "Georgia",
+        74,
+        74,
+        3.5,
+        7
+      ],
+      [
+        "Emmanuel Latte Lath",
+        "ST",
+        27,
+        "Ivory Coast",
+        77,
+        80,
+        16,
+        9
+      ],
+      [
+        "Jamal Thiaré",
+        "ST",
+        33,
+        "Senegal",
+        69,
+        69,
+        1.2,
+        14
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_lafc",
+    "clubName": "Los Angeles FC",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Hugo Lloris",
+        "GK",
+        40,
+        "France",
+        76,
+        76,
+        1.2,
+        1
+      ],
+      [
+        "Aaron Long",
+        "CB",
+        34,
+        "USA",
+        72,
+        72,
+        1.5,
+        33
+      ],
+      [
+        "Eddie Segura",
+        "CB",
+        29,
+        "Colombia",
+        73,
+        74,
+        3,
+        4
+      ],
+      [
+        "Maxime Chanot",
+        "CB",
+        37,
+        "Luxembourg",
+        70,
+        70,
+        0.8,
+        2
+      ],
+      [
+        "Sergi Palencia",
+        "RB",
+        30,
+        "Spain",
+        73,
+        74,
+        3,
+        14
+      ],
+      [
+        "Ryan Hollingshead",
+        "LB",
+        35,
+        "USA",
+        72,
+        72,
+        1.2,
+        24
+      ],
+      [
+        "Timothy Tillman",
+        "CM",
+        27,
+        "USA",
+        74,
+        77,
+        4.5,
+        11
+      ],
+      [
+        "Mark Delgado",
+        "CM",
+        31,
+        "USA",
+        73,
+        73,
+        2.5,
+        8
+      ],
+      [
+        "David Martínez",
+        "RW",
+        20,
+        "Venezuela",
+        71,
+        84,
+        4,
+        30
+      ],
+      [
+        "Denis Bouanga",
+        "LW",
+        32,
+        "Gabon",
+        79,
+        79,
+        10,
+        99
+      ],
+      [
+        "Cengiz Ünder",
+        "RW",
+        29,
+        "Turkey",
+        77,
+        78,
+        9,
+        29
+      ],
+      [
+        "Nathan Ordaz",
+        "ST",
+        22,
+        "El Salvador",
+        69,
+        79,
+        2.2,
+        27
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_lag",
+    "clubName": "LA Galaxy",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "John McCarthy",
+        "GK",
+        34,
+        "USA",
+        70,
+        70,
+        1,
+        77
+      ],
+      [
+        "Maya Yoshida",
+        "CB",
+        38,
+        "Japan",
+        71,
+        71,
+        0.5,
+        4
+      ],
+      [
+        "Carlos Garcés",
+        "CB",
+        25,
+        "Colombia",
+        71,
+        77,
+        2.8,
+        25
+      ],
+      [
+        "Miki Yamane",
+        "RB",
+        33,
+        "Japan",
+        72,
+        72,
+        1.8,
+        2
+      ],
+      [
+        "Julian Aude",
+        "LB",
+        23,
+        "Argentina",
+        71,
+        80,
+        3.5,
+        3
+      ],
+      [
+        "Edwin Cerrillo",
+        "DM",
+        26,
+        "USA",
+        70,
+        75,
+        2,
+        6
+      ],
+      [
+        "Marco Reus",
+        "AM",
+        37,
+        "Germany",
+        76,
+        76,
+        1.8,
+        18
+      ],
+      [
+        "Riqui Puig",
+        "CM",
+        27,
+        "Spain",
+        80,
+        84,
+        18,
+        10
+      ],
+      [
+        "Gabriel Pec",
+        "RW",
+        25,
+        "Brazil",
+        77,
+        84,
+        14,
+        11
+      ],
+      [
+        "Joseph Paintsil",
+        "LW",
+        28,
+        "Ghana",
+        76,
+        79,
+        9.5,
+        28
+      ],
+      [
+        "Christian Ramirez",
+        "ST",
+        35,
+        "USA",
+        70,
+        70,
+        0.8,
+        17
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_nyrb",
+    "clubName": "New York Red Bulls",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Carlos Coronel",
+        "GK",
+        30,
+        "Paraguay",
+        73,
+        74,
+        3.5,
+        31
+      ],
+      [
+        "Sean Nealis",
+        "CB",
+        29,
+        "USA",
+        71,
+        73,
+        2.5,
+        15
+      ],
+      [
+        "Noah Eile",
+        "CB",
+        24,
+        "Sweden",
+        71,
+        79,
+        3.5,
+        3
+      ],
+      [
+        "Kyle Duncan",
+        "RB",
+        29,
+        "USA",
+        70,
+        72,
+        2,
+        6
+      ],
+      [
+        "Felipe Carballo",
+        "DM",
+        30,
+        "Uruguay",
+        73,
+        74,
+        3.5,
+        5
+      ],
+      [
+        "Daniel Edelman",
+        "DM",
+        23,
+        "USA",
+        70,
+        78,
+        3,
+        75
+      ],
+      [
+        "Emil Forsberg",
+        "AM",
+        35,
+        "Sweden",
+        76,
+        76,
+        2.8,
+        10
+      ],
+      [
+        "Lewis Morgan",
+        "RW",
+        30,
+        "Scotland",
+        75,
+        75,
+        6,
+        9
+      ],
+      [
+        "Wikelman Carmona",
+        "AM",
+        23,
+        "Venezuela",
+        69,
+        78,
+        2,
+        19
+      ],
+      [
+        "Eric Maxim Choupo-Moting",
+        "ST",
+        37,
+        "Cameroon",
+        75,
+        75,
+        1.5,
+        13
+      ],
+      [
+        "Lucas Carter",
+        "LB",
+        20,
+        "United States",
+        71,
+        75,
+        0.5,
+        21
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_nycf",
+    "clubName": "New York City FC",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Matt Freese",
+        "GK",
+        28,
+        "USA",
+        72,
+        76,
+        3,
+        49
+      ],
+      [
+        "Thiago Martins",
+        "CB",
+        31,
+        "Brazil",
+        72,
+        72,
+        2.5,
+        13
+      ],
+      [
+        "Birk Risa",
+        "CB",
+        28,
+        "Norway",
+        70,
+        72,
+        2,
+        5
+      ],
+      [
+        "Tayvon Gray",
+        "RB",
+        24,
+        "Jamaica",
+        70,
+        76,
+        2.2,
+        24
+      ],
+      [
+        "Keaton Parks",
+        "CM",
+        29,
+        "USA",
+        72,
+        73,
+        3,
+        55
+      ],
+      [
+        "Maxi Moralez",
+        "AM",
+        39,
+        "Argentina",
+        71,
+        71,
+        0.5,
+        27
+      ],
+      [
+        "Andrés Perea",
+        "CM",
+        26,
+        "USA",
+        70,
+        75,
+        2.5,
+        8
+      ],
+      [
+        "Hannes Wolf",
+        "RW",
+        27,
+        "Austria",
+        73,
+        76,
+        4,
+        17
+      ],
+      [
+        "Agustín Ojeda",
+        "LW",
+        22,
+        "Argentina",
+        69,
+        79,
+        2.8,
+        26
+      ],
+      [
+        "Alonso Martínez",
+        "ST",
+        28,
+        "Costa Rica",
+        73,
+        76,
+        4.5,
+        16
+      ],
+      [
+        "Owen Carter",
+        "LB",
+        23,
+        "United States",
+        71,
+        76,
+        0.5,
+        3
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_orl",
+    "clubName": "Orlando City SC",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Pedro Gallese",
+        "GK",
+        36,
+        "Peru",
+        73,
+        73,
+        1.2,
+        1
+      ],
+      [
+        "Robin Jansson",
+        "CB",
+        35,
+        "Sweden",
+        70,
+        70,
+        0.8,
+        6
+      ],
+      [
+        "Rodrigo Schlegel",
+        "CB",
+        29,
+        "Argentina",
+        70,
+        71,
+        1.8,
+        15
+      ],
+      [
+        "Alex Freeman",
+        "RB",
+        22,
+        "USA",
+        68,
+        78,
+        1.8,
+        30
+      ],
+      [
+        "César Araújo",
+        "DM",
+        25,
+        "Uruguay",
+        73,
+        80,
+        4.5,
+        5
+      ],
+      [
+        "Eduard Atuesta",
+        "CM",
+        29,
+        "Colombia",
+        73,
+        74,
+        3.5,
+        20
+      ],
+      [
+        "Martín Ojeda",
+        "AM",
+        28,
+        "Argentina",
+        75,
+        78,
+        7,
+        10
+      ],
+      [
+        "Marco Pašalić",
+        "RW",
+        26,
+        "Croatia",
+        75,
+        80,
+        7.5,
+        87
+      ],
+      [
+        "Iván Angulo",
+        "LW",
+        27,
+        "Colombia",
+        72,
+        75,
+        3.5,
+        77
+      ],
+      [
+        "Luis Muriel",
+        "ST",
+        35,
+        "Colombia",
+        74,
+        74,
+        2.2,
+        9
+      ],
+      [
+        "Gavin Carter",
+        "LB",
+        26,
+        "United States",
+        73,
+        74,
+        0.45,
+        3
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_clt",
+    "clubName": "Charlotte FC",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Kristijan Kahlina",
+        "GK",
+        34,
+        "Croatia",
+        73,
+        73,
+        2,
+        1
+      ],
+      [
+        "Adilson Malanda",
+        "CB",
+        25,
+        "France",
+        73,
+        80,
+        5,
+        29
+      ],
+      [
+        "Tim Ream",
+        "CB",
+        39,
+        "USA",
+        71,
+        71,
+        0.5,
+        3
+      ],
+      [
+        "Nathan Byrne",
+        "RB",
+        34,
+        "England",
+        69,
+        69,
+        0.9,
+        14
+      ],
+      [
+        "Ashley Westwood",
+        "DM",
+        36,
+        "England",
+        71,
+        71,
+        0.8,
+        8
+      ],
+      [
+        "Pep Biel",
+        "AM",
+        30,
+        "Spain",
+        74,
+        75,
+        4.5,
+        10
+      ],
+      [
+        "Liel Abada",
+        "RW",
+        25,
+        "Israel",
+        74,
+        80,
+        7,
+        11
+      ],
+      [
+        "Wilfried Zaha",
+        "LW",
+        34,
+        "Ivory Coast",
+        77,
+        77,
+        5.5,
+        9
+      ],
+      [
+        "Patrick Agyemang",
+        "ST",
+        26,
+        "USA",
+        72,
+        78,
+        4.2,
+        33
+      ],
+      [
+        "Idan Toklomati",
+        "ST",
+        22,
+        "Israel",
+        69,
+        79,
+        2.8,
+        17
+      ],
+      [
+        "Miles Carter",
+        "LB",
+        20,
+        "United States",
+        70,
+        77,
+        0.47,
+        13
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_phi",
+    "clubName": "Philadelphia Union",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Andre Blake",
+        "GK",
+        36,
+        "Jamaica",
+        74,
+        74,
+        1.5,
+        18
+      ],
+      [
+        "Jakob Glesnes",
+        "CB",
+        32,
+        "Norway",
+        72,
+        72,
+        2.5,
+        5
+      ],
+      [
+        "Olwethu Makhanya",
+        "CB",
+        22,
+        "South Africa",
+        68,
+        78,
+        1.5,
+        29
+      ],
+      [
+        "Kai Wagner",
+        "LB",
+        29,
+        "Germany",
+        74,
+        75,
+        4.5,
+        27
+      ],
+      [
+        "Jovan Lukić",
+        "DM",
+        24,
+        "Serbia",
+        70,
+        78,
+        2.5,
+        4
+      ],
+      [
+        "Quinn Sullivan",
+        "CM",
+        22,
+        "USA",
+        72,
+        81,
+        5,
+        33
+      ],
+      [
+        "Cavan Sullivan",
+        "AM",
+        17,
+        "USA",
+        66,
+        85,
+        3.5,
+        6
+      ],
+      [
+        "Tai Baribo",
+        "ST",
+        28,
+        "Israel",
+        73,
+        76,
+        4,
+        9
+      ],
+      [
+        "Mikael Uhre",
+        "ST",
+        32,
+        "Denmark",
+        72,
+        72,
+        2.5,
+        7
+      ],
+      [
+        "Bruno Damiani",
+        "ST",
+        24,
+        "Uruguay",
+        71,
+        79,
+        3.5,
+        20
+      ],
+      [
+        "Trevor Carter",
+        "RB",
+        23,
+        "United States",
+        70,
+        78,
+        0.47,
+        2
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_sea",
+    "clubName": "Seattle Sounders FC",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Stefan Frei",
+        "GK",
+        40,
+        "Switzerland",
+        70,
+        70,
+        0.4,
+        24
+      ],
+      [
+        "Yeimar Gómez Andrade",
+        "CB",
+        34,
+        "Colombia",
+        72,
+        72,
+        1.8,
+        28
+      ],
+      [
+        "Jackson Ragen",
+        "CB",
+        28,
+        "USA",
+        72,
+        75,
+        3.5,
+        25
+      ],
+      [
+        "Nouhou Tolo",
+        "LB",
+        29,
+        "Cameroon",
+        72,
+        73,
+        3,
+        5
+      ],
+      [
+        "Cristian Roldan",
+        "CM",
+        31,
+        "USA",
+        74,
+        74,
+        4,
+        7
+      ],
+      [
+        "Obed Vargas",
+        "CM",
+        21,
+        "Mexico",
+        72,
+        83,
+        6,
+        18
+      ],
+      [
+        "Albert Rusnák",
+        "AM",
+        32,
+        "Slovakia",
+        75,
+        75,
+        5,
+        11
+      ],
+      [
+        "Pedro de la Vega",
+        "RW",
+        25,
+        "Argentina",
+        74,
+        82,
+        7,
+        10
+      ],
+      [
+        "Jordan Morris",
+        "LW",
+        32,
+        "USA",
+        74,
+        74,
+        4.5,
+        13
+      ],
+      [
+        "Jesús Ferreira",
+        "ST",
+        26,
+        "USA",
+        74,
+        79,
+        7,
+        9
+      ],
+      [
+        "Cole Carter",
+        "RB",
+        26,
+        "United States",
+        73,
+        73,
+        0.45,
+        2
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_rsl",
+    "clubName": "Real Salt Lake",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Rafael Cabral",
+        "GK",
+        36,
+        "Brazil",
+        71,
+        71,
+        0.9,
+        1
+      ],
+      [
+        "Justen Glad",
+        "CB",
+        29,
+        "USA",
+        71,
+        73,
+        2.5,
+        15
+      ],
+      [
+        "Brayan Vera",
+        "CB",
+        27,
+        "Colombia",
+        71,
+        75,
+        2.8,
+        4
+      ],
+      [
+        "Alex Katranis",
+        "LB",
+        28,
+        "Greece",
+        71,
+        74,
+        2.5,
+        98
+      ],
+      [
+        "Braian Ojeda",
+        "DM",
+        26,
+        "Paraguay",
+        71,
+        76,
+        2.8,
+        6
+      ],
+      [
+        "Emeka Eneli",
+        "DM",
+        27,
+        "USA",
+        71,
+        76,
+        3,
+        13
+      ],
+      [
+        "Diego Luna",
+        "AM",
+        23,
+        "USA",
+        74,
+        83,
+        8,
+        8
+      ],
+      [
+        "Diogo Gonçalves",
+        "LW",
+        29,
+        "Portugal",
+        73,
+        75,
+        4.2,
+        10
+      ],
+      [
+        "Dominik Marczuk",
+        "RW",
+        23,
+        "Poland",
+        70,
+        79,
+        3,
+        7
+      ],
+      [
+        "Ariath Piol",
+        "ST",
+        22,
+        "Australia",
+        67,
+        76,
+        1.2,
+        29
+      ],
+      [
+        "Brady Carter",
+        "RB",
+        20,
+        "United States",
+        72,
+        77,
+        0.54,
+        2
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_por",
+    "clubName": "Portland Timbers",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Maxime Crépeau",
+        "GK",
+        32,
+        "Canada",
+        72,
+        72,
+        2.2,
+        16
+      ],
+      [
+        "Kamal Miller",
+        "CB",
+        29,
+        "Canada",
+        71,
+        72,
+        2.5,
+        4
+      ],
+      [
+        "Dario Župarić",
+        "CB",
+        34,
+        "Croatia",
+        70,
+        70,
+        1,
+        13
+      ],
+      [
+        "Juan Mosquera",
+        "RB",
+        24,
+        "Colombia",
+        72,
+        79,
+        4,
+        29
+      ],
+      [
+        "Jimer Fory",
+        "LB",
+        24,
+        "Colombia",
+        70,
+        77,
+        2.4,
+        27
+      ],
+      [
+        "Diego Chará",
+        "DM",
+        40,
+        "Colombia",
+        68,
+        68,
+        0.3,
+        21
+      ],
+      [
+        "David da Costa",
+        "AM",
+        25,
+        "Portugal",
+        75,
+        82,
+        8.5,
+        10
+      ],
+      [
+        "Antony Alves",
+        "LW",
+        25,
+        "Brazil",
+        71,
+        78,
+        3.2,
+        11
+      ],
+      [
+        "Santiago Moreno",
+        "RW",
+        26,
+        "Colombia",
+        74,
+        79,
+        6.5,
+        30
+      ],
+      [
+        "Felipe Mora",
+        "ST",
+        33,
+        "Chile",
+        73,
+        73,
+        2.5,
+        9
+      ],
+      [
+        "Grant Carter",
+        "CM",
+        23,
+        "United States",
+        70,
+        76,
+        0.47,
+        8
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_van",
+    "clubName": "Vancouver Whitecaps FC",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Yohei Takaoka",
+        "GK",
+        30,
+        "Japan",
+        72,
+        73,
+        2.5,
+        1
+      ],
+      [
+        "Ranko Veselinović",
+        "CB",
+        27,
+        "Serbia",
+        71,
+        75,
+        2.8,
+        4
+      ],
+      [
+        "Tristan Blackmon",
+        "CB",
+        30,
+        "USA",
+        71,
+        72,
+        2.5,
+        33
+      ],
+      [
+        "Sam Adekugbe",
+        "LB",
+        31,
+        "Canada",
+        70,
+        70,
+        1.8,
+        3
+      ],
+      [
+        "Andrés Cubas",
+        "DM",
+        30,
+        "Paraguay",
+        73,
+        74,
+        4,
+        20
+      ],
+      [
+        "Sebastian Berhalter",
+        "CM",
+        25,
+        "USA",
+        71,
+        77,
+        3.2,
+        16
+      ],
+      [
+        "Ryan Gauld",
+        "AM",
+        31,
+        "Scotland",
+        77,
+        77,
+        8.5,
+        25
+      ],
+      [
+        "Ali Ahmed",
+        "LW",
+        26,
+        "Canada",
+        71,
+        77,
+        3.5,
+        22
+      ],
+      [
+        "Jayden Nelson",
+        "RW",
+        24,
+        "Canada",
+        69,
+        77,
+        2.2,
+        7
+      ],
+      [
+        "Brian White",
+        "ST",
+        30,
+        "USA",
+        74,
+        74,
+        5,
+        24
+      ],
+      [
+        "Devon Carter",
+        "RB",
+        26,
+        "United States",
+        71,
+        72,
+        0.39,
+        2
+      ],
+      [
+        "Thomas Müller",
+        "AM",
+        36,
+        "Germany",
+        77,
+        77,
+        6,
+        13
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_sdg",
+    "clubName": "San Diego FC",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "CJ dos Santos",
+        "GK",
+        26,
+        "USA",
+        68,
+        75,
+        1.2,
+        1
+      ],
+      [
+        "Paddy McNair",
+        "CB",
+        31,
+        "Northern Ireland",
+        71,
+        71,
+        2.2,
+        17
+      ],
+      [
+        "Christopher McVey",
+        "CB",
+        29,
+        "Sweden",
+        69,
+        71,
+        1.6,
+        4
+      ],
+      [
+        "Aníbal Godoy",
+        "DM",
+        36,
+        "Panama",
+        69,
+        69,
+        0.5,
+        20
+      ],
+      [
+        "Luca de la Torre",
+        "CM",
+        28,
+        "USA",
+        74,
+        77,
+        5.5,
+        8
+      ],
+      [
+        "Jeppe Tverskov",
+        "DM",
+        33,
+        "Denmark",
+        72,
+        72,
+        2.2,
+        6
+      ],
+      [
+        "Anders Dreyer",
+        "RW",
+        28,
+        "Denmark",
+        77,
+        80,
+        12,
+        10
+      ],
+      [
+        "Hirving Lozano",
+        "LW",
+        31,
+        "Mexico",
+        78,
+        78,
+        10,
+        11
+      ],
+      [
+        "Marcus Ingvartsen",
+        "ST",
+        30,
+        "Denmark",
+        74,
+        75,
+        5.5,
+        7
+      ],
+      [
+        "Tomás Ángel",
+        "ST",
+        23,
+        "Colombia",
+        68,
+        78,
+        2,
+        9
+      ],
+      [
+        "Tyler Carter",
+        "LB",
+        20,
+        "United States",
+        72,
+        80,
+        0.54,
+        3
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_chi",
+    "clubName": "Chicago Fire FC",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Chris Brady",
+        "GK",
+        22,
+        "USA",
+        71,
+        82,
+        4.5,
+        1
+      ],
+      [
+        "Carlos Terán",
+        "CB",
+        26,
+        "Colombia",
+        70,
+        76,
+        2.5,
+        2
+      ],
+      [
+        "Jack Elliott",
+        "CB",
+        31,
+        "England",
+        71,
+        71,
+        2.2,
+        3
+      ],
+      [
+        "Andrew Gutman",
+        "LB",
+        30,
+        "USA",
+        70,
+        71,
+        2,
+        15
+      ],
+      [
+        "Kellyn Acosta",
+        "DM",
+        31,
+        "USA",
+        71,
+        71,
+        2.2,
+        23
+      ],
+      [
+        "Brian Gutiérrez",
+        "AM",
+        23,
+        "USA",
+        73,
+        82,
+        6.5,
+        17
+      ],
+      [
+        "Philip Zinckernagel",
+        "RW",
+        32,
+        "Denmark",
+        73,
+        73,
+        3.5,
+        11
+      ],
+      [
+        "Maren Haile-Selassie",
+        "LW",
+        27,
+        "Switzerland",
+        71,
+        75,
+        3,
+        7
+      ],
+      [
+        "Hugo Cuypers",
+        "ST",
+        29,
+        "Belgium",
+        75,
+        77,
+        8,
+        9
+      ],
+      [
+        "Tom Barlow",
+        "ST",
+        31,
+        "USA",
+        66,
+        66,
+        0.7,
+        12
+      ],
+      [
+        "Jalen Carter",
+        "RB",
+        23,
+        "United States",
+        72,
+        76,
+        0.54,
+        22
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_tor",
+    "clubName": "Toronto FC",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Sean Johnson",
+        "GK",
+        37,
+        "USA",
+        70,
+        70,
+        0.7,
+        1
+      ],
+      [
+        "Nicksoen Gomis",
+        "CB",
+        24,
+        "France",
+        68,
+        76,
+        1.6,
+        15
+      ],
+      [
+        "Kevin Long",
+        "CB",
+        36,
+        "Ireland",
+        68,
+        68,
+        0.5,
+        6
+      ],
+      [
+        "Richie Laryea",
+        "RB",
+        31,
+        "Canada",
+        72,
+        72,
+        3,
+        22
+      ],
+      [
+        "Jonathan Osorio",
+        "CM",
+        34,
+        "Canada",
+        71,
+        71,
+        1.6,
+        21
+      ],
+      [
+        "Deybi Flores",
+        "DM",
+        30,
+        "Honduras",
+        70,
+        71,
+        1.8,
+        20
+      ],
+      [
+        "Theo Corbeanu",
+        "RW",
+        24,
+        "Canada",
+        69,
+        77,
+        2.2,
+        11
+      ],
+      [
+        "Tyrese Spicer",
+        "LW",
+        25,
+        "Trinidad & Tobago",
+        68,
+        76,
+        1.8,
+        16
+      ],
+      [
+        "Ola Brynhildsen",
+        "ST",
+        27,
+        "Norway",
+        71,
+        75,
+        3,
+        9
+      ],
+      [
+        "Nolan Carter",
+        "LB",
+        26,
+        "United States",
+        68,
+        68,
+        0.31,
+        3
+      ],
+      [
+        "Carter Carter",
+        "AM",
+        20,
+        "United States",
+        69,
+        75,
+        0.43,
+        10
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_mtl",
+    "clubName": "CF Montréal",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Jonathan Sirois",
+        "GK",
+        25,
+        "Canada",
+        70,
+        77,
+        2.2,
+        40
+      ],
+      [
+        "Joel Waterman",
+        "CB",
+        30,
+        "Canada",
+        70,
+        71,
+        2,
+        16
+      ],
+      [
+        "George Campbell",
+        "CB",
+        25,
+        "USA",
+        69,
+        76,
+        2,
+        24
+      ],
+      [
+        "Luca Petrasso",
+        "LB",
+        26,
+        "Canada",
+        68,
+        74,
+        1.5,
+        13
+      ],
+      [
+        "Samuel Piette",
+        "DM",
+        32,
+        "Canada",
+        69,
+        69,
+        1.2,
+        6
+      ],
+      [
+        "Nathan Saliba",
+        "CM",
+        22,
+        "Canada",
+        69,
+        79,
+        2.8,
+        19
+      ],
+      [
+        "Caden Clark",
+        "AM",
+        23,
+        "USA",
+        70,
+        79,
+        3,
+        18
+      ],
+      [
+        "Giacomo Vrioni",
+        "ST",
+        28,
+        "Albania",
+        71,
+        74,
+        3,
+        9
+      ],
+      [
+        "Prince Owusu",
+        "ST",
+        29,
+        "Germany",
+        70,
+        72,
+        2.2,
+        14
+      ],
+      [
+        "Micah Carter",
+        "RB",
+        23,
+        "United States",
+        70,
+        77,
+        0.47,
+        2
+      ],
+      [
+        "Bryce Carter",
+        "LW",
+        26,
+        "United States",
+        71,
+        72,
+        0.39,
+        11
+      ],
+      [
+        "Alexis Sánchez",
+        "ST",
+        37,
+        "Chile",
+        73,
+        73,
+        2,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_dcu",
+    "clubName": "D.C. United",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Luis Barraza",
+        "GK",
+        30,
+        "USA",
+        67,
+        70,
+        0.8,
+        13
+      ],
+      [
+        "Lucas Bartlett",
+        "CB",
+        29,
+        "USA",
+        68,
+        70,
+        1.2,
+        16
+      ],
+      [
+        "Kye Rowles",
+        "CB",
+        28,
+        "Australia",
+        70,
+        73,
+        2.2,
+        15
+      ],
+      [
+        "Aaron Herrera",
+        "RB",
+        29,
+        "Guatemala",
+        71,
+        73,
+        2.8,
+        22
+      ],
+      [
+        "Boris Enow",
+        "DM",
+        26,
+        "Cameroon",
+        69,
+        76,
+        2,
+        6
+      ],
+      [
+        "Matti Peltola",
+        "DM",
+        24,
+        "Finland",
+        70,
+        78,
+        2.8,
+        4
+      ],
+      [
+        "Gabriel Pirani",
+        "AM",
+        24,
+        "Brazil",
+        71,
+        79,
+        3.5,
+        10
+      ],
+      [
+        "Jared Stroud",
+        "RW",
+        30,
+        "USA",
+        69,
+        70,
+        1.8,
+        8
+      ],
+      [
+        "Christian Benteke",
+        "ST",
+        36,
+        "Belgium",
+        74,
+        74,
+        1.5,
+        20
+      ],
+      [
+        "Caleb Bennett",
+        "LB",
+        20,
+        "United States",
+        68,
+        72,
+        0.4,
+        3
+      ],
+      [
+        "Ethan Bennett",
+        "CM",
+        23,
+        "United States",
+        69,
+        74,
+        0.43,
+        18
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_nsh",
+    "clubName": "Nashville SC",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Joe Willis",
+        "GK",
+        38,
+        "USA",
+        68,
+        68,
+        0.4,
+        1
+      ],
+      [
+        "Walker Zimmerman",
+        "CB",
+        33,
+        "USA",
+        73,
+        73,
+        2.5,
+        25
+      ],
+      [
+        "Jack Maher",
+        "CB",
+        27,
+        "USA",
+        69,
+        74,
+        2,
+        5
+      ],
+      [
+        "Daniel Lovitz",
+        "LB",
+        35,
+        "USA",
+        68,
+        68,
+        0.6,
+        2
+      ],
+      [
+        "Edvard Tagseth",
+        "CM",
+        25,
+        "Norway",
+        70,
+        77,
+        2.8,
+        8
+      ],
+      [
+        "Gastón Brugman",
+        "DM",
+        34,
+        "Uruguay",
+        70,
+        70,
+        1,
+        15
+      ],
+      [
+        "Hany Mukhtar",
+        "AM",
+        31,
+        "Germany",
+        77,
+        77,
+        8.5,
+        10
+      ],
+      [
+        "Jacob Shaffelburg",
+        "LW",
+        27,
+        "Canada",
+        72,
+        76,
+        4.2,
+        14
+      ],
+      [
+        "Sam Surridge",
+        "ST",
+        28,
+        "England",
+        73,
+        76,
+        5,
+        9
+      ],
+      [
+        "Noah Bennett",
+        "RB",
+        26,
+        "United States",
+        71,
+        71,
+        0.39,
+        12
+      ],
+      [
+        "Mason Bennett",
+        "RW",
+        20,
+        "United States",
+        72,
+        79,
+        0.54,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_min",
+    "clubName": "Minnesota United FC",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Alec Smir",
+        "GK",
+        27,
+        "USA",
+        65,
+        71,
+        0.6,
+        1
+      ],
+      [
+        "Michael Boxall",
+        "CB",
+        38,
+        "New Zealand",
+        68,
+        68,
+        0.4,
+        15
+      ],
+      [
+        "Jefferson Díaz",
+        "CB",
+        26,
+        "Colombia",
+        68,
+        75,
+        1.5,
+        13
+      ],
+      [
+        "Anthony Markanich",
+        "LB",
+        27,
+        "USA",
+        68,
+        73,
+        1.5,
+        24
+      ],
+      [
+        "Wil Trapp",
+        "DM",
+        33,
+        "USA",
+        69,
+        69,
+        1,
+        20
+      ],
+      [
+        "Joaquín Pereyra",
+        "AM",
+        28,
+        "Argentina",
+        72,
+        76,
+        4,
+        26
+      ],
+      [
+        "Robin Lod",
+        "AM",
+        33,
+        "Finland",
+        72,
+        72,
+        2,
+        17
+      ],
+      [
+        "Bongokuhle Hlongwane",
+        "RW",
+        26,
+        "South Africa",
+        72,
+        78,
+        4.8,
+        21
+      ],
+      [
+        "Kelvin Yeboah",
+        "ST",
+        26,
+        "Ghana",
+        73,
+        79,
+        5.5,
+        9
+      ],
+      [
+        "Logan Bennett",
+        "RB",
+        23,
+        "United States",
+        68,
+        76,
+        0.4,
+        2
+      ],
+      [
+        "Lucas Bennett",
+        "CM",
+        26,
+        "United States",
+        69,
+        70,
+        0.34,
+        8
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_hou",
+    "clubName": "Houston Dynamo FC",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Andrew Tarbell",
+        "GK",
+        33,
+        "USA",
+        67,
+        67,
+        0.6,
+        13
+      ],
+      [
+        "Femi Awodesu",
+        "CB",
+        25,
+        "USA",
+        67,
+        75,
+        1.1,
+        31
+      ],
+      [
+        "Erik Sviatchenko",
+        "CB",
+        35,
+        "Denmark",
+        69,
+        69,
+        0.7,
+        28
+      ],
+      [
+        "Griffin Dorsey",
+        "RB",
+        27,
+        "USA",
+        70,
+        74,
+        2.5,
+        25
+      ],
+      [
+        "Artur de Souza",
+        "DM",
+        30,
+        "Brazil",
+        71,
+        72,
+        2.8,
+        6
+      ],
+      [
+        "Jack McGlynn",
+        "CM",
+        23,
+        "USA",
+        72,
+        82,
+        6,
+        8
+      ],
+      [
+        "Amine Bassi",
+        "AM",
+        29,
+        "Morocco",
+        71,
+        73,
+        3,
+        10
+      ],
+      [
+        "Sebastián Kowalczyk",
+        "AM",
+        28,
+        "Poland",
+        69,
+        72,
+        1.8,
+        27
+      ],
+      [
+        "Ezequiel Ponce",
+        "ST",
+        29,
+        "Argentina",
+        73,
+        75,
+        4.8,
+        9
+      ],
+      [
+        "Owen Bennett",
+        "LB",
+        20,
+        "United States",
+        70,
+        75,
+        0.47,
+        3
+      ],
+      [
+        "Gavin Bennett",
+        "LW",
+        23,
+        "United States",
+        71,
+        77,
+        0.5,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_col",
+    "clubName": "Colorado Rapids",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Zack Steffen",
+        "GK",
+        31,
+        "USA",
+        72,
+        73,
+        3,
+        1
+      ],
+      [
+        "Chidozie Awaziem",
+        "CB",
+        29,
+        "Nigeria",
+        72,
+        74,
+        3.5,
+        6
+      ],
+      [
+        "Ian Murphy",
+        "CB",
+        26,
+        "USA",
+        68,
+        74,
+        1.6,
+        23
+      ],
+      [
+        "Reggie Cannon",
+        "RB",
+        28,
+        "USA",
+        70,
+        73,
+        2.5,
+        2
+      ],
+      [
+        "Cole Bassett",
+        "CM",
+        25,
+        "USA",
+        72,
+        79,
+        4.8,
+        24
+      ],
+      [
+        "Oliver Larraz",
+        "CM",
+        25,
+        "USA",
+        68,
+        75,
+        1.5,
+        15
+      ],
+      [
+        "Djordje Mihailovic",
+        "AM",
+        28,
+        "USA",
+        75,
+        78,
+        7.5,
+        10
+      ],
+      [
+        "Rafael Navarro",
+        "ST",
+        26,
+        "Brazil",
+        73,
+        78,
+        5,
+        9
+      ],
+      [
+        "Kevin Cabral",
+        "LW",
+        27,
+        "France",
+        69,
+        73,
+        2,
+        91
+      ],
+      [
+        "Miles Bennett",
+        "LB",
+        26,
+        "United States",
+        69,
+        69,
+        0.34,
+        3
+      ],
+      [
+        "Trevor Bennett",
+        "DM",
+        20,
+        "United States",
+        70,
+        78,
+        0.47,
+        14
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_dal",
+    "clubName": "FC Dallas",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Lalas Abubakar",
+        "CB",
+        32,
+        "Ghana",
+        68,
+        68,
+        1.1,
+        5
+      ],
+      [
+        "Osaze Urhoghide",
+        "CB",
+        26,
+        "Nigeria",
+        70,
+        76,
+        2.5,
+        4
+      ],
+      [
+        "Marco Farfan",
+        "LB",
+        28,
+        "USA",
+        69,
+        72,
+        2,
+        29
+      ],
+      [
+        "Ramiro Benetti",
+        "DM",
+        33,
+        "Brazil",
+        69,
+        69,
+        1,
+        17
+      ],
+      [
+        "Kaick",
+        "CM",
+        21,
+        "Brazil",
+        67,
+        79,
+        1.8,
+        55
+      ],
+      [
+        "Luciano Acosta",
+        "AM",
+        32,
+        "Argentina",
+        78,
+        78,
+        7.5,
+        10
+      ],
+      [
+        "Anderson Julio",
+        "RW",
+        30,
+        "Ecuador",
+        71,
+        72,
+        2.8,
+        77
+      ],
+      [
+        "Petar Musa",
+        "ST",
+        28,
+        "Croatia",
+        75,
+        78,
+        8.5,
+        9
+      ],
+      [
+        "Cole Bennett",
+        "RB",
+        23,
+        "United States",
+        71,
+        75,
+        0.5,
+        2
+      ],
+      [
+        "Brady Bennett",
+        "LW",
+        26,
+        "United States",
+        72,
+        73,
+        0.42,
+        11
+      ],
+      [
+        "Michael Collodi",
+        "GK",
+        25,
+        "United States",
+        65,
+        72,
+        0.5,
+        30
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_atx",
+    "clubName": "Austin FC",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Brad Stuver",
+        "GK",
+        35,
+        "USA",
+        70,
+        70,
+        0.8,
+        1
+      ],
+      [
+        "Julio Cascante",
+        "CB",
+        33,
+        "Costa Rica",
+        69,
+        69,
+        1.2,
+        18
+      ],
+      [
+        "Brendan Hines-Ike",
+        "CB",
+        32,
+        "USA",
+        68,
+        68,
+        1,
+        4
+      ],
+      [
+        "Jon Gallagher",
+        "RB",
+        30,
+        "Ireland",
+        70,
+        71,
+        2.2,
+        17
+      ],
+      [
+        "Ilie Sánchez",
+        "DM",
+        36,
+        "Spain",
+        70,
+        70,
+        0.8,
+        6
+      ],
+      [
+        "Owen Wolff",
+        "CM",
+        22,
+        "USA",
+        70,
+        80,
+        3.8,
+        33
+      ],
+      [
+        "Osman Bukari",
+        "RW",
+        28,
+        "Ghana",
+        74,
+        77,
+        6.5,
+        11
+      ],
+      [
+        "Myrto Uzuni",
+        "LW",
+        31,
+        "Albania",
+        75,
+        76,
+        7.5,
+        10
+      ],
+      [
+        "Brandon Vázquez",
+        "ST",
+        28,
+        "USA",
+        74,
+        77,
+        6.5,
+        9
+      ],
+      [
+        "Grant Bennett",
+        "LB",
+        20,
+        "United States",
+        69,
+        75,
+        0.43,
+        3
+      ],
+      [
+        "Devon Bennett",
+        "AM",
+        23,
+        "United States",
+        70,
+        77,
+        0.47,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_stl",
+    "clubName": "St. Louis CITY SC",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Roman Bürki",
+        "GK",
+        36,
+        "Switzerland",
+        74,
+        74,
+        1.6,
+        1
+      ],
+      [
+        "Timo Baumgartl",
+        "CB",
+        30,
+        "Germany",
+        70,
+        71,
+        2,
+        32
+      ],
+      [
+        "Joakim Nilsson",
+        "CB",
+        32,
+        "Sweden",
+        69,
+        69,
+        1.3,
+        15
+      ],
+      [
+        "Tomas Totland",
+        "RB",
+        27,
+        "Norway",
+        70,
+        74,
+        2.5,
+        14
+      ],
+      [
+        "Eduard Löwen",
+        "CM",
+        29,
+        "Germany",
+        74,
+        75,
+        5.5,
+        10
+      ],
+      [
+        "Marcel Hartel",
+        "AM",
+        30,
+        "Germany",
+        75,
+        76,
+        6.5,
+        17
+      ],
+      [
+        "Cedric Teuchert",
+        "AM",
+        29,
+        "Germany",
+        72,
+        74,
+        3.8,
+        36
+      ],
+      [
+        "João Klauss",
+        "ST",
+        29,
+        "Brazil",
+        72,
+        74,
+        4,
+        9
+      ],
+      [
+        "Simon Becher",
+        "ST",
+        27,
+        "USA",
+        68,
+        73,
+        1.6,
+        23
+      ],
+      [
+        "Tyler Bennett",
+        "LB",
+        26,
+        "United States",
+        72,
+        72,
+        0.42,
+        3
+      ],
+      [
+        "Jalen Bennett",
+        "DM",
+        20,
+        "United States",
+        73,
+        77,
+        0.58,
+        6
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_skc",
+    "clubName": "Sporting Kansas City",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "John Pulskamp",
+        "GK",
+        25,
+        "USA",
+        67,
+        74,
+        1.2,
+        1
+      ],
+      [
+        "Dany Rosero",
+        "CB",
+        33,
+        "Colombia",
+        68,
+        68,
+        1,
+        5
+      ],
+      [
+        "Joaquín Fernández",
+        "CB",
+        30,
+        "Spain",
+        70,
+        72,
+        2.2,
+        24
+      ],
+      [
+        "Jake Davis",
+        "RB",
+        24,
+        "USA",
+        69,
+        77,
+        2.5,
+        17
+      ],
+      [
+        "Nemanja Radoja",
+        "DM",
+        33,
+        "Serbia",
+        69,
+        69,
+        1,
+        6
+      ],
+      [
+        "Manu García",
+        "AM",
+        28,
+        "Spain",
+        74,
+        77,
+        6,
+        10
+      ],
+      [
+        "Erik Thommy",
+        "AM",
+        32,
+        "Germany",
+        72,
+        72,
+        2.8,
+        26
+      ],
+      [
+        "Dániel Sallói",
+        "LW",
+        30,
+        "Hungary",
+        71,
+        72,
+        3,
+        20
+      ],
+      [
+        "Dejan Joveljić",
+        "ST",
+        27,
+        "Serbia",
+        74,
+        79,
+        6.5,
+        9
+      ],
+      [
+        "Nolan Bennett",
+        "LB",
+        23,
+        "United States",
+        68,
+        73,
+        0.4,
+        3
+      ],
+      [
+        "Carter Bennett",
+        "CM",
+        26,
+        "United States",
+        69,
+        70,
+        0.34,
+        8
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_sje",
+    "clubName": "San Jose Earthquakes",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Daniel Britto",
+        "GK",
+        32,
+        "Brazil",
+        69,
+        70,
+        1.5,
+        42
+      ],
+      [
+        "Bruno Wilson",
+        "CB",
+        30,
+        "Portugal",
+        69,
+        70,
+        1.6,
+        5
+      ],
+      [
+        "Dave Romney",
+        "CB",
+        33,
+        "USA",
+        68,
+        68,
+        1,
+        12
+      ],
+      [
+        "Vítor Costa",
+        "LB",
+        32,
+        "Brazil",
+        68,
+        68,
+        1.2,
+        94
+      ],
+      [
+        "Mark-Anthony Kaye",
+        "CM",
+        32,
+        "Canada",
+        69,
+        69,
+        1.5,
+        14
+      ],
+      [
+        "Beau Leroux",
+        "CM",
+        23,
+        "USA",
+        66,
+        76,
+        1.2,
+        37
+      ],
+      [
+        "Cristian Espinoza",
+        "RW",
+        31,
+        "Argentina",
+        76,
+        76,
+        7.5,
+        10
+      ],
+      [
+        "Cristian Arango",
+        "ST",
+        31,
+        "Colombia",
+        76,
+        76,
+        7.5,
+        9
+      ],
+      [
+        "Josef Martínez",
+        "ST",
+        33,
+        "Venezuela",
+        73,
+        73,
+        2.5,
+        17
+      ],
+      [
+        "Micah Bennett",
+        "RB",
+        20,
+        "United States",
+        70,
+        77,
+        0.47,
+        2
+      ],
+      [
+        "Bryce Bennett",
+        "DM",
+        23,
+        "United States",
+        71,
+        79,
+        0.5,
+        6
+      ]
+    ]
+  },
+  {
+    "clubId": "usa_ner",
+    "clubName": "New England Revolution",
+    "leagueId": "USA_1",
+    "nationId": "USA",
+    "players": [
+      [
+        "Aljaž Ivačič",
+        "GK",
+        33,
+        "Slovenia",
+        69,
+        69,
+        1.2,
+        31
+      ],
+      [
+        "Brayan Ceballos",
+        "CB",
+        25,
+        "Colombia",
+        69,
+        76,
+        2.2,
+        4
+      ],
+      [
+        "Mamadou Fofana",
+        "CB",
+        28,
+        "Mali",
+        70,
+        73,
+        2.5,
+        3
+      ],
+      [
+        "Peyton Miller",
+        "LB",
+        19,
+        "USA",
+        66,
+        80,
+        2.5,
+        24
+      ],
+      [
+        "Alhassan Yusuf",
+        "CM",
+        26,
+        "Nigeria",
+        72,
+        77,
+        4,
+        80
+      ],
+      [
+        "Matt Polster",
+        "DM",
+        33,
+        "USA",
+        69,
+        69,
+        1.2,
+        8
+      ],
+      [
+        "Carles Gil",
+        "AM",
+        34,
+        "Spain",
+        77,
+        77,
+        6,
+        10
+      ],
+      [
+        "Tomas Chancalay",
+        "LW",
+        27,
+        "Argentina",
+        73,
+        77,
+        5,
+        7
+      ],
+      [
+        "Leonardo Campana",
+        "ST",
+        26,
+        "Ecuador",
+        73,
+        79,
+        5.5,
+        9
+      ],
+      [
+        "Caleb Hayes",
+        "RB",
+        26,
+        "United States",
+        69,
+        69,
+        0.34,
+        2
+      ],
+      [
+        "Ethan Hayes",
+        "RW",
+        20,
+        "United States",
+        70,
+        75,
+        0.47,
+        14
+      ]
+    ]
+  }
+]

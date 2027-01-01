@@ -1,0 +1,460 @@
+[
+  {
+    "clubId": "FREE_AGENT",
+    "clubName": "Free Agent",
+    "leagueId": "ENG_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Sergio Ramos",
+        "CB",
+        40,
+        "Spain",
+        76,
+        76,
+        0,
+        0
+      ],
+      [
+        "Nikola Maksimović",
+        "CB",
+        34,
+        "Serbia",
+        70,
+        70,
+        0,
+        0
+      ],
+      [
+        "César Azpilicueta",
+        "CB",
+        36,
+        "Spain",
+        74,
+        74,
+        0,
+        0
+      ],
+      [
+        "Serge Aurier",
+        "RB",
+        33,
+        "Ivory Coast",
+        72,
+        72,
+        0,
+        0
+      ],
+      [
+        "Cédric Soares",
+        "RB",
+        34,
+        "Portugal",
+        70,
+        70,
+        0,
+        0
+      ],
+      [
+        "Radamel Falcao",
+        "ST",
+        40,
+        "Colombia",
+        71,
+        71,
+        0,
+        0
+      ],
+      [
+        "Miralem Pjanić",
+        "CM",
+        36,
+        "Bosnia & Herzegovina",
+        73,
+        73,
+        0,
+        0
+      ],
+      [
+        "Dele Alli",
+        "AM",
+        30,
+        "England",
+        70,
+        72,
+        0,
+        0
+      ],
+      [
+        "Alex Oxlade-Chamberlain",
+        "CM",
+        32,
+        "England",
+        72,
+        72,
+        0,
+        0
+      ],
+      [
+        "Georginio Wijnaldum",
+        "CM",
+        35,
+        "Netherlands",
+        73,
+        73,
+        0,
+        0
+      ],
+      [
+        "Anthony Martial",
+        "ST",
+        30,
+        "France",
+        74,
+        75,
+        0,
+        0
+      ],
+      [
+        "Wissam Ben Yedder",
+        "ST",
+        35,
+        "France",
+        75,
+        75,
+        0,
+        0
+      ],
+      [
+        "Mario Balotelli",
+        "ST",
+        35,
+        "Italy",
+        70,
+        70,
+        0,
+        0
+      ],
+      [
+        "Edinson Cavani",
+        "ST",
+        39,
+        "Uruguay",
+        73,
+        73,
+        0,
+        0
+      ],
+      [
+        "Lorenzo Insigne",
+        "LW",
+        35,
+        "Italy",
+        74,
+        74,
+        0,
+        0
+      ],
+      [
+        "Federico Bernardeschi",
+        "RW",
+        32,
+        "Italy",
+        72,
+        72,
+        0,
+        0
+      ],
+      [
+        "Stefan Savić",
+        "CB",
+        35,
+        "Montenegro",
+        73,
+        73,
+        0,
+        0
+      ],
+      [
+        "Sokratis",
+        "CB",
+        38,
+        "Greece",
+        69,
+        69,
+        0,
+        0
+      ],
+      [
+        "Salvatore Sirigu",
+        "GK",
+        39,
+        "Italy",
+        71,
+        71,
+        0,
+        0
+      ],
+      [
+        "Claudio Bravo",
+        "GK",
+        43,
+        "Chile",
+        72,
+        72,
+        0,
+        0
+      ],
+      [
+        "Joel Matip",
+        "CB",
+        35,
+        "Cameroon",
+        76,
+        76,
+        0,
+        0
+      ],
+      [
+        "Simon Kjær",
+        "CB",
+        37,
+        "Denmark",
+        73,
+        73,
+        0,
+        0
+      ],
+      [
+        "Juan Cuadrado",
+        "RB",
+        38,
+        "Colombia",
+        74,
+        74,
+        0,
+        0
+      ],
+      [
+        "Lucas Vázquez",
+        "RB",
+        35,
+        "Spain",
+        75,
+        75,
+        0,
+        0
+      ],
+      [
+        "Benjamin Mendy",
+        "LB",
+        32,
+        "France",
+        70,
+        70,
+        0,
+        0
+      ],
+      [
+        "Gary Medel",
+        "CB",
+        39,
+        "Chile",
+        70,
+        70,
+        0,
+        0
+      ],
+      [
+        "Víctor Ruiz",
+        "CB",
+        37,
+        "Spain",
+        69,
+        69,
+        0,
+        0
+      ],
+      [
+        "Paul Pogba",
+        "CM",
+        33,
+        "France",
+        78,
+        78,
+        0,
+        0
+      ],
+      [
+        "Thiago Alcântara",
+        "CM",
+        35,
+        "Spain",
+        76,
+        76,
+        0,
+        0
+      ],
+      [
+        "Ander Herrera",
+        "CM",
+        37,
+        "Spain",
+        73,
+        73,
+        0,
+        0
+      ],
+      [
+        "Giacomo Bonaventura",
+        "CM",
+        37,
+        "Italy",
+        73,
+        73,
+        0,
+        0
+      ],
+      [
+        "Yusuf Yazıcı",
+        "AM",
+        29,
+        "Turkey",
+        74,
+        75,
+        0,
+        0
+      ],
+      [
+        "Allan",
+        "DM",
+        35,
+        "Brazil",
+        72,
+        72,
+        0,
+        0
+      ],
+      [
+        "Tiemoué Bakayoko",
+        "DM",
+        32,
+        "France",
+        70,
+        70,
+        0,
+        0
+      ],
+      [
+        "Rafinha",
+        "CM",
+        33,
+        "Brazil",
+        71,
+        71,
+        0,
+        0
+      ],
+      [
+        "Moussa Sissoko",
+        "CM",
+        37,
+        "France",
+        70,
+        70,
+        0,
+        0
+      ],
+      [
+        "Joselu",
+        "ST",
+        36,
+        "Spain",
+        75,
+        75,
+        0,
+        0
+      ],
+      [
+        "Michy Batshuayi",
+        "ST",
+        33,
+        "Belgium",
+        74,
+        74,
+        0,
+        0
+      ],
+      [
+        "Xherdan Shaqiri",
+        "RW",
+        35,
+        "Switzerland",
+        74,
+        74,
+        0,
+        0
+      ],
+      [
+        "Stevan Jovetić",
+        "ST",
+        37,
+        "Montenegro",
+        71,
+        71,
+        0,
+        0
+      ],
+      [
+        "Maxi Gómez",
+        "ST",
+        30,
+        "Uruguay",
+        71,
+        71,
+        0,
+        0
+      ],
+      [
+        "Divock Origi",
+        "ST",
+        31,
+        "Belgium",
+        70,
+        70,
+        0,
+        0
+      ],
+      [
+        "Keita Baldé",
+        "LW",
+        31,
+        "Senegal",
+        70,
+        70,
+        0,
+        0
+      ],
+      [
+        "Evan Dimas",
+        "CM",
+        31,
+        "Indonesia",
+        63,
+        64,
+        0,
+        0
+      ],
+      [
+        "Jadon Sancho",
+        "LW",
+        26,
+        "England",
+        79,
+        82,
+        0,
+        0
+      ]
+    ]
+  }
+]

@@ -1,0 +1,3176 @@
+[
+  {
+    "clubId": "ned_psv",
+    "clubName": "PSV Eindhoven",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Walter Benítez",
+        "GK",
+        33,
+        "Argentina",
+        76,
+        76,
+        8,
+        1
+      ],
+      [
+        "Joël Drommel",
+        "GK",
+        29,
+        "Netherlands",
+        68,
+        69,
+        2,
+        16
+      ],
+      [
+        "Olivier Boscagli",
+        "CB",
+        28,
+        "France",
+        78,
+        79,
+        22,
+        18
+      ],
+      [
+        "Ryan Flamingo",
+        "CB",
+        23,
+        "Netherlands",
+        75,
+        83,
+        16,
+        6
+      ],
+      [
+        "Armando Obispo",
+        "CB",
+        27,
+        "Netherlands",
+        71,
+        72,
+        3,
+        4
+      ],
+      [
+        "Adamo Nagalo",
+        "CB",
+        23,
+        "Burkina Faso",
+        72,
+        80,
+        7,
+        39
+      ],
+      [
+        "Sergiño Dest",
+        "RB",
+        25,
+        "USA",
+        77,
+        80,
+        18,
+        8
+      ],
+      [
+        "Rick Karsdorp",
+        "RB",
+        31,
+        "Netherlands",
+        73,
+        73,
+        4,
+        2
+      ],
+      [
+        "Mauro Júnior",
+        "LB",
+        26,
+        "Brazil",
+        75,
+        77,
+        10,
+        17
+      ],
+      [
+        "Jerdy Schouten",
+        "DM",
+        29,
+        "Netherlands",
+        79,
+        79,
+        24,
+        22
+      ],
+      [
+        "Joey Veerman",
+        "CM",
+        27,
+        "Netherlands",
+        80,
+        81,
+        32,
+        23
+      ],
+      [
+        "Guus Til",
+        "AM",
+        28,
+        "Netherlands",
+        76,
+        76,
+        12,
+        20
+      ],
+      [
+        "Malik Tillman",
+        "AM",
+        24,
+        "USA",
+        79,
+        84,
+        28,
+        7
+      ],
+      [
+        "Isaac Babadi",
+        "AM",
+        21,
+        "Netherlands",
+        69,
+        82,
+        5,
+        26
+      ],
+      [
+        "Noa Lang",
+        "LW",
+        27,
+        "Netherlands",
+        79,
+        80,
+        25,
+        10
+      ],
+      [
+        "Johan Bakayoko",
+        "RW",
+        23,
+        "Belgium",
+        79,
+        86,
+        35,
+        11
+      ],
+      [
+        "Ivan Perišić",
+        "RW",
+        37,
+        "Croatia",
+        75,
+        75,
+        2,
+        5
+      ],
+      [
+        "Luuk de Jong",
+        "ST",
+        35,
+        "Netherlands",
+        78,
+        78,
+        3.5,
+        9
+      ],
+      [
+        "Ricardo Pepi",
+        "ST",
+        23,
+        "USA",
+        76,
+        83,
+        18,
+        14
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_aja",
+    "clubName": "AFC Ajax",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Remko Pasveer",
+        "GK",
+        42,
+        "Netherlands",
+        72,
+        72,
+        0.5,
+        22
+      ],
+      [
+        "Diant Ramaj",
+        "GK",
+        24,
+        "Germany",
+        74,
+        82,
+        12,
+        40
+      ],
+      [
+        "Josip Šutalo",
+        "CB",
+        26,
+        "Croatia",
+        77,
+        81,
+        18,
+        37
+      ],
+      [
+        "Youri Baas",
+        "CB",
+        23,
+        "Netherlands",
+        73,
+        80,
+        7,
+        15
+      ],
+      [
+        "Daniele Rugani",
+        "CB",
+        31,
+        "Italy",
+        73,
+        73,
+        3,
+        24
+      ],
+      [
+        "Ahmetcan Kaplan",
+        "CB",
+        23,
+        "Turkey",
+        71,
+        79,
+        6,
+        13
+      ],
+      [
+        "Gerald Alders",
+        "RB",
+        21,
+        "Netherlands",
+        68,
+        79,
+        2.5,
+        2
+      ],
+      [
+        "Anton Gaaei",
+        "RB",
+        23,
+        "Denmark",
+        71,
+        78,
+        4,
+        3
+      ],
+      [
+        "Jorrel Hato",
+        "LB",
+        20,
+        "Netherlands",
+        78,
+        88,
+        35,
+        4
+      ],
+      [
+        "Owen Wijndal",
+        "LB",
+        26,
+        "Netherlands",
+        71,
+        73,
+        4,
+        5
+      ],
+      [
+        "Jordan Henderson",
+        "DM",
+        36,
+        "England",
+        76,
+        76,
+        3,
+        6
+      ],
+      [
+        "Kenneth Taylor",
+        "CM",
+        24,
+        "Netherlands",
+        77,
+        83,
+        20,
+        8
+      ],
+      [
+        "Davy Klaassen",
+        "CM",
+        33,
+        "Netherlands",
+        74,
+        74,
+        4,
+        18
+      ],
+      [
+        "Kian Fitz-Jim",
+        "CM",
+        22,
+        "Netherlands",
+        72,
+        81,
+        6,
+        28
+      ],
+      [
+        "Steven Berghuis",
+        "AM",
+        34,
+        "Netherlands",
+        76,
+        76,
+        5,
+        23
+      ],
+      [
+        "Mika Godts",
+        "LW",
+        21,
+        "Belgium",
+        73,
+        84,
+        10,
+        11
+      ],
+      [
+        "Bertrand Traoré",
+        "RW",
+        30,
+        "Burkina Faso",
+        74,
+        74,
+        6,
+        20
+      ],
+      [
+        "Brian Brobbey",
+        "ST",
+        24,
+        "Netherlands",
+        77,
+        82,
+        25,
+        9
+      ],
+      [
+        "Wout Weghorst",
+        "ST",
+        33,
+        "Netherlands",
+        75,
+        75,
+        4,
+        25
+      ],
+      [
+        "Maarten Paes",
+        "GK",
+        28,
+        "Indonesia",
+        72,
+        76,
+        3.5,
+        22
+      ],
+      [
+        "Marc-André ter Stegen",
+        "GK",
+        34,
+        "Germany",
+        85,
+        85,
+        18,
+        1
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_fey",
+    "clubName": "Feyenoord",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Timon Wellenreuther",
+        "GK",
+        30,
+        "Germany",
+        74,
+        74,
+        5,
+        22
+      ],
+      [
+        "Justin Bijlow",
+        "GK",
+        28,
+        "Netherlands",
+        75,
+        77,
+        8,
+        1
+      ],
+      [
+        "Dávid Hancko",
+        "CB",
+        28,
+        "Slovakia",
+        80,
+        81,
+        32,
+        33
+      ],
+      [
+        "Gernot Trauner",
+        "CB",
+        34,
+        "Austria",
+        75,
+        75,
+        3,
+        18
+      ],
+      [
+        "Thomas Beelen",
+        "CB",
+        25,
+        "Netherlands",
+        74,
+        80,
+        10,
+        3
+      ],
+      [
+        "Facundo González",
+        "CB",
+        23,
+        "Uruguay",
+        71,
+        79,
+        4,
+        15
+      ],
+      [
+        "Bart Nieuwkoop",
+        "RB",
+        30,
+        "Netherlands",
+        72,
+        72,
+        3,
+        2
+      ],
+      [
+        "Jordan Lotomba",
+        "RB",
+        27,
+        "Switzerland",
+        73,
+        74,
+        5,
+        30
+      ],
+      [
+        "Quilindschy Hartman",
+        "LB",
+        24,
+        "Netherlands",
+        76,
+        81,
+        18,
+        5
+      ],
+      [
+        "Hugo Bueno",
+        "LB",
+        23,
+        "Spain",
+        74,
+        80,
+        8,
+        16
+      ],
+      [
+        "Quinten Timber",
+        "CM",
+        25,
+        "Netherlands",
+        79,
+        84,
+        30,
+        8
+      ],
+      [
+        "In-beom Hwang",
+        "CM",
+        29,
+        "South Korea",
+        77,
+        77,
+        12,
+        4
+      ],
+      [
+        "Ramiz Zerrouki",
+        "DM",
+        28,
+        "Algeria",
+        73,
+        74,
+        6,
+        6
+      ],
+      [
+        "Antoni Milambo",
+        "AM",
+        21,
+        "Netherlands",
+        73,
+        84,
+        12,
+        27
+      ],
+      [
+        "Calvin Stengs",
+        "AM",
+        27,
+        "Netherlands",
+        76,
+        77,
+        14,
+        10
+      ],
+      [
+        "Igor Paixão",
+        "LW",
+        26,
+        "Brazil",
+        78,
+        82,
+        24,
+        14
+      ],
+      [
+        "Anis Hadj Moussa",
+        "RW",
+        24,
+        "Algeria",
+        75,
+        83,
+        15,
+        23
+      ],
+      [
+        "Ayase Ueda",
+        "ST",
+        27,
+        "Japan",
+        75,
+        77,
+        9,
+        9
+      ],
+      [
+        "Julián Carranza",
+        "ST",
+        26,
+        "Argentina",
+        73,
+        76,
+        6,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_az",
+    "clubName": "AZ Alkmaar",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Rome-Jayden Owusu-Oduro",
+        "GK",
+        22,
+        "Netherlands",
+        71,
+        82,
+        4,
+        1
+      ],
+      [
+        "Jeroen Zoet",
+        "GK",
+        35,
+        "Netherlands",
+        68,
+        68,
+        0.6,
+        12
+      ],
+      [
+        "Alexandre Penetra",
+        "CB",
+        24,
+        "Portugal",
+        73,
+        80,
+        7,
+        3
+      ],
+      [
+        "Wouter Goes",
+        "CB",
+        22,
+        "Netherlands",
+        72,
+        82,
+        6,
+        15
+      ],
+      [
+        "Bruno Martins Indi",
+        "CB",
+        34,
+        "Netherlands",
+        70,
+        70,
+        1.2,
+        4
+      ],
+      [
+        "Maxim Dekker",
+        "CB",
+        22,
+        "Netherlands",
+        68,
+        78,
+        2,
+        5
+      ],
+      [
+        "Seiya Maikuma",
+        "RB",
+        28,
+        "Japan",
+        73,
+        74,
+        4,
+        16
+      ],
+      [
+        "Denso Kasius",
+        "RB",
+        23,
+        "Netherlands",
+        69,
+        76,
+        2.5,
+        30
+      ],
+      [
+        "David Møller Wolfe",
+        "LB",
+        24,
+        "Norway",
+        73,
+        79,
+        6,
+        18
+      ],
+      [
+        "Jordy Clasie",
+        "DM",
+        35,
+        "Netherlands",
+        74,
+        74,
+        2.5,
+        8
+      ],
+      [
+        "Peer Koopmeiners",
+        "CM",
+        26,
+        "Netherlands",
+        72,
+        75,
+        4,
+        6
+      ],
+      [
+        "Sven Mijnans",
+        "AM",
+        26,
+        "Netherlands",
+        74,
+        78,
+        9,
+        10
+      ],
+      [
+        "Kristijan Belić",
+        "DM",
+        25,
+        "Serbia",
+        71,
+        76,
+        4,
+        14
+      ],
+      [
+        "Ruben van Bommel",
+        "LW",
+        21,
+        "Netherlands",
+        73,
+        84,
+        10,
+        7
+      ],
+      [
+        "Ibrahim Sadiq",
+        "RW",
+        26,
+        "Ghana",
+        73,
+        76,
+        5,
+        11
+      ],
+      [
+        "Ernest Poku",
+        "RW",
+        22,
+        "Netherlands",
+        69,
+        80,
+        4,
+        21
+      ],
+      [
+        "Troy Parrott",
+        "ST",
+        24,
+        "Ireland",
+        75,
+        82,
+        12,
+        9
+      ],
+      [
+        "Mexx Meerdink",
+        "ST",
+        22,
+        "Netherlands",
+        70,
+        80,
+        4,
+        35
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_twe",
+    "clubName": "FC Twente",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Lars Unnerstall",
+        "GK",
+        35,
+        "Germany",
+        75,
+        75,
+        2.5,
+        1
+      ],
+      [
+        "Przemysław Tytoń",
+        "GK",
+        39,
+        "Poland",
+        66,
+        66,
+        0.3,
+        22
+      ],
+      [
+        "Max Bruns",
+        "CB",
+        23,
+        "Netherlands",
+        69,
+        76,
+        2.5,
+        38
+      ],
+      [
+        "Alec Van Hoorenbeeck",
+        "CB",
+        27,
+        "Belgium",
+        69,
+        71,
+        1.8,
+        43
+      ],
+      [
+        "Gustaf Lagerbielke",
+        "CB",
+        26,
+        "Sweden",
+        71,
+        75,
+        3.5,
+        3
+      ],
+      [
+        "Bart van Rooij",
+        "RB",
+        25,
+        "Netherlands",
+        72,
+        76,
+        4.5,
+        28
+      ],
+      [
+        "Anass Salah-Eddine",
+        "LB",
+        24,
+        "Netherlands",
+        73,
+        79,
+        7,
+        34
+      ],
+      [
+        "Bas Kuipers",
+        "LB",
+        31,
+        "Netherlands",
+        69,
+        69,
+        1.2,
+        5
+      ],
+      [
+        "Michal Sadílek",
+        "CM",
+        27,
+        "Czechia",
+        74,
+        76,
+        7,
+        18
+      ],
+      [
+        "Youri Regeer",
+        "CM",
+        22,
+        "Netherlands",
+        72,
+        80,
+        6,
+        17
+      ],
+      [
+        "Mathias Kjølø",
+        "DM",
+        25,
+        "Norway",
+        70,
+        75,
+        3,
+        4
+      ],
+      [
+        "Sem Steijn",
+        "AM",
+        24,
+        "Netherlands",
+        76,
+        81,
+        16,
+        14
+      ],
+      [
+        "Michel Vlap",
+        "AM",
+        29,
+        "Netherlands",
+        72,
+        73,
+        4,
+        16
+      ],
+      [
+        "Sayfallah Ltaief",
+        "LW",
+        26,
+        "Tunisia",
+        70,
+        74,
+        3,
+        19
+      ],
+      [
+        "Mitchell van Bergen",
+        "RW",
+        26,
+        "Netherlands",
+        69,
+        72,
+        2.2,
+        7
+      ],
+      [
+        "Daan Rots",
+        "RW",
+        24,
+        "Netherlands",
+        72,
+        76,
+        5,
+        11
+      ],
+      [
+        "Sam Lammers",
+        "ST",
+        29,
+        "Netherlands",
+        73,
+        74,
+        5,
+        10
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_utr",
+    "clubName": "FC Utrecht",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Vasilios Barkas",
+        "GK",
+        32,
+        "Greece",
+        72,
+        72,
+        2.5,
+        1
+      ],
+      [
+        "Michael Brouwer",
+        "GK",
+        33,
+        "Netherlands",
+        66,
+        66,
+        0.5,
+        25
+      ],
+      [
+        "Nick Viergever",
+        "CB",
+        36,
+        "Netherlands",
+        70,
+        70,
+        0.8,
+        24
+      ],
+      [
+        "Mike van der Hoorn",
+        "CB",
+        33,
+        "Netherlands",
+        71,
+        71,
+        1.2,
+        3
+      ],
+      [
+        "Matisse Didden",
+        "CB",
+        24,
+        "Belgium",
+        67,
+        74,
+        1.2,
+        40
+      ],
+      [
+        "Siebe Horemans",
+        "RB",
+        28,
+        "Belgium",
+        70,
+        71,
+        2,
+        2
+      ],
+      [
+        "Niklas Vesterlund",
+        "RB",
+        27,
+        "Denmark",
+        68,
+        70,
+        1.2,
+        23
+      ],
+      [
+        "Souffian El Karouani",
+        "LB",
+        25,
+        "Morocco",
+        72,
+        77,
+        5,
+        16
+      ],
+      [
+        "Can Bozdoğan",
+        "CM",
+        25,
+        "Germany",
+        71,
+        75,
+        3.5,
+        8
+      ],
+      [
+        "Oscar Fraulo",
+        "CM",
+        22,
+        "Denmark",
+        70,
+        79,
+        4,
+        21
+      ],
+      [
+        "Alonzo Engwanda",
+        "DM",
+        23,
+        "Belgium",
+        69,
+        76,
+        2.5,
+        6
+      ],
+      [
+        "Paxten Aaronson",
+        "AM",
+        22,
+        "USA",
+        73,
+        82,
+        8,
+        22
+      ],
+      [
+        "Victor Jensen",
+        "AM",
+        26,
+        "Denmark",
+        70,
+        73,
+        2.5,
+        18
+      ],
+      [
+        "Yoann Cathline",
+        "LW",
+        23,
+        "France",
+        71,
+        78,
+        4,
+        20
+      ],
+      [
+        "Miguel Rodríguez",
+        "RW",
+        23,
+        "Spain",
+        70,
+        78,
+        3.5,
+        19
+      ],
+      [
+        "Taylor Booth",
+        "RW",
+        25,
+        "USA",
+        71,
+        76,
+        4,
+        10
+      ],
+      [
+        "Noah Ohio",
+        "ST",
+        23,
+        "Netherlands",
+        69,
+        77,
+        3,
+        11
+      ],
+      [
+        "David Min",
+        "ST",
+        27,
+        "Netherlands",
+        69,
+        72,
+        2,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_gae",
+    "clubName": "Go Ahead Eagles",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Jari De Busser",
+        "GK",
+        26,
+        "Belgium",
+        68,
+        71,
+        1,
+        22
+      ],
+      [
+        "Luca Plogmann",
+        "GK",
+        26,
+        "Germany",
+        65,
+        69,
+        0.6,
+        1
+      ],
+      [
+        "Gerrit Nauber",
+        "CB",
+        34,
+        "Germany",
+        69,
+        69,
+        0.8,
+        3
+      ],
+      [
+        "Joris Kramer",
+        "CB",
+        29,
+        "Netherlands",
+        69,
+        70,
+        1.2,
+        4
+      ],
+      [
+        "Julius Dirksen",
+        "CB",
+        23,
+        "Netherlands",
+        66,
+        74,
+        0.8,
+        26
+      ],
+      [
+        "Mats Deijl",
+        "RB",
+        28,
+        "Netherlands",
+        71,
+        72,
+        2.5,
+        2
+      ],
+      [
+        "Dean James",
+        "LB",
+        26,
+        "Indonesia",
+        70,
+        74,
+        2.5,
+        5
+      ],
+      [
+        "Aske Adelgaard",
+        "LB",
+        22,
+        "Denmark",
+        66,
+        75,
+        1,
+        29
+      ],
+      [
+        "Evert Linthorst",
+        "CM",
+        26,
+        "Netherlands",
+        68,
+        71,
+        1.2,
+        8
+      ],
+      [
+        "Enric Llansana",
+        "DM",
+        25,
+        "Spain",
+        69,
+        74,
+        1.8,
+        21
+      ],
+      [
+        "Calvin Twigt",
+        "CM",
+        23,
+        "Netherlands",
+        67,
+        74,
+        1.2,
+        6
+      ],
+      [
+        "Jakob Breum",
+        "AM",
+        22,
+        "Denmark",
+        72,
+        81,
+        5,
+        7
+      ],
+      [
+        "Søren Tengstedt",
+        "AM",
+        25,
+        "Denmark",
+        67,
+        72,
+        1,
+        17
+      ],
+      [
+        "Oliver Antman",
+        "RW",
+        24,
+        "Finland",
+        71,
+        76,
+        3.5,
+        19
+      ],
+      [
+        "Bobby Adekanye",
+        "RW",
+        27,
+        "Nigeria",
+        69,
+        71,
+        1.8,
+        11
+      ],
+      [
+        "Oliver Edvardsen",
+        "LW",
+        27,
+        "Norway",
+        71,
+        73,
+        3.5,
+        10
+      ],
+      [
+        "Victor Edvardsen",
+        "ST",
+        30,
+        "Sweden",
+        70,
+        70,
+        2,
+        9
+      ],
+      [
+        "Finn Stokkers",
+        "ST",
+        30,
+        "Netherlands",
+        67,
+        67,
+        0.8,
+        16
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_nec",
+    "clubName": "NEC Nijmegen",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Robin Roefs",
+        "GK",
+        23,
+        "Netherlands",
+        70,
+        80,
+        3,
+        22
+      ],
+      [
+        "Stijn van Gassel",
+        "GK",
+        29,
+        "Netherlands",
+        67,
+        68,
+        0.8,
+        1
+      ],
+      [
+        "Bram Nuytinck",
+        "CB",
+        36,
+        "Netherlands",
+        69,
+        69,
+        0.7,
+        17
+      ],
+      [
+        "Philippe Sandler",
+        "CB",
+        29,
+        "Netherlands",
+        72,
+        73,
+        3.5,
+        3
+      ],
+      [
+        "Iván Márquez",
+        "CB",
+        32,
+        "Spain",
+        68,
+        68,
+        0.9,
+        4
+      ],
+      [
+        "Brayann Pereira",
+        "RB",
+        23,
+        "France",
+        67,
+        75,
+        1.5,
+        2
+      ],
+      [
+        "Thomas Ouwejan",
+        "LB",
+        29,
+        "Netherlands",
+        69,
+        69,
+        1.5,
+        5
+      ],
+      [
+        "Kodai Sano",
+        "CM",
+        22,
+        "Japan",
+        72,
+        82,
+        6,
+        23
+      ],
+      [
+        "Dirk Proper",
+        "CM",
+        24,
+        "Netherlands",
+        71,
+        77,
+        4,
+        6
+      ],
+      [
+        "Mees Hoedemakers",
+        "DM",
+        28,
+        "Netherlands",
+        69,
+        70,
+        1.5,
+        20
+      ],
+      [
+        "Sami Ouaissa",
+        "AM",
+        21,
+        "Morocco",
+        68,
+        78,
+        2,
+        25
+      ],
+      [
+        "Vito van Crooij",
+        "RW",
+        30,
+        "Netherlands",
+        70,
+        70,
+        2,
+        7
+      ],
+      [
+        "Sontje Hansen",
+        "LW",
+        24,
+        "Netherlands",
+        71,
+        78,
+        4,
+        10
+      ],
+      [
+        "Rober González",
+        "RW",
+        25,
+        "Spain",
+        69,
+        73,
+        2,
+        11
+      ],
+      [
+        "Koki Ogawa",
+        "ST",
+        28,
+        "Japan",
+        73,
+        75,
+        4.5,
+        18
+      ],
+      [
+        "Kento Shiogai",
+        "ST",
+        21,
+        "Japan",
+        66,
+        78,
+        1.5,
+        9
+      ],
+      [
+        "Bryan Linssen",
+        "ST",
+        35,
+        "Netherlands",
+        68,
+        68,
+        0.5,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_hee",
+    "clubName": "SC Heerenveen",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Mickey van der Hart",
+        "GK",
+        32,
+        "Netherlands",
+        67,
+        67,
+        0.7,
+        22
+      ],
+      [
+        "Andries Noppert",
+        "GK",
+        32,
+        "Netherlands",
+        69,
+        69,
+        1.5,
+        44
+      ],
+      [
+        "Sam Kersten",
+        "CB",
+        28,
+        "Netherlands",
+        68,
+        70,
+        1.2,
+        4
+      ],
+      [
+        "Pawel Bochniewicz",
+        "CB",
+        30,
+        "Poland",
+        69,
+        69,
+        1.5,
+        5
+      ],
+      [
+        "Nikolai Hopland",
+        "CB",
+        21,
+        "Norway",
+        67,
+        78,
+        1.8,
+        3
+      ],
+      [
+        "Oliver Braude",
+        "RB",
+        22,
+        "Norway",
+        68,
+        77,
+        2.2,
+        45
+      ],
+      [
+        "Denzel Hall",
+        "RB",
+        25,
+        "Netherlands",
+        66,
+        70,
+        0.8,
+        2
+      ],
+      [
+        "Mats Köhlert",
+        "LB",
+        28,
+        "Germany",
+        69,
+        70,
+        1.8,
+        11
+      ],
+      [
+        "Luuk Brouwers",
+        "CM",
+        28,
+        "Netherlands",
+        70,
+        71,
+        2.2,
+        8
+      ],
+      [
+        "Simon Olsson",
+        "CM",
+        28,
+        "Sweden",
+        69,
+        70,
+        1.8,
+        10
+      ],
+      [
+        "Espen van Ee",
+        "DM",
+        23,
+        "Netherlands",
+        67,
+        75,
+        1.5,
+        16
+      ],
+      [
+        "Levi Smans",
+        "AM",
+        23,
+        "Netherlands",
+        68,
+        77,
+        2,
+        14
+      ],
+      [
+        "Alireza Jahanbakhsh",
+        "RW",
+        32,
+        "Iran",
+        71,
+        71,
+        2,
+        17
+      ],
+      [
+        "Ilias Sebaoui",
+        "LW",
+        24,
+        "Morocco",
+        69,
+        76,
+        2.5,
+        7
+      ],
+      [
+        "Jacob Trenskow",
+        "RW",
+        25,
+        "Denmark",
+        69,
+        74,
+        2.2,
+        20
+      ],
+      [
+        "Ion Nicolaescu",
+        "ST",
+        27,
+        "Moldova",
+        70,
+        72,
+        2.2,
+        9
+      ],
+      [
+        "Dimitris Rallis",
+        "ST",
+        21,
+        "Greece",
+        65,
+        76,
+        1,
+        24
+      ],
+      [
+        "Danilo Al-Saed",
+        "LW",
+        27,
+        "Iraq",
+        66,
+        68,
+        0.8,
+        19
+      ],
+      [
+        "Mees Hilgers",
+        "CB",
+        25,
+        "Indonesia",
+        75,
+        80,
+        9,
+        1
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_spa",
+    "clubName": "Sparta Rotterdam",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Nick Olij",
+        "GK",
+        30,
+        "Netherlands",
+        73,
+        74,
+        4,
+        1
+      ],
+      [
+        "Youri Schoonderwaldt",
+        "GK",
+        26,
+        "Netherlands",
+        64,
+        68,
+        0.4,
+        20
+      ],
+      [
+        "Mike Eerdhuijzen",
+        "CB",
+        25,
+        "Netherlands",
+        70,
+        74,
+        2.5,
+        4
+      ],
+      [
+        "Rick Meissen",
+        "CB",
+        24,
+        "Netherlands",
+        66,
+        72,
+        0.8,
+        15
+      ],
+      [
+        "Marvin Young",
+        "CB",
+        20,
+        "Netherlands",
+        65,
+        77,
+        1.2,
+        23
+      ],
+      [
+        "Saïd Bakari",
+        "RB",
+        31,
+        "Comoros",
+        68,
+        68,
+        0.8,
+        2
+      ],
+      [
+        "Djevencio van der Kust",
+        "LB",
+        25,
+        "Suriname",
+        67,
+        72,
+        1.2,
+        5
+      ],
+      [
+        "Patrick van Aanholt",
+        "LB",
+        35,
+        "Netherlands",
+        70,
+        70,
+        0.9,
+        28
+      ],
+      [
+        "Pelle Clement",
+        "CM",
+        30,
+        "Netherlands",
+        69,
+        69,
+        1.2,
+        8
+      ],
+      [
+        "Joshua Kitolano",
+        "CM",
+        24,
+        "Norway",
+        70,
+        76,
+        2.8,
+        14
+      ],
+      [
+        "Jonathan de Guzmán",
+        "CM",
+        38,
+        "Netherlands",
+        67,
+        67,
+        0.3,
+        6
+      ],
+      [
+        "Arno Verschueren",
+        "AM",
+        29,
+        "Belgium",
+        70,
+        71,
+        2.2,
+        10
+      ],
+      [
+        "Julian Baas",
+        "CM",
+        24,
+        "Netherlands",
+        67,
+        73,
+        1.2,
+        18
+      ],
+      [
+        "Shunsuke Mito",
+        "LW",
+        23,
+        "Japan",
+        69,
+        77,
+        2.8,
+        11
+      ],
+      [
+        "Camiel Neghli",
+        "RW",
+        24,
+        "Algeria",
+        70,
+        76,
+        3.2,
+        7
+      ],
+      [
+        "Mohamed Nassoh",
+        "LW",
+        23,
+        "Morocco",
+        67,
+        75,
+        1.5,
+        19
+      ],
+      [
+        "Tobias Lauritsen",
+        "ST",
+        28,
+        "Norway",
+        71,
+        72,
+        3.5,
+        9
+      ],
+      [
+        "Charles-Andreas Brym",
+        "ST",
+        27,
+        "Canada",
+        67,
+        70,
+        1.2,
+        17
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_gro",
+    "clubName": "FC Groningen",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Etienne Vaessen",
+        "GK",
+        30,
+        "Suriname",
+        69,
+        70,
+        1.5,
+        1
+      ],
+      [
+        "Hidde Jurjus",
+        "GK",
+        32,
+        "Netherlands",
+        65,
+        65,
+        0.4,
+        24
+      ],
+      [
+        "Thijmen Blokzijl",
+        "CB",
+        21,
+        "Netherlands",
+        68,
+        79,
+        2.8,
+        3
+      ],
+      [
+        "Marvin Peersman",
+        "CB",
+        35,
+        "Belgium",
+        66,
+        66,
+        0.4,
+        5
+      ],
+      [
+        "Hjalmar Ekdal",
+        "CB",
+        27,
+        "Sweden",
+        69,
+        71,
+        1.8,
+        4
+      ],
+      [
+        "Marco Rente",
+        "RB",
+        29,
+        "Germany",
+        67,
+        67,
+        0.9,
+        2
+      ],
+      [
+        "Wouter Prins",
+        "LB",
+        22,
+        "Netherlands",
+        65,
+        73,
+        0.9,
+        22
+      ],
+      [
+        "Leandro Bacuna",
+        "RB",
+        34,
+        "Curaçao",
+        68,
+        68,
+        0.6,
+        7
+      ],
+      [
+        "Luciano Valente",
+        "AM",
+        22,
+        "Netherlands",
+        71,
+        82,
+        5,
+        10
+      ],
+      [
+        "Stije Resink",
+        "DM",
+        23,
+        "Netherlands",
+        69,
+        76,
+        2.2,
+        6
+      ],
+      [
+        "Tika de Jonge",
+        "CM",
+        23,
+        "Netherlands",
+        66,
+        74,
+        1,
+        18
+      ],
+      [
+        "Jorg Schreuders",
+        "RW",
+        21,
+        "Netherlands",
+        67,
+        77,
+        2,
+        14
+      ],
+      [
+        "Rui Mendes",
+        "RW",
+        26,
+        "Portugal",
+        66,
+        69,
+        0.9,
+        11
+      ],
+      [
+        "Noam Emeran",
+        "LW",
+        23,
+        "France",
+        65,
+        73,
+        0.9,
+        17
+      ],
+      [
+        "Mats Seuntjens",
+        "AM",
+        34,
+        "Netherlands",
+        67,
+        67,
+        0.5,
+        20
+      ],
+      [
+        "Romano Postema",
+        "ST",
+        24,
+        "Netherlands",
+        67,
+        73,
+        1.5,
+        9
+      ],
+      [
+        "Thom van Bergen",
+        "ST",
+        22,
+        "Netherlands",
+        66,
+        75,
+        1.5,
+        26
+      ],
+      [
+        "Brynjólfur Willumsson",
+        "ST",
+        25,
+        "Iceland",
+        66,
+        70,
+        0.9,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_for",
+    "clubName": "Fortuna Sittard",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Mattijs Branderhorst",
+        "GK",
+        32,
+        "Netherlands",
+        67,
+        67,
+        0.7,
+        31
+      ],
+      [
+        "Luuk Koopmans",
+        "GK",
+        32,
+        "Netherlands",
+        64,
+        64,
+        0.4,
+        1
+      ],
+      [
+        "Rodrigo Guth",
+        "CB",
+        25,
+        "Brazil",
+        69,
+        74,
+        2.2,
+        14
+      ],
+      [
+        "Shawn Adewoye",
+        "CB",
+        25,
+        "Belgium",
+        67,
+        72,
+        1.2,
+        4
+      ],
+      [
+        "Syb van Ottele",
+        "CB",
+        24,
+        "Netherlands",
+        66,
+        72,
+        1,
+        2
+      ],
+      [
+        "Ivo Pinto",
+        "RB",
+        36,
+        "Portugal",
+        66,
+        66,
+        0.4,
+        12
+      ],
+      [
+        "Mitchell Dijks",
+        "LB",
+        33,
+        "Netherlands",
+        67,
+        67,
+        0.6,
+        35
+      ],
+      [
+        "Jasper Dahlhaus",
+        "LB",
+        24,
+        "Netherlands",
+        65,
+        71,
+        0.7,
+        8
+      ],
+      [
+        "Loreintz Rosier",
+        "DM",
+        27,
+        "France",
+        68,
+        70,
+        1.2,
+        32
+      ],
+      [
+        "Ryan Fosso",
+        "DM",
+        24,
+        "Switzerland",
+        68,
+        74,
+        1.8,
+        6
+      ],
+      [
+        "Alen Halilović",
+        "AM",
+        29,
+        "Croatia",
+        71,
+        71,
+        2.2,
+        10
+      ],
+      [
+        "Ezequiel Bullaude",
+        "AM",
+        25,
+        "Argentina",
+        69,
+        74,
+        2,
+        23
+      ],
+      [
+        "Kristoffer Peterson",
+        "LW",
+        31,
+        "Sweden",
+        69,
+        69,
+        1.2,
+        7
+      ],
+      [
+        "Josip Mitrović",
+        "RW",
+        26,
+        "Croatia",
+        66,
+        70,
+        0.9,
+        17
+      ],
+      [
+        "Alessio Da Cruz",
+        "LW",
+        29,
+        "Cape Verde",
+        67,
+        68,
+        0.9,
+        20
+      ],
+      [
+        "Kaj Sierhuis",
+        "ST",
+        28,
+        "Netherlands",
+        69,
+        71,
+        2.2,
+        9
+      ],
+      [
+        "Ante Erceg",
+        "ST",
+        36,
+        "Croatia",
+        65,
+        65,
+        0.3,
+        19
+      ],
+      [
+        "Makan Aïko",
+        "ST",
+        25,
+        "France",
+        66,
+        71,
+        1,
+        11
+      ],
+      [
+        "Justin Hubner",
+        "CB",
+        23,
+        "Indonesia",
+        68,
+        76,
+        1.2,
+        23
+      ],
+      [
+        "Ole Romeny",
+        "ST",
+        26,
+        "Indonesia",
+        70,
+        74,
+        1.5,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_pec",
+    "clubName": "PEC Zwolle",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Jasper Schendelaar",
+        "GK",
+        25,
+        "Netherlands",
+        68,
+        73,
+        1.5,
+        1
+      ],
+      [
+        "Mike Hauptmeijer",
+        "GK",
+        29,
+        "Netherlands",
+        64,
+        65,
+        0.3,
+        40
+      ],
+      [
+        "Anselmo García MacNulty",
+        "CB",
+        23,
+        "Ireland",
+        67,
+        76,
+        1.5,
+        28
+      ],
+      [
+        "Simon Graves",
+        "CB",
+        27,
+        "Denmark",
+        67,
+        70,
+        1,
+        4
+      ],
+      [
+        "Thierry Lutonda",
+        "LB",
+        25,
+        "Belgium",
+        67,
+        72,
+        1.2,
+        5
+      ],
+      [
+        "Florianus Sherel",
+        "RB",
+        27,
+        "Netherlands",
+        66,
+        68,
+        0.7,
+        2
+      ],
+      [
+        "Damian van der Haar",
+        "LB",
+        22,
+        "Netherlands",
+        64,
+        73,
+        0.7,
+        33
+      ],
+      [
+        "Anouar El Azzouzi",
+        "DM",
+        25,
+        "Morocco",
+        68,
+        73,
+        1.5,
+        34
+      ],
+      [
+        "Davy van den Berg",
+        "CM",
+        26,
+        "Netherlands",
+        69,
+        72,
+        1.8,
+        8
+      ],
+      [
+        "Younes Namli",
+        "AM",
+        32,
+        "Denmark",
+        70,
+        70,
+        1.5,
+        7
+      ],
+      [
+        "Jamiro Monteiro",
+        "AM",
+        32,
+        "Cape Verde",
+        69,
+        69,
+        1.2,
+        35
+      ],
+      [
+        "Ryan Thomas",
+        "CM",
+        31,
+        "New Zealand",
+        67,
+        67,
+        0.8,
+        30
+      ],
+      [
+        "Filip Krastev",
+        "LW",
+        24,
+        "Bulgaria",
+        70,
+        77,
+        3.2,
+        50
+      ],
+      [
+        "Dylan Mbayo",
+        "RW",
+        24,
+        "Belgium",
+        68,
+        74,
+        1.8,
+        77
+      ],
+      [
+        "Odysseus Velanas",
+        "AM",
+        28,
+        "Netherlands",
+        66,
+        68,
+        0.8,
+        10
+      ],
+      [
+        "Dylan Vente",
+        "ST",
+        27,
+        "Suriname",
+        69,
+        71,
+        2,
+        9
+      ],
+      [
+        "Thomas Buitink",
+        "ST",
+        26,
+        "Netherlands",
+        66,
+        69,
+        0.8,
+        29
+      ],
+      [
+        "Kaj de Rooij",
+        "LW",
+        25,
+        "Netherlands",
+        65,
+        69,
+        0.6,
+        21
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_wil",
+    "clubName": "Willem II",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Thomas Didillon-Hödl",
+        "GK",
+        30,
+        "France",
+        67,
+        67,
+        0.8,
+        21
+      ],
+      [
+        "Joshua Smits",
+        "GK",
+        33,
+        "Netherlands",
+        63,
+        63,
+        0.3,
+        1
+      ],
+      [
+        "Raffael Behounek",
+        "CB",
+        29,
+        "Austria",
+        67,
+        68,
+        1,
+        5
+      ],
+      [
+        "Tommy St. Jago",
+        "CB",
+        26,
+        "Netherlands",
+        66,
+        70,
+        0.8,
+        33
+      ],
+      [
+        "Erik Schouten",
+        "CB",
+        34,
+        "Netherlands",
+        65,
+        65,
+        0.4,
+        4
+      ],
+      [
+        "Mickaël Tirpan",
+        "RB",
+        32,
+        "Belgium",
+        65,
+        65,
+        0.4,
+        2
+      ],
+      [
+        "Rúnar Þór Sigurgeirsson",
+        "LB",
+        26,
+        "Iceland",
+        66,
+        71,
+        0.9,
+        15
+      ],
+      [
+        "Amine Lachkar",
+        "DM",
+        23,
+        "Morocco",
+        65,
+        73,
+        0.8,
+        14
+      ],
+      [
+        "Jesse Bosch",
+        "CM",
+        26,
+        "Netherlands",
+        67,
+        70,
+        1.2,
+        16
+      ],
+      [
+        "Cisse Sandra",
+        "AM",
+        22,
+        "Belgium",
+        68,
+        77,
+        2.2,
+        8
+      ],
+      [
+        "Ringo Meerveld",
+        "AM",
+        23,
+        "Netherlands",
+        69,
+        77,
+        2.8,
+        10
+      ],
+      [
+        "Patrick Joosten",
+        "RW",
+        30,
+        "Netherlands",
+        65,
+        65,
+        0.5,
+        7
+      ],
+      [
+        "Nick Doodeman",
+        "RW",
+        29,
+        "Netherlands",
+        66,
+        66,
+        0.6,
+        11
+      ],
+      [
+        "Emilio Kehrer",
+        "LW",
+        24,
+        "Germany",
+        66,
+        72,
+        0.9,
+        17
+      ],
+      [
+        "Kyan Vaesen",
+        "ST",
+        25,
+        "Belgium",
+        68,
+        74,
+        1.8,
+        9
+      ],
+      [
+        "Jeremy Bokila",
+        "ST",
+        37,
+        "DR Congo",
+        64,
+        64,
+        0.2,
+        18
+      ],
+      [
+        "Youssuf Sylla",
+        "ST",
+        23,
+        "Belgium",
+        64,
+        73,
+        0.6,
+        19
+      ],
+      [
+        "Boris Lambert",
+        "DM",
+        26,
+        "Belgium",
+        65,
+        69,
+        0.6,
+        6
+      ],
+      [
+        "Nathan Tjoe-A-On",
+        "LB",
+        25,
+        "Indonesia",
+        67,
+        73,
+        0.9,
+        22
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_exc",
+    "clubName": "Excelsior Rotterdam",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Calvin Raatsie",
+        "GK",
+        24,
+        "Netherlands",
+        64,
+        73,
+        1.2,
+        1
+      ],
+      [
+        "Ilias Bronkhorst",
+        "RB",
+        29,
+        "Netherlands",
+        63,
+        65,
+        0.7,
+        2
+      ],
+      [
+        "Casper Widell",
+        "CB",
+        23,
+        "Sweden",
+        65,
+        74,
+        1.6,
+        4
+      ],
+      [
+        "Sven Nieuwpoort",
+        "CB",
+        33,
+        "Netherlands",
+        62,
+        62,
+        0.4,
+        5
+      ],
+      [
+        "Arthur Zagré",
+        "LB",
+        25,
+        "France",
+        64,
+        71,
+        1.1,
+        3
+      ],
+      [
+        "Lennard Hartjes",
+        "CM",
+        23,
+        "Netherlands",
+        64,
+        73,
+        1.2,
+        6
+      ],
+      [
+        "Noah Naujoks",
+        "CM",
+        24,
+        "Netherlands",
+        64,
+        72,
+        1.1,
+        8
+      ],
+      [
+        "Lance Duijvestijn",
+        "AM",
+        27,
+        "Netherlands",
+        65,
+        69,
+        1.2,
+        10
+      ],
+      [
+        "Derensili Sanches Fernandes",
+        "RW",
+        25,
+        "Netherlands",
+        64,
+        70,
+        1,
+        7
+      ],
+      [
+        "Jacky Donkor",
+        "LW",
+        28,
+        "Belgium",
+        63,
+        66,
+        0.75,
+        11
+      ],
+      [
+        "Richie Omorowa",
+        "ST",
+        22,
+        "Sweden",
+        63,
+        73,
+        1.1,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_ado",
+    "clubName": "ADO Den Haag",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Kilian Nikiema",
+        "GK",
+        23,
+        "Burkina Faso",
+        62,
+        71,
+        0.8,
+        1
+      ],
+      [
+        "Steven van der Sloot",
+        "RB",
+        24,
+        "Netherlands",
+        62,
+        70,
+        0.75,
+        2
+      ],
+      [
+        "Matteo Waem",
+        "CB",
+        26,
+        "Belgium",
+        63,
+        68,
+        0.85,
+        4
+      ],
+      [
+        "Diogo Tomas",
+        "CB",
+        29,
+        "Finland",
+        63,
+        65,
+        0.75,
+        5
+      ],
+      [
+        "Sekou Sylla",
+        "LB",
+        27,
+        "Guinea",
+        62,
+        66,
+        0.7,
+        3
+      ],
+      [
+        "Kürşad Sürmeli",
+        "DM",
+        31,
+        "Turkey",
+        62,
+        62,
+        0.5,
+        6
+      ],
+      [
+        "Juho Kilo",
+        "CM",
+        24,
+        "Finland",
+        62,
+        70,
+        0.8,
+        8
+      ],
+      [
+        "Jari Vlak",
+        "CM",
+        28,
+        "Netherlands",
+        64,
+        67,
+        1,
+        10
+      ],
+      [
+        "Daryl van Mieghem",
+        "RW",
+        37,
+        "Netherlands",
+        62,
+        62,
+        0.3,
+        7
+      ],
+      [
+        "Evan Rottier",
+        "LW",
+        24,
+        "Netherlands",
+        62,
+        69,
+        0.7,
+        11
+      ],
+      [
+        "Lee Bonis",
+        "ST",
+        27,
+        "Northern Ireland",
+        63,
+        67,
+        0.85,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_cam",
+    "clubName": "SC Cambuur",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Thijs Jansen",
+        "GK",
+        25,
+        "Netherlands",
+        62,
+        69,
+        0.7,
+        1
+      ],
+      [
+        "Tyrique Mercera",
+        "RB",
+        23,
+        "Curaçao",
+        62,
+        71,
+        0.8,
+        2
+      ],
+      [
+        "Bryant Nieling",
+        "CB",
+        24,
+        "Netherlands",
+        62,
+        70,
+        0.75,
+        4
+      ],
+      [
+        "Floris Smand",
+        "CB",
+        23,
+        "Netherlands",
+        61,
+        69,
+        0.65,
+        5
+      ],
+      [
+        "Tomas Galvez",
+        "LB",
+        21,
+        "Finland",
+        62,
+        73,
+        0.95,
+        3
+      ],
+      [
+        "Matthias Nartey",
+        "DM",
+        22,
+        "Netherlands",
+        61,
+        70,
+        0.65,
+        6
+      ],
+      [
+        "Mark Diemers",
+        "CM",
+        33,
+        "Netherlands",
+        64,
+        64,
+        0.5,
+        8
+      ],
+      [
+        "Fedde de Jong",
+        "AM",
+        23,
+        "Netherlands",
+        63,
+        72,
+        1,
+        10
+      ],
+      [
+        "Ichem Ferrah",
+        "RW",
+        21,
+        "France",
+        61,
+        72,
+        0.8,
+        7
+      ],
+      [
+        "Remco Balk",
+        "LW",
+        25,
+        "Netherlands",
+        63,
+        69,
+        0.85,
+        11
+      ],
+      [
+        "Jonathan Afolabi",
+        "ST",
+        26,
+        "Ireland",
+        62,
+        67,
+        0.7,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ned_tel",
+    "clubName": "SC Telstar",
+    "leagueId": "NED_1",
+    "nationId": "NED",
+    "players": [
+      [
+        "Ronald Koeman Jr.",
+        "GK",
+        31,
+        "Netherlands",
+        62,
+        62,
+        0.45,
+        1
+      ],
+      [
+        "Tyrese Noslin",
+        "RB",
+        24,
+        "Curaçao",
+        61,
+        68,
+        0.6,
+        2
+      ],
+      [
+        "Mitch Apau",
+        "CB",
+        36,
+        "Netherlands",
+        59,
+        59,
+        0.2,
+        4
+      ],
+      [
+        "Guus Offerhaus",
+        "CB",
+        25,
+        "Netherlands",
+        60,
+        66,
+        0.5,
+        5
+      ],
+      [
+        "Jeff Hardeveld",
+        "LB",
+        31,
+        "Netherlands",
+        60,
+        60,
+        0.4,
+        3
+      ],
+      [
+        "Nils Rossen",
+        "DM",
+        21,
+        "Netherlands",
+        60,
+        70,
+        0.55,
+        6
+      ],
+      [
+        "Tyrone Owusu",
+        "CM",
+        27,
+        "Netherlands",
+        61,
+        65,
+        0.55,
+        8
+      ],
+      [
+        "Tom Overtoom",
+        "AM",
+        36,
+        "Netherlands",
+        60,
+        60,
+        0.2,
+        10
+      ],
+      [
+        "Mohamed Hamdaoui",
+        "LW",
+        33,
+        "Morocco",
+        61,
+        61,
+        0.35,
+        11
+      ],
+      [
+        "Youssef El Kachati",
+        "ST",
+        27,
+        "Morocco",
+        63,
+        68,
+        0.9,
+        9
+      ],
+      [
+        "Soufiane Hetli",
+        "RW",
+        25,
+        "Netherlands",
+        60,
+        66,
+        0.5,
+        7
+      ]
+    ]
+  }
+]

@@ -1,0 +1,314 @@
+{
+  "bra_bot:John Victor": {
+    "h": 197,
+    "w": 87,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "bra_bot:Alexander Barboza": {
+    "h": 193,
+    "w": 87,
+    "f": "L",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "bra_bot:Vitinho": {
+    "h": 175,
+    "w": 68,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "bra_bot:Alex Telles": {
+    "h": 181,
+    "w": 71,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Al-Nassr FC",
+        "Saudi Pro League",
+        36,
+        3,
+        6,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "Botafogo FR",
+        "Brasileirão",
+        32,
+        2,
+        5,
+        7.14
+      ],
+      [
+        0,
+        "2025/26",
+        "Botafogo FR",
+        "Brasileirão",
+        30,
+        2,
+        6,
+        7.12
+      ]
+    ]
+  },
+  "bra_bot:Gregore": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "bra_bot:Marlon Freitas": {
+    "h": 185,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "bra_bot:Santiago Rodríguez": {
+    "h": 172,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "bra_bot:Jefferson Savarino": {
+    "h": 169,
+    "w": 64,
+    "f": "R",
+    "sec": [
+      "AM",
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Real Salt Lake",
+        "MLS",
+        34,
+        11,
+        4,
+        7.16
+      ],
+      [
+        -1,
+        "2024/25",
+        "Botafogo FR",
+        "Brasileirão",
+        44,
+        12,
+        10,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "Botafogo FR",
+        "Brasileirão",
+        38,
+        10,
+        9,
+        7.28
+      ]
+    ]
+  },
+  "bra_bot:Artur": {
+    "h": 168,
+    "w": 67,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "bra_bot:Jair Cunha": {
+    "h": 198,
+    "w": 88,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "bra_bot:Matheus Martins": {
+    "h": 178,
+    "w": 72,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "bra_int:Sergio Rochet": {
+    "h": 190,
+    "w": 85,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "bra_int:Vitão": {
+    "h": 185,
+    "w": 78,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "bra_int:Alexandro Bernabei": {
+    "h": 172,
+    "w": 68,
+    "f": "L",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "bra_int:Alan Patrick": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Enganche"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "SC Internacional",
+        "Brasileirão",
+        44,
+        11,
+        9,
+        7.38
+      ],
+      [
+        -1,
+        "2024/25",
+        "SC Internacional",
+        "Brasileirão",
+        42,
+        12,
+        8,
+        7.4
+      ],
+      [
+        0,
+        "2025/26",
+        "SC Internacional",
+        "Brasileirão",
+        36,
+        9,
+        7,
+        7.28
+      ]
+    ]
+  },
+  "bra_int:Rafael Borré": {
+    "h": 174,
+    "w": 72,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Deep-Lying Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Werder Bremen",
+        "Bundesliga",
+        19,
+        4,
+        0,
+        6.84
+      ],
+      [
+        -1,
+        "2024/25",
+        "SC Internacional",
+        "Brasileirão",
+        36,
+        11,
+        4,
+        7.18
+      ],
+      [
+        0,
+        "2025/26",
+        "SC Internacional",
+        "Brasileirão",
+        38,
+        13,
+        5,
+        7.24
+      ]
+    ]
+  },
+  "bra_int:Enner Valencia": {
+    "h": 177,
+    "w": 74,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "bra_cea:Pedro Raul": {
+    "h": 192,
+    "w": 85,
+    "f": "R",
+    "r": "Target Forward"
+  },
+  "bra_spo:Sérgio Oliveira": {
+    "h": 181,
+    "w": 78,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "bra_spo:Gonçalo Paciência": {
+    "h": 184,
+    "w": 79,
+    "f": "R",
+    "r": "Target Forward"
+  }
+}

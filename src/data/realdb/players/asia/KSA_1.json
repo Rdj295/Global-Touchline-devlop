@@ -1,0 +1,2206 @@
+[
+  {
+    "clubId": "ksa_hil",
+    "clubName": "Al-Hilal SFC",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Yassine Bounou",
+        "GK",
+        35,
+        "Morocco",
+        83,
+        83,
+        12,
+        37
+      ],
+      [
+        "Mohammed Al-Owais",
+        "GK",
+        35,
+        "Saudi Arabia",
+        73,
+        73,
+        1.2,
+        21
+      ],
+      [
+        "Kalidou Koulibaly",
+        "CB",
+        35,
+        "Senegal",
+        82,
+        82,
+        14,
+        3
+      ],
+      [
+        "Hassan Tambakti",
+        "CB",
+        27,
+        "Saudi Arabia",
+        75,
+        78,
+        4,
+        87
+      ],
+      [
+        "Théo Hernandez",
+        "LB",
+        29,
+        "France",
+        85,
+        86,
+        48,
+        19
+      ],
+      [
+        "João Cancelo",
+        "RB",
+        32,
+        "Portugal",
+        83,
+        83,
+        24,
+        20
+      ],
+      [
+        "Rúben Neves",
+        "DM",
+        29,
+        "Portugal",
+        84,
+        84,
+        32,
+        8
+      ],
+      [
+        "Sergej Milinković-Savić",
+        "CM",
+        31,
+        "Serbia",
+        84,
+        84,
+        28,
+        22
+      ],
+      [
+        "Mohamed Kanno",
+        "CM",
+        32,
+        "Saudi Arabia",
+        74,
+        74,
+        2,
+        28
+      ],
+      [
+        "Salem Al-Dawsari",
+        "LW",
+        35,
+        "Saudi Arabia",
+        80,
+        80,
+        8,
+        29
+      ],
+      [
+        "Gabriel Martinelli",
+        "LW",
+        25,
+        "Brazil",
+        84,
+        88,
+        62,
+        11
+      ],
+      [
+        "Malcom",
+        "RW",
+        29,
+        "Brazil",
+        82,
+        82,
+        28,
+        77
+      ],
+      [
+        "Ollie Watkins",
+        "ST",
+        31,
+        "England",
+        84,
+        84,
+        42,
+        9
+      ],
+      [
+        "Darwin Núñez",
+        "ST",
+        27,
+        "Uruguay",
+        83,
+        85,
+        48,
+        18
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_nas",
+    "clubName": "Al-Nassr FC",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Bento",
+        "GK",
+        27,
+        "Brazil",
+        80,
+        83,
+        18,
+        24
+      ],
+      [
+        "Aymeric Laporte",
+        "CB",
+        32,
+        "Spain",
+        82,
+        82,
+        18,
+        27
+      ],
+      [
+        "Mohamed Simakan",
+        "CB",
+        26,
+        "France",
+        81,
+        85,
+        32,
+        3
+      ],
+      [
+        "Sultan Al-Ghannam",
+        "RB",
+        32,
+        "Saudi Arabia",
+        74,
+        74,
+        3,
+        2
+      ],
+      [
+        "Marcelo Brozović",
+        "DM",
+        34,
+        "Croatia",
+        81,
+        81,
+        10,
+        11
+      ],
+      [
+        "Otávio",
+        "CM",
+        31,
+        "Portugal",
+        81,
+        81,
+        18,
+        25
+      ],
+      [
+        "João Félix",
+        "AM",
+        27,
+        "Portugal",
+        82,
+        85,
+        34,
+        79
+      ],
+      [
+        "Sadio Mané",
+        "LW",
+        34,
+        "Senegal",
+        82,
+        82,
+        14,
+        10
+      ],
+      [
+        "Kingsley Coman",
+        "RW",
+        30,
+        "France",
+        83,
+        84,
+        35,
+        17
+      ],
+      [
+        "Jhon Durán",
+        "ST",
+        23,
+        "Colombia",
+        81,
+        88,
+        52,
+        9
+      ],
+      [
+        "Cristiano Ronaldo",
+        "ST",
+        41,
+        "Portugal",
+        84,
+        84,
+        15,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_itt",
+    "clubName": "Al-Ittihad Club",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Predrag Rajković",
+        "GK",
+        31,
+        "Serbia",
+        81,
+        81,
+        14,
+        1
+      ],
+      [
+        "Danilo Pereira",
+        "DM",
+        35,
+        "Portugal",
+        79,
+        79,
+        6,
+        2
+      ],
+      [
+        "Fabinho",
+        "DM",
+        33,
+        "Brazil",
+        80,
+        80,
+        14,
+        8
+      ],
+      [
+        "N’Golo Kanté",
+        "CM",
+        35,
+        "France",
+        82,
+        82,
+        10,
+        7
+      ],
+      [
+        "Houssem Aouar",
+        "AM",
+        28,
+        "Algeria",
+        79,
+        80,
+        14,
+        10
+      ],
+      [
+        "Moussa Diaby",
+        "RW",
+        27,
+        "France",
+        83,
+        84,
+        42,
+        19
+      ],
+      [
+        "Steven Bergwijn",
+        "LW",
+        29,
+        "Netherlands",
+        79,
+        80,
+        18,
+        34
+      ],
+      [
+        "Karim Benzema",
+        "ST",
+        39,
+        "France",
+        82,
+        82,
+        6,
+        9
+      ],
+      [
+        "Faisal Al-Otaibi",
+        "CB",
+        20,
+        "Saudi Arabia",
+        79,
+        83,
+        0.82,
+        15
+      ],
+      [
+        "Turki Al-Otaibi",
+        "LB",
+        23,
+        "Saudi Arabia",
+        80,
+        85,
+        0.87,
+        3
+      ],
+      [
+        "Bandar Al-Otaibi",
+        "RB",
+        26,
+        "Saudi Arabia",
+        81,
+        81,
+        0.72,
+        12
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_ahl",
+    "clubName": "Al-Ahli Saudi FC",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Édouard Mendy",
+        "GK",
+        34,
+        "Senegal",
+        80,
+        80,
+        10,
+        16
+      ],
+      [
+        "Roger Ibañez",
+        "CB",
+        28,
+        "Brazil",
+        80,
+        82,
+        18,
+        3
+      ],
+      [
+        "Merih Demiral",
+        "CB",
+        28,
+        "Turkey",
+        79,
+        80,
+        14,
+        28
+      ],
+      [
+        "Ali Majrashi",
+        "RB",
+        27,
+        "Saudi Arabia",
+        72,
+        74,
+        3,
+        27
+      ],
+      [
+        "Matteo Dams",
+        "LB",
+        22,
+        "Belgium",
+        73,
+        82,
+        8,
+        32
+      ],
+      [
+        "Gabri Veiga",
+        "CM",
+        24,
+        "Spain",
+        80,
+        87,
+        28,
+        24
+      ],
+      [
+        "Ziyad Al-Johani",
+        "CM",
+        25,
+        "Saudi Arabia",
+        71,
+        76,
+        2.5,
+        30
+      ],
+      [
+        "Riyad Mahrez",
+        "RW",
+        35,
+        "Algeria",
+        81,
+        81,
+        9,
+        7
+      ],
+      [
+        "Roberto Firmino",
+        "AM",
+        35,
+        "Brazil",
+        77,
+        77,
+        4,
+        10
+      ],
+      [
+        "Firas Al-Buraikan",
+        "LW",
+        26,
+        "Saudi Arabia",
+        74,
+        78,
+        5.5,
+        9
+      ],
+      [
+        "Ivan Toney",
+        "ST",
+        30,
+        "England",
+        82,
+        82,
+        22,
+        17
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_qad",
+    "clubName": "Al-Qadsiah FC",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Koen Casteels",
+        "GK",
+        34,
+        "Belgium",
+        80,
+        80,
+        8,
+        1
+      ],
+      [
+        "Nacho Fernández",
+        "CB",
+        36,
+        "Spain",
+        79,
+        79,
+        4,
+        6
+      ],
+      [
+        "Gastón Álvarez",
+        "CB",
+        26,
+        "Uruguay",
+        76,
+        81,
+        8,
+        17
+      ],
+      [
+        "Mohammed Abu Al-Shamat",
+        "RB",
+        24,
+        "Saudi Arabia",
+        71,
+        76,
+        2.5,
+        2
+      ],
+      [
+        "Iker Almena",
+        "LB",
+        22,
+        "Spain",
+        70,
+        79,
+        3,
+        23
+      ],
+      [
+        "Ezequiel Fernández",
+        "DM",
+        24,
+        "Argentina",
+        78,
+        86,
+        18,
+        5
+      ],
+      [
+        "Nahitan Nández",
+        "CM",
+        31,
+        "Uruguay",
+        78,
+        78,
+        10,
+        8
+      ],
+      [
+        "Cameron Puertas",
+        "AM",
+        28,
+        "Spain",
+        77,
+        79,
+        11,
+        10
+      ],
+      [
+        "Turki Al-Ammar",
+        "LW",
+        27,
+        "Saudi Arabia",
+        71,
+        73,
+        2.5,
+        11
+      ],
+      [
+        "Abdulaziz Al-Othman",
+        "ST",
+        22,
+        "Saudi Arabia",
+        69,
+        78,
+        2,
+        18
+      ],
+      [
+        "Julián Quiñones",
+        "LW",
+        29,
+        "Mexico",
+        78,
+        79,
+        12,
+        33
+      ],
+      [
+        "Pierre-Emerick Aubameyang",
+        "ST",
+        37,
+        "Gabon",
+        78,
+        78,
+        3.5,
+        9
+      ],
+      [
+        "Tijjani Reijnders",
+        "CM",
+        28,
+        "Netherlands",
+        84,
+        86,
+        55,
+        14
+      ],
+      [
+        "Mateo Retegui",
+        "ST",
+        27,
+        "Italy",
+        82,
+        85,
+        45,
+        32
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_sha",
+    "clubName": "Al-Shabab FC",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Georgiy Bushchan",
+        "GK",
+        32,
+        "Ukraine",
+        75,
+        75,
+        4,
+        1
+      ],
+      [
+        "Wesley Hoedt",
+        "CB",
+        32,
+        "Netherlands",
+        74,
+        74,
+        3,
+        4
+      ],
+      [
+        "Robert Renan",
+        "CB",
+        23,
+        "Brazil",
+        75,
+        83,
+        9,
+        3
+      ],
+      [
+        "Nader Al-Sharari",
+        "CB",
+        30,
+        "Saudi Arabia",
+        70,
+        70,
+        1.5,
+        5
+      ],
+      [
+        "Mohammed Al-Thani",
+        "RB",
+        29,
+        "Saudi Arabia",
+        69,
+        69,
+        1.2,
+        2
+      ],
+      [
+        "Gustavo Cuéllar",
+        "DM",
+        34,
+        "Colombia",
+        73,
+        73,
+        2,
+        6
+      ],
+      [
+        "Majed Kanabah",
+        "DM",
+        33,
+        "Saudi Arabia",
+        70,
+        70,
+        1.2,
+        12
+      ],
+      [
+        "Cristian Guanca",
+        "AM",
+        33,
+        "Argentina",
+        75,
+        75,
+        3.5,
+        11
+      ],
+      [
+        "Yannick Carrasco",
+        "LW",
+        33,
+        "Belgium",
+        79,
+        79,
+        8,
+        10
+      ],
+      [
+        "Daniel Podence",
+        "RW",
+        31,
+        "Portugal",
+        77,
+        77,
+        8,
+        56
+      ],
+      [
+        "Abderrazak Hamdallah",
+        "ST",
+        36,
+        "Morocco",
+        76,
+        76,
+        2.5,
+        9
+      ],
+      [
+        "Musab Al-Juwayr",
+        "CM",
+        23,
+        "Saudi Arabia",
+        73,
+        82,
+        4.5,
+        14
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_ett",
+    "clubName": "Al-Ettifaq FC",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Marek Rodák",
+        "GK",
+        30,
+        "Slovakia",
+        75,
+        76,
+        4,
+        1
+      ],
+      [
+        "Jack Hendry",
+        "CB",
+        31,
+        "Scotland",
+        74,
+        74,
+        3.5,
+        4
+      ],
+      [
+        "Abdullah Madu",
+        "CB",
+        33,
+        "Saudi Arabia",
+        70,
+        70,
+        1.5,
+        3
+      ],
+      [
+        "Madallah Al-Olayan",
+        "RB",
+        32,
+        "Saudi Arabia",
+        69,
+        69,
+        1.2,
+        2
+      ],
+      [
+        "Radi Al-Otaibi",
+        "LB",
+        26,
+        "Saudi Arabia",
+        69,
+        72,
+        1.2,
+        29
+      ],
+      [
+        "Ali Hazazi",
+        "DM",
+        32,
+        "Saudi Arabia",
+        70,
+        70,
+        1.3,
+        7
+      ],
+      [
+        "Ahmed Al-Ghamdi",
+        "AM",
+        25,
+        "Saudi Arabia",
+        71,
+        78,
+        2.5,
+        16
+      ],
+      [
+        "Álvaro Medrán",
+        "CM",
+        32,
+        "Spain",
+        75,
+        75,
+        4,
+        10
+      ],
+      [
+        "Karl Toko Ekambi",
+        "LW",
+        34,
+        "Cameroon",
+        75,
+        75,
+        3.5,
+        17
+      ],
+      [
+        "Demarai Gray",
+        "RW",
+        30,
+        "Jamaica",
+        76,
+        77,
+        7,
+        11
+      ],
+      [
+        "Moussa Dembélé",
+        "ST",
+        30,
+        "France",
+        77,
+        77,
+        9,
+        9
+      ],
+      [
+        "Victor Hugo",
+        "AM",
+        22,
+        "Brazil",
+        71,
+        80,
+        3,
+        14
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_taa",
+    "clubName": "Al-Taawoun FC",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Mailson",
+        "GK",
+        30,
+        "Brazil",
+        73,
+        74,
+        2.5,
+        1
+      ],
+      [
+        "Andrei Girotto",
+        "CB",
+        34,
+        "Brazil",
+        73,
+        73,
+        1.8,
+        3
+      ],
+      [
+        "Waleed Al-Ahmad",
+        "CB",
+        27,
+        "Saudi Arabia",
+        70,
+        73,
+        1.5,
+        14
+      ],
+      [
+        "Fahad Al-Jumayah",
+        "RB",
+        31,
+        "Saudi Arabia",
+        69,
+        69,
+        1.1,
+        66
+      ],
+      [
+        "Saad Al-Nasser",
+        "LB",
+        25,
+        "Saudi Arabia",
+        70,
+        75,
+        1.8,
+        42
+      ],
+      [
+        "Aschraf El Mahdioui",
+        "DM",
+        30,
+        "Netherlands",
+        74,
+        74,
+        3,
+        18
+      ],
+      [
+        "Fayçal Fajr",
+        "CM",
+        38,
+        "Morocco",
+        71,
+        71,
+        0.8,
+        76
+      ],
+      [
+        "Flávio",
+        "CM",
+        30,
+        "Brazil",
+        72,
+        73,
+        2.2,
+        8
+      ],
+      [
+        "Musa Barrow",
+        "LW",
+        28,
+        "Gambia",
+        75,
+        77,
+        6,
+        99
+      ],
+      [
+        "João Pedro Pereira",
+        "ST",
+        34,
+        "Portugal",
+        72,
+        72,
+        1.5,
+        24
+      ],
+      [
+        "Roger Martínez",
+        "ST",
+        32,
+        "Colombia",
+        74,
+        74,
+        3.2,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_fat",
+    "clubName": "Al-Fateh SC",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Péter Szappanos",
+        "GK",
+        36,
+        "Hungary",
+        70,
+        70,
+        0.8,
+        1
+      ],
+      [
+        "Jason Denayer",
+        "CB",
+        31,
+        "Belgium",
+        73,
+        73,
+        2.5,
+        64
+      ],
+      [
+        "Marwane Saâdane",
+        "CB",
+        34,
+        "Morocco",
+        70,
+        70,
+        1,
+        17
+      ],
+      [
+        "Saeed Baattia",
+        "RB",
+        26,
+        "Saudi Arabia",
+        68,
+        72,
+        1,
+        24
+      ],
+      [
+        "Sofiane Bendebka",
+        "DM",
+        34,
+        "Algeria",
+        71,
+        71,
+        1.2,
+        28
+      ],
+      [
+        "Mohammed Al-Fuhaid",
+        "DM",
+        36,
+        "Saudi Arabia",
+        67,
+        67,
+        0.4,
+        14
+      ],
+      [
+        "Lucas Zelarayán",
+        "AM",
+        34,
+        "Armenia",
+        74,
+        74,
+        2.8,
+        10
+      ],
+      [
+        "Mourad Batna",
+        "RW",
+        36,
+        "Morocco",
+        72,
+        72,
+        1.2,
+        11
+      ],
+      [
+        "Djaniny",
+        "ST",
+        35,
+        "Cape Verde",
+        71,
+        71,
+        1.2,
+        21
+      ],
+      [
+        "Matías Vargas",
+        "LW",
+        29,
+        "Argentina",
+        73,
+        74,
+        3,
+        29
+      ],
+      [
+        "Rayan Al-Otaibi",
+        "LB",
+        26,
+        "Saudi Arabia",
+        69,
+        69,
+        0.34,
+        3
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_dam",
+    "clubName": "Damac FC",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Florin Niță",
+        "GK",
+        39,
+        "Romania",
+        69,
+        69,
+        0.5,
+        1
+      ],
+      [
+        "Abdelkader Bedrane",
+        "CB",
+        34,
+        "Algeria",
+        71,
+        71,
+        1.2,
+        15
+      ],
+      [
+        "Farouk Chafaï",
+        "CB",
+        36,
+        "Algeria",
+        69,
+        69,
+        0.7,
+        4
+      ],
+      [
+        "Dhari Al-Anazi",
+        "LB",
+        26,
+        "Saudi Arabia",
+        68,
+        72,
+        0.9,
+        20
+      ],
+      [
+        "Nicolae Stanciu",
+        "AM",
+        33,
+        "Romania",
+        75,
+        75,
+        3.5,
+        10
+      ],
+      [
+        "Tarek Hamed",
+        "DM",
+        38,
+        "Egypt",
+        70,
+        70,
+        0.6,
+        8
+      ],
+      [
+        "Georges-Kévin Nkoudou",
+        "LW",
+        31,
+        "Cameroon",
+        75,
+        75,
+        4.5,
+        7
+      ],
+      [
+        "François Kamano",
+        "RW",
+        30,
+        "Guinea",
+        72,
+        73,
+        2.5,
+        22
+      ],
+      [
+        "Habib Diallo",
+        "ST",
+        31,
+        "Senegal",
+        74,
+        74,
+        5,
+        21
+      ],
+      [
+        "Abdulaziz Al-Bishi",
+        "RW",
+        32,
+        "Saudi Arabia",
+        69,
+        69,
+        1.1,
+        11
+      ],
+      [
+        "Saad Al-Otaibi",
+        "RB",
+        20,
+        "Saudi Arabia",
+        70,
+        78,
+        0.47,
+        2
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_fay",
+    "clubName": "Al-Fayha FC",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Orlando Mosquera",
+        "GK",
+        32,
+        "Panama",
+        70,
+        71,
+        1.2,
+        52
+      ],
+      [
+        "Chris Smalling",
+        "CB",
+        37,
+        "England",
+        73,
+        73,
+        1.2,
+        5
+      ],
+      [
+        "Sami Al-Khaibari",
+        "CB",
+        37,
+        "Saudi Arabia",
+        67,
+        67,
+        0.4,
+        4
+      ],
+      [
+        "Faris Abdi",
+        "LB",
+        27,
+        "Saudi Arabia",
+        68,
+        72,
+        0.9,
+        33
+      ],
+      [
+        "Otabek Shukurov",
+        "DM",
+        30,
+        "Uzbekistan",
+        71,
+        72,
+        1.8,
+        29
+      ],
+      [
+        "Gojko Cimirot",
+        "CM",
+        34,
+        "Bosnia",
+        70,
+        70,
+        1,
+        8
+      ],
+      [
+        "Alejandro Pozuelo",
+        "AM",
+        35,
+        "Spain",
+        72,
+        72,
+        1.2,
+        24
+      ],
+      [
+        "Fashion Sakala",
+        "RW",
+        29,
+        "Zambia",
+        74,
+        75,
+        4,
+        10
+      ],
+      [
+        "Renzo López",
+        "ST",
+        32,
+        "Uruguay",
+        71,
+        71,
+        1.5,
+        9
+      ],
+      [
+        "Nawaf Al-Harthi",
+        "AM",
+        28,
+        "Saudi Arabia",
+        67,
+        69,
+        0.8,
+        7
+      ],
+      [
+        "Fahad Al-Otaibi",
+        "RB",
+        23,
+        "Saudi Arabia",
+        70,
+        74,
+        0.47,
+        2
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_kha",
+    "clubName": "Al-Khaleej FC",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Ibrahim Šehić",
+        "GK",
+        38,
+        "Bosnia",
+        69,
+        69,
+        0.5,
+        23
+      ],
+      [
+        "Marcel Tisserand",
+        "CB",
+        33,
+        "DR Congo",
+        71,
+        71,
+        1.4,
+        32
+      ],
+      [
+        "Mohammed Al-Khabrani",
+        "CB",
+        33,
+        "Saudi Arabia",
+        68,
+        68,
+        0.8,
+        3
+      ],
+      [
+        "Pedro Rebocho",
+        "LB",
+        31,
+        "Portugal",
+        71,
+        71,
+        1.6,
+        5
+      ],
+      [
+        "Saeed Al-Hamsal",
+        "RB",
+        30,
+        "Saudi Arabia",
+        67,
+        68,
+        0.7,
+        39
+      ],
+      [
+        "Dimitrios Kourbelis",
+        "DM",
+        33,
+        "Greece",
+        71,
+        71,
+        1.5,
+        21
+      ],
+      [
+        "Kostas Fortounis",
+        "AM",
+        34,
+        "Greece",
+        74,
+        74,
+        2.2,
+        10
+      ],
+      [
+        "Fábio Martins",
+        "LW",
+        33,
+        "Portugal",
+        72,
+        72,
+        1.8,
+        7
+      ],
+      [
+        "Khaled Narey",
+        "RW",
+        32,
+        "Togo",
+        72,
+        72,
+        2,
+        11
+      ],
+      [
+        "Abdullah Al-Salem",
+        "ST",
+        34,
+        "Saudi Arabia",
+        69,
+        69,
+        0.8,
+        9
+      ],
+      [
+        "Yazeed Al-Otaibi",
+        "CM",
+        26,
+        "Saudi Arabia",
+        71,
+        72,
+        0.39,
+        8
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_rae",
+    "clubName": "Al-Raed SFC",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "André Moreira",
+        "GK",
+        31,
+        "Portugal",
+        70,
+        71,
+        1.4,
+        1
+      ],
+      [
+        "Oumar Gonzalez",
+        "CB",
+        28,
+        "Cameroon",
+        70,
+        72,
+        1.4,
+        21
+      ],
+      [
+        "Ayoub Qasmi",
+        "LB",
+        33,
+        "Morocco",
+        68,
+        68,
+        0.7,
+        3
+      ],
+      [
+        "Mohammed Al-Dawsari",
+        "RB",
+        27,
+        "Saudi Arabia",
+        67,
+        70,
+        0.7,
+        2
+      ],
+      [
+        "Mathias Normann",
+        "DM",
+        30,
+        "Norway",
+        73,
+        73,
+        2.8,
+        14
+      ],
+      [
+        "Amir Sayoud",
+        "AM",
+        36,
+        "Algeria",
+        71,
+        71,
+        0.9,
+        10
+      ],
+      [
+        "Mohamed Fouzair",
+        "AM",
+        35,
+        "Morocco",
+        70,
+        70,
+        0.8,
+        17
+      ],
+      [
+        "Karim El Berkaoui",
+        "ST",
+        31,
+        "Morocco",
+        72,
+        72,
+        2,
+        11
+      ],
+      [
+        "Yousri Bouzok",
+        "RW",
+        30,
+        "Algeria",
+        71,
+        72,
+        1.8,
+        7
+      ],
+      [
+        "Saleh Al-Amri",
+        "LW",
+        33,
+        "Saudi Arabia",
+        69,
+        69,
+        0.9,
+        9
+      ],
+      [
+        "Majed Al-Otaibi",
+        "CM",
+        20,
+        "Saudi Arabia",
+        68,
+        74,
+        0.4,
+        8
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_riy",
+    "clubName": "Al-Riyadh SC",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Milan Borjan",
+        "GK",
+        39,
+        "Canada",
+        69,
+        69,
+        0.4,
+        82
+      ],
+      [
+        "Lucas Kal",
+        "CB",
+        30,
+        "Brazil",
+        70,
+        71,
+        1.5,
+        14
+      ],
+      [
+        "Yoann Barbet",
+        "CB",
+        33,
+        "France",
+        71,
+        71,
+        1.5,
+        5
+      ],
+      [
+        "Abdulelah Al-Khaibari",
+        "LB",
+        29,
+        "Saudi Arabia",
+        67,
+        69,
+        0.7,
+        29
+      ],
+      [
+        "Ibrahim Bayesh",
+        "CM",
+        26,
+        "Iraq",
+        71,
+        76,
+        2.2,
+        8
+      ],
+      [
+        "Bernard Mensah",
+        "CM",
+        32,
+        "Ghana",
+        73,
+        73,
+        2.5,
+        10
+      ],
+      [
+        "Tozé",
+        "AM",
+        33,
+        "Portugal",
+        71,
+        71,
+        1.3,
+        15
+      ],
+      [
+        "Faïz Selemani",
+        "RW",
+        33,
+        "Comoros",
+        72,
+        72,
+        1.8,
+        11
+      ],
+      [
+        "Mohamed Konaté",
+        "ST",
+        29,
+        "Burkina Faso",
+        73,
+        74,
+        3,
+        13
+      ],
+      [
+        "Enzo Roco",
+        "CB",
+        34,
+        "Chile",
+        70,
+        70,
+        0.9,
+        4
+      ],
+      [
+        "Khalid Al-Otaibi",
+        "RB",
+        23,
+        "Saudi Arabia",
+        70,
+        77,
+        0.47,
+        2
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_weh",
+    "clubName": "Al-Wehda FC",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Ignacio de Arruabarrena",
+        "GK",
+        29,
+        "Uruguay",
+        69,
+        72,
+        1.2,
+        1
+      ],
+      [
+        "Jawad El Yamiq",
+        "CB",
+        34,
+        "Morocco",
+        71,
+        71,
+        1.3,
+        5
+      ],
+      [
+        "Abdullah Al-Hafith",
+        "CB",
+        34,
+        "Saudi Arabia",
+        67,
+        67,
+        0.5,
+        4
+      ],
+      [
+        "Saeed Al-Muwallad",
+        "RB",
+        35,
+        "Saudi Arabia",
+        66,
+        66,
+        0.4,
+        2
+      ],
+      [
+        "Mohamed Al-Makaha",
+        "DM",
+        28,
+        "Saudi Arabia",
+        67,
+        69,
+        0.7,
+        6
+      ],
+      [
+        "Juninho Bacuna",
+        "CM",
+        29,
+        "Curaçao",
+        72,
+        73,
+        2.5,
+        8
+      ],
+      [
+        "Craig Goodwin",
+        "LW",
+        35,
+        "Australia",
+        73,
+        73,
+        1.5,
+        7
+      ],
+      [
+        "Youssef Amyn",
+        "RW",
+        23,
+        "Iraq",
+        69,
+        78,
+        1.8,
+        11
+      ],
+      [
+        "Odion Ighalo",
+        "ST",
+        37,
+        "Nigeria",
+        72,
+        72,
+        0.9,
+        9
+      ],
+      [
+        "Alexandru Crețu",
+        "DM",
+        34,
+        "Romania",
+        70,
+        70,
+        0.9,
+        14
+      ],
+      [
+        "Waleed Al-Otaibi",
+        "LB",
+        26,
+        "Saudi Arabia",
+        70,
+        70,
+        0.37,
+        3
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_akh",
+    "clubName": "Al-Okhdood Club",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Paulo Vítor",
+        "GK",
+        38,
+        "Brazil",
+        68,
+        68,
+        0.4,
+        1
+      ],
+      [
+        "Damion Lowe",
+        "CB",
+        33,
+        "Jamaica",
+        69,
+        69,
+        0.9,
+        3
+      ],
+      [
+        "Saeed Al-Rubaie",
+        "CB",
+        32,
+        "Saudi Arabia",
+        67,
+        67,
+        0.6,
+        4
+      ],
+      [
+        "Hussain Al-Zabdani",
+        "LB",
+        31,
+        "Saudi Arabia",
+        66,
+        66,
+        0.5,
+        20
+      ],
+      [
+        "Sebastián Pedroza",
+        "DM",
+        27,
+        "Colombia",
+        69,
+        73,
+        1.3,
+        6
+      ],
+      [
+        "Eid Al-Muwallad",
+        "CM",
+        25,
+        "Saudi Arabia",
+        67,
+        73,
+        0.9,
+        15
+      ],
+      [
+        "Knowledge Musona",
+        "AM",
+        36,
+        "Zimbabwe",
+        69,
+        69,
+        0.6,
+        11
+      ],
+      [
+        "Christian Bassogog",
+        "RW",
+        31,
+        "Cameroon",
+        71,
+        71,
+        1.6,
+        10
+      ],
+      [
+        "Saviour Godwin",
+        "LW",
+        30,
+        "Nigeria",
+        70,
+        71,
+        1.4,
+        7
+      ],
+      [
+        "Ibrahima Koné",
+        "ST",
+        27,
+        "Mali",
+        72,
+        76,
+        2.8,
+        9
+      ],
+      [
+        "Ziyad Al-Otaibi",
+        "RB",
+        20,
+        "Saudi Arabia",
+        70,
+        74,
+        0.47,
+        2
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_oro",
+    "clubName": "Al-Orobah FC",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Gaëtan Coucke",
+        "GK",
+        28,
+        "Belgium",
+        70,
+        73,
+        1.4,
+        1
+      ],
+      [
+        "Kurt Zouma",
+        "CB",
+        32,
+        "France",
+        76,
+        76,
+        7,
+        5
+      ],
+      [
+        "Ismaël Kandouss",
+        "CB",
+        29,
+        "Morocco",
+        70,
+        72,
+        1.6,
+        4
+      ],
+      [
+        "Hamed Al-Maghati",
+        "LB",
+        28,
+        "Saudi Arabia",
+        66,
+        68,
+        0.5,
+        12
+      ],
+      [
+        "Jean Michaël Seri",
+        "DM",
+        35,
+        "Ivory Coast",
+        72,
+        72,
+        1.2,
+        6
+      ],
+      [
+        "Jóhann Berg Guðmundsson",
+        "RW",
+        36,
+        "Iceland",
+        71,
+        71,
+        0.8,
+        7
+      ],
+      [
+        "Cristian Tello",
+        "LW",
+        35,
+        "Spain",
+        72,
+        72,
+        1.1,
+        11
+      ],
+      [
+        "Karlo Muhar",
+        "CM",
+        30,
+        "Croatia",
+        70,
+        71,
+        1.5,
+        8
+      ],
+      [
+        "Brad Young",
+        "ST",
+        23,
+        "England",
+        67,
+        76,
+        0.9,
+        19
+      ],
+      [
+        "Omar Al Somah",
+        "ST",
+        37,
+        "Syria",
+        72,
+        72,
+        0.8,
+        9
+      ],
+      [
+        "Hamad Al-Otaibi",
+        "RB",
+        23,
+        "Saudi Arabia",
+        69,
+        74,
+        0.43,
+        2
+      ]
+    ]
+  },
+  {
+    "clubId": "ksa_kho",
+    "clubName": "Al-Kholood Club",
+    "leagueId": "KSA_1",
+    "nationId": "KSA",
+    "players": [
+      [
+        "Marcelo Grohe",
+        "GK",
+        39,
+        "Brazil",
+        71,
+        71,
+        0.5,
+        34
+      ],
+      [
+        "Norbert Gyömbér",
+        "CB",
+        34,
+        "Slovakia",
+        69,
+        69,
+        0.8,
+        23
+      ],
+      [
+        "William Troost-Ekong",
+        "CB",
+        33,
+        "Nigeria",
+        72,
+        72,
+        1.8,
+        5
+      ],
+      [
+        "Hamdan Al-Shamrani",
+        "LB",
+        30,
+        "Saudi Arabia",
+        67,
+        68,
+        0.6,
+        12
+      ],
+      [
+        "Aliou Dieng",
+        "DM",
+        29,
+        "Mali",
+        73,
+        75,
+        3.2,
+        15
+      ],
+      [
+        "Kévin N’Doram",
+        "DM",
+        30,
+        "France",
+        71,
+        72,
+        1.8,
+        6
+      ],
+      [
+        "Álex Collado",
+        "AM",
+        27,
+        "Spain",
+        72,
+        76,
+        2.8,
+        10
+      ],
+      [
+        "Myziane Maolida",
+        "LW",
+        27,
+        "Comoros",
+        72,
+        75,
+        2.5,
+        11
+      ],
+      [
+        "Jackson Muleka",
+        "ST",
+        27,
+        "DR Congo",
+        73,
+        76,
+        3.5,
+        9
+      ],
+      [
+        "Hammam Al-Hammami",
+        "RW",
+        22,
+        "Saudi Arabia",
+        67,
+        76,
+        0.9,
+        7
+      ],
+      [
+        "Adel Al-Otaibi",
+        "RB",
+        26,
+        "Saudi Arabia",
+        70,
+        71,
+        0.37,
+        2
+      ]
+    ]
+  }
+]

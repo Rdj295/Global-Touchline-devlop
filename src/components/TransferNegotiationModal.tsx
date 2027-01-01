@@ -920,6 +920,42 @@ export const TransferNegotiationModal: React.FC<TransferNegotiationModalProps> =
                         <strong className="font-mono">{formatIDR(player.releaseClause, lang)}</strong>
                       </div>
                     )}
+                    {clubPatience < 45 && (
+                      <div className="rounded border border-rose-500/40 bg-rose-500/10 px-2 py-1.5 text-[10.5px] font-semibold text-rose-200">
+                        {isId
+                          ? 'Risiko batal tinggi! Naikkan porsi tunai atau samakan valuasi klub.'
+                          : 'High walk-away risk! Raise upfront cash or match club valuation.'}
+                      </div>
+                    )}
+                    <div className="flex flex-wrap gap-1.5 pt-1">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const targetUpfront = Math.max(
+                            0,
+                            Math.round((baseTarget - installmentTotal - perfAddOn) / 25_000_000) * 25_000_000,
+                          );
+                          const mid = Math.round(((upfrontFee + targetUpfront) / 2) / 25_000_000) * 25_000_000;
+                          if (!clubLocked.upfront) setUpfrontFee(Math.max(25_000_000, mid));
+                        }}
+                        className="min-h-[38px] flex-1 rounded-lg border border-sky-500/40 bg-sky-500/10 px-2.5 text-[11px] font-bold text-sky-200 hover:bg-sky-500/20"
+                      >
+                        {isId ? 'Tarik Tengah' : 'Close Gap'}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const matchUpfront = Math.max(
+                            25_000_000,
+                            Math.round((baseTarget - installmentTotal * 0.85) / 25_000_000) * 25_000_000,
+                          );
+                          if (!clubLocked.upfront) setUpfrontFee(matchUpfront);
+                        }}
+                        className="min-h-[38px] flex-1 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-2.5 text-[11px] font-bold text-emerald-200 hover:bg-emerald-500/20"
+                      >
+                        {isId ? 'Samakan Valuasi' : 'Match Asking'}
+                      </button>
+                    </div>
                   </div>
 
                   {clubLog.length > 0 && (
@@ -1256,6 +1292,36 @@ export const TransferNegotiationModal: React.FC<TransferNegotiationModalProps> =
                   <div className="flex justify-between border-t border-slate-800 pt-2">
                     <span className="text-slate-400">{isId ? 'Status:' : 'Gap:'}</span>
                     <span className={`font-bold ${wageStatus.cls}`}>{wageStatus.label}</span>
+                  </div>
+                  {agentPatience < 45 && (
+                    <div className="rounded border border-rose-500/40 bg-rose-500/10 px-2 py-1.5 text-[10.5px] font-semibold text-rose-200">
+                      {isId
+                        ? 'Agen hampir menolak negosiasi! Dekati ekspektasi gaji atau naikkan fee agen.'
+                        : 'Agent close to walking away! Move closer to wage expectation or agent fee.'}
+                    </div>
+                  )}
+                  <div className="flex flex-wrap gap-1.5 pt-1">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setOfferWage(Math.round(expectedWage));
+                        setAgentFee(Math.max(agentFee, Math.round(expectedWage * 2.5)));
+                      }}
+                      className="min-h-[38px] flex-1 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-2.5 text-[11px] font-bold text-emerald-200 hover:bg-emerald-500/20"
+                    >
+                      {isId ? 'Samakan Gaji' : 'Match Wage'}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const splitWage = Math.round((offerWage + expectedWage) / 2);
+                        setOfferWage(splitWage);
+                        setSigningBonus(Math.max(signingBonus, Math.round(expectedWage * 5)));
+                      }}
+                      className="min-h-[38px] flex-1 rounded-lg border border-sky-500/40 bg-sky-500/10 px-2.5 text-[11px] font-bold text-sky-200 hover:bg-sky-500/20"
+                    >
+                      {isId ? 'Tawar Tengah + Bonus' : 'Split + Bonus'}
+                    </button>
                   </div>
                   {agentLog.slice(0, 3).map((msg, i) => (
                     <p key={i} className="rounded bg-[#0E172A] px-2 py-1.5 text-[11px] text-slate-300">

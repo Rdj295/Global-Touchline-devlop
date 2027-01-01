@@ -1,0 +1,395 @@
+{
+  "tha_bur:Theerathon Bunmathan": {
+    "h": 172,
+    "w": 67,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Inverted Wing-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Buriram United",
+        "Thai League 1",
+        26,
+        1,
+        9,
+        7.38
+      ],
+      [
+        -2,
+        "2024/25",
+        "Buriram United",
+        "Thai League 1",
+        25,
+        2,
+        8,
+        7.32
+      ],
+      [
+        -1,
+        "2025/26",
+        "Buriram United",
+        "Thai League 1",
+        24,
+        1,
+        7,
+        7.24
+      ]
+    ]
+  },
+  "tha_bur:Suphanat Mueanta": {
+    "h": 173,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "OH Leuven",
+        "Pro League",
+        14,
+        1,
+        0,
+        6.62
+      ],
+      [
+        -2,
+        "2024/25",
+        "Buriram United",
+        "Thai League 1",
+        24,
+        9,
+        6,
+        7.22
+      ],
+      [
+        -1,
+        "2025/26",
+        "Buriram United",
+        "Thai League 1",
+        26,
+        12,
+        8,
+        7.34
+      ]
+    ]
+  },
+  "tha_bur:Neil Etheridge": {
+    "h": 188,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Birmingham City",
+        "Championship",
+        19,
+        0,
+        0,
+        6.64
+      ],
+      [
+        -2,
+        "2024/25",
+        "Buriram United",
+        "Thai League 1",
+        26,
+        0,
+        0,
+        7.14
+      ],
+      [
+        -1,
+        "2025/26",
+        "Buriram United",
+        "Thai League 1",
+        28,
+        0,
+        0,
+        7.18
+      ]
+    ]
+  },
+  "tha_bur:Guilherme Bissoli": {
+    "h": 178,
+    "w": 74,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Buriram United",
+        "Thai League 1",
+        15,
+        16,
+        3,
+        7.56
+      ],
+      [
+        -2,
+        "2024/25",
+        "Buriram United",
+        "Thai League 1",
+        26,
+        20,
+        4,
+        7.48
+      ],
+      [
+        -1,
+        "2025/26",
+        "Buriram United",
+        "Thai League 1",
+        27,
+        19,
+        5,
+        7.44
+      ]
+    ]
+  },
+  "tha_bur:Supachai Chaided": {
+    "h": 183,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Complete Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "tha_bur:Curtis Good": {
+    "h": 187,
+    "w": 80,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "tha_bur:Dion Cools": {
+    "h": 185,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Buriram United",
+        "Thai League 1",
+        27,
+        2,
+        4,
+        7.18
+      ],
+      [
+        -2,
+        "2024/25",
+        "Buriram United",
+        "Thai League 1",
+        28,
+        3,
+        5,
+        7.24
+      ],
+      [
+        -1,
+        "2025/26",
+        "Buriram United",
+        "Thai League 1",
+        26,
+        2,
+        4,
+        7.2
+      ]
+    ]
+  },
+  "tha_bku:Muhsen Al-Ghassani": {
+    "h": 183,
+    "w": 75,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "tha_bku:Everton Gonçalves": {
+    "h": 192,
+    "w": 85,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "tha_bku:Peerapat Notchaiya": {
+    "h": 174,
+    "w": 69,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "tha_bgp:Teerasil Dangda": {
+    "h": 181,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "BG Pathum United",
+        "Thai League 1",
+        18,
+        6,
+        4,
+        6.96
+      ],
+      [
+        -2,
+        "2024/25",
+        "BG Pathum United",
+        "Thai League 1",
+        20,
+        7,
+        3,
+        6.92
+      ],
+      [
+        -1,
+        "2025/26",
+        "BG Pathum United",
+        "Thai League 1",
+        18,
+        5,
+        3,
+        6.84
+      ]
+    ]
+  },
+  "tha_bgp:Sarach Yooyen": {
+    "h": 168,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista"
+    ]
+  },
+  "tha_bgp:Gakuto Notsuda": {
+    "h": 176,
+    "w": 71,
+    "f": "L",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "tha_prt:Peeradol Chamrasamee": {
+    "h": 173,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "tha_prt:Lonsana Doumbouya": {
+    "h": 191,
+    "w": 88,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "tha_prt:Kevin Deeromram": {
+    "h": 178,
+    "w": 72,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "tha_mtu:Tristan Do": {
+    "h": 170,
+    "w": 67,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "tha_mtu:Poramet Arjvirai": {
+    "h": 180,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "tha_rat:Jonathan Khemdee": {
+    "h": 190,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  }
+}

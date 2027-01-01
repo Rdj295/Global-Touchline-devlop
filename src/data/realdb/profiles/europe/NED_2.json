@@ -1,0 +1,267 @@
+{
+  "ned_her:Brian De Keersmaecker": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ned_her:Luka Kulenović": {
+    "h": 190,
+    "w": 82,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ned_nac:Sydney van Hooijdonk": {
+    "h": 190,
+    "w": 83,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "ned_rkc:Mohamed Ihattaren": {
+    "h": 183,
+    "w": 78,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "ned_alm:Nordin Bakker": {
+    "h": 195,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "ned_her:Jizz Hornkamp": {
+    "h": 181,
+    "w": 76,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "ned_nac:Dominik Janošek": {
+    "h": 178,
+    "w": 73,
+    "f": "L",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ned_nac:Jan Van den Bergh": {
+    "h": 187,
+    "w": 80,
+    "f": "L",
+    "r": "Central Defender"
+  },
+  "ned_rkc:Yassin Oukili": {
+    "h": 184,
+    "w": 75,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "ned_alm:Anas Tahiri": {
+    "h": 178,
+    "w": 71,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "ned_vol:Xavier Mbuyamba": {
+    "h": 195,
+    "w": 86,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ned_vol:Bilal Ould-Chikh": {
+    "h": 176,
+    "w": 69,
+    "f": "L",
+    "r": "Wide Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "ned_vol:Henk Veerman": {
+    "h": 201,
+    "w": 94,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "ned_vit:Miliano Jonathans": {
+    "h": 178,
+    "w": 70,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "SBV Vitesse",
+        "Eredivisie",
+        6,
+        0,
+        0,
+        6.65
+      ],
+      [
+        -1,
+        "2024/25",
+        "SBV Vitesse",
+        "Eerste Divisie",
+        18,
+        11,
+        4,
+        7.46
+      ],
+      [
+        0,
+        "2025/26",
+        "SBV Vitesse",
+        "Eerste Divisie",
+        28,
+        10,
+        8,
+        7.36
+      ]
+    ]
+  },
+  "ned_dor:Jaden Slory": {
+    "h": 174,
+    "w": 66,
+    "f": "R",
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ned_jaj:Rayane Bounida": {
+    "h": 171,
+    "w": 64,
+    "f": "E",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Ajax U19",
+        "Eredivisie O19",
+        22,
+        9,
+        8,
+        7.42
+      ],
+      [
+        -1,
+        "2024/25",
+        "Jong Ajax",
+        "Eerste Divisie",
+        18,
+        6,
+        4,
+        7.22
+      ],
+      [
+        0,
+        "2025/26",
+        "Jong Ajax",
+        "Eerste Divisie",
+        26,
+        8,
+        9,
+        7.34
+      ]
+    ]
+  },
+  "ned_jaj:Jan Faberski": {
+    "h": 178,
+    "w": 70,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ned_jaj:Charlie Setford": {
+    "h": 188,
+    "w": 80,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ned_jps:Joel Ndala": {
+    "h": 180,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "ned_jps:Tai Abed": {
+    "h": 174,
+    "w": 67,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "ned_jaz:Jayden Addai": {
+    "h": 177,
+    "w": 70,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  }
+}

@@ -3181,6 +3181,12 @@ const BACK_THREE_FORMATIONS = new Set<FormationId>([
   '3-4-2-1',
   '5-3-2',
   '3-2-4-1',
+  '3-4-3',
+  '3-1-4-2',
+  '3-4-1-2',
+  '3-3-3-1',
+  '5-2-3',
+  '5-4-1',
 ]);
 
 export function analyzeTacticalSynergiesAndRisks(

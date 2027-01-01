@@ -1,0 +1,369 @@
+{
+  "vie_nam:Rafaelson": {
+    "h": 185,
+    "w": 80,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Thép Xanh Nam Định",
+        "V.League 1",
+        24,
+        31,
+        6,
+        8.04
+      ],
+      [
+        -2,
+        "2024/25",
+        "Thép Xanh Nam Định",
+        "V.League 1",
+        23,
+        21,
+        5,
+        7.68
+      ],
+      [
+        -1,
+        "2025/26",
+        "Thép Xanh Nam Định",
+        "V.League 1",
+        25,
+        22,
+        6,
+        7.72
+      ]
+    ]
+  },
+  "vie_nam:Hêndrio": {
+    "h": 181,
+    "w": 74,
+    "f": "L",
+    "sec": [
+      "AM",
+      "LW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Thép Xanh Nam Định",
+        "V.League 1",
+        24,
+        10,
+        12,
+        7.56
+      ],
+      [
+        -2,
+        "2024/25",
+        "Thép Xanh Nam Định",
+        "V.League 1",
+        22,
+        8,
+        9,
+        7.36
+      ],
+      [
+        -1,
+        "2025/26",
+        "Thép Xanh Nam Định",
+        "V.League 1",
+        24,
+        9,
+        10,
+        7.4
+      ]
+    ]
+  },
+  "vie_nam:Nguyễn Văn Toàn": {
+    "h": 169,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "RW",
+      "ST"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "vie_nam:Trần Nguyên Mạnh": {
+    "h": 178,
+    "w": 73,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "vie_cah:Nguyễn Quang Hải": {
+    "h": 168,
+    "w": 63,
+    "f": "L",
+    "sec": [
+      "RW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Công An Hà Nội",
+        "V.League 1",
+        22,
+        8,
+        3,
+        7.22
+      ],
+      [
+        -2,
+        "2024/25",
+        "Công An Hà Nội",
+        "V.League 1",
+        24,
+        7,
+        8,
+        7.28
+      ],
+      [
+        -1,
+        "2025/26",
+        "Công An Hà Nội",
+        "V.League 1",
+        25,
+        8,
+        9,
+        7.32
+      ]
+    ]
+  },
+  "vie_cah:Filip Nguyễn": {
+    "h": 192,
+    "w": 85,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Công An Hà Nội",
+        "V.League 1",
+        24,
+        0,
+        0,
+        7.18
+      ],
+      [
+        -2,
+        "2024/25",
+        "Công An Hà Nội",
+        "V.League 1",
+        25,
+        0,
+        0,
+        7.24
+      ],
+      [
+        -1,
+        "2025/26",
+        "Công An Hà Nội",
+        "V.League 1",
+        24,
+        0,
+        0,
+        7.22
+      ]
+    ]
+  },
+  "vie_cah:Jason Pendant": {
+    "h": 177,
+    "w": 71,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "vie_cah:Vũ Văn Thanh": {
+    "h": 173,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "RW",
+      "LB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "vie_cah:Bùi Hoàng Việt Anh": {
+    "h": 186,
+    "w": 80,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "vie_hnf:Nguyễn Văn Quyết": {
+    "h": 172,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "AM",
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Hà Nội FC",
+        "V.League 1",
+        23,
+        11,
+        7,
+        7.34
+      ],
+      [
+        -2,
+        "2024/25",
+        "Hà Nội FC",
+        "V.League 1",
+        22,
+        8,
+        6,
+        7.16
+      ],
+      [
+        -1,
+        "2025/26",
+        "Hà Nội FC",
+        "V.League 1",
+        20,
+        7,
+        5,
+        7.08
+      ]
+    ]
+  },
+  "vie_hnf:Phạm Tuấn Hải": {
+    "h": 172,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "ST",
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "vie_hnf:Đỗ Hùng Dũng": {
+    "h": 170,
+    "w": 64,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "vie_vtl:Bùi Tiến Dũng": {
+    "h": 176,
+    "w": 72,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "No-Nonsense Centre-Back"
+    ]
+  },
+  "vie_vtl:Khuất Văn Khang": {
+    "h": 171,
+    "w": 64,
+    "f": "L",
+    "sec": [
+      "LB",
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "vie_bdg:Nguyễn Tiến Linh": {
+    "h": 183,
+    "w": 75,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Target Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Becamex Bình Dương",
+        "V.League 1",
+        26,
+        8,
+        2,
+        7.04
+      ],
+      [
+        -2,
+        "2024/25",
+        "Becamex Bình Dương",
+        "V.League 1",
+        25,
+        13,
+        3,
+        7.26
+      ],
+      [
+        -1,
+        "2025/26",
+        "Becamex Bình Dương",
+        "V.League 1",
+        24,
+        12,
+        4,
+        7.22
+      ]
+    ]
+  },
+  "vie_bdg:Quế Ngọc Hải": {
+    "h": 180,
+    "w": 76,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  }
+}

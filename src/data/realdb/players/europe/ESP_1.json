@@ -1,0 +1,3592 @@
+[
+  {
+    "clubId": "esp_rma",
+    "clubName": "Real Madrid",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Thibaut Courtois",
+        "GK",
+        34,
+        "Belgium",
+        89,
+        89,
+        25,
+        1
+      ],
+      [
+        "Andriy Lunin",
+        "GK",
+        27,
+        "Ukraine",
+        81,
+        84,
+        24,
+        13
+      ],
+      [
+        "Éder Militão",
+        "CB",
+        28,
+        "Brazil",
+        86,
+        87,
+        65,
+        3
+      ],
+      [
+        "Antonio Rüdiger",
+        "CB",
+        33,
+        "Germany",
+        85,
+        85,
+        22,
+        22
+      ],
+      [
+        "Raúl Asencio",
+        "CB",
+        23,
+        "Spain",
+        79,
+        86,
+        36,
+        35
+      ],
+      [
+        "Trent Alexander-Arnold",
+        "RB",
+        28,
+        "England",
+        88,
+        89,
+        82,
+        12
+      ],
+      [
+        "Denzel Dumfries",
+        "RB",
+        30,
+        "Netherlands",
+        84,
+        84,
+        28,
+        2
+      ],
+      [
+        "Ferland Mendy",
+        "LB",
+        31,
+        "France",
+        82,
+        82,
+        22,
+        23
+      ],
+      [
+        "Fran García",
+        "LB",
+        27,
+        "Spain",
+        79,
+        81,
+        20,
+        20
+      ],
+      [
+        "Aurélien Tchouaméni",
+        "DM",
+        26,
+        "France",
+        86,
+        89,
+        85,
+        14
+      ],
+      [
+        "Federico Valverde",
+        "CM",
+        28,
+        "Uruguay",
+        89,
+        90,
+        125,
+        8
+      ],
+      [
+        "Eduardo Camavinga",
+        "CM",
+        24,
+        "France",
+        85,
+        90,
+        88,
+        6
+      ],
+      [
+        "Dani Ceballos",
+        "CM",
+        30,
+        "Spain",
+        79,
+        79,
+        14,
+        19
+      ],
+      [
+        "Jude Bellingham",
+        "AM",
+        23,
+        "England",
+        91,
+        95,
+        175,
+        5
+      ],
+      [
+        "Arda Güler",
+        "AM",
+        21,
+        "Turkey",
+        81,
+        91,
+        62,
+        15
+      ],
+      [
+        "Vinícius Júnior",
+        "LW",
+        26,
+        "Brazil",
+        91,
+        94,
+        170,
+        7
+      ],
+      [
+        "Rodrygo",
+        "RW",
+        25,
+        "Brazil",
+        86,
+        89,
+        95,
+        11
+      ],
+      [
+        "Yan Diomande",
+        "RW",
+        20,
+        "Ivory Coast",
+        81,
+        91,
+        85,
+        17
+      ],
+      [
+        "Kylian Mbappé",
+        "ST",
+        28,
+        "France",
+        92,
+        93,
+        180,
+        9
+      ],
+      [
+        "Endrick",
+        "ST",
+        20,
+        "Brazil",
+        78,
+        90,
+        48,
+        16
+      ],
+      [
+        "Dean Huijsen",
+        "CB",
+        21,
+        "Spain",
+        80,
+        88,
+        55,
+        24
+      ],
+      [
+        "Ibrahima Konaté",
+        "CB",
+        27,
+        "France",
+        85,
+        87,
+        60,
+        4
+      ],
+      [
+        "Álvaro Carreras",
+        "LB",
+        23,
+        "Spain",
+        78,
+        86,
+        28,
+        18
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_bar",
+    "clubName": "FC Barcelona",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Iñaki Peña",
+        "GK",
+        27,
+        "Spain",
+        77,
+        79,
+        10,
+        13
+      ],
+      [
+        "Pau Cubarsí",
+        "CB",
+        19,
+        "Spain",
+        83,
+        92,
+        75,
+        2
+      ],
+      [
+        "Ronald Araújo",
+        "CB",
+        27,
+        "Uruguay",
+        85,
+        87,
+        60,
+        4
+      ],
+      [
+        "Iñigo Martínez",
+        "CB",
+        35,
+        "Spain",
+        81,
+        81,
+        6,
+        5
+      ],
+      [
+        "Andreas Christensen",
+        "CB",
+        30,
+        "Denmark",
+        82,
+        82,
+        24,
+        15
+      ],
+      [
+        "Jules Koundé",
+        "RB",
+        28,
+        "France",
+        86,
+        87,
+        68,
+        23
+      ],
+      [
+        "Alejandro Balde",
+        "LB",
+        23,
+        "Spain",
+        83,
+        89,
+        60,
+        3
+      ],
+      [
+        "Gerard Martín",
+        "LB",
+        24,
+        "Spain",
+        74,
+        80,
+        8,
+        35
+      ],
+      [
+        "Marc Casadó",
+        "DM",
+        23,
+        "Spain",
+        80,
+        86,
+        36,
+        17
+      ],
+      [
+        "Pedri",
+        "CM",
+        24,
+        "Spain",
+        89,
+        93,
+        130,
+        8
+      ],
+      [
+        "Gavi",
+        "CM",
+        22,
+        "Spain",
+        84,
+        91,
+        80,
+        6
+      ],
+      [
+        "Frenkie de Jong",
+        "CM",
+        29,
+        "Netherlands",
+        85,
+        86,
+        55,
+        21
+      ],
+      [
+        "Dani Olmo",
+        "AM",
+        28,
+        "Spain",
+        85,
+        86,
+        65,
+        20
+      ],
+      [
+        "Fermín López",
+        "AM",
+        23,
+        "Spain",
+        81,
+        87,
+        50,
+        16
+      ],
+      [
+        "Raphinha",
+        "LW",
+        30,
+        "Brazil",
+        87,
+        87,
+        75,
+        11
+      ],
+      [
+        "Anthony Gordon",
+        "LW",
+        25,
+        "England",
+        84,
+        88,
+        75,
+        7
+      ],
+      [
+        "Lamine Yamal",
+        "RW",
+        19,
+        "Spain",
+        90,
+        96,
+        190,
+        19
+      ],
+      [
+        "Ferran Torres",
+        "RW",
+        26,
+        "Spain",
+        81,
+        83,
+        34,
+        14
+      ],
+      [
+        "Gabriel Jesus",
+        "ST",
+        29,
+        "Brazil",
+        82,
+        83,
+        42,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_atm",
+    "clubName": "Atlético Madrid",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Jan Oblak",
+        "GK",
+        33,
+        "Slovenia",
+        87,
+        87,
+        24,
+        13
+      ],
+      [
+        "Juan Musso",
+        "GK",
+        32,
+        "Argentina",
+        78,
+        78,
+        7,
+        1
+      ],
+      [
+        "Cristian Romero",
+        "CB",
+        28,
+        "Argentina",
+        86,
+        87,
+        65,
+        3
+      ],
+      [
+        "Robin Le Normand",
+        "CB",
+        30,
+        "Spain",
+        83,
+        83,
+        38,
+        24
+      ],
+      [
+        "José María Giménez",
+        "CB",
+        31,
+        "Uruguay",
+        82,
+        82,
+        22,
+        2
+      ],
+      [
+        "Clément Lenglet",
+        "CB",
+        31,
+        "France",
+        78,
+        78,
+        9,
+        15
+      ],
+      [
+        "Nahuel Molina",
+        "RB",
+        28,
+        "Argentina",
+        80,
+        81,
+        26,
+        16
+      ],
+      [
+        "Marcos Llorente",
+        "RB",
+        31,
+        "Spain",
+        83,
+        83,
+        30,
+        14
+      ],
+      [
+        "Javi Galán",
+        "LB",
+        32,
+        "Spain",
+        78,
+        78,
+        9,
+        21
+      ],
+      [
+        "Koke",
+        "CM",
+        34,
+        "Spain",
+        80,
+        80,
+        10,
+        6
+      ],
+      [
+        "Pablo Barrios",
+        "CM",
+        23,
+        "Spain",
+        82,
+        88,
+        52,
+        8
+      ],
+      [
+        "Conor Gallagher",
+        "CM",
+        26,
+        "England",
+        82,
+        85,
+        48,
+        4
+      ],
+      [
+        "Thomas Lemar",
+        "CM",
+        31,
+        "France",
+        77,
+        77,
+        8,
+        11
+      ],
+      [
+        "Antoine Griezmann",
+        "AM",
+        35,
+        "France",
+        84,
+        84,
+        16,
+        7
+      ],
+      [
+        "Giuliano Simeone",
+        "RW",
+        24,
+        "Argentina",
+        79,
+        85,
+        30,
+        22
+      ],
+      [
+        "Samuel Lino",
+        "LW",
+        27,
+        "Brazil",
+        81,
+        83,
+        34,
+        12
+      ],
+      [
+        "Rodrigo Riquelme",
+        "LW",
+        26,
+        "Spain",
+        79,
+        82,
+        24,
+        17
+      ],
+      [
+        "Alexander Sørloth",
+        "ST",
+        31,
+        "Norway",
+        82,
+        82,
+        26,
+        9
+      ],
+      [
+        "Julián Álvarez",
+        "ST",
+        26,
+        "Argentina",
+        87,
+        90,
+        95,
+        19
+      ],
+      [
+        "Jonathan David",
+        "ST",
+        26,
+        "Canada",
+        83,
+        85,
+        48,
+        5
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_ath",
+    "clubName": "Athletic Club",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Unai Simón",
+        "GK",
+        29,
+        "Spain",
+        84,
+        85,
+        32,
+        1
+      ],
+      [
+        "Julen Agirrezabala",
+        "GK",
+        26,
+        "Spain",
+        78,
+        82,
+        16,
+        13
+      ],
+      [
+        "Dani Vivian",
+        "CB",
+        27,
+        "Spain",
+        83,
+        86,
+        42,
+        3
+      ],
+      [
+        "Aitor Paredes",
+        "CB",
+        26,
+        "Spain",
+        79,
+        83,
+        24,
+        4
+      ],
+      [
+        "Yeray Álvarez",
+        "CB",
+        31,
+        "Spain",
+        79,
+        79,
+        14,
+        5
+      ],
+      [
+        "Óscar de Marcos",
+        "RB",
+        37,
+        "Spain",
+        75,
+        75,
+        1.5,
+        18
+      ],
+      [
+        "Andoni Gorosabel",
+        "RB",
+        30,
+        "Spain",
+        76,
+        76,
+        8,
+        2
+      ],
+      [
+        "Yuri Berchiche",
+        "LB",
+        36,
+        "Spain",
+        76,
+        76,
+        2.5,
+        17
+      ],
+      [
+        "Adama Boiro",
+        "LB",
+        24,
+        "Spain",
+        74,
+        81,
+        10,
+        32
+      ],
+      [
+        "Mikel Jauregizar",
+        "DM",
+        23,
+        "Spain",
+        78,
+        85,
+        25,
+        23
+      ],
+      [
+        "Iñigo Ruiz de Galarreta",
+        "CM",
+        33,
+        "Spain",
+        79,
+        79,
+        10,
+        16
+      ],
+      [
+        "Beñat Prados",
+        "CM",
+        25,
+        "Spain",
+        77,
+        82,
+        18,
+        24
+      ],
+      [
+        "Mikel Vesga",
+        "DM",
+        33,
+        "Spain",
+        76,
+        76,
+        6,
+        6
+      ],
+      [
+        "Oihan Sancet",
+        "AM",
+        26,
+        "Spain",
+        83,
+        87,
+        52,
+        8
+      ],
+      [
+        "Unai Gómez",
+        "AM",
+        23,
+        "Spain",
+        76,
+        83,
+        15,
+        20
+      ],
+      [
+        "Nico Williams",
+        "LW",
+        24,
+        "Spain",
+        85,
+        90,
+        75,
+        10
+      ],
+      [
+        "Álex Berenguer",
+        "LW",
+        31,
+        "Spain",
+        79,
+        79,
+        14,
+        7
+      ],
+      [
+        "Iñaki Williams",
+        "RW",
+        32,
+        "Ghana",
+        81,
+        81,
+        22,
+        9
+      ],
+      [
+        "Gorka Guruzeta",
+        "ST",
+        30,
+        "Spain",
+        78,
+        78,
+        16,
+        12
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_rso",
+    "clubName": "Real Sociedad",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Álex Remiro",
+        "GK",
+        31,
+        "Spain",
+        82,
+        82,
+        22,
+        1
+      ],
+      [
+        "Unai Marrero",
+        "GK",
+        25,
+        "Spain",
+        72,
+        78,
+        3,
+        13
+      ],
+      [
+        "Nayef Aguerd",
+        "CB",
+        30,
+        "Morocco",
+        80,
+        80,
+        26,
+        21
+      ],
+      [
+        "Igor Zubeldia",
+        "CB",
+        29,
+        "Spain",
+        80,
+        81,
+        24,
+        5
+      ],
+      [
+        "Jon Pacheco",
+        "CB",
+        25,
+        "Spain",
+        77,
+        81,
+        16,
+        20
+      ],
+      [
+        "Jon Aramburu",
+        "RB",
+        24,
+        "Venezuela",
+        77,
+        83,
+        18,
+        19
+      ],
+      [
+        "Hamari Traoré",
+        "RB",
+        34,
+        "Mali",
+        76,
+        76,
+        4,
+        18
+      ],
+      [
+        "Aihen Muñoz",
+        "LB",
+        29,
+        "Spain",
+        76,
+        77,
+        10,
+        3
+      ],
+      [
+        "Javi López",
+        "LB",
+        24,
+        "Spain",
+        75,
+        81,
+        12,
+        12
+      ],
+      [
+        "Beñat Turrientes",
+        "CM",
+        24,
+        "Spain",
+        78,
+        84,
+        24,
+        8
+      ],
+      [
+        "Brais Méndez",
+        "CM",
+        29,
+        "Spain",
+        81,
+        82,
+        32,
+        23
+      ],
+      [
+        "Luka Sučić",
+        "CM",
+        24,
+        "Croatia",
+        80,
+        86,
+        30,
+        24
+      ],
+      [
+        "Sergio Gómez",
+        "LW",
+        26,
+        "Spain",
+        79,
+        82,
+        22,
+        17
+      ],
+      [
+        "Jon Ander Olasagasti",
+        "CM",
+        26,
+        "Spain",
+        74,
+        77,
+        8,
+        16
+      ],
+      [
+        "Takefusa Kubo",
+        "RW",
+        25,
+        "Japan",
+        83,
+        87,
+        50,
+        14
+      ],
+      [
+        "Ander Barrenetxea",
+        "LW",
+        25,
+        "Spain",
+        78,
+        83,
+        22,
+        7
+      ],
+      [
+        "Sheraldo Becker",
+        "RW",
+        31,
+        "Suriname",
+        76,
+        76,
+        9,
+        11
+      ],
+      [
+        "Mikel Oyarzabal",
+        "ST",
+        29,
+        "Spain",
+        83,
+        83,
+        38,
+        10
+      ],
+      [
+        "Orri Óskarsson",
+        "ST",
+        22,
+        "Iceland",
+        76,
+        84,
+        20,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_vil",
+    "clubName": "Villarreal CF",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Luiz Júnior",
+        "GK",
+        25,
+        "Brazil",
+        77,
+        82,
+        14,
+        1
+      ],
+      [
+        "Diego Conde",
+        "GK",
+        28,
+        "Spain",
+        76,
+        78,
+        10,
+        13
+      ],
+      [
+        "Logan Costa",
+        "CB",
+        25,
+        "Cape Verde",
+        78,
+        83,
+        22,
+        2
+      ],
+      [
+        "Willy Kambwala",
+        "CB",
+        22,
+        "France",
+        74,
+        83,
+        12,
+        5
+      ],
+      [
+        "Juan Foyth",
+        "RB",
+        28,
+        "Argentina",
+        80,
+        81,
+        24,
+        8
+      ],
+      [
+        "Kiko Femenía",
+        "RB",
+        35,
+        "Spain",
+        74,
+        74,
+        2,
+        17
+      ],
+      [
+        "Sergi Cardona",
+        "LB",
+        27,
+        "Spain",
+        78,
+        81,
+        18,
+        23
+      ],
+      [
+        "Alfonso Pedraza",
+        "LB",
+        30,
+        "Spain",
+        77,
+        77,
+        12,
+        24
+      ],
+      [
+        "Dani Parejo",
+        "CM",
+        37,
+        "Spain",
+        79,
+        79,
+        3,
+        10
+      ],
+      [
+        "Santi Comesaña",
+        "CM",
+        30,
+        "Spain",
+        78,
+        78,
+        14,
+        14
+      ],
+      [
+        "Pape Gueye",
+        "DM",
+        27,
+        "Senegal",
+        79,
+        82,
+        22,
+        18
+      ],
+      [
+        "Álex Baena",
+        "AM",
+        25,
+        "Spain",
+        84,
+        88,
+        56,
+        16
+      ],
+      [
+        "Denis Suárez",
+        "AM",
+        32,
+        "Spain",
+        74,
+        74,
+        4,
+        6
+      ],
+      [
+        "Yéremy Pino",
+        "RW",
+        24,
+        "Spain",
+        80,
+        86,
+        36,
+        21
+      ],
+      [
+        "Ilias Akhomach",
+        "RW",
+        22,
+        "Morocco",
+        76,
+        84,
+        18,
+        11
+      ],
+      [
+        "Tajon Buchanan",
+        "LW",
+        27,
+        "Canada",
+        76,
+        79,
+        14,
+        20
+      ],
+      [
+        "Ayoze Pérez",
+        "ST",
+        33,
+        "Spain",
+        80,
+        80,
+        12,
+        22
+      ],
+      [
+        "Thierno Barry",
+        "ST",
+        24,
+        "France",
+        78,
+        85,
+        26,
+        15
+      ],
+      [
+        "Gerard Moreno",
+        "ST",
+        34,
+        "Spain",
+        80,
+        80,
+        10,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_bet",
+    "clubName": "Real Betis",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Álvaro Valles",
+        "GK",
+        29,
+        "Spain",
+        78,
+        80,
+        14,
+        1
+      ],
+      [
+        "Adrián",
+        "GK",
+        39,
+        "Spain",
+        72,
+        72,
+        0.8,
+        13
+      ],
+      [
+        "Diego Llorente",
+        "CB",
+        33,
+        "Spain",
+        78,
+        78,
+        8,
+        3
+      ],
+      [
+        "Natan",
+        "CB",
+        25,
+        "Brazil",
+        77,
+        83,
+        18,
+        6
+      ],
+      [
+        "Marc Bartra",
+        "CB",
+        35,
+        "Spain",
+        76,
+        76,
+        2.5,
+        5
+      ],
+      [
+        "Héctor Bellerín",
+        "RB",
+        31,
+        "Spain",
+        76,
+        76,
+        6,
+        2
+      ],
+      [
+        "Youssouf Sabaly",
+        "RB",
+        33,
+        "Senegal",
+        76,
+        76,
+        5,
+        23
+      ],
+      [
+        "Romain Perraud",
+        "LB",
+        29,
+        "France",
+        76,
+        77,
+        10,
+        15
+      ],
+      [
+        "Ricardo Rodriguez",
+        "LB",
+        34,
+        "Switzerland",
+        75,
+        75,
+        3,
+        12
+      ],
+      [
+        "Johnny Cardoso",
+        "DM",
+        25,
+        "USA",
+        80,
+        85,
+        30,
+        4
+      ],
+      [
+        "Marc Roca",
+        "DM",
+        30,
+        "Spain",
+        78,
+        79,
+        16,
+        21
+      ],
+      [
+        "Pablo Fornals",
+        "CM",
+        30,
+        "Spain",
+        79,
+        79,
+        18,
+        18
+      ],
+      [
+        "Giovani Lo Celso",
+        "AM",
+        30,
+        "Argentina",
+        81,
+        82,
+        26,
+        20
+      ],
+      [
+        "Isco",
+        "AM",
+        34,
+        "Spain",
+        82,
+        82,
+        10,
+        22
+      ],
+      [
+        "Sergi Altimira",
+        "CM",
+        25,
+        "Spain",
+        76,
+        82,
+        16,
+        16
+      ],
+      [
+        "Abde Ezzalzouli",
+        "LW",
+        25,
+        "Morocco",
+        78,
+        84,
+        24,
+        10
+      ],
+      [
+        "Jesús Rodríguez",
+        "LW",
+        21,
+        "Spain",
+        75,
+        85,
+        18,
+        36
+      ],
+      [
+        "Antony",
+        "RW",
+        26,
+        "Brazil",
+        80,
+        83,
+        30,
+        7
+      ],
+      [
+        "Cucho Hernández",
+        "ST",
+        27,
+        "Colombia",
+        79,
+        81,
+        24,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_sev",
+    "clubName": "Sevilla FC",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Ørjan Nyland",
+        "GK",
+        36,
+        "Norway",
+        75,
+        75,
+        2,
+        13
+      ],
+      [
+        "Álvaro Fernández",
+        "GK",
+        28,
+        "Spain",
+        74,
+        76,
+        5,
+        1
+      ],
+      [
+        "Loïc Badé",
+        "CB",
+        26,
+        "France",
+        80,
+        84,
+        28,
+        22
+      ],
+      [
+        "Kike Salas",
+        "CB",
+        24,
+        "Spain",
+        76,
+        82,
+        14,
+        4
+      ],
+      [
+        "Tanguy Nianzou",
+        "CB",
+        24,
+        "France",
+        74,
+        80,
+        8,
+        14
+      ],
+      [
+        "José Ángel Carmona",
+        "RB",
+        24,
+        "Spain",
+        76,
+        82,
+        16,
+        32
+      ],
+      [
+        "Adrià Pedrosa",
+        "LB",
+        28,
+        "Spain",
+        75,
+        76,
+        8,
+        3
+      ],
+      [
+        "Nemanja Gudelj",
+        "DM",
+        35,
+        "Serbia",
+        76,
+        76,
+        3,
+        6
+      ],
+      [
+        "Lucien Agoumé",
+        "DM",
+        24,
+        "France",
+        76,
+        82,
+        16,
+        18
+      ],
+      [
+        "Djibril Sow",
+        "CM",
+        29,
+        "Switzerland",
+        77,
+        78,
+        14,
+        20
+      ],
+      [
+        "Saúl Ñíguez",
+        "CM",
+        32,
+        "Spain",
+        77,
+        77,
+        8,
+        17
+      ],
+      [
+        "Albert Sambi Lokonga",
+        "CM",
+        27,
+        "Belgium",
+        76,
+        79,
+        14,
+        12
+      ],
+      [
+        "Dodi Lukébakio",
+        "RW",
+        29,
+        "Belgium",
+        80,
+        81,
+        26,
+        11
+      ],
+      [
+        "Chidera Ejuke",
+        "LW",
+        28,
+        "Nigeria",
+        76,
+        77,
+        10,
+        21
+      ],
+      [
+        "Rubén Vargas",
+        "LW",
+        28,
+        "Switzerland",
+        77,
+        79,
+        14,
+        5
+      ],
+      [
+        "Stanis Idumbo",
+        "AM",
+        21,
+        "Belgium",
+        72,
+        82,
+        8,
+        27
+      ],
+      [
+        "Isaac Romero",
+        "ST",
+        26,
+        "Spain",
+        77,
+        81,
+        18,
+        7
+      ],
+      [
+        "Akor Adams",
+        "ST",
+        26,
+        "Nigeria",
+        75,
+        79,
+        12,
+        15
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_val",
+    "clubName": "Valencia CF",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Stole Dimitrievski",
+        "GK",
+        33,
+        "North Macedonia",
+        76,
+        76,
+        4,
+        13
+      ],
+      [
+        "Jaume Doménech",
+        "GK",
+        36,
+        "Spain",
+        71,
+        71,
+        1,
+        1
+      ],
+      [
+        "Cristhian Mosquera",
+        "CB",
+        22,
+        "Spain",
+        80,
+        87,
+        36,
+        3
+      ],
+      [
+        "César Tárrega",
+        "CB",
+        24,
+        "Spain",
+        76,
+        82,
+        14,
+        15
+      ],
+      [
+        "Yarek Gasiorowski",
+        "CB",
+        21,
+        "Spain",
+        74,
+        84,
+        14,
+        34
+      ],
+      [
+        "Mouctar Diakhaby",
+        "CB",
+        30,
+        "Guinea",
+        76,
+        76,
+        8,
+        4
+      ],
+      [
+        "Thierry Correia",
+        "RB",
+        27,
+        "Portugal",
+        76,
+        78,
+        12,
+        12
+      ],
+      [
+        "Dimitri Foulquier",
+        "RB",
+        33,
+        "Guadeloupe",
+        74,
+        74,
+        3,
+        20
+      ],
+      [
+        "José Gayà",
+        "LB",
+        31,
+        "Spain",
+        80,
+        80,
+        20,
+        14
+      ],
+      [
+        "Jesús Vázquez",
+        "LB",
+        23,
+        "Spain",
+        74,
+        80,
+        8,
+        21
+      ],
+      [
+        "Pepelu",
+        "DM",
+        28,
+        "Spain",
+        79,
+        81,
+        24,
+        18
+      ],
+      [
+        "Javi Guerra",
+        "CM",
+        23,
+        "Spain",
+        79,
+        86,
+        30,
+        8
+      ],
+      [
+        "Enzo Barrenechea",
+        "DM",
+        25,
+        "Argentina",
+        76,
+        81,
+        14,
+        5
+      ],
+      [
+        "André Almeida",
+        "AM",
+        26,
+        "Portugal",
+        77,
+        80,
+        16,
+        10
+      ],
+      [
+        "Diego López",
+        "RW",
+        24,
+        "Spain",
+        77,
+        82,
+        18,
+        16
+      ],
+      [
+        "Luis Rioja",
+        "LW",
+        33,
+        "Spain",
+        75,
+        75,
+        5,
+        22
+      ],
+      [
+        "Fran Pérez",
+        "RW",
+        24,
+        "Spain",
+        74,
+        79,
+        10,
+        23
+      ],
+      [
+        "Hugo Duro",
+        "ST",
+        27,
+        "Spain",
+        78,
+        80,
+        20,
+        9
+      ],
+      [
+        "Umar Sadiq",
+        "ST",
+        29,
+        "Nigeria",
+        75,
+        76,
+        10,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_osa",
+    "clubName": "CA Osasuna",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Sergio Herrera",
+        "GK",
+        33,
+        "Spain",
+        77,
+        77,
+        5,
+        1
+      ],
+      [
+        "Aitor Fernández",
+        "GK",
+        35,
+        "Spain",
+        73,
+        73,
+        1.5,
+        13
+      ],
+      [
+        "Alejandro Catena",
+        "CB",
+        32,
+        "Spain",
+        76,
+        76,
+        6,
+        24
+      ],
+      [
+        "Enzo Boyomo",
+        "CB",
+        25,
+        "Cameroon",
+        77,
+        83,
+        18,
+        22
+      ],
+      [
+        "Jorge Herrando",
+        "CB",
+        25,
+        "Spain",
+        74,
+        79,
+        8,
+        5
+      ],
+      [
+        "Jesús Areso",
+        "RB",
+        27,
+        "Spain",
+        77,
+        80,
+        16,
+        12
+      ],
+      [
+        "Juan Cruz",
+        "LB",
+        34,
+        "Spain",
+        73,
+        73,
+        2,
+        3
+      ],
+      [
+        "Abel Bretones",
+        "LB",
+        26,
+        "Spain",
+        75,
+        79,
+        10,
+        23
+      ],
+      [
+        "Lucas Torró",
+        "DM",
+        32,
+        "Spain",
+        76,
+        76,
+        6,
+        6
+      ],
+      [
+        "Jon Moncayola",
+        "CM",
+        28,
+        "Spain",
+        77,
+        79,
+        14,
+        7
+      ],
+      [
+        "Aimar Oroz",
+        "AM",
+        25,
+        "Spain",
+        79,
+        84,
+        24,
+        10
+      ],
+      [
+        "Moi Gómez",
+        "CM",
+        32,
+        "Spain",
+        75,
+        75,
+        5,
+        16
+      ],
+      [
+        "Pablo Ibáñez",
+        "CM",
+        28,
+        "Spain",
+        73,
+        75,
+        5,
+        8
+      ],
+      [
+        "Bryan Zaragoza",
+        "LW",
+        25,
+        "Spain",
+        79,
+        83,
+        22,
+        19
+      ],
+      [
+        "Rubén García",
+        "RW",
+        33,
+        "Spain",
+        75,
+        75,
+        3,
+        14
+      ],
+      [
+        "Kike Barja",
+        "RW",
+        29,
+        "Spain",
+        74,
+        75,
+        5,
+        11
+      ],
+      [
+        "Rubén Peña",
+        "RW",
+        35,
+        "Spain",
+        73,
+        73,
+        2,
+        15
+      ],
+      [
+        "Ante Budimir",
+        "ST",
+        35,
+        "Croatia",
+        78,
+        78,
+        5,
+        17
+      ],
+      [
+        "Raúl García",
+        "ST",
+        26,
+        "Spain",
+        74,
+        78,
+        9,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_cel",
+    "clubName": "Celta Vigo",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Vicente Guaita",
+        "GK",
+        39,
+        "Spain",
+        74,
+        74,
+        1,
+        13
+      ],
+      [
+        "Iván Villar",
+        "GK",
+        29,
+        "Spain",
+        72,
+        74,
+        3,
+        1
+      ],
+      [
+        "Carl Starfelt",
+        "CB",
+        31,
+        "Sweden",
+        76,
+        76,
+        8,
+        2
+      ],
+      [
+        "Marcos Alonso",
+        "CB",
+        36,
+        "Spain",
+        75,
+        75,
+        2,
+        20
+      ],
+      [
+        "Javi Rodríguez",
+        "CB",
+        23,
+        "Spain",
+        74,
+        81,
+        10,
+        32
+      ],
+      [
+        "Óscar Mingueza",
+        "RB",
+        27,
+        "Spain",
+        79,
+        82,
+        22,
+        3
+      ],
+      [
+        "Sergio Carreira",
+        "RB",
+        26,
+        "Spain",
+        74,
+        78,
+        8,
+        5
+      ],
+      [
+        "Hugo Álvarez",
+        "LB",
+        23,
+        "Spain",
+        76,
+        83,
+        16,
+        30
+      ],
+      [
+        "Mihailo Ristić",
+        "LB",
+        31,
+        "Serbia",
+        72,
+        72,
+        3,
+        21
+      ],
+      [
+        "Fran Beltrán",
+        "DM",
+        27,
+        "Spain",
+        77,
+        79,
+        14,
+        8
+      ],
+      [
+        "Ilaix Moriba",
+        "CM",
+        23,
+        "Guinea",
+        76,
+        83,
+        16,
+        6
+      ],
+      [
+        "Hugo Sotelo",
+        "CM",
+        23,
+        "Spain",
+        74,
+        81,
+        10,
+        33
+      ],
+      [
+        "Damián Rodríguez",
+        "DM",
+        23,
+        "Spain",
+        73,
+        80,
+        8,
+        25
+      ],
+      [
+        "Williot Swedberg",
+        "AM",
+        22,
+        "Sweden",
+        75,
+        83,
+        16,
+        19
+      ],
+      [
+        "Alfon González",
+        "LW",
+        27,
+        "Spain",
+        74,
+        76,
+        8,
+        12
+      ],
+      [
+        "Jonathan Bamba",
+        "LW",
+        30,
+        "Ivory Coast",
+        76,
+        76,
+        9,
+        17
+      ],
+      [
+        "Iago Aspas",
+        "ST",
+        39,
+        "Spain",
+        79,
+        79,
+        2.5,
+        10
+      ],
+      [
+        "Borja Iglesias",
+        "ST",
+        33,
+        "Spain",
+        76,
+        76,
+        5,
+        7
+      ],
+      [
+        "Pablo Durán",
+        "ST",
+        25,
+        "Spain",
+        74,
+        79,
+        8,
+        18
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_ray",
+    "clubName": "Rayo Vallecano",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Augusto Batalla",
+        "GK",
+        30,
+        "Argentina",
+        77,
+        78,
+        8,
+        13
+      ],
+      [
+        "Dani Cárdenas",
+        "GK",
+        29,
+        "Spain",
+        73,
+        75,
+        4,
+        1
+      ],
+      [
+        "Florian Lejeune",
+        "CB",
+        35,
+        "France",
+        76,
+        76,
+        3,
+        24
+      ],
+      [
+        "Abdul Mumin",
+        "CB",
+        28,
+        "Ghana",
+        76,
+        79,
+        10,
+        16
+      ],
+      [
+        "Aridane Hernández",
+        "CB",
+        37,
+        "Spain",
+        71,
+        71,
+        1,
+        5
+      ],
+      [
+        "Andrei Rațiu",
+        "RB",
+        28,
+        "Romania",
+        78,
+        81,
+        18,
+        2
+      ],
+      [
+        "Iván Balliu",
+        "RB",
+        34,
+        "Albania",
+        73,
+        73,
+        2,
+        20
+      ],
+      [
+        "Pep Chavarría",
+        "LB",
+        28,
+        "Spain",
+        75,
+        77,
+        9,
+        3
+      ],
+      [
+        "Alfonso Espino",
+        "LB",
+        34,
+        "Uruguay",
+        73,
+        73,
+        2,
+        12
+      ],
+      [
+        "Pathé Ciss",
+        "DM",
+        32,
+        "Senegal",
+        76,
+        76,
+        5,
+        6
+      ],
+      [
+        "Óscar Valentín",
+        "DM",
+        32,
+        "Spain",
+        75,
+        75,
+        5,
+        23
+      ],
+      [
+        "Unai López",
+        "CM",
+        31,
+        "Spain",
+        76,
+        76,
+        6,
+        17
+      ],
+      [
+        "Pedro Díaz",
+        "CM",
+        28,
+        "Spain",
+        75,
+        77,
+        8,
+        4
+      ],
+      [
+        "Isi Palazón",
+        "RW",
+        32,
+        "Spain",
+        78,
+        78,
+        10,
+        7
+      ],
+      [
+        "Álvaro García",
+        "LW",
+        34,
+        "Spain",
+        76,
+        76,
+        4,
+        18
+      ],
+      [
+        "Jorge de Frutos",
+        "RW",
+        29,
+        "Spain",
+        76,
+        77,
+        10,
+        19
+      ],
+      [
+        "Adri Embarba",
+        "LW",
+        34,
+        "Spain",
+        73,
+        73,
+        2,
+        21
+      ],
+      [
+        "Sergio Camello",
+        "ST",
+        25,
+        "Spain",
+        76,
+        81,
+        14,
+        14
+      ],
+      [
+        "Randy Nteka",
+        "ST",
+        29,
+        "Angola",
+        73,
+        74,
+        5,
+        11
+      ],
+      [
+        "Emil Audero",
+        "GK",
+        29,
+        "Indonesia",
+        75,
+        76,
+        3.5,
+        13
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_get",
+    "clubName": "Getafe CF",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "David Soria",
+        "GK",
+        33,
+        "Spain",
+        77,
+        77,
+        5,
+        13
+      ],
+      [
+        "Jiří Letáček",
+        "GK",
+        27,
+        "Czechia",
+        71,
+        75,
+        3,
+        1
+      ],
+      [
+        "Djené",
+        "CB",
+        34,
+        "Togo",
+        76,
+        76,
+        3,
+        2
+      ],
+      [
+        "Omar Alderete",
+        "CB",
+        30,
+        "Paraguay",
+        77,
+        78,
+        10,
+        15
+      ],
+      [
+        "Domingos Duarte",
+        "CB",
+        31,
+        "Portugal",
+        74,
+        74,
+        4,
+        22
+      ],
+      [
+        "Juan Iglesias",
+        "RB",
+        28,
+        "Spain",
+        74,
+        76,
+        6,
+        21
+      ],
+      [
+        "Allan Nyom",
+        "RB",
+        38,
+        "Cameroon",
+        70,
+        70,
+        0.6,
+        12
+      ],
+      [
+        "Diego Rico",
+        "LB",
+        33,
+        "Spain",
+        74,
+        74,
+        3,
+        16
+      ],
+      [
+        "Juan Bernat",
+        "LB",
+        33,
+        "Spain",
+        74,
+        74,
+        3,
+        14
+      ],
+      [
+        "Mauro Arambarri",
+        "CM",
+        31,
+        "Uruguay",
+        78,
+        78,
+        12,
+        8
+      ],
+      [
+        "Luis Milla",
+        "CM",
+        32,
+        "Spain",
+        78,
+        78,
+        10,
+        5
+      ],
+      [
+        "Christantus Uche",
+        "AM",
+        23,
+        "Nigeria",
+        76,
+        83,
+        16,
+        6
+      ],
+      [
+        "Yellu Santiago",
+        "DM",
+        22,
+        "Spain",
+        72,
+        80,
+        6,
+        20
+      ],
+      [
+        "Carles Pérez",
+        "RW",
+        28,
+        "Spain",
+        74,
+        75,
+        6,
+        17
+      ],
+      [
+        "Coba da Costa",
+        "LW",
+        24,
+        "Spain",
+        72,
+        79,
+        5,
+        29
+      ],
+      [
+        "Peter Federico",
+        "RW",
+        24,
+        "Dominican Republic",
+        73,
+        79,
+        6,
+        19
+      ],
+      [
+        "Ramón Terrats",
+        "CM",
+        26,
+        "Spain",
+        74,
+        78,
+        7,
+        11
+      ],
+      [
+        "Borja Mayoral",
+        "ST",
+        29,
+        "Spain",
+        78,
+        79,
+        14,
+        9
+      ],
+      [
+        "Juanmi",
+        "ST",
+        33,
+        "Spain",
+        73,
+        73,
+        2,
+        24
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_ala",
+    "clubName": "Deportivo Alavés",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Antonio Sivera",
+        "GK",
+        30,
+        "Spain",
+        75,
+        76,
+        5,
+        1
+      ],
+      [
+        "Jesús Owono",
+        "GK",
+        25,
+        "Equatorial Guinea",
+        70,
+        76,
+        2.5,
+        13
+      ],
+      [
+        "Abdel Abqar",
+        "CB",
+        27,
+        "Morocco",
+        76,
+        79,
+        12,
+        5
+      ],
+      [
+        "Santiago Mouriño",
+        "CB",
+        24,
+        "Uruguay",
+        75,
+        81,
+        10,
+        12
+      ],
+      [
+        "Aleksandar Sedlar",
+        "CB",
+        34,
+        "Serbia",
+        72,
+        72,
+        1.5,
+        4
+      ],
+      [
+        "Nahuel Tenaglia",
+        "RB",
+        30,
+        "Argentina",
+        75,
+        76,
+        7,
+        14
+      ],
+      [
+        "Hugo Novoa",
+        "RB",
+        23,
+        "Spain",
+        72,
+        79,
+        5,
+        2
+      ],
+      [
+        "Manu Sánchez",
+        "LB",
+        26,
+        "Spain",
+        75,
+        78,
+        8,
+        3
+      ],
+      [
+        "Moussa Diarra",
+        "LB",
+        26,
+        "Mali",
+        72,
+        76,
+        4,
+        22
+      ],
+      [
+        "Antonio Blanco",
+        "DM",
+        26,
+        "Spain",
+        76,
+        80,
+        12,
+        8
+      ],
+      [
+        "Ander Guevara",
+        "CM",
+        29,
+        "Spain",
+        75,
+        76,
+        7,
+        6
+      ],
+      [
+        "Jon Guridi",
+        "AM",
+        31,
+        "Spain",
+        75,
+        75,
+        6,
+        18
+      ],
+      [
+        "Joan Jordán",
+        "CM",
+        32,
+        "Spain",
+        74,
+        74,
+        4,
+        24
+      ],
+      [
+        "Carlos Vicente",
+        "RW",
+        27,
+        "Spain",
+        76,
+        79,
+        12,
+        7
+      ],
+      [
+        "Carlos Martín",
+        "LW",
+        24,
+        "Spain",
+        74,
+        80,
+        9,
+        15
+      ],
+      [
+        "Tomás Conechny",
+        "LW",
+        28,
+        "Argentina",
+        73,
+        75,
+        5,
+        10
+      ],
+      [
+        "Kike García",
+        "ST",
+        37,
+        "Spain",
+        73,
+        73,
+        1,
+        17
+      ],
+      [
+        "Toni Martínez",
+        "ST",
+        29,
+        "Spain",
+        74,
+        75,
+        6,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_esp",
+    "clubName": "RCD Espanyol",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Joan García",
+        "GK",
+        25,
+        "Spain",
+        80,
+        86,
+        28,
+        1
+      ],
+      [
+        "Fernando Pacheco",
+        "GK",
+        34,
+        "Spain",
+        73,
+        73,
+        1.5,
+        13
+      ],
+      [
+        "Marash Kumbulla",
+        "CB",
+        26,
+        "Albania",
+        76,
+        80,
+        12,
+        4
+      ],
+      [
+        "Leandro Cabrera",
+        "CB",
+        35,
+        "Uruguay",
+        75,
+        75,
+        2,
+        6
+      ],
+      [
+        "Fernando Calero",
+        "CB",
+        31,
+        "Spain",
+        74,
+        74,
+        4,
+        5
+      ],
+      [
+        "Omar El Hilali",
+        "RB",
+        23,
+        "Morocco",
+        76,
+        83,
+        16,
+        23
+      ],
+      [
+        "Álvaro Tejero",
+        "RB",
+        30,
+        "Spain",
+        73,
+        73,
+        3,
+        12
+      ],
+      [
+        "Carlos Romero",
+        "LB",
+        25,
+        "Spain",
+        74,
+        80,
+        8,
+        22
+      ],
+      [
+        "Brian Oliván",
+        "LB",
+        32,
+        "Spain",
+        73,
+        73,
+        3,
+        14
+      ],
+      [
+        "Urko González",
+        "DM",
+        25,
+        "Spain",
+        74,
+        79,
+        8,
+        19
+      ],
+      [
+        "Pol Lozano",
+        "DM",
+        27,
+        "Spain",
+        74,
+        77,
+        7,
+        10
+      ],
+      [
+        "Alex Král",
+        "CM",
+        28,
+        "Czechia",
+        76,
+        78,
+        10,
+        20
+      ],
+      [
+        "Edu Expósito",
+        "CM",
+        30,
+        "Spain",
+        74,
+        74,
+        5,
+        8
+      ],
+      [
+        "Jofre Carreras",
+        "RW",
+        25,
+        "Spain",
+        74,
+        79,
+        9,
+        17
+      ],
+      [
+        "Javi Puado",
+        "LW",
+        28,
+        "Spain",
+        78,
+        79,
+        16,
+        7
+      ],
+      [
+        "Antoniu Roca",
+        "RW",
+        24,
+        "Spain",
+        72,
+        79,
+        5,
+        31
+      ],
+      [
+        "Roberto Fernández",
+        "ST",
+        24,
+        "Spain",
+        75,
+        81,
+        10,
+        2
+      ],
+      [
+        "Alejo Véliz",
+        "ST",
+        23,
+        "Argentina",
+        73,
+        81,
+        8,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_lev",
+    "clubName": "Levante UD",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Andrés Fernández",
+        "GK",
+        40,
+        "Spain",
+        68,
+        68,
+        0.5,
+        1
+      ],
+      [
+        "Andrés García",
+        "RB",
+        23,
+        "Spain",
+        70,
+        79,
+        5,
+        2
+      ],
+      [
+        "Unai Elgezabal",
+        "CB",
+        33,
+        "Spain",
+        68,
+        68,
+        1.2,
+        4
+      ],
+      [
+        "Adrián de la Fuente",
+        "CB",
+        27,
+        "Spain",
+        69,
+        73,
+        3,
+        5
+      ],
+      [
+        "Diego Pampín",
+        "LB",
+        26,
+        "Spain",
+        68,
+        72,
+        2.5,
+        6
+      ],
+      [
+        "Oriol Rey",
+        "DM",
+        28,
+        "Spain",
+        70,
+        72,
+        3.2,
+        20
+      ],
+      [
+        "Giorgi Kochorashvili",
+        "CM",
+        27,
+        "Georgia",
+        72,
+        76,
+        5.5,
+        8
+      ],
+      [
+        "Pablo Martínez",
+        "CM",
+        28,
+        "Spain",
+        71,
+        73,
+        4,
+        10
+      ],
+      [
+        "Carlos Álvarez",
+        "AM",
+        23,
+        "Spain",
+        72,
+        81,
+        8,
+        24
+      ],
+      [
+        "Roger Brugué",
+        "LW",
+        30,
+        "Spain",
+        69,
+        70,
+        2.5,
+        7
+      ],
+      [
+        "José Luis Morales",
+        "ST",
+        39,
+        "Spain",
+        69,
+        69,
+        0.6,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_rac",
+    "clubName": "Racing Santander",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Jokin Ezkieta",
+        "GK",
+        30,
+        "Spain",
+        69,
+        70,
+        2,
+        13
+      ],
+      [
+        "Clément Michelin",
+        "RB",
+        29,
+        "France",
+        69,
+        70,
+        2.5,
+        23
+      ],
+      [
+        "Manu Hernando",
+        "CB",
+        28,
+        "Spain",
+        69,
+        71,
+        2.6,
+        4
+      ],
+      [
+        "Javi Castro",
+        "CB",
+        26,
+        "Spain",
+        68,
+        72,
+        2.2,
+        5
+      ],
+      [
+        "Saúl García",
+        "LB",
+        32,
+        "Spain",
+        67,
+        67,
+        1.2,
+        3
+      ],
+      [
+        "Íñigo Sainz-Maza",
+        "DM",
+        28,
+        "Spain",
+        68,
+        70,
+        2,
+        6
+      ],
+      [
+        "Aritz Aldasoro",
+        "CM",
+        27,
+        "Spain",
+        69,
+        72,
+        2.6,
+        8
+      ],
+      [
+        "Pablo Rodríguez",
+        "AM",
+        25,
+        "Spain",
+        69,
+        74,
+        3,
+        21
+      ],
+      [
+        "Andrés Martín",
+        "RW",
+        27,
+        "Spain",
+        71,
+        74,
+        4.2,
+        11
+      ],
+      [
+        "Iñigo Vicente",
+        "LW",
+        28,
+        "Spain",
+        72,
+        74,
+        5,
+        10
+      ],
+      [
+        "Juan Carlos Arana",
+        "ST",
+        26,
+        "Spain",
+        70,
+        74,
+        3.5,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_elc",
+    "clubName": "Elche CF",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Matías Dituro",
+        "GK",
+        39,
+        "Argentina",
+        68,
+        68,
+        0.5,
+        13
+      ],
+      [
+        "Álvaro Núñez",
+        "RB",
+        26,
+        "Spain",
+        68,
+        72,
+        2.2,
+        15
+      ],
+      [
+        "David Affengruber",
+        "CB",
+        25,
+        "Austria",
+        70,
+        76,
+        4.5,
+        22
+      ],
+      [
+        "Pedro Bigas",
+        "CB",
+        36,
+        "Spain",
+        67,
+        67,
+        0.6,
+        6
+      ],
+      [
+        "José Salinas",
+        "LB",
+        26,
+        "Spain",
+        68,
+        73,
+        2.5,
+        18
+      ],
+      [
+        "Aleix Febas",
+        "CM",
+        30,
+        "Spain",
+        70,
+        71,
+        3,
+        14
+      ],
+      [
+        "Marc Aguado",
+        "DM",
+        26,
+        "Spain",
+        69,
+        73,
+        2.8,
+        16
+      ],
+      [
+        "Nico Castro",
+        "AM",
+        26,
+        "Argentina",
+        70,
+        75,
+        3.8,
+        17
+      ],
+      [
+        "Nico Fernández Mercau",
+        "LW",
+        26,
+        "Argentina",
+        71,
+        76,
+        4.8,
+        10
+      ],
+      [
+        "Yago Santiago",
+        "RW",
+        23,
+        "Spain",
+        68,
+        75,
+        2.5,
+        7
+      ],
+      [
+        "Agustín Álvarez",
+        "ST",
+        25,
+        "Uruguay",
+        69,
+        75,
+        3.2,
+        20
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_dep",
+    "clubName": "Deportivo La Coruña",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Helton Leite",
+        "GK",
+        36,
+        "Brazil",
+        67,
+        67,
+        0.7,
+        25
+      ],
+      [
+        "Ximo Navarro",
+        "RB",
+        36,
+        "Spain",
+        66,
+        66,
+        0.5,
+        23
+      ],
+      [
+        "Pablo Vázquez",
+        "CB",
+        32,
+        "Spain",
+        67,
+        67,
+        1.2,
+        4
+      ],
+      [
+        "Dani Barcia",
+        "CB",
+        23,
+        "Spain",
+        67,
+        75,
+        2.4,
+        5
+      ],
+      [
+        "Rafael Obrador",
+        "LB",
+        22,
+        "Spain",
+        68,
+        77,
+        3.5,
+        18
+      ],
+      [
+        "José Ángel Jurado",
+        "DM",
+        34,
+        "Spain",
+        66,
+        66,
+        0.8,
+        20
+      ],
+      [
+        "Diego Villares",
+        "CM",
+        30,
+        "Spain",
+        68,
+        69,
+        2.2,
+        8
+      ],
+      [
+        "Mario Soriano",
+        "AM",
+        24,
+        "Spain",
+        69,
+        75,
+        3.5,
+        21
+      ],
+      [
+        "David Mella",
+        "RW",
+        21,
+        "Spain",
+        70,
+        81,
+        6,
+        3
+      ],
+      [
+        "Yeremay Hernández",
+        "LW",
+        24,
+        "Spain",
+        72,
+        82,
+        9,
+        10
+      ],
+      [
+        "Ivan Barbero",
+        "ST",
+        28,
+        "Spain",
+        68,
+        70,
+        2.2,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "esp_mlg",
+    "clubName": "Málaga CF",
+    "leagueId": "ESP_1",
+    "nationId": "ESP",
+    "players": [
+      [
+        "Alfonso Herrero",
+        "GK",
+        32,
+        "Spain",
+        68,
+        68,
+        1.4,
+        1
+      ],
+      [
+        "Carlos Puga",
+        "RB",
+        26,
+        "Spain",
+        65,
+        70,
+        1.3,
+        2
+      ],
+      [
+        "Álex Pastor",
+        "CB",
+        27,
+        "Spain",
+        66,
+        70,
+        1.5,
+        5
+      ],
+      [
+        "Einar Galilea",
+        "CB",
+        32,
+        "Spain",
+        66,
+        66,
+        1,
+        4
+      ],
+      [
+        "Víctor García",
+        "LB",
+        32,
+        "Spain",
+        65,
+        65,
+        0.9,
+        14
+      ],
+      [
+        "Manu Molina",
+        "CM",
+        35,
+        "Spain",
+        66,
+        66,
+        0.6,
+        12
+      ],
+      [
+        "Luismi",
+        "DM",
+        34,
+        "Spain",
+        66,
+        66,
+        0.7,
+        19
+      ],
+      [
+        "Dani Lorenzo",
+        "AM",
+        23,
+        "Spain",
+        67,
+        75,
+        2.4,
+        22
+      ],
+      [
+        "Antonio Cordero",
+        "LW",
+        20,
+        "Spain",
+        68,
+        80,
+        4.5,
+        26
+      ],
+      [
+        "Kevin Medina",
+        "RW",
+        25,
+        "Spain",
+        66,
+        72,
+        1.6,
+        11
+      ],
+      [
+        "Dioni",
+        "ST",
+        37,
+        "Spain",
+        64,
+        64,
+        0.4,
+        17
+      ]
+    ]
+  }
+]

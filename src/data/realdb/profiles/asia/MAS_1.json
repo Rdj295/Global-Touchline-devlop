@@ -1,0 +1,389 @@
+{
+  "mas_jdt:Jordi Amat": {
+    "h": 184,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "KAS Eupen",
+        "Pro League",
+        27,
+        0,
+        1,
+        6.96
+      ],
+      [
+        -3,
+        "2022/23",
+        "Johor Darul Ta'zim",
+        "Malaysia SL",
+        31,
+        1,
+        2,
+        7.28
+      ],
+      [
+        -2,
+        "2023/24",
+        "Johor Darul Ta'zim",
+        "Malaysia SL",
+        28,
+        2,
+        1,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "Johor Darul Ta'zim",
+        "Malaysia SL",
+        24,
+        1,
+        1,
+        7.24
+      ]
+    ]
+  },
+  "mas_jdt:Arif Aiman": {
+    "h": 170,
+    "w": 63,
+    "f": "R",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Johor Darul Ta'zim",
+        "Malaysia Super League",
+        24,
+        12,
+        12,
+        7.64
+      ],
+      [
+        -2,
+        "2024/25",
+        "Johor Darul Ta'zim",
+        "Malaysia Super League",
+        23,
+        14,
+        11,
+        7.72
+      ],
+      [
+        -1,
+        "2025/26",
+        "Johor Darul Ta'zim",
+        "Malaysia Super League",
+        24,
+        15,
+        10,
+        7.74
+      ]
+    ]
+  },
+  "mas_jdt:Bergson": {
+    "h": 180,
+    "w": 78,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Complete Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Johor Darul Ta'zim",
+        "Malaysia Super League",
+        22,
+        21,
+        5,
+        7.76
+      ],
+      [
+        -2,
+        "2024/25",
+        "Johor Darul Ta'zim",
+        "Malaysia Super League",
+        23,
+        24,
+        4,
+        7.82
+      ],
+      [
+        -1,
+        "2025/26",
+        "Johor Darul Ta'zim",
+        "Malaysia Super League",
+        22,
+        20,
+        4,
+        7.64
+      ]
+    ]
+  },
+  "mas_jdt:Heberty": {
+    "h": 179,
+    "w": 74,
+    "f": "L",
+    "sec": [
+      "AM",
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Johor Darul Ta'zim",
+        "Malaysia Super League",
+        13,
+        8,
+        4,
+        7.36
+      ],
+      [
+        -2,
+        "2024/25",
+        "Johor Darul Ta'zim",
+        "Malaysia Super League",
+        20,
+        11,
+        6,
+        7.38
+      ],
+      [
+        -1,
+        "2025/26",
+        "Johor Darul Ta'zim",
+        "Malaysia Super League",
+        19,
+        9,
+        5,
+        7.26
+      ]
+    ]
+  },
+  "mas_jdt:Syihan Hazmi": {
+    "h": 185,
+    "w": 79,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "mas_jdt:Matthew Davies": {
+    "h": 179,
+    "w": 72,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "mas_jdt:La'Vere Corbin-Ong": {
+    "h": 184,
+    "w": 79,
+    "f": "L",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "mas_jdt:Natxo Insa": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "mas_jdt:Juan Muñiz": {
+    "h": 179,
+    "w": 73,
+    "f": "L",
+    "sec": [
+      "AM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "mas_sel:Faisal Halim": {
+    "h": 158,
+    "w": 58,
+    "f": "R",
+    "sec": [
+      "RW",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023",
+        "Selangor FC",
+        "Malaysia Super League",
+        23,
+        12,
+        8,
+        7.34
+      ],
+      [
+        -2,
+        "2024/25",
+        "Selangor FC",
+        "Malaysia Super League",
+        14,
+        4,
+        4,
+        6.96
+      ],
+      [
+        -1,
+        "2025/26",
+        "Selangor FC",
+        "Malaysia Super League",
+        21,
+        9,
+        6,
+        7.22
+      ]
+    ]
+  },
+  "mas_sel:Ronnie Fernández": {
+    "h": 183,
+    "w": 80,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "mas_sel:Yohandry Orozco": {
+    "h": 164,
+    "w": 62,
+    "f": "L",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ]
+  },
+  "mas_sab:Darren Lok": {
+    "h": 176,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "mas_sab:Stuart Wilkin": {
+    "h": 181,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "mas_ter:Safawi Rasid": {
+    "h": 173,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "mas_ter:Akhyar Rashid": {
+    "h": 169,
+    "w": 63,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "mas_klc:Paulo Josué": {
+    "h": 180,
+    "w": 74,
+    "f": "L",
+    "sec": [
+      "ST",
+      "CM"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "mas_pah:Kpah Sherman": {
+    "h": 186,
+    "w": 81,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "mas_ked:Syafiq Ahmad": {
+    "h": 179,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Pressing Forward",
+    "sr": [
+      "Poacher"
+    ]
+  }
+}

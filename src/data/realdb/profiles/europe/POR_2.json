@@ -1,0 +1,209 @@
+{
+  "por_boa:Róbert Boženík": {
+    "h": 188,
+    "w": 79,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "por_boa:Layvin Kurzawa": {
+    "h": 182,
+    "w": 74,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "por_far:Ricardo Velho": {
+    "h": 192,
+    "w": 84,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "por_avs:Guillermo Ochoa": {
+    "h": 185,
+    "w": 78,
+    "f": "R",
+    "r": "Goalkeeper",
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Club América",
+        "Liga MX",
+        38,
+        0,
+        0,
+        7.14
+      ],
+      [
+        -3,
+        "2022/23",
+        "US Salernitana",
+        "Serie A",
+        20,
+        0,
+        0,
+        7.2
+      ],
+      [
+        -2,
+        "2023/24",
+        "US Salernitana",
+        "Serie A",
+        21,
+        0,
+        0,
+        6.92
+      ],
+      [
+        -1,
+        "2024/25",
+        "AVS Futebol SAD",
+        "Primeira Liga",
+        22,
+        0,
+        0,
+        6.96
+      ]
+    ]
+  },
+  "por_avs:Lucas Piazon": {
+    "h": 182,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "por_ton:Pedro Maranhão": {
+    "h": 177,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "por_viz:Diogo Nascimento": {
+    "h": 166,
+    "w": 60,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "por_ptm:Filipe Relvas": {
+    "h": 192,
+    "w": 84,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "por_slb2:Hugo Félix": {
+    "h": 174,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "SL Benfica B",
+        "Liga Portugal 2",
+        26,
+        3,
+        5,
+        7.06
+      ],
+      [
+        -1,
+        "2024/25",
+        "SL Benfica B",
+        "Liga Portugal 2",
+        30,
+        5,
+        8,
+        7.24
+      ],
+      [
+        0,
+        "2025/26",
+        "SL Benfica B",
+        "Liga Portugal 2",
+        29,
+        7,
+        9,
+        7.32
+      ]
+    ]
+  },
+  "por_slb2:João Rêgo": {
+    "h": 179,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "por_slb2:Gustavo Varela": {
+    "h": 185,
+    "w": 78,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "por_fcp2:Ángel Alarcón": {
+    "h": 175,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "por_fcp2:Gabriel Brás": {
+    "h": 186,
+    "w": 78,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  }
+}

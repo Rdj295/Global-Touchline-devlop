@@ -1,0 +1,3752 @@
+[
+  {
+    "clubId": "ita_int",
+    "clubName": "Inter Milan",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Yann Sommer",
+        "GK",
+        38,
+        "Switzerland",
+        84,
+        84,
+        5,
+        1
+      ],
+      [
+        "Josep Martínez",
+        "GK",
+        28,
+        "Spain",
+        78,
+        82,
+        14,
+        13
+      ],
+      [
+        "Alessandro Bastoni",
+        "CB",
+        27,
+        "Italy",
+        88,
+        90,
+        82,
+        95
+      ],
+      [
+        "Benjamin Pavard",
+        "CB",
+        30,
+        "France",
+        83,
+        83,
+        35,
+        28
+      ],
+      [
+        "Stefan de Vrij",
+        "CB",
+        34,
+        "Netherlands",
+        80,
+        80,
+        6,
+        6
+      ],
+      [
+        "Yann Bisseck",
+        "CB",
+        26,
+        "Germany",
+        80,
+        86,
+        36,
+        31
+      ],
+      [
+        "Djed Spence",
+        "RB",
+        26,
+        "England",
+        79,
+        82,
+        28,
+        2
+      ],
+      [
+        "Federico Dimarco",
+        "LB",
+        29,
+        "Italy",
+        86,
+        86,
+        58,
+        32
+      ],
+      [
+        "Carlos Augusto",
+        "LB",
+        27,
+        "Brazil",
+        80,
+        82,
+        26,
+        30
+      ],
+      [
+        "Matteo Darmian",
+        "RB",
+        37,
+        "Italy",
+        76,
+        76,
+        2,
+        36
+      ],
+      [
+        "Hakan Çalhanoğlu",
+        "DM",
+        32,
+        "Turkey",
+        85,
+        85,
+        34,
+        20
+      ],
+      [
+        "Aleksandar Stanković",
+        "DM",
+        21,
+        "Serbia",
+        77,
+        85,
+        24,
+        24
+      ],
+      [
+        "Nicolò Barella",
+        "CM",
+        29,
+        "Italy",
+        88,
+        88,
+        82,
+        23
+      ],
+      [
+        "Henrikh Mkhitaryan",
+        "CM",
+        37,
+        "Armenia",
+        79,
+        79,
+        3,
+        22
+      ],
+      [
+        "Davide Frattesi",
+        "CM",
+        27,
+        "Italy",
+        82,
+        85,
+        42,
+        16
+      ],
+      [
+        "Piotr Zieliński",
+        "CM",
+        32,
+        "Poland",
+        81,
+        81,
+        18,
+        7
+      ],
+      [
+        "Petar Sučić",
+        "CM",
+        23,
+        "Croatia",
+        77,
+        85,
+        24,
+        8
+      ],
+      [
+        "Lautaro Martínez",
+        "ST",
+        29,
+        "Argentina",
+        89,
+        89,
+        98,
+        10
+      ],
+      [
+        "Marcus Thuram",
+        "ST",
+        29,
+        "France",
+        85,
+        86,
+        70,
+        9
+      ],
+      [
+        "Mehdi Taremi",
+        "ST",
+        34,
+        "Iran",
+        77,
+        77,
+        5,
+        99
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_mil",
+    "clubName": "AC Milan",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Mike Maignan",
+        "GK",
+        31,
+        "France",
+        87,
+        87,
+        36,
+        16
+      ],
+      [
+        "Marco Sportiello",
+        "GK",
+        34,
+        "Italy",
+        74,
+        74,
+        2,
+        57
+      ],
+      [
+        "Fikayo Tomori",
+        "CB",
+        29,
+        "England",
+        82,
+        83,
+        34,
+        23
+      ],
+      [
+        "Malick Thiaw",
+        "CB",
+        25,
+        "Germany",
+        80,
+        85,
+        30,
+        28
+      ],
+      [
+        "Matteo Gabbia",
+        "CB",
+        27,
+        "Italy",
+        79,
+        82,
+        20,
+        46
+      ],
+      [
+        "Strahinja Pavlović",
+        "CB",
+        25,
+        "Serbia",
+        79,
+        84,
+        26,
+        31
+      ],
+      [
+        "Álex Jiménez",
+        "LB",
+        21,
+        "Spain",
+        75,
+        84,
+        18,
+        20
+      ],
+      [
+        "Kyle Walker",
+        "RB",
+        36,
+        "England",
+        78,
+        78,
+        4,
+        32
+      ],
+      [
+        "Youssouf Fofana",
+        "DM",
+        27,
+        "France",
+        82,
+        84,
+        34,
+        29
+      ],
+      [
+        "Ardon Jashari",
+        "DM",
+        24,
+        "Switzerland",
+        80,
+        86,
+        36,
+        4
+      ],
+      [
+        "Ruben Loftus-Cheek",
+        "CM",
+        30,
+        "England",
+        79,
+        79,
+        18,
+        8
+      ],
+      [
+        "Yunus Musah",
+        "CM",
+        24,
+        "USA",
+        77,
+        84,
+        22,
+        80
+      ],
+      [
+        "Christian Pulisic",
+        "RW",
+        28,
+        "USA",
+        84,
+        85,
+        55,
+        11
+      ],
+      [
+        "Diego Moreira",
+        "LW",
+        22,
+        "Portugal",
+        80,
+        87,
+        45,
+        7
+      ],
+      [
+        "Samuel Chukwueze",
+        "RW",
+        27,
+        "Nigeria",
+        79,
+        81,
+        20,
+        21
+      ],
+      [
+        "Santiago Giménez",
+        "ST",
+        25,
+        "Mexico",
+        82,
+        86,
+        44,
+        17
+      ],
+      [
+        "Gonçalo Ramos",
+        "ST",
+        25,
+        "Portugal",
+        84,
+        88,
+        68,
+        9
+      ],
+      [
+        "Luka Modrić",
+        "CM",
+        41,
+        "Croatia",
+        82,
+        82,
+        4,
+        14
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_juv",
+    "clubName": "Juventus",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Guglielmo Vicario",
+        "GK",
+        30,
+        "Italy",
+        84,
+        85,
+        35,
+        1
+      ],
+      [
+        "Mattia Perin",
+        "GK",
+        34,
+        "Italy",
+        78,
+        78,
+        3,
+        23
+      ],
+      [
+        "Bremer",
+        "CB",
+        29,
+        "Brazil",
+        86,
+        87,
+        60,
+        3
+      ],
+      [
+        "Federico Gatti",
+        "CB",
+        28,
+        "Italy",
+        80,
+        82,
+        26,
+        4
+      ],
+      [
+        "Pierre Kalulu",
+        "CB",
+        26,
+        "France",
+        81,
+        84,
+        32,
+        15
+      ],
+      [
+        "Renato Veiga",
+        "CB",
+        23,
+        "Portugal",
+        77,
+        84,
+        22,
+        12
+      ],
+      [
+        "Andrea Cambiaso",
+        "LB",
+        26,
+        "Italy",
+        83,
+        86,
+        45,
+        27
+      ],
+      [
+        "Nicolò Savona",
+        "RB",
+        23,
+        "Italy",
+        75,
+        83,
+        18,
+        37
+      ],
+      [
+        "Juan Cabal",
+        "LB",
+        25,
+        "Colombia",
+        76,
+        82,
+        14,
+        32
+      ],
+      [
+        "Manuel Locatelli",
+        "DM",
+        28,
+        "Italy",
+        82,
+        83,
+        32,
+        5
+      ],
+      [
+        "Khéphren Thuram",
+        "CM",
+        25,
+        "France",
+        82,
+        87,
+        45,
+        19
+      ],
+      [
+        "Pape Matar Sarr",
+        "CM",
+        24,
+        "Senegal",
+        81,
+        86,
+        40,
+        29
+      ],
+      [
+        "Teun Koopmeiners",
+        "AM",
+        28,
+        "Netherlands",
+        82,
+        83,
+        42,
+        8
+      ],
+      [
+        "Weston McKennie",
+        "CM",
+        28,
+        "USA",
+        80,
+        81,
+        24,
+        16
+      ],
+      [
+        "Kerim Alajbegović",
+        "AM",
+        19,
+        "Bosnia",
+        75,
+        87,
+        30,
+        17
+      ],
+      [
+        "Kenan Yıldız",
+        "LW",
+        21,
+        "Turkey",
+        83,
+        91,
+        68,
+        10
+      ],
+      [
+        "Francisco Conceição",
+        "RW",
+        24,
+        "Portugal",
+        80,
+        87,
+        38,
+        7
+      ],
+      [
+        "Nicolás González",
+        "RW",
+        28,
+        "Argentina",
+        80,
+        81,
+        28,
+        11
+      ],
+      [
+        "Randal Kolo Muani",
+        "ST",
+        28,
+        "France",
+        82,
+        84,
+        42,
+        20
+      ],
+      [
+        "Nick Woltemade",
+        "ST",
+        24,
+        "Germany",
+        77,
+        84,
+        18,
+        2
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_nap",
+    "clubName": "SSC Napoli",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Alex Meret",
+        "GK",
+        29,
+        "Italy",
+        81,
+        82,
+        20,
+        1
+      ],
+      [
+        "Simone Scuffet",
+        "GK",
+        30,
+        "Italy",
+        74,
+        75,
+        3,
+        96
+      ],
+      [
+        "Alessandro Buongiorno",
+        "CB",
+        27,
+        "Italy",
+        84,
+        86,
+        48,
+        4
+      ],
+      [
+        "Amir Rrahmani",
+        "CB",
+        32,
+        "Kosovo",
+        80,
+        80,
+        14,
+        13
+      ],
+      [
+        "Juan Jesus",
+        "CB",
+        35,
+        "Brazil",
+        74,
+        74,
+        1.5,
+        5
+      ],
+      [
+        "Rafa Marín",
+        "CB",
+        24,
+        "Spain",
+        75,
+        82,
+        12,
+        16
+      ],
+      [
+        "Giovanni Di Lorenzo",
+        "RB",
+        33,
+        "Italy",
+        81,
+        81,
+        14,
+        22
+      ],
+      [
+        "Mathías Olivera",
+        "LB",
+        29,
+        "Uruguay",
+        80,
+        81,
+        22,
+        17
+      ],
+      [
+        "Leonardo Spinazzola",
+        "LB",
+        33,
+        "Italy",
+        77,
+        77,
+        5,
+        37
+      ],
+      [
+        "Pasquale Mazzocchi",
+        "RB",
+        31,
+        "Italy",
+        74,
+        74,
+        4,
+        30
+      ],
+      [
+        "Stanislav Lobotka",
+        "DM",
+        32,
+        "Slovakia",
+        83,
+        83,
+        24,
+        68
+      ],
+      [
+        "André-Frank Zambo Anguissa",
+        "CM",
+        31,
+        "Cameroon",
+        82,
+        82,
+        26,
+        99
+      ],
+      [
+        "Scott McTominay",
+        "CM",
+        30,
+        "Scotland",
+        84,
+        84,
+        45,
+        8
+      ],
+      [
+        "Billy Gilmour",
+        "DM",
+        25,
+        "Scotland",
+        78,
+        83,
+        20,
+        6
+      ],
+      [
+        "Philip Billing",
+        "CM",
+        30,
+        "Denmark",
+        76,
+        76,
+        9,
+        15
+      ],
+      [
+        "Matteo Politano",
+        "RW",
+        33,
+        "Italy",
+        79,
+        79,
+        10,
+        21
+      ],
+      [
+        "David Neres",
+        "RW",
+        29,
+        "Brazil",
+        81,
+        82,
+        32,
+        7
+      ],
+      [
+        "Giacomo Raspadori",
+        "AM",
+        26,
+        "Italy",
+        79,
+        83,
+        24,
+        81
+      ],
+      [
+        "Rasmus Højlund",
+        "ST",
+        23,
+        "Denmark",
+        82,
+        87,
+        48,
+        9
+      ],
+      [
+        "Romelu Lukaku",
+        "ST",
+        33,
+        "Belgium",
+        81,
+        81,
+        18,
+        11
+      ],
+      [
+        "Kevin De Bruyne",
+        "AM",
+        35,
+        "Belgium",
+        86,
+        86,
+        18,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_ata",
+    "clubName": "Atalanta BC",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Marco Carnesecchi",
+        "GK",
+        26,
+        "Italy",
+        82,
+        86,
+        32,
+        29
+      ],
+      [
+        "Rui Patrício",
+        "GK",
+        38,
+        "Portugal",
+        74,
+        74,
+        1,
+        28
+      ],
+      [
+        "Isak Hien",
+        "CB",
+        27,
+        "Sweden",
+        80,
+        84,
+        28,
+        4
+      ],
+      [
+        "Berat Djimsiti",
+        "CB",
+        33,
+        "Albania",
+        79,
+        79,
+        10,
+        19
+      ],
+      [
+        "Giorgio Scalvini",
+        "CB",
+        23,
+        "Italy",
+        81,
+        88,
+        42,
+        42
+      ],
+      [
+        "Sead Kolašinac",
+        "CB",
+        33,
+        "Bosnia",
+        78,
+        78,
+        6,
+        23
+      ],
+      [
+        "Odilon Kossounou",
+        "CB",
+        25,
+        "Ivory Coast",
+        80,
+        85,
+        28,
+        3
+      ],
+      [
+        "Raoul Bellanova",
+        "RB",
+        26,
+        "Italy",
+        80,
+        84,
+        28,
+        16
+      ],
+      [
+        "Davide Zappacosta",
+        "RB",
+        34,
+        "Italy",
+        77,
+        77,
+        5,
+        77
+      ],
+      [
+        "Éderson",
+        "CM",
+        27,
+        "Brazil",
+        84,
+        87,
+        56,
+        13
+      ],
+      [
+        "Mario Pašalić",
+        "CM",
+        31,
+        "Croatia",
+        80,
+        80,
+        16,
+        8
+      ],
+      [
+        "Lazar Samardžić",
+        "AM",
+        24,
+        "Serbia",
+        80,
+        86,
+        32,
+        24
+      ],
+      [
+        "Gianluca Gaetano",
+        "AM",
+        26,
+        "Italy",
+        78,
+        82,
+        18,
+        18
+      ],
+      [
+        "Daniel Maldini",
+        "AM",
+        25,
+        "Italy",
+        75,
+        81,
+        12,
+        70
+      ],
+      [
+        "Ademola Lookman",
+        "LW",
+        29,
+        "Nigeria",
+        84,
+        85,
+        52,
+        11
+      ],
+      [
+        "Charles De Ketelaere",
+        "AM",
+        25,
+        "Belgium",
+        82,
+        87,
+        45,
+        17
+      ],
+      [
+        "Gianluca Scamacca",
+        "ST",
+        27,
+        "Italy",
+        80,
+        83,
+        28,
+        9
+      ],
+      [
+        "Franck Kessié",
+        "DM",
+        30,
+        "Ivory Coast",
+        81,
+        81,
+        16,
+        79
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_rom",
+    "clubName": "AS Roma",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Mile Svilar",
+        "GK",
+        27,
+        "Serbia",
+        81,
+        85,
+        26,
+        99
+      ],
+      [
+        "Pierluigi Gollini",
+        "GK",
+        31,
+        "Italy",
+        75,
+        75,
+        4,
+        95
+      ],
+      [
+        "Gianluca Mancini",
+        "CB",
+        30,
+        "Italy",
+        81,
+        81,
+        24,
+        23
+      ],
+      [
+        "Evan Ndicka",
+        "CB",
+        27,
+        "Ivory Coast",
+        81,
+        84,
+        30,
+        5
+      ],
+      [
+        "Mats Hummels",
+        "CB",
+        38,
+        "Germany",
+        77,
+        77,
+        2,
+        15
+      ],
+      [
+        "Angeliño",
+        "LB",
+        29,
+        "Spain",
+        79,
+        80,
+        18,
+        3
+      ],
+      [
+        "Zeki Çelik",
+        "RB",
+        29,
+        "Turkey",
+        76,
+        77,
+        9,
+        19
+      ],
+      [
+        "Devyne Rensch",
+        "RB",
+        23,
+        "Netherlands",
+        77,
+        83,
+        18,
+        2
+      ],
+      [
+        "Marten de Roon",
+        "DM",
+        35,
+        "Netherlands",
+        79,
+        79,
+        6,
+        6
+      ],
+      [
+        "Manu Koné",
+        "CM",
+        25,
+        "France",
+        81,
+        86,
+        38,
+        17
+      ],
+      [
+        "Bryan Cristante",
+        "DM",
+        31,
+        "Italy",
+        79,
+        79,
+        12,
+        4
+      ],
+      [
+        "Lorenzo Pellegrini",
+        "AM",
+        30,
+        "Italy",
+        80,
+        80,
+        20,
+        7
+      ],
+      [
+        "Niccolò Pisilli",
+        "CM",
+        22,
+        "Italy",
+        76,
+        85,
+        18,
+        61
+      ],
+      [
+        "Tommaso Baldanzi",
+        "AM",
+        23,
+        "Italy",
+        77,
+        84,
+        20,
+        35
+      ],
+      [
+        "Paulo Dybala",
+        "AM",
+        33,
+        "Argentina",
+        83,
+        83,
+        12,
+        21
+      ],
+      [
+        "Matías Soulé",
+        "RW",
+        23,
+        "Argentina",
+        79,
+        86,
+        30,
+        18
+      ],
+      [
+        "Stephan El Shaarawy",
+        "LW",
+        34,
+        "Italy",
+        76,
+        76,
+        3.5,
+        92
+      ],
+      [
+        "Donyell Malen",
+        "RW",
+        27,
+        "Netherlands",
+        81,
+        83,
+        30,
+        14
+      ],
+      [
+        "Santiago Castro",
+        "ST",
+        22,
+        "Argentina",
+        80,
+        87,
+        38,
+        9
+      ],
+      [
+        "Artem Dovbyk",
+        "ST",
+        29,
+        "Ukraine",
+        81,
+        82,
+        32,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_laz",
+    "clubName": "SS Lazio",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Ivan Provedel",
+        "GK",
+        32,
+        "Italy",
+        79,
+        79,
+        10,
+        94
+      ],
+      [
+        "Christos Mandas",
+        "GK",
+        25,
+        "Greece",
+        75,
+        82,
+        10,
+        35
+      ],
+      [
+        "Alessio Romagnoli",
+        "CB",
+        31,
+        "Italy",
+        80,
+        80,
+        14,
+        13
+      ],
+      [
+        "Mario Gila",
+        "CB",
+        26,
+        "Spain",
+        80,
+        84,
+        26,
+        34
+      ],
+      [
+        "Patric",
+        "CB",
+        33,
+        "Spain",
+        76,
+        76,
+        4,
+        4
+      ],
+      [
+        "Samuel Gigot",
+        "CB",
+        33,
+        "France",
+        76,
+        76,
+        5,
+        2
+      ],
+      [
+        "Nuno Tavares",
+        "LB",
+        26,
+        "Portugal",
+        80,
+        84,
+        28,
+        30
+      ],
+      [
+        "Adam Marušić",
+        "RB",
+        34,
+        "Montenegro",
+        76,
+        76,
+        4,
+        77
+      ],
+      [
+        "Manuel Lazzari",
+        "RB",
+        33,
+        "Italy",
+        76,
+        76,
+        5,
+        29
+      ],
+      [
+        "Nicolò Rovella",
+        "DM",
+        25,
+        "Italy",
+        80,
+        85,
+        30,
+        6
+      ],
+      [
+        "Matteo Guendouzi",
+        "CM",
+        27,
+        "France",
+        81,
+        84,
+        34,
+        8
+      ],
+      [
+        "Matías Vecino",
+        "CM",
+        35,
+        "Uruguay",
+        75,
+        75,
+        2,
+        5
+      ],
+      [
+        "Fisayo Dele-Bashiru",
+        "CM",
+        25,
+        "Nigeria",
+        76,
+        82,
+        14,
+        7
+      ],
+      [
+        "Mattia Zaccagni",
+        "LW",
+        31,
+        "Italy",
+        82,
+        82,
+        24,
+        10
+      ],
+      [
+        "Gustav Isaksen",
+        "RW",
+        25,
+        "Denmark",
+        78,
+        84,
+        24,
+        18
+      ],
+      [
+        "Boulaye Dia",
+        "AM",
+        30,
+        "Senegal",
+        79,
+        80,
+        20,
+        19
+      ],
+      [
+        "Tijjani Noslin",
+        "LW",
+        27,
+        "Netherlands",
+        76,
+        79,
+        14,
+        14
+      ],
+      [
+        "Pedro",
+        "RW",
+        39,
+        "Spain",
+        74,
+        74,
+        1,
+        9
+      ],
+      [
+        "Valentín Castellanos",
+        "ST",
+        28,
+        "Argentina",
+        80,
+        82,
+        28,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_fio",
+    "clubName": "ACF Fiorentina",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "David de Gea",
+        "GK",
+        36,
+        "Spain",
+        81,
+        81,
+        5,
+        43
+      ],
+      [
+        "Pietro Terracciano",
+        "GK",
+        36,
+        "Italy",
+        74,
+        74,
+        1.5,
+        1
+      ],
+      [
+        "Pietro Comuzzo",
+        "CB",
+        21,
+        "Italy",
+        77,
+        86,
+        26,
+        15
+      ],
+      [
+        "Luca Ranieri",
+        "CB",
+        27,
+        "Italy",
+        78,
+        81,
+        18,
+        6
+      ],
+      [
+        "Marin Pongračić",
+        "CB",
+        29,
+        "Croatia",
+        77,
+        79,
+        12,
+        5
+      ],
+      [
+        "Pablo Marí",
+        "CB",
+        33,
+        "Spain",
+        75,
+        75,
+        4,
+        18
+      ],
+      [
+        "Dodô",
+        "RB",
+        28,
+        "Brazil",
+        80,
+        82,
+        26,
+        2
+      ],
+      [
+        "Robin Gosens",
+        "LB",
+        32,
+        "Germany",
+        79,
+        79,
+        10,
+        21
+      ],
+      [
+        "Fabiano Parisi",
+        "LB",
+        26,
+        "Italy",
+        76,
+        80,
+        12,
+        65
+      ],
+      [
+        "Nicolò Fagioli",
+        "CM",
+        25,
+        "Italy",
+        79,
+        84,
+        24,
+        44
+      ],
+      [
+        "Danilo Cataldi",
+        "DM",
+        32,
+        "Italy",
+        77,
+        77,
+        8,
+        32
+      ],
+      [
+        "Yacine Adli",
+        "CM",
+        26,
+        "France",
+        78,
+        82,
+        18,
+        29
+      ],
+      [
+        "Rolando Mandragora",
+        "CM",
+        29,
+        "Italy",
+        76,
+        77,
+        10,
+        8
+      ],
+      [
+        "Marco Brescianini",
+        "CM",
+        26,
+        "Italy",
+        78,
+        82,
+        16,
+        4
+      ],
+      [
+        "Albert Guðmundsson",
+        "AM",
+        29,
+        "Iceland",
+        80,
+        81,
+        24,
+        10
+      ],
+      [
+        "Andrea Colpani",
+        "RW",
+        27,
+        "Italy",
+        77,
+        80,
+        16,
+        23
+      ],
+      [
+        "Riccardo Sottil",
+        "LW",
+        27,
+        "Italy",
+        75,
+        78,
+        10,
+        7
+      ],
+      [
+        "Moise Kean",
+        "ST",
+        26,
+        "Italy",
+        82,
+        86,
+        44,
+        20
+      ],
+      [
+        "Lucas Beltrán",
+        "ST",
+        25,
+        "Argentina",
+        77,
+        82,
+        18,
+        9
+      ],
+      [
+        "Franco Mastantuono",
+        "AM",
+        19,
+        "Argentina",
+        77,
+        89,
+        28,
+        3
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_bol",
+    "clubName": "Bologna FC",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Łukasz Skorupski",
+        "GK",
+        35,
+        "Poland",
+        77,
+        77,
+        3,
+        1
+      ],
+      [
+        "Federico Ravaglia",
+        "GK",
+        27,
+        "Italy",
+        73,
+        76,
+        4,
+        34
+      ],
+      [
+        "Sam Beukema",
+        "CB",
+        28,
+        "Netherlands",
+        80,
+        83,
+        28,
+        31
+      ],
+      [
+        "Jhon Lucumí",
+        "CB",
+        28,
+        "Colombia",
+        79,
+        81,
+        22,
+        26
+      ],
+      [
+        "Leonardo Balerdi",
+        "CB",
+        27,
+        "Argentina",
+        80,
+        83,
+        26,
+        5
+      ],
+      [
+        "Juan Miranda",
+        "LB",
+        26,
+        "Spain",
+        77,
+        81,
+        16,
+        33
+      ],
+      [
+        "Stefan Posch",
+        "RB",
+        29,
+        "Austria",
+        77,
+        78,
+        12,
+        3
+      ],
+      [
+        "Davide Calabria",
+        "RB",
+        30,
+        "Italy",
+        77,
+        77,
+        10,
+        14
+      ],
+      [
+        "Charalampos Lykogiannis",
+        "LB",
+        33,
+        "Greece",
+        74,
+        74,
+        2.5,
+        22
+      ],
+      [
+        "Remo Freuler",
+        "DM",
+        34,
+        "Switzerland",
+        78,
+        78,
+        5,
+        8
+      ],
+      [
+        "Lewis Ferguson",
+        "CM",
+        27,
+        "Scotland",
+        81,
+        84,
+        30,
+        19
+      ],
+      [
+        "Tommaso Pobega",
+        "CM",
+        27,
+        "Italy",
+        76,
+        79,
+        12,
+        18
+      ],
+      [
+        "Giovanni Fabbian",
+        "AM",
+        23,
+        "Italy",
+        77,
+        84,
+        20,
+        80
+      ],
+      [
+        "Michel Aebischer",
+        "CM",
+        29,
+        "Switzerland",
+        77,
+        78,
+        12,
+        20
+      ],
+      [
+        "Riccardo Orsolini",
+        "RW",
+        29,
+        "Italy",
+        80,
+        81,
+        26,
+        7
+      ],
+      [
+        "Dan Ndoye",
+        "LW",
+        26,
+        "Switzerland",
+        80,
+        85,
+        32,
+        11
+      ],
+      [
+        "Jens Odgaard",
+        "AM",
+        27,
+        "Denmark",
+        77,
+        81,
+        16,
+        21
+      ],
+      [
+        "Thijs Dallinga",
+        "ST",
+        26,
+        "Netherlands",
+        77,
+        82,
+        18,
+        24
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_tor",
+    "clubName": "Torino FC",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Vanja Milinković-Savić",
+        "GK",
+        29,
+        "Serbia",
+        79,
+        81,
+        16,
+        32
+      ],
+      [
+        "Alberto Paleari",
+        "GK",
+        34,
+        "Italy",
+        71,
+        71,
+        1,
+        1
+      ],
+      [
+        "Guillermo Maripán",
+        "CB",
+        32,
+        "Chile",
+        76,
+        76,
+        6,
+        13
+      ],
+      [
+        "Saúl Coco",
+        "CB",
+        27,
+        "Equatorial Guinea",
+        76,
+        80,
+        12,
+        23
+      ],
+      [
+        "Adam Masina",
+        "CB",
+        32,
+        "Morocco",
+        74,
+        74,
+        4,
+        5
+      ],
+      [
+        "Sebastiano Walukiewicz",
+        "CB",
+        26,
+        "Poland",
+        74,
+        79,
+        9,
+        4
+      ],
+      [
+        "Marcus Pedersen",
+        "RB",
+        26,
+        "Norway",
+        74,
+        78,
+        8,
+        16
+      ],
+      [
+        "Valentino Lazaro",
+        "RB",
+        30,
+        "Austria",
+        75,
+        75,
+        7,
+        20
+      ],
+      [
+        "Cristiano Biraghi",
+        "LB",
+        34,
+        "Italy",
+        75,
+        75,
+        3,
+        34
+      ],
+      [
+        "Samuele Ricci",
+        "DM",
+        25,
+        "Italy",
+        81,
+        86,
+        36,
+        28
+      ],
+      [
+        "Ivan Ilić",
+        "CM",
+        25,
+        "Serbia",
+        78,
+        83,
+        20,
+        8
+      ],
+      [
+        "Cesare Casadei",
+        "CM",
+        23,
+        "Italy",
+        76,
+        84,
+        18,
+        22
+      ],
+      [
+        "Karol Linetty",
+        "CM",
+        31,
+        "Poland",
+        74,
+        74,
+        4,
+        77
+      ],
+      [
+        "Gvidas Gineitis",
+        "CM",
+        22,
+        "Lithuania",
+        73,
+        81,
+        8,
+        66
+      ],
+      [
+        "Nikola Vlašić",
+        "AM",
+        29,
+        "Croatia",
+        78,
+        79,
+        14,
+        10
+      ],
+      [
+        "Eljif Elmas",
+        "AM",
+        27,
+        "North Macedonia",
+        78,
+        81,
+        18,
+        11
+      ],
+      [
+        "Che Adams",
+        "ST",
+        30,
+        "Scotland",
+        77,
+        77,
+        11,
+        18
+      ],
+      [
+        "Duván Zapata",
+        "ST",
+        35,
+        "Colombia",
+        77,
+        77,
+        4,
+        91
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_udi",
+    "clubName": "Udinese Calcio",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Maduka Okoye",
+        "GK",
+        27,
+        "Nigeria",
+        76,
+        81,
+        10,
+        40
+      ],
+      [
+        "Răzvan Sava",
+        "GK",
+        24,
+        "Romania",
+        72,
+        79,
+        5,
+        90
+      ],
+      [
+        "Jaka Bijol",
+        "CB",
+        27,
+        "Slovenia",
+        79,
+        82,
+        22,
+        29
+      ],
+      [
+        "Oumar Solet",
+        "CB",
+        26,
+        "France",
+        77,
+        82,
+        16,
+        28
+      ],
+      [
+        "Thomas Kristensen",
+        "CB",
+        24,
+        "Denmark",
+        74,
+        81,
+        10,
+        31
+      ],
+      [
+        "Lautaro Giannetti",
+        "CB",
+        33,
+        "Argentina",
+        73,
+        73,
+        2,
+        30
+      ],
+      [
+        "Kingsley Ehizibue",
+        "RB",
+        31,
+        "Netherlands",
+        73,
+        73,
+        4,
+        19
+      ],
+      [
+        "Jordan Zemura",
+        "LB",
+        27,
+        "Zimbabwe",
+        74,
+        78,
+        7,
+        33
+      ],
+      [
+        "Hassane Kamara",
+        "LB",
+        32,
+        "Ivory Coast",
+        74,
+        74,
+        4,
+        11
+      ],
+      [
+        "Jesper Karlström",
+        "DM",
+        31,
+        "Sweden",
+        75,
+        75,
+        5,
+        25
+      ],
+      [
+        "Sandi Lovrić",
+        "CM",
+        28,
+        "Slovenia",
+        76,
+        78,
+        11,
+        8
+      ],
+      [
+        "Jurgen Ekkelenkamp",
+        "AM",
+        26,
+        "Netherlands",
+        75,
+        79,
+        10,
+        32
+      ],
+      [
+        "Martin Payero",
+        "CM",
+        28,
+        "Argentina",
+        74,
+        76,
+        7,
+        5
+      ],
+      [
+        "Arthur Atta",
+        "CM",
+        23,
+        "France",
+        72,
+        81,
+        7,
+        14
+      ],
+      [
+        "Florian Thauvin",
+        "RW",
+        33,
+        "France",
+        76,
+        76,
+        4,
+        10
+      ],
+      [
+        "Iker Bravo",
+        "ST",
+        21,
+        "Spain",
+        71,
+        82,
+        7,
+        21
+      ],
+      [
+        "Lorenzo Lucca",
+        "ST",
+        26,
+        "Italy",
+        78,
+        83,
+        22,
+        17
+      ],
+      [
+        "Keinan Davis",
+        "ST",
+        28,
+        "England",
+        73,
+        74,
+        5,
+        9
+      ],
+      [
+        "David Alaba",
+        "CB",
+        34,
+        "Austria",
+        81,
+        81,
+        6,
+        27
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_gen",
+    "clubName": "Genoa CFC",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Nicola Leali",
+        "GK",
+        33,
+        "Italy",
+        73,
+        73,
+        2,
+        1
+      ],
+      [
+        "Benjamin Siegrist",
+        "GK",
+        34,
+        "Switzerland",
+        70,
+        70,
+        1,
+        31
+      ],
+      [
+        "Koni De Winter",
+        "CB",
+        24,
+        "Belgium",
+        77,
+        84,
+        20,
+        4
+      ],
+      [
+        "Johan Vásquez",
+        "CB",
+        28,
+        "Mexico",
+        77,
+        80,
+        14,
+        22
+      ],
+      [
+        "Mattia Bani",
+        "CB",
+        33,
+        "Italy",
+        74,
+        74,
+        2.5,
+        13
+      ],
+      [
+        "Alessandro Vogliacco",
+        "CB",
+        28,
+        "Italy",
+        73,
+        75,
+        5,
+        14
+      ],
+      [
+        "Stefano Sabelli",
+        "RB",
+        33,
+        "Italy",
+        73,
+        73,
+        2.5,
+        20
+      ],
+      [
+        "Aarón Martín",
+        "LB",
+        29,
+        "Spain",
+        75,
+        76,
+        7,
+        3
+      ],
+      [
+        "Brooke Norton-Cuffy",
+        "RB",
+        22,
+        "England",
+        72,
+        80,
+        6,
+        15
+      ],
+      [
+        "Morten Frendrup",
+        "DM",
+        25,
+        "Denmark",
+        78,
+        84,
+        24,
+        32
+      ],
+      [
+        "Milan Badelj",
+        "DM",
+        37,
+        "Croatia",
+        74,
+        74,
+        1,
+        47
+      ],
+      [
+        "Fabio Miretti",
+        "CM",
+        23,
+        "Italy",
+        76,
+        84,
+        18,
+        23
+      ],
+      [
+        "Morten Thorsby",
+        "CM",
+        30,
+        "Norway",
+        74,
+        74,
+        5,
+        2
+      ],
+      [
+        "Ruslan Malinovskyi",
+        "AM",
+        33,
+        "Ukraine",
+        76,
+        76,
+        4,
+        17
+      ],
+      [
+        "Junior Messias",
+        "RW",
+        35,
+        "Brazil",
+        74,
+        74,
+        2,
+        10
+      ],
+      [
+        "Vitinha",
+        "ST",
+        26,
+        "Portugal",
+        75,
+        79,
+        10,
+        9
+      ],
+      [
+        "Andrea Pinamonti",
+        "ST",
+        27,
+        "Italy",
+        77,
+        80,
+        18,
+        19
+      ],
+      [
+        "Jeff Ekhator",
+        "ST",
+        20,
+        "Italy",
+        69,
+        82,
+        5,
+        21
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_com",
+    "clubName": "Como 1907",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Jean Butez",
+        "GK",
+        31,
+        "France",
+        75,
+        75,
+        5,
+        1
+      ],
+      [
+        "Pepe Reina",
+        "GK",
+        44,
+        "Spain",
+        70,
+        70,
+        0.5,
+        25
+      ],
+      [
+        "Edoardo Goldaniga",
+        "CB",
+        33,
+        "Italy",
+        73,
+        73,
+        2,
+        5
+      ],
+      [
+        "Marc-Oliver Kempf",
+        "CB",
+        31,
+        "Germany",
+        75,
+        75,
+        5,
+        2
+      ],
+      [
+        "Alberto Dossena",
+        "CB",
+        28,
+        "Italy",
+        75,
+        78,
+        8,
+        4
+      ],
+      [
+        "Ignace Van der Brempt",
+        "RB",
+        24,
+        "Belgium",
+        74,
+        81,
+        10,
+        77
+      ],
+      [
+        "Álex Valle",
+        "LB",
+        22,
+        "Spain",
+        74,
+        82,
+        10,
+        41
+      ],
+      [
+        "Alberto Moreno",
+        "LB",
+        34,
+        "Spain",
+        73,
+        73,
+        1.5,
+        18
+      ],
+      [
+        "Máximo Perrone",
+        "DM",
+        23,
+        "Argentina",
+        76,
+        84,
+        16,
+        23
+      ],
+      [
+        "Maxence Caqueret",
+        "CM",
+        26,
+        "France",
+        78,
+        82,
+        18,
+        80
+      ],
+      [
+        "Lucas Da Cunha",
+        "CM",
+        25,
+        "France",
+        75,
+        81,
+        12,
+        33
+      ],
+      [
+        "Sergi Roberto",
+        "CM",
+        34,
+        "Spain",
+        75,
+        75,
+        2.5,
+        20
+      ],
+      [
+        "Nico Paz",
+        "AM",
+        22,
+        "Argentina",
+        79,
+        89,
+        36,
+        79
+      ],
+      [
+        "Gabriel Strefezza",
+        "RW",
+        29,
+        "Brazil",
+        76,
+        77,
+        9,
+        7
+      ],
+      [
+        "Assane Diao",
+        "RW",
+        21,
+        "Senegal",
+        76,
+        86,
+        22,
+        38
+      ],
+      [
+        "Alieu Fadera",
+        "LW",
+        25,
+        "Gambia",
+        73,
+        79,
+        7,
+        16
+      ],
+      [
+        "Patrick Cutrone",
+        "ST",
+        28,
+        "Italy",
+        75,
+        76,
+        8,
+        10
+      ],
+      [
+        "Anastasios Douvikas",
+        "ST",
+        27,
+        "Greece",
+        75,
+        79,
+        10,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_par",
+    "clubName": "Parma Calcio",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Edoardo Corvi",
+        "GK",
+        25,
+        "Italy",
+        71,
+        77,
+        3,
+        40
+      ],
+      [
+        "Leandro Chichizola",
+        "GK",
+        36,
+        "Argentina",
+        71,
+        71,
+        0.8,
+        1
+      ],
+      [
+        "Alessandro Circati",
+        "CB",
+        23,
+        "Australia",
+        75,
+        83,
+        12,
+        39
+      ],
+      [
+        "Botond Balogh",
+        "CB",
+        24,
+        "Hungary",
+        74,
+        80,
+        8,
+        4
+      ],
+      [
+        "Giovanni Leoni",
+        "CB",
+        20,
+        "Italy",
+        72,
+        85,
+        14,
+        46
+      ],
+      [
+        "Enrico Delprato",
+        "RB",
+        27,
+        "Italy",
+        75,
+        78,
+        8,
+        15
+      ],
+      [
+        "Emanuele Valeri",
+        "LB",
+        28,
+        "Italy",
+        74,
+        76,
+        6,
+        14
+      ],
+      [
+        "Woyo Coulibaly",
+        "RB",
+        27,
+        "France",
+        72,
+        75,
+        4,
+        26
+      ],
+      [
+        "Adrián Bernabé",
+        "CM",
+        25,
+        "Spain",
+        78,
+        85,
+        22,
+        10
+      ],
+      [
+        "Mandela Keita",
+        "DM",
+        24,
+        "Belgium",
+        75,
+        82,
+        12,
+        16
+      ],
+      [
+        "Simon Sohm",
+        "CM",
+        25,
+        "Switzerland",
+        75,
+        80,
+        10,
+        19
+      ],
+      [
+        "Hernani",
+        "CM",
+        32,
+        "Brazil",
+        73,
+        73,
+        3,
+        27
+      ],
+      [
+        "Nahuel Estévez",
+        "DM",
+        31,
+        "Argentina",
+        72,
+        72,
+        3,
+        8
+      ],
+      [
+        "Dennis Man",
+        "RW",
+        28,
+        "Romania",
+        78,
+        80,
+        18,
+        98
+      ],
+      [
+        "Valentin Mihăilă",
+        "LW",
+        26,
+        "Romania",
+        75,
+        79,
+        8,
+        28
+      ],
+      [
+        "Matteo Cancellieri",
+        "RW",
+        24,
+        "Italy",
+        74,
+        80,
+        8,
+        22
+      ],
+      [
+        "Ange-Yoan Bonny",
+        "ST",
+        23,
+        "France",
+        76,
+        85,
+        20,
+        13
+      ],
+      [
+        "Mateo Pellegrino",
+        "ST",
+        25,
+        "Argentina",
+        73,
+        79,
+        6,
+        32
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_cag",
+    "clubName": "Cagliari Calcio",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Elia Caprile",
+        "GK",
+        25,
+        "Italy",
+        76,
+        83,
+        12,
+        25
+      ],
+      [
+        "Giuseppe Ciocci",
+        "GK",
+        24,
+        "Italy",
+        67,
+        73,
+        1,
+        71
+      ],
+      [
+        "Yerry Mina",
+        "CB",
+        32,
+        "Colombia",
+        76,
+        76,
+        5,
+        26
+      ],
+      [
+        "Sebastiano Luperto",
+        "CB",
+        30,
+        "Italy",
+        75,
+        76,
+        6,
+        6
+      ],
+      [
+        "José Luis Palomino",
+        "CB",
+        36,
+        "Argentina",
+        72,
+        72,
+        1,
+        24
+      ],
+      [
+        "Gabriele Zappa",
+        "RB",
+        27,
+        "Italy",
+        74,
+        77,
+        7,
+        28
+      ],
+      [
+        "Tommaso Augello",
+        "LB",
+        32,
+        "Italy",
+        73,
+        73,
+        3,
+        3
+      ],
+      [
+        "Adam Obert",
+        "CB",
+        24,
+        "Slovakia",
+        72,
+        79,
+        6,
+        33
+      ],
+      [
+        "Michel Adopo",
+        "DM",
+        26,
+        "France",
+        74,
+        79,
+        7,
+        8
+      ],
+      [
+        "Antoine Makoumbou",
+        "CM",
+        28,
+        "Congo",
+        74,
+        76,
+        6,
+        29
+      ],
+      [
+        "Răzvan Marin",
+        "CM",
+        30,
+        "Romania",
+        75,
+        75,
+        6,
+        18
+      ],
+      [
+        "Alessandro Deiola",
+        "CM",
+        31,
+        "Italy",
+        72,
+        72,
+        2.5,
+        14
+      ],
+      [
+        "Nicolas Viola",
+        "AM",
+        37,
+        "Italy",
+        71,
+        71,
+        0.8,
+        10
+      ],
+      [
+        "Nadir Zortea",
+        "RW",
+        27,
+        "Italy",
+        75,
+        78,
+        9,
+        19
+      ],
+      [
+        "Zito Luvumbo",
+        "LW",
+        24,
+        "Angola",
+        75,
+        82,
+        12,
+        77
+      ],
+      [
+        "Mattia Felici",
+        "LW",
+        25,
+        "Italy",
+        71,
+        77,
+        4,
+        97
+      ],
+      [
+        "Roberto Piccoli",
+        "ST",
+        25,
+        "Italy",
+        76,
+        81,
+        12,
+        91
+      ],
+      [
+        "Leonardo Pavoletti",
+        "ST",
+        38,
+        "Italy",
+        70,
+        70,
+        0.6,
+        30
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_lec",
+    "clubName": "US Lecce",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Wladimiro Falcone",
+        "GK",
+        31,
+        "Italy",
+        77,
+        77,
+        8,
+        30
+      ],
+      [
+        "Christian Früchtl",
+        "GK",
+        26,
+        "Germany",
+        71,
+        76,
+        2.5,
+        1
+      ],
+      [
+        "Federico Baschirotto",
+        "CB",
+        30,
+        "Italy",
+        75,
+        76,
+        6,
+        6
+      ],
+      [
+        "Kialonda Gaspar",
+        "CB",
+        29,
+        "Angola",
+        74,
+        77,
+        6,
+        4
+      ],
+      [
+        "Gaby Jean",
+        "CB",
+        26,
+        "France",
+        72,
+        77,
+        4,
+        19
+      ],
+      [
+        "Frédéric Guilbert",
+        "RB",
+        32,
+        "France",
+        73,
+        73,
+        3,
+        12
+      ],
+      [
+        "Antonino Gallo",
+        "LB",
+        26,
+        "Italy",
+        75,
+        79,
+        8,
+        25
+      ],
+      [
+        "Danilo Veiga",
+        "RB",
+        24,
+        "Portugal",
+        71,
+        79,
+        4,
+        17
+      ],
+      [
+        "Ylber Ramadani",
+        "DM",
+        30,
+        "Albania",
+        74,
+        74,
+        4,
+        20
+      ],
+      [
+        "Lassana Coulibaly",
+        "CM",
+        30,
+        "Mali",
+        74,
+        75,
+        5,
+        29
+      ],
+      [
+        "Balthazar Pierret",
+        "DM",
+        26,
+        "France",
+        72,
+        77,
+        4,
+        75
+      ],
+      [
+        "Mohamed Kaba",
+        "CM",
+        25,
+        "France",
+        72,
+        78,
+        4.5,
+        77
+      ],
+      [
+        "Thórir Jóhann Helgason",
+        "CM",
+        26,
+        "Iceland",
+        73,
+        77,
+        4.5,
+        14
+      ],
+      [
+        "Santiago Pierotti",
+        "RW",
+        25,
+        "Argentina",
+        73,
+        79,
+        6,
+        50
+      ],
+      [
+        "Tete Morente",
+        "LW",
+        30,
+        "Spain",
+        73,
+        73,
+        4,
+        7
+      ],
+      [
+        "Lameck Banda",
+        "LW",
+        25,
+        "Zambia",
+        74,
+        80,
+        8,
+        22
+      ],
+      [
+        "Nikola Krstović",
+        "ST",
+        26,
+        "Montenegro",
+        77,
+        82,
+        16,
+        9
+      ],
+      [
+        "Ante Rebić",
+        "ST",
+        33,
+        "Croatia",
+        73,
+        73,
+        2,
+        3
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_mon",
+    "clubName": "AC Monza",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Stefano Turati",
+        "GK",
+        25,
+        "Italy",
+        74,
+        81,
+        6,
+        30
+      ],
+      [
+        "Semuel Pizzignacco",
+        "GK",
+        25,
+        "Italy",
+        69,
+        75,
+        2,
+        21
+      ],
+      [
+        "Armando Izzo",
+        "CB",
+        34,
+        "Italy",
+        73,
+        73,
+        2,
+        4
+      ],
+      [
+        "Andrea Carboni",
+        "CB",
+        25,
+        "Italy",
+        73,
+        79,
+        6,
+        44
+      ],
+      [
+        "Danilo D’Ambrosio",
+        "CB",
+        38,
+        "Italy",
+        71,
+        71,
+        0.8,
+        33
+      ],
+      [
+        "Luca Caldirola",
+        "CB",
+        35,
+        "Italy",
+        71,
+        71,
+        0.8,
+        5
+      ],
+      [
+        "Samuele Birindelli",
+        "RB",
+        27,
+        "Italy",
+        73,
+        76,
+        4.5,
+        19
+      ],
+      [
+        "Georgios Kyriakopoulos",
+        "LB",
+        30,
+        "Greece",
+        74,
+        74,
+        4.5,
+        77
+      ],
+      [
+        "Pedro Pereira",
+        "RB",
+        28,
+        "Portugal",
+        72,
+        74,
+        3.5,
+        13
+      ],
+      [
+        "Alessandro Bianco",
+        "CM",
+        24,
+        "Italy",
+        73,
+        81,
+        7,
+        42
+      ],
+      [
+        "Matteo Pessina",
+        "CM",
+        29,
+        "Italy",
+        77,
+        78,
+        12,
+        32
+      ],
+      [
+        "Stefano Sensi",
+        "CM",
+        31,
+        "Italy",
+        74,
+        74,
+        3,
+        12
+      ],
+      [
+        "Jean-Daniel Akpa Akpro",
+        "CM",
+        34,
+        "Ivory Coast",
+        71,
+        71,
+        1.5,
+        8
+      ],
+      [
+        "Kacper Urbański",
+        "AM",
+        22,
+        "Poland",
+        74,
+        83,
+        10,
+        11
+      ],
+      [
+        "Patrick Ciurria",
+        "RW",
+        31,
+        "Italy",
+        74,
+        74,
+        4,
+        84
+      ],
+      [
+        "Gianluca Caprari",
+        "AM",
+        33,
+        "Italy",
+        73,
+        73,
+        2.5,
+        10
+      ],
+      [
+        "Dany Mota",
+        "ST",
+        28,
+        "Portugal",
+        75,
+        77,
+        7,
+        47
+      ],
+      [
+        "Silvère Ganvoula",
+        "ST",
+        30,
+        "Congo",
+        72,
+        72,
+        3,
+        35
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_ven",
+    "clubName": "Venezia FC",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Filip Stanković",
+        "GK",
+        24,
+        "Serbia",
+        74,
+        82,
+        8,
+        35
+      ],
+      [
+        "Ionuț Radu",
+        "GK",
+        29,
+        "Romania",
+        72,
+        74,
+        3,
+        28
+      ],
+      [
+        "Fali Candé",
+        "CB",
+        28,
+        "Guinea-Bissau",
+        73,
+        76,
+        4.5,
+        2
+      ],
+      [
+        "Giorgio Altare",
+        "CB",
+        28,
+        "Italy",
+        72,
+        74,
+        3.5,
+        15
+      ],
+      [
+        "Joël Schingtienne",
+        "CB",
+        24,
+        "Belgium",
+        71,
+        78,
+        3.5,
+        25
+      ],
+      [
+        "Francesco Zampano",
+        "RB",
+        33,
+        "Italy",
+        72,
+        72,
+        1.5,
+        7
+      ],
+      [
+        "Ridgéciano Haps",
+        "LB",
+        33,
+        "Suriname",
+        71,
+        71,
+        1.5,
+        5
+      ],
+      [
+        "Alessio Zerbin",
+        "RW",
+        27,
+        "Italy",
+        73,
+        76,
+        5,
+        24
+      ],
+      [
+        "Hans Nicolussi Caviglia",
+        "DM",
+        26,
+        "Italy",
+        75,
+        81,
+        10,
+        14
+      ],
+      [
+        "Gianluca Busio",
+        "CM",
+        24,
+        "USA",
+        75,
+        81,
+        10,
+        6
+      ],
+      [
+        "Alfred Duncan",
+        "CM",
+        33,
+        "Ghana",
+        73,
+        73,
+        2.5,
+        32
+      ],
+      [
+        "Kike Pérez",
+        "CM",
+        29,
+        "Spain",
+        73,
+        74,
+        4,
+        71
+      ],
+      [
+        "Mikael Egill Ellertsson",
+        "CM",
+        24,
+        "Iceland",
+        72,
+        79,
+        5,
+        77
+      ],
+      [
+        "Gaetano Oristanio",
+        "AM",
+        24,
+        "Italy",
+        75,
+        82,
+        11,
+        11
+      ],
+      [
+        "John Yeboah",
+        "RW",
+        26,
+        "Ecuador",
+        73,
+        77,
+        4.5,
+        10
+      ],
+      [
+        "Daniel Fila",
+        "ST",
+        24,
+        "Czechia",
+        72,
+        79,
+        5,
+        18
+      ],
+      [
+        "Christian Gytkjær",
+        "ST",
+        36,
+        "Denmark",
+        71,
+        71,
+        0.8,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_sas",
+    "clubName": "US Sassuolo",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Horatiu Moldovan",
+        "GK",
+        28,
+        "Romania",
+        71,
+        73,
+        3.8,
+        31
+      ],
+      [
+        "Jeremy Toljan",
+        "RB",
+        32,
+        "Germany",
+        70,
+        70,
+        2.5,
+        22
+      ],
+      [
+        "Tarik Muharemović",
+        "CB",
+        23,
+        "Bosnia and Herzegovina",
+        70,
+        79,
+        5.5,
+        80
+      ],
+      [
+        "Filippo Romagna",
+        "CB",
+        29,
+        "Italy",
+        69,
+        71,
+        2.4,
+        19
+      ],
+      [
+        "Josh Doig",
+        "LB",
+        24,
+        "Scotland",
+        71,
+        77,
+        5.5,
+        3
+      ],
+      [
+        "Daniel Boloca",
+        "CM",
+        28,
+        "Romania",
+        72,
+        74,
+        5,
+        11
+      ],
+      [
+        "Pedro Obiang",
+        "DM",
+        34,
+        "Equatorial Guinea",
+        69,
+        69,
+        1.2,
+        14
+      ],
+      [
+        "Kristian Thorstvedt",
+        "AM",
+        27,
+        "Norway",
+        73,
+        76,
+        7.5,
+        42
+      ],
+      [
+        "Domenico Berardi",
+        "RW",
+        32,
+        "Italy",
+        77,
+        77,
+        10,
+        10
+      ],
+      [
+        "Armand Laurienté",
+        "LW",
+        28,
+        "France",
+        74,
+        76,
+        9,
+        45
+      ],
+      [
+        "Samuele Mulattieri",
+        "ST",
+        26,
+        "Italy",
+        70,
+        74,
+        3.8,
+        9
+      ],
+      [
+        "Jay Idzes",
+        "CB",
+        26,
+        "Indonesia",
+        76,
+        82,
+        7,
+        4
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_fro",
+    "clubName": "Frosinone Calcio",
+    "leagueId": "ITA_1",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Michele Cerofolini",
+        "GK",
+        27,
+        "Italy",
+        67,
+        71,
+        1.8,
+        31
+      ],
+      [
+        "Anthony Oyono",
+        "RB",
+        25,
+        "Gabon",
+        66,
+        72,
+        1.6,
+        20
+      ],
+      [
+        "Ilario Monterisi",
+        "CB",
+        25,
+        "Italy",
+        68,
+        74,
+        2.8,
+        30
+      ],
+      [
+        "Sergio Kalaj",
+        "CB",
+        26,
+        "Albania",
+        65,
+        70,
+        1.4,
+        32
+      ],
+      [
+        "Riccardo Marchizza",
+        "LB",
+        28,
+        "Italy",
+        68,
+        70,
+        2.5,
+        3
+      ],
+      [
+        "Francesco Gelli",
+        "CM",
+        30,
+        "Italy",
+        67,
+        68,
+        1.6,
+        14
+      ],
+      [
+        "Ebrima Darboe",
+        "DM",
+        25,
+        "Gambia",
+        67,
+        73,
+        2,
+        17
+      ],
+      [
+        "Ben Lhassine Kone",
+        "CM",
+        26,
+        "Ivory Coast",
+        67,
+        72,
+        2.2,
+        92
+      ],
+      [
+        "Giorgi Kvernadze",
+        "LW",
+        23,
+        "Georgia",
+        66,
+        75,
+        2,
+        7
+      ],
+      [
+        "Giuseppe Ambrosino",
+        "ST",
+        23,
+        "Italy",
+        68,
+        77,
+        3.5,
+        10
+      ],
+      [
+        "Frank Tsadjout",
+        "ST",
+        27,
+        "Italy",
+        66,
+        69,
+        1.5,
+        74
+      ]
+    ]
+  }
+]

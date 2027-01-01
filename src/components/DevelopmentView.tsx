@@ -530,7 +530,7 @@ export const DevelopmentView: React.FC<DevelopmentViewProps> = ({
               key={tab.id}
               type="button"
               onClick={() => setSubTab(tab.id)}
-              className={`flex min-w-[140px] flex-1 items-center justify-center gap-2 rounded-lg px-3 py-2 font-display text-xs tracking-wider transition-colors whitespace-nowrap ${
+              className={`flex min-h-[42px] min-w-[104px] flex-1 items-center justify-center gap-2 rounded-lg px-3 py-2 font-display text-xs tracking-wider transition-colors whitespace-nowrap sm:min-w-[140px] ${
                 active
                   ? 'bg-[#1d63dc] font-bold text-white shadow-sm'
                   : 'font-semibold text-slate-300 hover:bg-[#152238] hover:text-white'

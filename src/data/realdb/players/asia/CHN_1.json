@@ -1,0 +1,1890 @@
+[
+  {
+    "clubId": "chn_shp",
+    "clubName": "Shanghai Port",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Yan Junling",
+        "GK",
+        35,
+        "China",
+        71,
+        71,
+        0.6,
+        1
+      ],
+      [
+        "Wang Zhen'ao",
+        "RB",
+        27,
+        "China",
+        68,
+        72,
+        0.9,
+        19
+      ],
+      [
+        "Tyias Browning",
+        "CB",
+        32,
+        "China",
+        72,
+        72,
+        1.5,
+        3
+      ],
+      [
+        "Wei Zhen",
+        "CB",
+        29,
+        "China",
+        68,
+        70,
+        0.8,
+        13
+      ],
+      [
+        "Li Shuai",
+        "LB",
+        31,
+        "China",
+        68,
+        68,
+        0.65,
+        32
+      ],
+      [
+        "Matheus Jussa",
+        "DM",
+        30,
+        "Brazil",
+        72,
+        73,
+        2,
+        22
+      ],
+      [
+        "Mateus Vital",
+        "AM",
+        28,
+        "Brazil",
+        73,
+        76,
+        3.2,
+        10
+      ],
+      [
+        "Leonardo",
+        "ST",
+        29,
+        "Brazil",
+        74,
+        76,
+        4,
+        45
+      ],
+      [
+        "Wu Lei",
+        "RW",
+        35,
+        "China",
+        74,
+        74,
+        1.2,
+        7
+      ],
+      [
+        "Lu Wenjun",
+        "LW",
+        37,
+        "China",
+        65,
+        65,
+        0.2,
+        11
+      ],
+      [
+        "Gustavo Henrique",
+        "ST",
+        31,
+        "Brazil",
+        70,
+        70,
+        1.5,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "chn_shs",
+    "clubName": "Shanghai Shenhua",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Bao Yaxiong",
+        "GK",
+        29,
+        "China",
+        68,
+        71,
+        0.8,
+        30
+      ],
+      [
+        "Wilson Manafá",
+        "RB",
+        32,
+        "Portugal",
+        71,
+        71,
+        1.4,
+        13
+      ],
+      [
+        "Jiang Shenglong",
+        "CB",
+        26,
+        "China",
+        71,
+        76,
+        1.8,
+        4
+      ],
+      [
+        "Zhu Chenjie",
+        "CB",
+        26,
+        "China",
+        71,
+        77,
+        1.9,
+        5
+      ],
+      [
+        "Shinichi Chan",
+        "LB",
+        24,
+        "Hong Kong",
+        67,
+        74,
+        0.85,
+        27
+      ],
+      [
+        "Ibrahim Amadou",
+        "DM",
+        33,
+        "France",
+        72,
+        72,
+        1.5,
+        6
+      ],
+      [
+        "Wu Xi",
+        "CM",
+        37,
+        "China",
+        69,
+        69,
+        0.35,
+        15
+      ],
+      [
+        "João Carlos Teixeira",
+        "AM",
+        33,
+        "Portugal",
+        73,
+        73,
+        1.9,
+        10
+      ],
+      [
+        "Xie Pengfei",
+        "RW",
+        33,
+        "China",
+        69,
+        69,
+        0.65,
+        14
+      ],
+      [
+        "André Luis",
+        "ST",
+        32,
+        "Brazil",
+        73,
+        73,
+        2.2,
+        9
+      ],
+      [
+        "Saulo Mineiro",
+        "ST",
+        29,
+        "Brazil",
+        72,
+        74,
+        2.4,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "chn_cdt",
+    "clubName": "Chengdu Rongcheng",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Liu Dianzuo",
+        "GK",
+        36,
+        "China",
+        68,
+        68,
+        0.35,
+        32
+      ],
+      [
+        "Hu Hetao",
+        "RB",
+        23,
+        "China",
+        68,
+        76,
+        1.2,
+        2
+      ],
+      [
+        "Timo Letschert",
+        "CB",
+        33,
+        "Netherlands",
+        71,
+        71,
+        1.1,
+        5
+      ],
+      [
+        "Li Yang",
+        "CB",
+        29,
+        "China",
+        67,
+        69,
+        0.7,
+        22
+      ],
+      [
+        "Yahav Gurfinkel",
+        "LB",
+        28,
+        "Israel",
+        69,
+        71,
+        1.1,
+        11
+      ],
+      [
+        "Tim Chow",
+        "DM",
+        32,
+        "Chinese Taipei",
+        71,
+        71,
+        1.2,
+        8
+      ],
+      [
+        "Rômulo",
+        "AM",
+        31,
+        "Brazil",
+        73,
+        73,
+        2.4,
+        10
+      ],
+      [
+        "Wei Shihao",
+        "LW",
+        31,
+        "China",
+        71,
+        71,
+        1.2,
+        7
+      ],
+      [
+        "Issa Kallon",
+        "RW",
+        30,
+        "Sierra Leone",
+        69,
+        70,
+        1.1,
+        27
+      ],
+      [
+        "Felipe Silva",
+        "ST",
+        34,
+        "Brazil",
+        72,
+        72,
+        1.2,
+        21
+      ],
+      [
+        "Yang Mingyang",
+        "CM",
+        31,
+        "China",
+        67,
+        67,
+        0.6,
+        16
+      ]
+    ]
+  },
+  {
+    "clubId": "chn_bjg",
+    "clubName": "Beijing Guoan",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Han Jiaqi",
+        "GK",
+        27,
+        "China",
+        69,
+        74,
+        1.1,
+        1
+      ],
+      [
+        "Wang Gang",
+        "RB",
+        37,
+        "China",
+        66,
+        66,
+        0.25,
+        27
+      ],
+      [
+        "Michael Ngadeu",
+        "CB",
+        36,
+        "Cameroon",
+        70,
+        70,
+        0.7,
+        5
+      ],
+      [
+        "Uroš Spajić",
+        "CB",
+        33,
+        "Serbia",
+        71,
+        71,
+        1.1,
+        15
+      ],
+      [
+        "Li Lei",
+        "LB",
+        34,
+        "China",
+        67,
+        67,
+        0.45,
+        4
+      ],
+      [
+        "Chi Zhongguo",
+        "DM",
+        37,
+        "China",
+        66,
+        66,
+        0.2,
+        6
+      ],
+      [
+        "Sérgio Antônio",
+        "AM",
+        31,
+        "Brazil",
+        73,
+        73,
+        3,
+        7
+      ],
+      [
+        "Guga",
+        "CM",
+        29,
+        "Portugal",
+        71,
+        72,
+        1.9,
+        8
+      ],
+      [
+        "Lin Liangming",
+        "LW",
+        29,
+        "China",
+        69,
+        71,
+        1,
+        11
+      ],
+      [
+        "Zhang Yuning",
+        "ST",
+        29,
+        "China",
+        71,
+        72,
+        1.5,
+        9
+      ],
+      [
+        "Fábio Abreu",
+        "ST",
+        33,
+        "Angola",
+        73,
+        73,
+        1.9,
+        29
+      ]
+    ]
+  },
+  {
+    "clubId": "chn_sdt",
+    "clubName": "Shandong Taishan",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Wang Dalei",
+        "GK",
+        37,
+        "China",
+        70,
+        70,
+        0.35,
+        14
+      ],
+      [
+        "Gao Zhunyi",
+        "RB",
+        31,
+        "China",
+        68,
+        68,
+        0.65,
+        33
+      ],
+      [
+        "Lucas Gazal",
+        "CB",
+        27,
+        "Brazil",
+        69,
+        73,
+        1.2,
+        4
+      ],
+      [
+        "Zheng Zheng",
+        "CB",
+        37,
+        "China",
+        67,
+        67,
+        0.25,
+        5
+      ],
+      [
+        "Liu Yang",
+        "LB",
+        31,
+        "China",
+        68,
+        68,
+        0.65,
+        11
+      ],
+      [
+        "Li Yuanyi",
+        "DM",
+        33,
+        "China",
+        68,
+        68,
+        0.55,
+        22
+      ],
+      [
+        "Guilherme Madruga",
+        "CM",
+        26,
+        "Brazil",
+        70,
+        74,
+        1.5,
+        8
+      ],
+      [
+        "Valeri Qazaishvili",
+        "AM",
+        33,
+        "Georgia",
+        72,
+        72,
+        1.6,
+        10
+      ],
+      [
+        "Cryzan",
+        "LW",
+        30,
+        "Brazil",
+        75,
+        76,
+        4.2,
+        9
+      ],
+      [
+        "Xie Wenneng",
+        "RW",
+        25,
+        "China",
+        68,
+        74,
+        1.1,
+        23
+      ],
+      [
+        "Zeca",
+        "ST",
+        29,
+        "Brazil",
+        72,
+        74,
+        2.2,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "chn_tjt",
+    "clubName": "Tianjin Jinmen Tiger",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Fang Jingqi",
+        "GK",
+        33,
+        "China",
+        66,
+        66,
+        0.4,
+        22
+      ],
+      [
+        "Ming Tian",
+        "RB",
+        31,
+        "China",
+        66,
+        66,
+        0.5,
+        15
+      ],
+      [
+        "Juan Antonio Ros",
+        "CB",
+        30,
+        "Spain",
+        68,
+        69,
+        0.9,
+        4
+      ],
+      [
+        "Yang Fan",
+        "CB",
+        30,
+        "China",
+        66,
+        67,
+        0.55,
+        16
+      ],
+      [
+        "Su Yuanjie",
+        "LB",
+        31,
+        "China",
+        65,
+        65,
+        0.4,
+        32
+      ],
+      [
+        "Cristian Salvador",
+        "DM",
+        32,
+        "Spain",
+        68,
+        68,
+        0.85,
+        30
+      ],
+      [
+        "Wang Qiuming",
+        "CM",
+        33,
+        "China",
+        67,
+        67,
+        0.5,
+        10
+      ],
+      [
+        "Xadas",
+        "AM",
+        29,
+        "Portugal",
+        69,
+        71,
+        1.2,
+        8
+      ],
+      [
+        "Ba Dun",
+        "RW",
+        31,
+        "China",
+        67,
+        67,
+        0.65,
+        29
+      ],
+      [
+        "Albion Ademi",
+        "LW",
+        27,
+        "Albania",
+        68,
+        72,
+        1.1,
+        7
+      ],
+      [
+        "Alberto Quiles",
+        "ST",
+        31,
+        "Spain",
+        70,
+        70,
+        1.3,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "chn_zhe",
+    "clubName": "Zhejiang FC",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Zhao Bo",
+        "GK",
+        33,
+        "China",
+        65,
+        65,
+        0.35,
+        33
+      ],
+      [
+        "Tong Lei",
+        "RB",
+        29,
+        "China",
+        65,
+        67,
+        0.5,
+        16
+      ],
+      [
+        "Lucas Possignolo",
+        "CB",
+        32,
+        "Brazil",
+        69,
+        69,
+        0.9,
+        36
+      ],
+      [
+        "Liu Haofan",
+        "CB",
+        23,
+        "China",
+        65,
+        73,
+        0.75,
+        5
+      ],
+      [
+        "Sun Guowen",
+        "LB",
+        33,
+        "China",
+        65,
+        65,
+        0.35,
+        26
+      ],
+      [
+        "Zhang Jiaqi",
+        "DM",
+        35,
+        "China",
+        65,
+        65,
+        0.25,
+        29
+      ],
+      [
+        "Li Tixiang",
+        "CM",
+        37,
+        "China",
+        65,
+        65,
+        0.2,
+        10
+      ],
+      [
+        "Franko Andrijašević",
+        "AM",
+        35,
+        "Croatia",
+        70,
+        70,
+        0.65,
+        11
+      ],
+      [
+        "Wang Yudong",
+        "LW",
+        20,
+        "China",
+        66,
+        79,
+        1.8,
+        39
+      ],
+      [
+        "Jean Evrard Kouassi",
+        "RW",
+        32,
+        "Ivory Coast",
+        70,
+        70,
+        1.1,
+        17
+      ],
+      [
+        "Aaron Boupendza",
+        "ST",
+        30,
+        "Gabon",
+        72,
+        73,
+        2.4,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "chn_hen",
+    "clubName": "Henan FC",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Wang Guoming",
+        "GK",
+        36,
+        "China",
+        64,
+        64,
+        0.2,
+        18
+      ],
+      [
+        "Ye Lijiang",
+        "RB",
+        27,
+        "China",
+        63,
+        67,
+        0.4,
+        23
+      ],
+      [
+        "Iago Maidana",
+        "CB",
+        30,
+        "Brazil",
+        69,
+        70,
+        1.1,
+        36
+      ],
+      [
+        "Lucas Maia",
+        "CB",
+        33,
+        "Brazil",
+        67,
+        67,
+        0.6,
+        2
+      ],
+      [
+        "Huang Ruifeng",
+        "LB",
+        27,
+        "China",
+        63,
+        67,
+        0.4,
+        22
+      ],
+      [
+        "Wang Shangyuan",
+        "DM",
+        33,
+        "China",
+        66,
+        66,
+        0.45,
+        6
+      ],
+      [
+        "He Chao",
+        "CM",
+        31,
+        "China",
+        65,
+        65,
+        0.4,
+        13
+      ],
+      [
+        "Bruno Nazário",
+        "AM",
+        31,
+        "Brazil",
+        69,
+        69,
+        1.2,
+        40
+      ],
+      [
+        "Frank Acheampong",
+        "LW",
+        33,
+        "Ghana",
+        70,
+        70,
+        0.95,
+        11
+      ],
+      [
+        "Zhong Yihao",
+        "RW",
+        30,
+        "China",
+        65,
+        66,
+        0.5,
+        7
+      ],
+      [
+        "Felippe Cardoso",
+        "ST",
+        28,
+        "Brazil",
+        68,
+        71,
+        1.1,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "chn_ccy",
+    "clubName": "Changchun Yatai",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Wu Yake",
+        "GK",
+        35,
+        "China",
+        64,
+        64,
+        0.2,
+        23
+      ],
+      [
+        "Abduhamit Abdugheni",
+        "RB",
+        28,
+        "China",
+        64,
+        67,
+        0.45,
+        2
+      ],
+      [
+        "Lazar Rosić",
+        "CB",
+        33,
+        "Serbia",
+        67,
+        67,
+        0.65,
+        4
+      ],
+      [
+        "Stoppila Sunzu",
+        "CB",
+        37,
+        "Zambia",
+        66,
+        66,
+        0.25,
+        31
+      ],
+      [
+        "Yan Zhiyu",
+        "LB",
+        33,
+        "China",
+        63,
+        63,
+        0.3,
+        17
+      ],
+      [
+        "Zhang Yufeng",
+        "DM",
+        28,
+        "China",
+        64,
+        67,
+        0.45,
+        6
+      ],
+      [
+        "Guilherme",
+        "CM",
+        35,
+        "Brazil",
+        67,
+        67,
+        0.45,
+        40
+      ],
+      [
+        "Peter Žulj",
+        "AM",
+        33,
+        "Austria",
+        71,
+        71,
+        1.8,
+        10
+      ],
+      [
+        "Tan Long",
+        "ST",
+        38,
+        "China",
+        66,
+        66,
+        0.2,
+        29
+      ],
+      [
+        "Ohi Omoijuanfo",
+        "ST",
+        32,
+        "Norway",
+        69,
+        69,
+        1,
+        9
+      ],
+      [
+        "Robert Berić",
+        "ST",
+        35,
+        "Slovenia",
+        68,
+        68,
+        0.45,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "chn_wht",
+    "clubName": "Wuhan Three Towns",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Shao Puliang",
+        "GK",
+        37,
+        "China",
+        63,
+        63,
+        0.18,
+        14
+      ],
+      [
+        "Deng Hanwen",
+        "RB",
+        31,
+        "China",
+        66,
+        66,
+        0.5,
+        25
+      ],
+      [
+        "Park Ji-soo",
+        "CB",
+        32,
+        "South Korea",
+        69,
+        69,
+        1,
+        5
+      ],
+      [
+        "He Guan",
+        "CB",
+        33,
+        "China",
+        65,
+        65,
+        0.35,
+        4
+      ],
+      [
+        "Chen Zhechao",
+        "LB",
+        31,
+        "China",
+        64,
+        64,
+        0.35,
+        12
+      ],
+      [
+        "Darlan",
+        "DM",
+        28,
+        "Brazil",
+        69,
+        72,
+        1.3,
+        7
+      ],
+      [
+        "Zhang Xiaobin",
+        "CM",
+        33,
+        "China",
+        64,
+        64,
+        0.3,
+        6
+      ],
+      [
+        "Alexandru Tudorie",
+        "ST",
+        30,
+        "Romania",
+        67,
+        68,
+        0.85,
+        9
+      ],
+      [
+        "Gustavo Sauer",
+        "RW",
+        33,
+        "Brazil",
+        69,
+        69,
+        0.9,
+        10
+      ],
+      [
+        "Manuel Palacios",
+        "LW",
+        33,
+        "Colombia",
+        67,
+        67,
+        0.65,
+        11
+      ],
+      [
+        "Tao Qianglong",
+        "AM",
+        25,
+        "China",
+        66,
+        73,
+        0.85,
+        20
+      ]
+    ]
+  },
+  {
+    "clubId": "chn_qdw",
+    "clubName": "Qingdao West Coast",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Li Hao",
+        "GK",
+        22,
+        "China",
+        63,
+        74,
+        0.7,
+        1
+      ],
+      [
+        "Sun Jie",
+        "CB",
+        35,
+        "China",
+        62,
+        62,
+        0.18,
+        33
+      ],
+      [
+        "Matheus Sousa",
+        "CB",
+        28,
+        "Brazil",
+        66,
+        68,
+        0.8,
+        5
+      ],
+      [
+        "Zhao Honglüe",
+        "LB",
+        37,
+        "China",
+        62,
+        62,
+        0.15,
+        3
+      ],
+      [
+        "He Longhai",
+        "RB",
+        25,
+        "China",
+        62,
+        69,
+        0.4,
+        20
+      ],
+      [
+        "Matheus Índio",
+        "CM",
+        30,
+        "Brazil",
+        67,
+        68,
+        0.8,
+        8
+      ],
+      [
+        "Xu Bin",
+        "DM",
+        22,
+        "China",
+        63,
+        73,
+        0.65,
+        6
+      ],
+      [
+        "Nélson da Luz",
+        "RW",
+        28,
+        "Angola",
+        67,
+        70,
+        0.9,
+        10
+      ],
+      [
+        "Abdul-Aziz Yakubu",
+        "ST",
+        28,
+        "Ghana",
+        69,
+        72,
+        1.4,
+        9
+      ],
+      [
+        "Davidson",
+        "LW",
+        35,
+        "Brazil",
+        68,
+        68,
+        0.45,
+        11
+      ],
+      [
+        "Duan Liuyu",
+        "AM",
+        28,
+        "China",
+        65,
+        68,
+        0.55,
+        24
+      ]
+    ]
+  },
+  {
+    "clubId": "chn_qdh",
+    "clubName": "Qingdao Hainiu",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Mou Pengfei",
+        "GK",
+        37,
+        "China",
+        62,
+        62,
+        0.15,
+        28
+      ],
+      [
+        "Liu Junshuai",
+        "CB",
+        31,
+        "China",
+        63,
+        63,
+        0.3,
+        3
+      ],
+      [
+        "Nikola Radmanovac",
+        "CB",
+        29,
+        "Serbia",
+        66,
+        68,
+        0.7,
+        26
+      ],
+      [
+        "Sha Yibo",
+        "CB",
+        35,
+        "China",
+        61,
+        61,
+        0.15,
+        5
+      ],
+      [
+        "Xu Dong",
+        "LB",
+        35,
+        "China",
+        62,
+        62,
+        0.18,
+        25
+      ],
+      [
+        "Elvis Sarić",
+        "CM",
+        36,
+        "Bosnia and Herzegovina",
+        67,
+        67,
+        0.35,
+        7
+      ],
+      [
+        "Filipe Augusto",
+        "DM",
+        33,
+        "Brazil",
+        67,
+        67,
+        0.55,
+        6
+      ],
+      [
+        "Wellington Silva",
+        "LW",
+        33,
+        "Brazil",
+        67,
+        67,
+        0.6,
+        11
+      ],
+      [
+        "Cheick Tidiane Diabaté",
+        "ST",
+        38,
+        "Mali",
+        64,
+        64,
+        0.18,
+        9
+      ],
+      [
+        "Song Long",
+        "CM",
+        37,
+        "China",
+        62,
+        62,
+        0.15,
+        23
+      ],
+      [
+        "Feng Boyuan",
+        "ST",
+        31,
+        "China",
+        63,
+        63,
+        0.3,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "chn_szp",
+    "clubName": "Shenzhen Peng City",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Ji Jiabao",
+        "GK",
+        24,
+        "China",
+        61,
+        69,
+        0.35,
+        13
+      ],
+      [
+        "Yu Rui",
+        "CB",
+        34,
+        "China",
+        63,
+        63,
+        0.25,
+        20
+      ],
+      [
+        "Rade Dugalić",
+        "CB",
+        34,
+        "Serbia",
+        67,
+        67,
+        0.55,
+        5
+      ],
+      [
+        "Zhang Wei",
+        "RB",
+        33,
+        "China",
+        63,
+        63,
+        0.3,
+        2
+      ],
+      [
+        "Jiang Zhipeng",
+        "LB",
+        37,
+        "China",
+        64,
+        64,
+        0.2,
+        4
+      ],
+      [
+        "Eden Karzev",
+        "DM",
+        26,
+        "Israel",
+        68,
+        74,
+        1.3,
+        36
+      ],
+      [
+        "Zhang Yudong",
+        "CM",
+        34,
+        "China",
+        63,
+        63,
+        0.25,
+        28
+      ],
+      [
+        "Edu García",
+        "AM",
+        36,
+        "Spain",
+        66,
+        66,
+        0.3,
+        11
+      ],
+      [
+        "Matt Orr",
+        "ST",
+        29,
+        "Hong Kong",
+        65,
+        67,
+        0.55,
+        19
+      ],
+      [
+        "Behram Abduweli",
+        "RW",
+        23,
+        "China",
+        65,
+        74,
+        0.85,
+        27
+      ],
+      [
+        "Tiago Leonço",
+        "ST",
+        34,
+        "Brazil",
+        66,
+        66,
+        0.4,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "chn_mzh",
+    "clubName": "Meizhou Hakka",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Guo Quanbo",
+        "GK",
+        29,
+        "China",
+        62,
+        65,
+        0.35,
+        41
+      ],
+      [
+        "Darick Kobie Morris",
+        "CB",
+        31,
+        "Croatia",
+        64,
+        64,
+        0.45,
+        29
+      ],
+      [
+        "Liao Junjian",
+        "CB",
+        32,
+        "China",
+        63,
+        63,
+        0.3,
+        6
+      ],
+      [
+        "Tze-Nam Yue",
+        "RB",
+        28,
+        "Hong Kong",
+        63,
+        67,
+        0.4,
+        12
+      ],
+      [
+        "Wei Zhiwei",
+        "LB",
+        23,
+        "China",
+        61,
+        68,
+        0.35,
+        15
+      ],
+      [
+        "Branimir Jočić",
+        "DM",
+        32,
+        "Serbia",
+        64,
+        64,
+        0.4,
+        4
+      ],
+      [
+        "Rodrigo Henrique",
+        "AM",
+        33,
+        "Brazil",
+        67,
+        67,
+        0.6,
+        10
+      ],
+      [
+        "Yang Chaosheng",
+        "LW",
+        33,
+        "China",
+        62,
+        62,
+        0.25,
+        16
+      ],
+      [
+        "Jerome Mbekeli",
+        "RW",
+        28,
+        "Cameroon",
+        65,
+        69,
+        0.65,
+        11
+      ],
+      [
+        "Michael Cheukoua",
+        "ST",
+        30,
+        "Cameroon",
+        65,
+        66,
+        0.6,
+        9
+      ],
+      [
+        "Yin Hongbo",
+        "CM",
+        37,
+        "China",
+        62,
+        62,
+        0.15,
+        8
+      ]
+    ]
+  },
+  {
+    "clubId": "chn_yny",
+    "clubName": "Yunnan Yukun",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Ma Zhen",
+        "GK",
+        28,
+        "China",
+        63,
+        68,
+        0.5,
+        1
+      ],
+      [
+        "José Ignacio Martínez",
+        "CB",
+        29,
+        "Spain",
+        66,
+        67,
+        0.7,
+        4
+      ],
+      [
+        "Li Songyi",
+        "CB",
+        33,
+        "China",
+        63,
+        63,
+        0.3,
+        18
+      ],
+      [
+        "Dilmurat Mawlanyaz",
+        "RB",
+        28,
+        "China",
+        62,
+        66,
+        0.35,
+        5
+      ],
+      [
+        "Xu Hongjie",
+        "LB",
+        29,
+        "China",
+        62,
+        64,
+        0.3,
+        3
+      ],
+      [
+        "Rui Filipe",
+        "DM",
+        31,
+        "Portugal",
+        66,
+        66,
+        0.7,
+        8
+      ],
+      [
+        "Alexandru Ioniță",
+        "AM",
+        32,
+        "Romania",
+        68,
+        68,
+        0.85,
+        10
+      ],
+      [
+        "John Hou Sæter",
+        "CM",
+        28,
+        "China",
+        66,
+        69,
+        0.7,
+        7
+      ],
+      [
+        "Oscar Maritu",
+        "LW",
+        27,
+        "DR Congo",
+        68,
+        72,
+        1.2,
+        25
+      ],
+      [
+        "Elkeson",
+        "ST",
+        37,
+        "China",
+        66,
+        66,
+        0.3,
+        9
+      ],
+      [
+        "Ye Chugui",
+        "RW",
+        32,
+        "China",
+        63,
+        63,
+        0.35,
+        27
+      ]
+    ]
+  },
+  {
+    "clubId": "chn_dly",
+    "clubName": "Dalian Yingbo",
+    "leagueId": "CHN_1",
+    "nationId": "CHN",
+    "players": [
+      [
+        "Sui Weijie",
+        "GK",
+        43,
+        "China",
+        60,
+        60,
+        0.08,
+        17
+      ],
+      [
+        "Mamadou Traoré",
+        "CB",
+        32,
+        "Mali",
+        66,
+        66,
+        0.65,
+        2
+      ],
+      [
+        "Jin Pengxiang",
+        "CB",
+        36,
+        "China",
+        62,
+        62,
+        0.18,
+        5
+      ],
+      [
+        "Lü Zhuoyi",
+        "RB",
+        25,
+        "China",
+        62,
+        69,
+        0.4,
+        38
+      ],
+      [
+        "Cui Qi",
+        "LB",
+        33,
+        "China",
+        61,
+        61,
+        0.2,
+        3
+      ],
+      [
+        "Isnik Alimi",
+        "DM",
+        32,
+        "North Macedonia",
+        66,
+        66,
+        0.65,
+        4
+      ],
+      [
+        "Zakaria Labyad",
+        "AM",
+        33,
+        "Morocco",
+        68,
+        68,
+        0.75,
+        10
+      ],
+      [
+        "Léo Cittadini",
+        "RW",
+        32,
+        "Brazil",
+        66,
+        66,
+        0.9,
+        11
+      ],
+      [
+        "Cephas Malele",
+        "ST",
+        32,
+        "Switzerland",
+        68,
+        68,
+        0.95,
+        9
+      ],
+      [
+        "Zhu Pengyu",
+        "ST",
+        21,
+        "China",
+        62,
+        74,
+        0.6,
+        16
+      ],
+      [
+        "Mao Weijie",
+        "LW",
+        21,
+        "China",
+        62,
+        74,
+        0.6,
+        22
+      ]
+    ]
+  }
+]

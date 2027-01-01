@@ -1,0 +1,2288 @@
+{
+  "ned_psv:Walter Benítez": {
+    "h": 191,
+    "w": 91,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "OGC Nice",
+        "Ligue 1",
+        37,
+        0,
+        0,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "PSV Eindhoven",
+        "Eredivisie",
+        42,
+        0,
+        0,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "PSV Eindhoven",
+        "Eredivisie",
+        46,
+        0,
+        0,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "PSV Eindhoven",
+        "Eredivisie",
+        43,
+        0,
+        0,
+        7.24
+      ]
+    ]
+  },
+  "ned_psv:Olivier Boscagli": {
+    "h": 181,
+    "w": 73,
+    "f": "L",
+    "sec": [
+      "LB",
+      "DM"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Half-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "PSV Eindhoven",
+        "Eredivisie",
+        40,
+        4,
+        1,
+        7.16
+      ],
+      [
+        -3,
+        "2022/23",
+        "PSV Eindhoven",
+        "Eredivisie",
+        8,
+        1,
+        0,
+        7.04
+      ],
+      [
+        -2,
+        "2023/24",
+        "PSV Eindhoven",
+        "Eredivisie",
+        47,
+        3,
+        4,
+        7.44
+      ],
+      [
+        -1,
+        "2024/25",
+        "PSV Eindhoven",
+        "Eredivisie",
+        42,
+        2,
+        6,
+        7.38
+      ]
+    ]
+  },
+  "ned_psv:Ryan Flamingo": {
+    "h": 186,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Half-Back"
+    ]
+  },
+  "ned_psv:Sergiño Dest": {
+    "h": 175,
+    "w": 62,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back",
+      "Inverted Wing-Back"
+    ]
+  },
+  "ned_psv:Jerdy Schouten": {
+    "h": 185,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CB"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Half-Back",
+      "Regista"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Bologna FC",
+        "Serie A",
+        18,
+        1,
+        0,
+        7.04
+      ],
+      [
+        -3,
+        "2022/23",
+        "Bologna FC",
+        "Serie A",
+        36,
+        0,
+        1,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "PSV Eindhoven",
+        "Eredivisie",
+        40,
+        4,
+        0,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "PSV Eindhoven",
+        "Eredivisie",
+        32,
+        3,
+        2,
+        7.38
+      ]
+    ]
+  },
+  "ned_psv:Joey Veerman": {
+    "h": 185,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala",
+      "Regista"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Heerenveen / PSV",
+        "Eredivisie",
+        44,
+        7,
+        13,
+        7.42
+      ],
+      [
+        -3,
+        "2022/23",
+        "PSV Eindhoven",
+        "Eredivisie",
+        50,
+        9,
+        14,
+        7.52
+      ],
+      [
+        -2,
+        "2023/24",
+        "PSV Eindhoven",
+        "Eredivisie",
+        41,
+        7,
+        19,
+        7.68
+      ],
+      [
+        -1,
+        "2024/25",
+        "PSV Eindhoven",
+        "Eredivisie",
+        37,
+        4,
+        12,
+        7.48
+      ]
+    ]
+  },
+  "ned_psv:Malik Tillman": {
+    "h": 187,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala",
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Rangers FC",
+        "Premiership",
+        43,
+        12,
+        5,
+        7.32
+      ],
+      [
+        -2,
+        "2023/24",
+        "PSV Eindhoven",
+        "Eredivisie",
+        39,
+        9,
+        15,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "PSV Eindhoven",
+        "Eredivisie",
+        35,
+        14,
+        6,
+        7.56
+      ]
+    ]
+  },
+  "ned_psv:Noa Lang": {
+    "h": 179,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "AM",
+      "ST"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward",
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Club Brugge",
+        "Pro League",
+        48,
+        9,
+        15,
+        7.42
+      ],
+      [
+        -3,
+        "2022/23",
+        "Club Brugge",
+        "Pro League",
+        40,
+        12,
+        8,
+        7.38
+      ],
+      [
+        -2,
+        "2023/24",
+        "PSV Eindhoven",
+        "Eredivisie",
+        19,
+        5,
+        2,
+        7.28
+      ],
+      [
+        -1,
+        "2024/25",
+        "PSV Eindhoven",
+        "Eredivisie",
+        38,
+        11,
+        10,
+        7.46
+      ]
+    ]
+  },
+  "ned_psv:Johan Bakayoko": {
+    "h": 179,
+    "w": 70,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward",
+      "Winger"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "PSV Eindhoven",
+        "Eredivisie",
+        33,
+        7,
+        5,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "PSV Eindhoven",
+        "Eredivisie",
+        48,
+        14,
+        14,
+        7.52
+      ],
+      [
+        -1,
+        "2024/25",
+        "PSV Eindhoven",
+        "Eredivisie",
+        42,
+        11,
+        5,
+        7.38
+      ]
+    ]
+  },
+  "ned_psv:Ivan Perišić": {
+    "h": 186,
+    "w": 80,
+    "f": "E",
+    "sec": [
+      "LW",
+      "LB"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward",
+      "Wide Target Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Inter Milan",
+        "Serie A",
+        49,
+        10,
+        9,
+        7.44
+      ],
+      [
+        -3,
+        "2022/23",
+        "Tottenham Hotspur",
+        "Premier League",
+        44,
+        1,
+        12,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "Spurs / Hajduk Split",
+        "HNL",
+        14,
+        1,
+        0,
+        6.88
+      ],
+      [
+        -1,
+        "2024/25",
+        "PSV Eindhoven",
+        "Eredivisie",
+        32,
+        12,
+        10,
+        7.48
+      ]
+    ]
+  },
+  "ned_psv:Luuk de Jong": {
+    "h": 188,
+    "w": 80,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Deep-Lying Forward",
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FC Barcelona",
+        "La Liga",
+        29,
+        7,
+        1,
+        7.06
+      ],
+      [
+        -3,
+        "2022/23",
+        "PSV Eindhoven",
+        "Eredivisie",
+        39,
+        18,
+        7,
+        7.36
+      ],
+      [
+        -2,
+        "2023/24",
+        "PSV Eindhoven",
+        "Eredivisie",
+        48,
+        38,
+        18,
+        7.86
+      ],
+      [
+        -1,
+        "2024/25",
+        "PSV Eindhoven",
+        "Eredivisie",
+        42,
+        18,
+        12,
+        7.48
+      ]
+    ]
+  },
+  "ned_psv:Ricardo Pepi": {
+    "h": 185,
+    "w": 74,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "ned_aja:Remko Pasveer": {
+    "h": 188,
+    "w": 87,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ned_aja:Josip Šutalo": {
+    "h": 190,
+    "w": 82,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Dinamo Zagreb",
+        "HNL",
+        36,
+        3,
+        4,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "Dinamo Zagreb",
+        "HNL",
+        36,
+        3,
+        0,
+        7.28
+      ],
+      [
+        -2,
+        "2023/24",
+        "AFC Ajax",
+        "Eredivisie",
+        32,
+        0,
+        0,
+        6.92
+      ],
+      [
+        -1,
+        "2024/25",
+        "AFC Ajax",
+        "Eredivisie",
+        41,
+        2,
+        0,
+        7.34
+      ]
+    ]
+  },
+  "ned_aja:Jorrel Hato": {
+    "h": 182,
+    "w": 76,
+    "f": "L",
+    "sec": [
+      "CB"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Ball-Playing Defender",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "AFC Ajax",
+        "Eredivisie",
+        15,
+        0,
+        0,
+        6.98
+      ],
+      [
+        -2,
+        "2023/24",
+        "AFC Ajax",
+        "Eredivisie",
+        46,
+        1,
+        3,
+        7.26
+      ],
+      [
+        -1,
+        "2024/25",
+        "AFC Ajax",
+        "Eredivisie",
+        45,
+        3,
+        6,
+        7.46
+      ]
+    ]
+  },
+  "ned_aja:Jordan Henderson": {
+    "h": 182,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Deep-Lying Playmaker",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Liverpool",
+        "Premier League",
+        57,
+        3,
+        6,
+        7.22
+      ],
+      [
+        -3,
+        "2022/23",
+        "Liverpool",
+        "Premier League",
+        43,
+        0,
+        3,
+        6.94
+      ],
+      [
+        -2,
+        "2023/24",
+        "Al-Ettifaq / Ajax",
+        "Eredivisie",
+        31,
+        0,
+        8,
+        7.14
+      ],
+      [
+        -1,
+        "2024/25",
+        "AFC Ajax",
+        "Eredivisie",
+        40,
+        1,
+        6,
+        7.28
+      ]
+    ]
+  },
+  "ned_aja:Kenneth Taylor": {
+    "h": 182,
+    "w": 71,
+    "f": "E",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Central Midfielder"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "AFC Ajax",
+        "Eredivisie",
+        44,
+        9,
+        5,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "AFC Ajax",
+        "Eredivisie",
+        47,
+        8,
+        6,
+        7.18
+      ],
+      [
+        -1,
+        "2024/25",
+        "AFC Ajax",
+        "Eredivisie",
+        46,
+        14,
+        8,
+        7.46
+      ]
+    ]
+  },
+  "ned_aja:Davy Klaassen": {
+    "h": 179,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Shadow Striker"
+    ]
+  },
+  "ned_aja:Steven Berghuis": {
+    "h": 182,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger",
+      "Mezzala"
+    ]
+  },
+  "ned_aja:Mika Godts": {
+    "h": 176,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ned_aja:Brian Brobbey": {
+    "h": 180,
+    "w": 81,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Target Forward",
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "RB Leipzig / Ajax",
+        "Eredivisie",
+        27,
+        7,
+        3,
+        7.12
+      ],
+      [
+        -3,
+        "2022/23",
+        "AFC Ajax",
+        "Eredivisie",
+        44,
+        14,
+        4,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "AFC Ajax",
+        "Eredivisie",
+        43,
+        22,
+        11,
+        7.54
+      ],
+      [
+        -1,
+        "2024/25",
+        "AFC Ajax",
+        "Eredivisie",
+        39,
+        9,
+        6,
+        7.16
+      ]
+    ]
+  },
+  "ned_aja:Wout Weghorst": {
+    "h": 197,
+    "w": 84,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "ned_fey:Timon Wellenreuther": {
+    "h": 187,
+    "w": 80,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ned_fey:Dávid Hancko": {
+    "h": 188,
+    "w": 84,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Wide Centre-Back",
+      "Full-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Sparta Prague",
+        "Czech Liga",
+        44,
+        10,
+        3,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "Feyenoord",
+        "Eredivisie",
+        45,
+        4,
+        5,
+        7.46
+      ],
+      [
+        -2,
+        "2023/24",
+        "Feyenoord",
+        "Eredivisie",
+        48,
+        7,
+        3,
+        7.58
+      ],
+      [
+        -1,
+        "2024/25",
+        "Feyenoord",
+        "Eredivisie",
+        45,
+        4,
+        4,
+        7.52
+      ]
+    ]
+  },
+  "ned_fey:Gernot Trauner": {
+    "h": 183,
+    "w": 80,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ned_fey:Quilindschy Hartman": {
+    "h": 183,
+    "w": 76,
+    "f": "L",
+    "r": "Complete Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ned_fey:Quinten Timber": {
+    "h": 179,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala",
+      "Carrilero"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Feyenoord",
+        "Eredivisie",
+        31,
+        3,
+        3,
+        7.12
+      ],
+      [
+        -2,
+        "2023/24",
+        "Feyenoord",
+        "Eredivisie",
+        44,
+        8,
+        10,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "Feyenoord",
+        "Eredivisie",
+        26,
+        6,
+        1,
+        7.38
+      ]
+    ]
+  },
+  "ned_fey:In-beom Hwang": {
+    "h": 177,
+    "w": 70,
+    "f": "E",
+    "sec": [
+      "DM",
+      "AM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Box-to-Box Midfielder",
+      "Mezzala"
+    ]
+  },
+  "ned_fey:Antoni Milambo": {
+    "h": 179,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker",
+      "Mezzala"
+    ]
+  },
+  "ned_fey:Igor Paixão": {
+    "h": 168,
+    "w": 60,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger",
+      "Winger"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Feyenoord",
+        "Eredivisie",
+        37,
+        9,
+        6,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "Feyenoord",
+        "Eredivisie",
+        45,
+        12,
+        4,
+        7.32
+      ],
+      [
+        -1,
+        "2024/25",
+        "Feyenoord",
+        "Eredivisie",
+        44,
+        16,
+        14,
+        7.62
+      ]
+    ]
+  },
+  "ned_fey:Anis Hadj Moussa": {
+    "h": 176,
+    "w": 68,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger",
+      "Inside Forward"
+    ]
+  },
+  "ned_fey:Ayase Ueda": {
+    "h": 182,
+    "w": 76,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ned_az:Rome-Jayden Owusu-Oduro": {
+    "h": 192,
+    "w": 83,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ned_az:Alexandre Penetra": {
+    "h": 186,
+    "w": 78,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ned_az:Jordy Clasie": {
+    "h": 169,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista",
+      "Anchor Man"
+    ]
+  },
+  "ned_az:Sven Mijnans": {
+    "h": 182,
+    "w": 74,
+    "f": "L",
+    "sec": [
+      "CM",
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ]
+  },
+  "ned_az:Ruben van Bommel": {
+    "h": 192,
+    "w": 79,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "ned_az:Troy Parrott": {
+    "h": 185,
+    "w": 78,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward",
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "Preston North End",
+        "Championship",
+        34,
+        4,
+        0,
+        6.78
+      ],
+      [
+        -2,
+        "2023/24",
+        "Excelsior",
+        "Eredivisie",
+        32,
+        17,
+        5,
+        7.34
+      ],
+      [
+        -1,
+        "2024/25",
+        "AZ Alkmaar",
+        "Eredivisie",
+        44,
+        20,
+        5,
+        7.46
+      ]
+    ]
+  },
+  "ned_twe:Lars Unnerstall": {
+    "h": 198,
+    "w": 103,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "ned_twe:Mees Hilgers": {
+    "h": 185,
+    "w": 77,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender",
+      "Wide Centre-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FC Twente",
+        "Eredivisie",
+        26,
+        1,
+        1,
+        7.04
+      ],
+      [
+        -3,
+        "2022/23",
+        "FC Twente",
+        "Eredivisie",
+        35,
+        1,
+        0,
+        7.14
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Twente",
+        "Eredivisie",
+        33,
+        0,
+        1,
+        7.2
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Twente",
+        "Eredivisie",
+        34,
+        2,
+        1,
+        7.26
+      ]
+    ]
+  },
+  "ned_twe:Anass Salah-Eddine": {
+    "h": 178,
+    "w": 70,
+    "f": "L",
+    "sec": [
+      "CM"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ned_twe:Michal Sadílek": {
+    "h": 169,
+    "w": 66,
+    "f": "L",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Carrilero"
+    ]
+  },
+  "ned_twe:Sem Steijn": {
+    "h": 173,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2022/23",
+        "FC Twente",
+        "Eredivisie",
+        33,
+        6,
+        2,
+        7.02
+      ],
+      [
+        -2,
+        "2023/24",
+        "FC Twente",
+        "Eredivisie",
+        39,
+        19,
+        3,
+        7.44
+      ],
+      [
+        -1,
+        "2024/25",
+        "FC Twente",
+        "Eredivisie",
+        44,
+        27,
+        7,
+        7.72
+      ]
+    ]
+  },
+  "ned_twe:Sam Lammers": {
+    "h": 191,
+    "w": 80,
+    "f": "E",
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ned_utr:Vasilios Barkas": {
+    "h": 196,
+    "w": 90,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "ned_utr:Souffian El Karouani": {
+    "h": 178,
+    "w": 72,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Complete Wing-Back"
+    ]
+  },
+  "ned_utr:Paxten Aaronson": {
+    "h": 175,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "ned_utr:Taylor Booth": {
+    "h": 177,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "ned_gae:Mats Deijl": {
+    "h": 181,
+    "w": 74,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ned_gae:Dean James": {
+    "h": 177,
+    "w": 69,
+    "f": "L",
+    "sec": [
+      "LW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ned_gae:Jakob Breum": {
+    "h": 180,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ]
+  },
+  "ned_gae:Oliver Edvardsen": {
+    "h": 174,
+    "w": 67,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "ned_nec:Philippe Sandler": {
+    "h": 188,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Libero"
+    ]
+  },
+  "ned_nec:Calvin Verdonk": {
+    "h": 174,
+    "w": 68,
+    "f": "L",
+    "sec": [
+      "CB",
+      "DM"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Inverted Full-Back",
+      "Wing-Back"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "FC Famalicão",
+        "Primeira Liga",
+        26,
+        0,
+        1,
+        6.92
+      ],
+      [
+        -3,
+        "2022/23",
+        "NEC Nijmegen",
+        "Eredivisie",
+        21,
+        1,
+        1,
+        7.02
+      ],
+      [
+        -2,
+        "2023/24",
+        "NEC Nijmegen",
+        "Eredivisie",
+        39,
+        2,
+        3,
+        7.22
+      ],
+      [
+        -1,
+        "2024/25",
+        "NEC Nijmegen",
+        "Eredivisie",
+        36,
+        1,
+        3,
+        7.24
+      ]
+    ]
+  },
+  "ned_nec:Kodai Sano": {
+    "h": 176,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ned_nec:Koki Ogawa": {
+    "h": 186,
+    "w": 78,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ned_hee:Andries Noppert": {
+    "h": 203,
+    "w": 94,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "ned_hee:Alireza Jahanbakhsh": {
+    "h": 181,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "ned_hee:Ion Nicolaescu": {
+    "h": 184,
+    "w": 78,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "ned_spa:Nick Olij": {
+    "h": 188,
+    "w": 84,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ned_spa:Patrick van Aanholt": {
+    "h": 176,
+    "w": 67,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ned_spa:Tobias Lauritsen": {
+    "h": 196,
+    "w": 86,
+    "f": "R",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ]
+  },
+  "ned_gro:Luciano Valente": {
+    "h": 184,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ned_gro:Stije Resink": {
+    "h": 185,
+    "w": 75,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "ned_for:Alen Halilović": {
+    "h": 170,
+    "w": 64,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "ned_for:Kaj Sierhuis": {
+    "h": 180,
+    "w": 73,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ned_pec:Younes Namli": {
+    "h": 177,
+    "w": 69,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Wide Playmaker",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "ned_pec:Filip Krastev": {
+    "h": 178,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "AM",
+      "CM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "ned_wil:Ringo Meerveld": {
+    "h": 178,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ned_psv:Guus Til": {
+    "h": 186,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "Feyenoord",
+        "Eredivisie",
+        49,
+        21,
+        5,
+        7.38
+      ],
+      [
+        -3,
+        "2022/23",
+        "PSV Eindhoven",
+        "Eredivisie",
+        46,
+        13,
+        6,
+        7.18
+      ],
+      [
+        -2,
+        "2023/24",
+        "PSV Eindhoven",
+        "Eredivisie",
+        40,
+        10,
+        5,
+        7.24
+      ],
+      [
+        -1,
+        "2024/25",
+        "PSV Eindhoven",
+        "Eredivisie",
+        49,
+        13,
+        12,
+        7.34
+      ]
+    ]
+  },
+  "ned_psv:Mauro Júnior": {
+    "h": 171,
+    "w": 69,
+    "f": "L",
+    "sec": [
+      "RB",
+      "DM"
+    ],
+    "r": "Inverted Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ned_psv:Rick Karsdorp": {
+    "h": 184,
+    "w": 80,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ned_psv:Adamo Nagalo": {
+    "h": 185,
+    "w": 79,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ned_psv:Armando Obispo": {
+    "h": 185,
+    "w": 80,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ned_psv:Isaac Babadi": {
+    "h": 180,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ned_psv:Joël Drommel": {
+    "h": 193,
+    "w": 85,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "ned_aja:Diant Ramaj": {
+    "h": 189,
+    "w": 81,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ned_aja:Bertrand Traoré": {
+    "h": 181,
+    "w": 73,
+    "f": "L",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ned_aja:Youri Baas": {
+    "h": 182,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ned_aja:Daniele Rugani": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ned_aja:Kian Fitz-Jim": {
+    "h": 175,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ned_aja:Ahmetcan Kaplan": {
+    "h": 189,
+    "w": 80,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ned_aja:Anton Gaaei": {
+    "h": 185,
+    "w": 75,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ned_aja:Owen Wijndal": {
+    "h": 176,
+    "w": 68,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ned_fey:Calvin Stengs": {
+    "h": 187,
+    "w": 75,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Wide Playmaker"
+    ],
+    "hist": [
+      [
+        -4,
+        "2021/22",
+        "OGC Nice",
+        "Ligue 1",
+        26,
+        1,
+        1,
+        6.78
+      ],
+      [
+        -3,
+        "2022/23",
+        "Royal Antwerp",
+        "Pro League",
+        31,
+        3,
+        9,
+        7.22
+      ],
+      [
+        -2,
+        "2023/24",
+        "Feyenoord",
+        "Eredivisie",
+        43,
+        8,
+        18,
+        7.48
+      ],
+      [
+        -1,
+        "2024/25",
+        "Feyenoord",
+        "Eredivisie",
+        16,
+        1,
+        4,
+        7.06
+      ]
+    ]
+  },
+  "ned_fey:Justin Bijlow": {
+    "h": 188,
+    "w": 83,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ned_fey:Thomas Beelen": {
+    "h": 189,
+    "w": 79,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ned_fey:Hugo Bueno": {
+    "h": 180,
+    "w": 70,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ned_fey:Jordan Lotomba": {
+    "h": 177,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "LB"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ned_fey:Ramiz Zerrouki": {
+    "h": 183,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "ned_fey:Julián Carranza": {
+    "h": 182,
+    "w": 77,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ned_fey:Bart Nieuwkoop": {
+    "h": 180,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ned_az:Seiya Maikuma": {
+    "h": 179,
+    "w": 72,
+    "f": "R",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ned_az:David Møller Wolfe": {
+    "h": 187,
+    "w": 78,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ned_az:Ibrahim Sadiq": {
+    "h": 169,
+    "w": 65,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "ned_az:Wouter Goes": {
+    "h": 185,
+    "w": 76,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ned_az:Peer Koopmeiners": {
+    "h": 185,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "ned_az:Kristijan Belić": {
+    "h": 179,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "ned_az:Bruno Martins Indi": {
+    "h": 185,
+    "w": 82,
+    "f": "L",
+    "r": "Central Defender"
+  },
+  "ned_az:Mexx Meerdink": {
+    "h": 187,
+    "w": 78,
+    "f": "L",
+    "r": "Target Forward",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ned_twe:Bart van Rooij": {
+    "h": 176,
+    "w": 72,
+    "f": "R",
+    "r": "Full-Back",
+    "sr": [
+      "Wing-Back"
+    ]
+  },
+  "ned_twe:Youri Regeer": {
+    "h": 178,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "RB",
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Inverted Wing-Back"
+    ]
+  },
+  "ned_twe:Michel Vlap": {
+    "h": 189,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ]
+  },
+  "ned_twe:Daan Rots": {
+    "h": 186,
+    "w": 76,
+    "f": "L",
+    "r": "Inverted Winger",
+    "sr": [
+      "Wide Playmaker"
+    ]
+  },
+  "ned_twe:Gustaf Lagerbielke": {
+    "h": 191,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "ned_twe:Mathias Kjølø": {
+    "h": 185,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Anchor Man",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ]
+  },
+  "ned_twe:Sayfallah Ltaief": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "ned_twe:Max Bruns": {
+    "h": 188,
+    "w": 79,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "ned_utr:Mike van der Hoorn": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "ned_utr:Can Bozdoğan": {
+    "h": 176,
+    "w": 68,
+    "f": "L",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ned_utr:Yoann Cathline": {
+    "h": 183,
+    "w": 75,
+    "f": "R",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "ned_utr:Nick Viergever": {
+    "h": 183,
+    "w": 76,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ned_gae:Oliver Antman": {
+    "h": 185,
+    "w": 75,
+    "f": "R",
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ]
+  },
+  "ned_gae:Victor Edvardsen": {
+    "h": 185,
+    "w": 79,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Target Forward"
+    ]
+  },
+  "ned_gae:Enric Llansana": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Half-Back"
+    ]
+  },
+  "ned_nec:Dirk Proper": {
+    "h": 168,
+    "w": 64,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "ned_nec:Sontje Hansen": {
+    "h": 172,
+    "w": 66,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "ned_nec:Robin Roefs": {
+    "h": 193,
+    "w": 82,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ned_hee:Luuk Brouwers": {
+    "h": 179,
+    "w": 73,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "ned_hee:Mats Köhlert": {
+    "h": 169,
+    "w": 64,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ned_spa:Mike Eerdhuijzen": {
+    "h": 192,
+    "w": 83,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ned_spa:Joshua Kitolano": {
+    "h": 171,
+    "w": 67,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ned_spa:Arno Verschueren": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "ned_gro:Etienne Vaessen": {
+    "h": 191,
+    "w": 84,
+    "f": "R",
+    "r": "Goalkeeper"
+  },
+  "ned_gro:Thijmen Blokzijl": {
+    "h": 187,
+    "w": 78,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ned_gro:Leandro Bacuna": {
+    "h": 187,
+    "w": 79,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Full-Back",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "ned_for:Rodrigo Guth": {
+    "h": 191,
+    "w": 83,
+    "f": "R",
+    "r": "Central Defender"
+  },
+  "ned_for:Ezequiel Bullaude": {
+    "h": 183,
+    "w": 77,
+    "f": "R",
+    "r": "Shadow Striker",
+    "sr": [
+      "Advanced Playmaker"
+    ]
+  },
+  "ned_pec:Davy van den Berg": {
+    "h": 179,
+    "w": 71,
+    "f": "L",
+    "r": "Central Midfielder",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ned_pec:Jamiro Monteiro": {
+    "h": 173,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ned_pec:Dylan Vente": {
+    "h": 181,
+    "w": 74,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ]
+  },
+  "ned_wil:Cisse Sandra": {
+    "h": 183,
+    "w": 75,
+    "f": "L",
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ned_exc:Casper Widell": {
+    "h": 190,
+    "w": 82,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ned_exc:Calvin Raatsie": {
+    "h": 188,
+    "w": 82,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ned_ado:Jari Vlak": {
+    "h": 182,
+    "w": 76,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Central Midfielder"
+    ]
+  }
+}

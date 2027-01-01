@@ -1,0 +1,1536 @@
+[
+  {
+    "clubId": "aus_mcy",
+    "clubName": "Melbourne City FC",
+    "leagueId": "AUS_1",
+    "nationId": "AUS",
+    "players": [
+      [
+        "Patrick Beach",
+        "GK",
+        23,
+        "Australia",
+        65,
+        74,
+        0.65,
+        33
+      ],
+      [
+        "Callum Talbot",
+        "RB",
+        25,
+        "Australia",
+        65,
+        72,
+        0.6,
+        13
+      ],
+      [
+        "Samuel Souprayen",
+        "CB",
+        37,
+        "France",
+        64,
+        64,
+        0.2,
+        26
+      ],
+      [
+        "Kai Trewin",
+        "CB",
+        25,
+        "Australia",
+        67,
+        74,
+        0.9,
+        27
+      ],
+      [
+        "Aziz Behich",
+        "LB",
+        36,
+        "Australia",
+        68,
+        68,
+        0.35,
+        16
+      ],
+      [
+        "Steven Ugarkovic",
+        "DM",
+        32,
+        "Australia",
+        67,
+        67,
+        0.5,
+        6
+      ],
+      [
+        "Andreas Kuen",
+        "CM",
+        31,
+        "Austria",
+        68,
+        68,
+        0.75,
+        30
+      ],
+      [
+        "Mathew Leckie",
+        "RW",
+        35,
+        "Australia",
+        68,
+        68,
+        0.35,
+        7
+      ],
+      [
+        "Marco Tilio",
+        "LW",
+        25,
+        "Australia",
+        69,
+        76,
+        1.4,
+        23
+      ],
+      [
+        "Yonatan Cohen",
+        "AM",
+        30,
+        "Israel",
+        68,
+        69,
+        0.9,
+        10
+      ],
+      [
+        "Max Caputo",
+        "ST",
+        21,
+        "Australia",
+        64,
+        76,
+        0.75,
+        17
+      ]
+    ]
+  },
+  {
+    "clubId": "aus_syd",
+    "clubName": "Sydney FC",
+    "leagueId": "AUS_1",
+    "nationId": "AUS",
+    "players": [
+      [
+        "Harrison Devenish-Meares",
+        "GK",
+        30,
+        "Australia",
+        64,
+        66,
+        0.45,
+        12
+      ],
+      [
+        "Rhyan Grant",
+        "RB",
+        35,
+        "Australia",
+        66,
+        66,
+        0.3,
+        23
+      ],
+      [
+        "Alexandar Popovic",
+        "CB",
+        24,
+        "Australia",
+        65,
+        73,
+        0.65,
+        4
+      ],
+      [
+        "Hayden Matthews",
+        "CB",
+        22,
+        "Australia",
+        66,
+        77,
+        1.2,
+        5
+      ],
+      [
+        "Jordan Courtney-Perkins",
+        "LB",
+        24,
+        "Australia",
+        65,
+        73,
+        0.65,
+        16
+      ],
+      [
+        "Anthony Caceres",
+        "CM",
+        34,
+        "Australia",
+        67,
+        67,
+        0.4,
+        17
+      ],
+      [
+        "Léo Sena",
+        "DM",
+        31,
+        "Brazil",
+        68,
+        68,
+        0.75,
+        15
+      ],
+      [
+        "Joe Lolley",
+        "RW",
+        34,
+        "England",
+        71,
+        71,
+        0.75,
+        10
+      ],
+      [
+        "Douglas Costa",
+        "LW",
+        36,
+        "Brazil",
+        71,
+        71,
+        0.8,
+        11
+      ],
+      [
+        "Adrian Segecic",
+        "AM",
+        22,
+        "Australia",
+        66,
+        76,
+        0.95,
+        7
+      ],
+      [
+        "Patryk Klimala",
+        "ST",
+        28,
+        "Poland",
+        69,
+        72,
+        1.2,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "aus_mvc",
+    "clubName": "Melbourne Victory",
+    "leagueId": "AUS_1",
+    "nationId": "AUS",
+    "players": [
+      [
+        "Jack Duncan",
+        "GK",
+        33,
+        "Australia",
+        64,
+        64,
+        0.3,
+        25
+      ],
+      [
+        "Jason Geria",
+        "RB",
+        33,
+        "Australia",
+        67,
+        67,
+        0.45,
+        2
+      ],
+      [
+        "Roderick Miranda",
+        "CB",
+        35,
+        "Portugal",
+        67,
+        67,
+        0.35,
+        21
+      ],
+      [
+        "Brendan Hamill",
+        "CB",
+        34,
+        "Australia",
+        65,
+        65,
+        0.3,
+        5
+      ],
+      [
+        "Kasey Bos",
+        "LB",
+        22,
+        "Australia",
+        66,
+        75,
+        0.8,
+        28
+      ],
+      [
+        "Ryan Teague",
+        "DM",
+        25,
+        "Australia",
+        67,
+        76,
+        1.1,
+        6
+      ],
+      [
+        "Jordi Valadon",
+        "CM",
+        23,
+        "Australia",
+        64,
+        73,
+        0.55,
+        14
+      ],
+      [
+        "Zinedine Machach",
+        "AM",
+        30,
+        "France",
+        69,
+        70,
+        1.1,
+        8
+      ],
+      [
+        "Daniel Arzani",
+        "RW",
+        27,
+        "Australia",
+        69,
+        73,
+        1.1,
+        7
+      ],
+      [
+        "Nishan Velupillay",
+        "LW",
+        25,
+        "Australia",
+        67,
+        75,
+        1,
+        17
+      ],
+      [
+        "Nikos Vergos",
+        "ST",
+        30,
+        "Greece",
+        66,
+        67,
+        0.7,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "aus_ccm",
+    "clubName": "Central Coast Mariners",
+    "leagueId": "AUS_1",
+    "nationId": "AUS",
+    "players": [
+      [
+        "Dylan Peraic-Cullen",
+        "GK",
+        20,
+        "Australia",
+        61,
+        73,
+        0.4,
+        40
+      ],
+      [
+        "Storm Roux",
+        "RB",
+        33,
+        "New Zealand",
+        63,
+        63,
+        0.25,
+        2
+      ],
+      [
+        "Brian Kaltak",
+        "CB",
+        33,
+        "Vanuatu",
+        67,
+        67,
+        0.5,
+        3
+      ],
+      [
+        "Trent Sainsbury",
+        "CB",
+        34,
+        "Australia",
+        67,
+        67,
+        0.4,
+        4
+      ],
+      [
+        "Lucas Mauragis",
+        "LB",
+        25,
+        "Australia",
+        64,
+        71,
+        0.5,
+        12
+      ],
+      [
+        "Brad Tapp",
+        "DM",
+        25,
+        "Australia",
+        64,
+        71,
+        0.5,
+        26
+      ],
+      [
+        "Alfie McCalmont",
+        "CM",
+        26,
+        "Northern Ireland",
+        66,
+        72,
+        0.75,
+        8
+      ],
+      [
+        "Mikael Doka",
+        "RW",
+        26,
+        "Brazil",
+        68,
+        74,
+        1.2,
+        10
+      ],
+      [
+        "Miguel Di Pizio",
+        "AM",
+        20,
+        "Australia",
+        63,
+        76,
+        0.65,
+        37
+      ],
+      [
+        "Ryan Edmondson",
+        "ST",
+        25,
+        "England",
+        64,
+        70,
+        0.5,
+        99
+      ],
+      [
+        "Alou Kuol",
+        "ST",
+        25,
+        "Australia",
+        65,
+        72,
+        0.65,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "aus_wsw",
+    "clubName": "Western Sydney Wanderers",
+    "leagueId": "AUS_1",
+    "nationId": "AUS",
+    "players": [
+      [
+        "Lawrence Thomas",
+        "GK",
+        34,
+        "Australia",
+        67,
+        67,
+        0.4,
+        20
+      ],
+      [
+        "Gabriel Cléùr",
+        "RB",
+        28,
+        "Australia",
+        64,
+        67,
+        0.45,
+        2
+      ],
+      [
+        "Alex Bonetig",
+        "CB",
+        24,
+        "Australia",
+        64,
+        72,
+        0.55,
+        4
+      ],
+      [
+        "Tae-wook Jeong",
+        "CB",
+        29,
+        "South Korea",
+        67,
+        69,
+        0.8,
+        3
+      ],
+      [
+        "Jack Clisby",
+        "LB",
+        34,
+        "Australia",
+        63,
+        63,
+        0.25,
+        19
+      ],
+      [
+        "Joshua Brillante",
+        "DM",
+        33,
+        "Australia",
+        66,
+        66,
+        0.4,
+        25
+      ],
+      [
+        "Oscar Priestman",
+        "CM",
+        23,
+        "Australia",
+        64,
+        73,
+        0.55,
+        26
+      ],
+      [
+        "Juan Mata",
+        "AM",
+        38,
+        "Spain",
+        69,
+        69,
+        0.3,
+        64
+      ],
+      [
+        "Nicolas Milanovic",
+        "RW",
+        25,
+        "Australia",
+        68,
+        76,
+        1.3,
+        23
+      ],
+      [
+        "Božidar Kraev",
+        "LW",
+        29,
+        "Bulgaria",
+        67,
+        69,
+        0.8,
+        17
+      ],
+      [
+        "Brandon Borrello",
+        "ST",
+        31,
+        "Australia",
+        68,
+        68,
+        0.85,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "aus_adl",
+    "clubName": "Adelaide United",
+    "leagueId": "AUS_1",
+    "nationId": "AUS",
+    "players": [
+      [
+        "Ethan Cox",
+        "GK",
+        22,
+        "Australia",
+        61,
+        71,
+        0.35,
+        13
+      ],
+      [
+        "Dylan Pierias",
+        "RB",
+        26,
+        "Australia",
+        64,
+        69,
+        0.5,
+        44
+      ],
+      [
+        "Bart Vriends",
+        "CB",
+        35,
+        "Netherlands",
+        67,
+        67,
+        0.35,
+        5
+      ],
+      [
+        "Panagiotis Kikianis",
+        "CB",
+        21,
+        "Australia",
+        63,
+        75,
+        0.6,
+        51
+      ],
+      [
+        "Ryan Kitto",
+        "LB",
+        32,
+        "Australia",
+        64,
+        64,
+        0.35,
+        7
+      ],
+      [
+        "Isaías",
+        "DM",
+        39,
+        "Spain",
+        64,
+        64,
+        0.15,
+        8
+      ],
+      [
+        "Jay Barnett",
+        "CM",
+        25,
+        "Australia",
+        63,
+        70,
+        0.45,
+        55
+      ],
+      [
+        "Stefan Mauk",
+        "AM",
+        31,
+        "Australia",
+        66,
+        66,
+        0.55,
+        10
+      ],
+      [
+        "Zach Clough",
+        "RW",
+        31,
+        "England",
+        67,
+        67,
+        0.65,
+        11
+      ],
+      [
+        "Ben Folami",
+        "LW",
+        27,
+        "Australia",
+        65,
+        70,
+        0.6,
+        19
+      ],
+      [
+        "Archie Goodwin",
+        "ST",
+        22,
+        "Australia",
+        66,
+        77,
+        1.1,
+        26
+      ]
+    ]
+  },
+  {
+    "clubId": "aus_wel",
+    "clubName": "Wellington Phoenix",
+    "leagueId": "AUS_1",
+    "nationId": "AUS",
+    "players": [
+      [
+        "Josh Oluwayemi",
+        "GK",
+        25,
+        "England",
+        64,
+        71,
+        0.5,
+        1
+      ],
+      [
+        "Tim Payne",
+        "RB",
+        32,
+        "New Zealand",
+        64,
+        64,
+        0.35,
+        6
+      ],
+      [
+        "Scott Wootton",
+        "CB",
+        35,
+        "England",
+        64,
+        64,
+        0.2,
+        4
+      ],
+      [
+        "Isaac Hughes",
+        "CB",
+        22,
+        "New Zealand",
+        63,
+        73,
+        0.5,
+        15
+      ],
+      [
+        "Sam Sutton",
+        "LB",
+        25,
+        "New Zealand",
+        63,
+        70,
+        0.45,
+        19
+      ],
+      [
+        "Alex Rufer",
+        "DM",
+        30,
+        "New Zealand",
+        65,
+        66,
+        0.5,
+        14
+      ],
+      [
+        "Kazuki Nagasawa",
+        "CM",
+        35,
+        "Japan",
+        66,
+        66,
+        0.3,
+        25
+      ],
+      [
+        "Hideki Ishige",
+        "AM",
+        32,
+        "Japan",
+        67,
+        67,
+        0.65,
+        9
+      ],
+      [
+        "Kosta Barbarouses",
+        "ST",
+        36,
+        "New Zealand",
+        68,
+        68,
+        0.3,
+        7
+      ],
+      [
+        "Marco Rojas",
+        "RW",
+        35,
+        "New Zealand",
+        65,
+        65,
+        0.25,
+        21
+      ],
+      [
+        "David Ball",
+        "LW",
+        37,
+        "England",
+        63,
+        63,
+        0.15,
+        10
+      ]
+    ]
+  },
+  {
+    "clubId": "aus_auc",
+    "clubName": "Auckland FC",
+    "leagueId": "AUS_1",
+    "nationId": "AUS",
+    "players": [
+      [
+        "Alex Paulsen",
+        "GK",
+        24,
+        "New Zealand",
+        68,
+        78,
+        1.6,
+        12
+      ],
+      [
+        "Hiroki Sakai",
+        "RB",
+        36,
+        "Japan",
+        69,
+        69,
+        0.35,
+        2
+      ],
+      [
+        "Dan Hall",
+        "CB",
+        27,
+        "Australia",
+        66,
+        70,
+        0.65,
+        23
+      ],
+      [
+        "Nando Pijnaker",
+        "CB",
+        27,
+        "New Zealand",
+        66,
+        71,
+        0.7,
+        4
+      ],
+      [
+        "Francis De Vries",
+        "LB",
+        32,
+        "New Zealand",
+        65,
+        65,
+        0.4,
+        15
+      ],
+      [
+        "Louis Verstraete",
+        "DM",
+        27,
+        "Belgium",
+        67,
+        71,
+        0.85,
+        6
+      ],
+      [
+        "Jake Brimmer",
+        "CM",
+        28,
+        "Australia",
+        68,
+        70,
+        0.9,
+        22
+      ],
+      [
+        "Felipe Gallegos",
+        "AM",
+        35,
+        "Chile",
+        66,
+        66,
+        0.3,
+        28
+      ],
+      [
+        "Liam Gillion",
+        "LW",
+        24,
+        "New Zealand",
+        64,
+        73,
+        0.6,
+        21
+      ],
+      [
+        "Logan Rogerson",
+        "RW",
+        28,
+        "New Zealand",
+        65,
+        68,
+        0.55,
+        27
+      ],
+      [
+        "Guillermo May",
+        "ST",
+        28,
+        "Uruguay",
+        68,
+        71,
+        0.95,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "aus_mac",
+    "clubName": "Macarthur FC",
+    "leagueId": "AUS_1",
+    "nationId": "AUS",
+    "players": [
+      [
+        "Filip Kurto",
+        "GK",
+        35,
+        "Poland",
+        65,
+        65,
+        0.25,
+        12
+      ],
+      [
+        "Ivan Vujica",
+        "LB",
+        29,
+        "Australia",
+        63,
+        65,
+        0.4,
+        13
+      ],
+      [
+        "Tomislav Uskok",
+        "CB",
+        35,
+        "Australia",
+        63,
+        63,
+        0.2,
+        6
+      ],
+      [
+        "Matthew Jurman",
+        "CB",
+        37,
+        "Australia",
+        63,
+        63,
+        0.15,
+        5
+      ],
+      [
+        "Kealey Adamson",
+        "RB",
+        23,
+        "Australia",
+        62,
+        70,
+        0.4,
+        18
+      ],
+      [
+        "Luke Brattan",
+        "DM",
+        36,
+        "Australia",
+        66,
+        66,
+        0.25,
+        26
+      ],
+      [
+        "Jake Hollman",
+        "CM",
+        25,
+        "Australia",
+        65,
+        73,
+        0.65,
+        8
+      ],
+      [
+        "Marin Jakoliš",
+        "LW",
+        30,
+        "Croatia",
+        67,
+        68,
+        0.8,
+        44
+      ],
+      [
+        "Jed Drew",
+        "RW",
+        23,
+        "Australia",
+        65,
+        75,
+        0.8,
+        22
+      ],
+      [
+        "Daniel De Silva",
+        "AM",
+        29,
+        "Australia",
+        67,
+        68,
+        0.7,
+        10
+      ],
+      [
+        "Harrison Sawyer",
+        "ST",
+        30,
+        "Australia",
+        62,
+        63,
+        0.3,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "aus_wun",
+    "clubName": "Western United",
+    "leagueId": "AUS_1",
+    "nationId": "AUS",
+    "players": [
+      [
+        "Matt Sutton",
+        "GK",
+        26,
+        "Australia",
+        62,
+        67,
+        0.35,
+        33
+      ],
+      [
+        "Ben Garuccio",
+        "LB",
+        31,
+        "Australia",
+        64,
+        64,
+        0.35,
+        17
+      ],
+      [
+        "Tomoki Imai",
+        "CB",
+        36,
+        "Japan",
+        64,
+        64,
+        0.2,
+        6
+      ],
+      [
+        "Dylan Leonard",
+        "CB",
+        19,
+        "Australia",
+        61,
+        74,
+        0.45,
+        30
+      ],
+      [
+        "Tate Russell",
+        "RB",
+        27,
+        "Australia",
+        62,
+        66,
+        0.35,
+        22
+      ],
+      [
+        "Angus Thurgate",
+        "DM",
+        26,
+        "Australia",
+        65,
+        71,
+        0.6,
+        32
+      ],
+      [
+        "Rhys Bozinovski",
+        "CM",
+        22,
+        "Australia",
+        62,
+        72,
+        0.45,
+        23
+      ],
+      [
+        "Riku Danzaki",
+        "AM",
+        26,
+        "Japan",
+        66,
+        71,
+        0.75,
+        77
+      ],
+      [
+        "Matthew Grimaldi",
+        "RW",
+        23,
+        "Australia",
+        63,
+        72,
+        0.5,
+        44
+      ],
+      [
+        "Noah Botic",
+        "ST",
+        24,
+        "Australia",
+        65,
+        74,
+        0.75,
+        9
+      ],
+      [
+        "Hiroshi Ibusuki",
+        "ST",
+        35,
+        "Japan",
+        66,
+        66,
+        0.3,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "aus_bri",
+    "clubName": "Brisbane Roar",
+    "leagueId": "AUS_1",
+    "nationId": "AUS",
+    "players": [
+      [
+        "Macklin Freke",
+        "GK",
+        27,
+        "Australia",
+        62,
+        66,
+        0.35,
+        1
+      ],
+      [
+        "Jack Hingert",
+        "RB",
+        36,
+        "Sri Lanka",
+        61,
+        61,
+        0.15,
+        19
+      ],
+      [
+        "Hosine Bility",
+        "CB",
+        25,
+        "Australia",
+        62,
+        69,
+        0.4,
+        4
+      ],
+      [
+        "Lucas Herrington",
+        "CB",
+        19,
+        "Australia",
+        60,
+        73,
+        0.4,
+        2
+      ],
+      [
+        "Corey Brown",
+        "LB",
+        32,
+        "Australia",
+        61,
+        61,
+        0.25,
+        3
+      ],
+      [
+        "Jay O'Shea",
+        "CM",
+        38,
+        "Ireland",
+        66,
+        66,
+        0.2,
+        26
+      ],
+      [
+        "Samuel Klein",
+        "CM",
+        22,
+        "Australia",
+        61,
+        71,
+        0.4,
+        23
+      ],
+      [
+        "Florin Berenguer",
+        "AM",
+        37,
+        "France",
+        64,
+        64,
+        0.18,
+        10
+      ],
+      [
+        "Keegan Jelacic",
+        "RW",
+        24,
+        "Australia",
+        64,
+        72,
+        0.55,
+        8
+      ],
+      [
+        "Henry Hore",
+        "LW",
+        27,
+        "Australia",
+        64,
+        69,
+        0.5,
+        21
+      ],
+      [
+        "Thomas Waddingham",
+        "ST",
+        21,
+        "Australia",
+        64,
+        76,
+        0.8,
+        16
+      ]
+    ]
+  },
+  {
+    "clubId": "aus_new",
+    "clubName": "Newcastle Jets",
+    "leagueId": "AUS_1",
+    "nationId": "AUS",
+    "players": [
+      [
+        "Ryan Scott",
+        "GK",
+        31,
+        "Australia",
+        62,
+        62,
+        0.28,
+        1
+      ],
+      [
+        "Dane Ingham",
+        "RB",
+        27,
+        "New Zealand",
+        62,
+        66,
+        0.35,
+        14
+      ],
+      [
+        "Mark Natta",
+        "CB",
+        24,
+        "Australia",
+        63,
+        71,
+        0.45,
+        33
+      ],
+      [
+        "Aleksandar Šušnjar",
+        "CB",
+        31,
+        "Australia",
+        62,
+        62,
+        0.3,
+        4
+      ],
+      [
+        "Daniel Wilmering",
+        "LB",
+        26,
+        "Australia",
+        61,
+        66,
+        0.3,
+        39
+      ],
+      [
+        "Kosta Grozos",
+        "DM",
+        26,
+        "Australia",
+        62,
+        68,
+        0.38,
+        17
+      ],
+      [
+        "Callum Timmins",
+        "CM",
+        27,
+        "Australia",
+        62,
+        66,
+        0.38,
+        19
+      ],
+      [
+        "Eli Adams",
+        "RW",
+        24,
+        "Australia",
+        63,
+        72,
+        0.5,
+        10
+      ],
+      [
+        "Clayton Taylor",
+        "LW",
+        22,
+        "Australia",
+        63,
+        74,
+        0.6,
+        13
+      ],
+      [
+        "Lachlan Bayliss",
+        "AM",
+        24,
+        "New Zealand",
+        62,
+        70,
+        0.4,
+        28
+      ],
+      [
+        "Lachlan Rose",
+        "ST",
+        27,
+        "Australia",
+        63,
+        67,
+        0.45,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "aus_per",
+    "clubName": "Perth Glory",
+    "leagueId": "AUS_1",
+    "nationId": "AUS",
+    "players": [
+      [
+        "Oli Sail",
+        "GK",
+        30,
+        "New Zealand",
+        63,
+        65,
+        0.38,
+        1
+      ],
+      [
+        "Josh Risdon",
+        "RB",
+        34,
+        "Australia",
+        64,
+        64,
+        0.25,
+        2
+      ],
+      [
+        "Luis Cangá",
+        "CB",
+        31,
+        "Ecuador",
+        63,
+        63,
+        0.35,
+        4
+      ],
+      [
+        "Zach Lisolajski",
+        "CB",
+        21,
+        "Australia",
+        60,
+        71,
+        0.35,
+        15
+      ],
+      [
+        "Riley Warland",
+        "LB",
+        24,
+        "Australia",
+        61,
+        68,
+        0.35,
+        29
+      ],
+      [
+        "Brandon O'Neill",
+        "DM",
+        32,
+        "Australia",
+        64,
+        64,
+        0.32,
+        6
+      ],
+      [
+        "Taras Gomulka",
+        "CM",
+        25,
+        "Australia",
+        62,
+        69,
+        0.4,
+        26
+      ],
+      [
+        "Nicholas Pennington",
+        "AM",
+        28,
+        "Australia",
+        63,
+        66,
+        0.42,
+        7
+      ],
+      [
+        "Jarrod Carluccio",
+        "RW",
+        25,
+        "Australia",
+        62,
+        68,
+        0.38,
+        19
+      ],
+      [
+        "David Williams",
+        "ST",
+        38,
+        "Australia",
+        62,
+        62,
+        0.15,
+        9
+      ],
+      [
+        "Adam Taggart",
+        "ST",
+        33,
+        "Australia",
+        69,
+        69,
+        0.75,
+        22
+      ]
+    ]
+  }
+]

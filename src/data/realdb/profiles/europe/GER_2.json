@@ -1,0 +1,498 @@
+{
+  "ger_wob:Mohamed Amoura": {
+    "h": 170,
+    "w": 68,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward",
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Union SG",
+        "Pro League",
+        45,
+        22,
+        7,
+        7.44
+      ],
+      [
+        -1,
+        "2024/25",
+        "VfL Wolfsburg",
+        "Bundesliga",
+        33,
+        12,
+        10,
+        7.38
+      ],
+      [
+        0,
+        "2025/26",
+        "VfL Wolfsburg",
+        "Bundesliga",
+        34,
+        15,
+        8,
+        7.42
+      ]
+    ]
+  },
+  "ger_wob:Kamil Grabara": {
+    "h": 195,
+    "w": 85,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "ger_wob:Joakim Mæhle": {
+    "h": 185,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "RB"
+    ],
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ger_fch:Paul Wanner": {
+    "h": 185,
+    "w": 71,
+    "f": "L",
+    "sec": [
+      "RW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "ger_fch:Patrick Mainka": {
+    "h": 194,
+    "w": 89,
+    "f": "R",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ger_stp:Nikola Vasilj": {
+    "h": 193,
+    "w": 86,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ger_stp:Jackson Irvine": {
+    "h": 189,
+    "w": 78,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Carrilero"
+    ]
+  },
+  "ger_boc:Maximilian Wittek": {
+    "h": 173,
+    "w": 70,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ger_boc:Ivan Ordets": {
+    "h": 194,
+    "w": 89,
+    "f": "R",
+    "r": "No-Nonsense Centre-Back",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ger_ksv:Shuto Machino": {
+    "h": 185,
+    "w": 77,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Complete Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "ger_ksv:Timon Weiner": {
+    "h": 190,
+    "w": 85,
+    "f": "R",
+    "r": "Goalkeeper",
+    "sr": [
+      "Sweeper Keeper"
+    ]
+  },
+  "ger_wob:Lovro Majer": {
+    "h": 178,
+    "w": 71,
+    "f": "L",
+    "sec": [
+      "RW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ger_wob:Konstantinos Koulierakis": {
+    "h": 188,
+    "w": 81,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ger_wob:Maximilian Arnold": {
+    "h": 184,
+    "w": 78,
+    "f": "L",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "ger_wob:Jonas Wind": {
+    "h": 190,
+    "w": 84,
+    "f": "R",
+    "r": "Deep-Lying Forward",
+    "sr": [
+      "Target Forward"
+    ]
+  },
+  "ger_fch:Niklas Dorsch": {
+    "h": 178,
+    "w": 74,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ger_fch:Léo Scienza": {
+    "h": 175,
+    "w": 69,
+    "f": "R",
+    "r": "Inverted Winger",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "ger_stp:Eric Smith": {
+    "h": 192,
+    "w": 85,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Libero",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "ger_stp:Elias Saad": {
+    "h": 185,
+    "w": 77,
+    "f": "R",
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "ger_boc:Bernardo": {
+    "h": 186,
+    "w": 79,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "Wide Centre-Back"
+    ]
+  },
+  "ger_boc:Ibrahima Sissoko": {
+    "h": 193,
+    "w": 85,
+    "f": "R",
+    "r": "Anchor Man",
+    "sr": [
+      "Ball-Winning Midfielder"
+    ]
+  },
+  "ger_ksv:Armin Gigović": {
+    "h": 187,
+    "w": 77,
+    "f": "R",
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Central Midfielder"
+    ]
+  },
+  "ger_ksv:John Tolkin": {
+    "h": 170,
+    "w": 67,
+    "f": "L",
+    "r": "Wing-Back",
+    "sr": [
+      "Full-Back"
+    ]
+  },
+  "ger_bsc:Ibrahim Maza": {
+    "h": 180,
+    "w": 70,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Hertha BSC",
+        "2. Bundesliga",
+        13,
+        1,
+        2,
+        6.92
+      ],
+      [
+        -1,
+        "2024/25",
+        "Hertha BSC",
+        "2. Bundesliga",
+        32,
+        5,
+        5,
+        7.28
+      ],
+      [
+        0,
+        "2025/26",
+        "Hertha BSC",
+        "2. Bundesliga",
+        31,
+        8,
+        7,
+        7.38
+      ]
+    ]
+  },
+  "ger_bsc:Fabian Reese": {
+    "h": 187,
+    "w": 80,
+    "f": "R",
+    "sec": [
+      "RW"
+    ],
+    "r": "Winger",
+    "sr": [
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "Hertha BSC",
+        "2. Bundesliga",
+        31,
+        9,
+        14,
+        7.52
+      ],
+      [
+        -1,
+        "2024/25",
+        "Hertha BSC",
+        "2. Bundesliga",
+        24,
+        9,
+        5,
+        7.36
+      ],
+      [
+        0,
+        "2025/26",
+        "Hertha BSC",
+        "2. Bundesliga",
+        30,
+        10,
+        9,
+        7.38
+      ]
+    ]
+  },
+  "ger_bsc:Márton Dárdai": {
+    "h": 188,
+    "w": 82,
+    "f": "L",
+    "sec": [
+      "DM"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ger_f95:Ísak Bergmann Jóhannesson": {
+    "h": 181,
+    "w": 74,
+    "f": "L",
+    "sec": [
+      "DM"
+    ],
+    "r": "Mezzala",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "ger_f95:Shinta Appelkamp": {
+    "h": 175,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ger_h96:Marcel Halstenberg": {
+    "h": 188,
+    "w": 82,
+    "f": "L",
+    "sec": [
+      "LB"
+    ],
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "ger_h96:Nicolo Tresoldi": {
+    "h": 183,
+    "w": 76,
+    "f": "R",
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ]
+  },
+  "ger_ksc:Marvin Wanitzek": {
+    "h": 178,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Mezzala"
+    ]
+  },
+  "ger_fck:Ragnar Ache": {
+    "h": 183,
+    "w": 82,
+    "f": "R",
+    "r": "Pressing Forward",
+    "sr": [
+      "Target Forward"
+    ]
+  },
+  "ger_fcn:Stefanos Tzimas": {
+    "h": 186,
+    "w": 80,
+    "f": "R",
+    "r": "Complete Forward",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -2,
+        "2023/24",
+        "PAOK",
+        "Super League",
+        16,
+        3,
+        1,
+        6.82
+      ],
+      [
+        -1,
+        "2024/25",
+        "1. FC Nürnberg",
+        "2. Bundesliga",
+        26,
+        12,
+        3,
+        7.32
+      ],
+      [
+        0,
+        "2025/26",
+        "1. FC Nürnberg",
+        "2. Bundesliga",
+        29,
+        14,
+        4,
+        7.38
+      ]
+    ]
+  },
+  "ger_fcn:Caspar Jander": {
+    "h": 181,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Regista"
+    ]
+  },
+  "ger_ssv:Maurice Krattenmacher": {
+    "h": 180,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ]
+  }
+}

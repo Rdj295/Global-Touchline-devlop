@@ -1,0 +1,2502 @@
+[
+  {
+    "clubId": "ita_ver",
+    "clubName": "Hellas Verona",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Lorenzo Montipò",
+        "GK",
+        30,
+        "Italy",
+        75,
+        76,
+        5,
+        1
+      ],
+      [
+        "Alessandro Berardi",
+        "GK",
+        35,
+        "Italy",
+        68,
+        68,
+        0.5,
+        22
+      ],
+      [
+        "Diego Coppola",
+        "CB",
+        23,
+        "Italy",
+        76,
+        84,
+        14,
+        42
+      ],
+      [
+        "Nicolás Valentini",
+        "CB",
+        25,
+        "Argentina",
+        74,
+        80,
+        7,
+        30
+      ],
+      [
+        "Pawel Dawidowicz",
+        "CB",
+        31,
+        "Poland",
+        74,
+        74,
+        4,
+        27
+      ],
+      [
+        "Daniele Ghilardi",
+        "CB",
+        23,
+        "Italy",
+        73,
+        81,
+        8,
+        87
+      ],
+      [
+        "Jackson Tchatchoua",
+        "RB",
+        25,
+        "Cameroon",
+        75,
+        81,
+        10,
+        38
+      ],
+      [
+        "Domagoj Bradarić",
+        "LB",
+        27,
+        "Croatia",
+        73,
+        75,
+        4,
+        12
+      ],
+      [
+        "Martin Frese",
+        "LB",
+        28,
+        "Denmark",
+        72,
+        74,
+        3,
+        3
+      ],
+      [
+        "Ondrej Duda",
+        "CM",
+        32,
+        "Slovakia",
+        75,
+        75,
+        4,
+        33
+      ],
+      [
+        "Suat Serdar",
+        "CM",
+        29,
+        "Germany",
+        75,
+        76,
+        6,
+        25
+      ],
+      [
+        "Cheikh Niasse",
+        "DM",
+        26,
+        "Senegal",
+        72,
+        78,
+        5,
+        10
+      ],
+      [
+        "Tomáš Suslov",
+        "AM",
+        24,
+        "Slovakia",
+        76,
+        83,
+        12,
+        31
+      ],
+      [
+        "Grigoris Kastanos",
+        "AM",
+        28,
+        "Cyprus",
+        73,
+        75,
+        4,
+        20
+      ],
+      [
+        "Darko Lazović",
+        "LW",
+        36,
+        "Serbia",
+        72,
+        72,
+        1,
+        8
+      ],
+      [
+        "Amin Sarr",
+        "ST",
+        25,
+        "Sweden",
+        73,
+        79,
+        6,
+        9
+      ],
+      [
+        "Casper Tengstedt",
+        "ST",
+        26,
+        "Denmark",
+        75,
+        80,
+        10,
+        11
+      ],
+      [
+        "Daniel Mosquera",
+        "ST",
+        27,
+        "Colombia",
+        73,
+        76,
+        5,
+        35
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_emp",
+    "clubName": "Empoli FC",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Devis Vásquez",
+        "GK",
+        28,
+        "Colombia",
+        74,
+        77,
+        5,
+        23
+      ],
+      [
+        "Jacopo Seghetti",
+        "GK",
+        21,
+        "Italy",
+        68,
+        78,
+        2,
+        12
+      ],
+      [
+        "Ardian Ismajli",
+        "CB",
+        30,
+        "Albania",
+        76,
+        77,
+        9,
+        34
+      ],
+      [
+        "Mattia Viti",
+        "CB",
+        24,
+        "Italy",
+        75,
+        82,
+        11,
+        21
+      ],
+      [
+        "Saba Goglichidze",
+        "CB",
+        22,
+        "Georgia",
+        74,
+        83,
+        12,
+        2
+      ],
+      [
+        "Luca Marianucci",
+        "CB",
+        22,
+        "Italy",
+        71,
+        80,
+        6,
+        35
+      ],
+      [
+        "Emmanuel Gyasi",
+        "RB",
+        32,
+        "Ghana",
+        73,
+        73,
+        3,
+        11
+      ],
+      [
+        "Giuseppe Pezzella",
+        "LB",
+        29,
+        "Italy",
+        74,
+        75,
+        5,
+        3
+      ],
+      [
+        "Liberato Cacace",
+        "LB",
+        26,
+        "New Zealand",
+        73,
+        78,
+        5,
+        13
+      ],
+      [
+        "Liam Henderson",
+        "CM",
+        30,
+        "Scotland",
+        73,
+        73,
+        3.5,
+        6
+      ],
+      [
+        "Alberto Grassi",
+        "DM",
+        31,
+        "Italy",
+        73,
+        73,
+        3,
+        5
+      ],
+      [
+        "Tino Anjorin",
+        "CM",
+        25,
+        "England",
+        74,
+        81,
+        9,
+        8
+      ],
+      [
+        "Jacopo Fazzini",
+        "AM",
+        23,
+        "Italy",
+        76,
+        84,
+        15,
+        10
+      ],
+      [
+        "Youssef Maleh",
+        "CM",
+        28,
+        "Morocco",
+        73,
+        75,
+        4.5,
+        93
+      ],
+      [
+        "Szymon Żurkowski",
+        "CM",
+        29,
+        "Poland",
+        74,
+        75,
+        5,
+        27
+      ],
+      [
+        "Sebastiano Esposito",
+        "ST",
+        24,
+        "Italy",
+        76,
+        83,
+        14,
+        99
+      ],
+      [
+        "Lorenzo Colombo",
+        "ST",
+        24,
+        "Italy",
+        74,
+        80,
+        9,
+        29
+      ],
+      [
+        "Christian Kouamé",
+        "ST",
+        29,
+        "Ivory Coast",
+        74,
+        75,
+        6,
+        18
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_pis",
+    "clubName": "Pisa SC",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Adrian Šemper",
+        "GK",
+        28,
+        "Croatia",
+        69,
+        72,
+        2.8,
+        47
+      ],
+      [
+        "Arturo Calabresi",
+        "RB",
+        30,
+        "Italy",
+        67,
+        67,
+        1.4,
+        33
+      ],
+      [
+        "Antonio Caracciolo",
+        "CB",
+        36,
+        "Italy",
+        67,
+        67,
+        0.7,
+        4
+      ],
+      [
+        "Simone Canestrelli",
+        "CB",
+        26,
+        "Italy",
+        70,
+        76,
+        4.5,
+        5
+      ],
+      [
+        "Samuele Angori",
+        "LB",
+        23,
+        "Italy",
+        68,
+        76,
+        3.5,
+        3
+      ],
+      [
+        "Marius Marin",
+        "DM",
+        28,
+        "Romania",
+        70,
+        72,
+        3.2,
+        6
+      ],
+      [
+        "Gabriele Piccinini",
+        "CM",
+        25,
+        "Italy",
+        68,
+        74,
+        2.8,
+        36
+      ],
+      [
+        "Matteo Tramoni",
+        "AM",
+        26,
+        "France",
+        72,
+        77,
+        6,
+        11
+      ],
+      [
+        "Stefano Moreo",
+        "AM",
+        33,
+        "Italy",
+        68,
+        68,
+        1.3,
+        32
+      ],
+      [
+        "Idrissa Touré",
+        "RW",
+        28,
+        "Germany",
+        69,
+        71,
+        2.8,
+        15
+      ],
+      [
+        "Alexander Lind",
+        "ST",
+        24,
+        "Denmark",
+        69,
+        76,
+        4,
+        45
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_spe",
+    "clubName": "Spezia Calcio",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Stefano Gori",
+        "GK",
+        30,
+        "Italy",
+        67,
+        68,
+        1.5,
+        66
+      ],
+      [
+        "Salva Ferrer",
+        "RB",
+        28,
+        "Spain",
+        66,
+        68,
+        1.4,
+        21
+      ],
+      [
+        "Petko Hristov",
+        "CB",
+        27,
+        "Bulgaria",
+        69,
+        72,
+        2.8,
+        55
+      ],
+      [
+        "Nicolò Bertola",
+        "CB",
+        23,
+        "Italy",
+        69,
+        78,
+        4.5,
+        77
+      ],
+      [
+        "Arkadiusz Reca",
+        "LB",
+        31,
+        "Poland",
+        68,
+        68,
+        1.8,
+        13
+      ],
+      [
+        "Salvatore Esposito",
+        "DM",
+        26,
+        "Italy",
+        71,
+        76,
+        5.5,
+        5
+      ],
+      [
+        "Adam Nagy",
+        "CM",
+        31,
+        "Hungary",
+        68,
+        68,
+        1.5,
+        8
+      ],
+      [
+        "Filippo Bandinelli",
+        "CM",
+        31,
+        "Italy",
+        68,
+        68,
+        1.6,
+        25
+      ],
+      [
+        "Salvatore Elia",
+        "RW",
+        27,
+        "Italy",
+        69,
+        72,
+        2.8,
+        7
+      ],
+      [
+        "Francesco Pio Esposito",
+        "ST",
+        21,
+        "Italy",
+        71,
+        83,
+        8,
+        9
+      ],
+      [
+        "Giuseppe Di Serio",
+        "ST",
+        25,
+        "Italy",
+        67,
+        73,
+        2.2,
+        20
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_cre",
+    "clubName": "US Cremonese",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Andrea Fulignati",
+        "GK",
+        32,
+        "Italy",
+        68,
+        68,
+        1.4,
+        1
+      ],
+      [
+        "Tommaso Barbieri",
+        "RB",
+        24,
+        "Italy",
+        67,
+        75,
+        2.5,
+        4
+      ],
+      [
+        "Matteo Bianchetti",
+        "CB",
+        33,
+        "Italy",
+        68,
+        68,
+        1.2,
+        15
+      ],
+      [
+        "Luca Ravanelli",
+        "CB",
+        29,
+        "Italy",
+        67,
+        68,
+        1.5,
+        5
+      ],
+      [
+        "Leonardo Sernicola",
+        "LB",
+        29,
+        "Italy",
+        69,
+        70,
+        2.8,
+        17
+      ],
+      [
+        "Michele Castagnetti",
+        "DM",
+        37,
+        "Italy",
+        68,
+        68,
+        0.5,
+        19
+      ],
+      [
+        "Charles Pickel",
+        "CM",
+        29,
+        "DR Congo",
+        69,
+        70,
+        2.8,
+        6
+      ],
+      [
+        "Jari Vandeputte",
+        "AM",
+        30,
+        "Belgium",
+        71,
+        72,
+        4,
+        27
+      ],
+      [
+        "Franco Vázquez",
+        "AM",
+        37,
+        "Argentina",
+        70,
+        70,
+        0.8,
+        20
+      ],
+      [
+        "Dennis Johnsen",
+        "LW",
+        28,
+        "Norway",
+        69,
+        71,
+        2.8,
+        11
+      ],
+      [
+        "Federico Bonazzoli",
+        "ST",
+        29,
+        "Italy",
+        69,
+        70,
+        2.8,
+        99
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_pal",
+    "clubName": "Palermo FC",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Sebastiano Desplanches",
+        "GK",
+        23,
+        "Italy",
+        68,
+        77,
+        3.2,
+        1
+      ],
+      [
+        "Salim Diakité",
+        "RB",
+        26,
+        "Mali",
+        68,
+        73,
+        2.5,
+        23
+      ],
+      [
+        "Dimitrios Nikolaou",
+        "CB",
+        28,
+        "Greece",
+        69,
+        71,
+        2.8,
+        43
+      ],
+      [
+        "Pietro Ceccaroni",
+        "CB",
+        31,
+        "Italy",
+        68,
+        68,
+        1.6,
+        32
+      ],
+      [
+        "Kristoffer Lund",
+        "LB",
+        24,
+        "United States",
+        69,
+        76,
+        3.5,
+        3
+      ],
+      [
+        "Claudio Gomes",
+        "DM",
+        26,
+        "France",
+        69,
+        74,
+        3.2,
+        4
+      ],
+      [
+        "Filippo Ranocchia",
+        "CM",
+        25,
+        "Italy",
+        70,
+        76,
+        4.5,
+        10
+      ],
+      [
+        "Jacopo Segre",
+        "CM",
+        29,
+        "Italy",
+        69,
+        70,
+        2.5,
+        8
+      ],
+      [
+        "Roberto Insigne",
+        "RW",
+        32,
+        "Italy",
+        68,
+        68,
+        1.5,
+        11
+      ],
+      [
+        "Federico Di Francesco",
+        "LW",
+        32,
+        "Italy",
+        69,
+        69,
+        1.8,
+        17
+      ],
+      [
+        "Matteo Brunori",
+        "ST",
+        32,
+        "Italy",
+        71,
+        71,
+        3.5,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_sam",
+    "clubName": "UC Sampdoria",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Marco Silvestri",
+        "GK",
+        35,
+        "Italy",
+        69,
+        69,
+        1.1,
+        1
+      ],
+      [
+        "Lorenzo Venuti",
+        "RB",
+        31,
+        "Italy",
+        68,
+        68,
+        1.5,
+        18
+      ],
+      [
+        "Simone Romagnoli",
+        "CB",
+        36,
+        "Italy",
+        67,
+        67,
+        0.7,
+        25
+      ],
+      [
+        "Alex Ferrari",
+        "CB",
+        32,
+        "Italy",
+        67,
+        67,
+        1.2,
+        26
+      ],
+      [
+        "Nikolas Ioannou",
+        "LB",
+        31,
+        "Cyprus",
+        68,
+        68,
+        1.8,
+        44
+      ],
+      [
+        "Gerard Yepes",
+        "DM",
+        24,
+        "Spain",
+        67,
+        74,
+        2.2,
+        28
+      ],
+      [
+        "Ebenezer Akinsanmiro",
+        "CM",
+        22,
+        "Nigeria",
+        67,
+        77,
+        3,
+        15
+      ],
+      [
+        "Pajtim Kasami",
+        "CM",
+        34,
+        "Switzerland",
+        68,
+        68,
+        0.9,
+        14
+      ],
+      [
+        "Estanis Pedrola",
+        "LW",
+        23,
+        "Spain",
+        69,
+        79,
+        5,
+        11
+      ],
+      [
+        "Gennaro Tutino",
+        "ST",
+        30,
+        "Italy",
+        71,
+        71,
+        4,
+        10
+      ],
+      [
+        "Massimo Coda",
+        "ST",
+        38,
+        "Italy",
+        69,
+        69,
+        0.8,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_sal",
+    "clubName": "US Salernitana",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Luigi Sepe",
+        "GK",
+        35,
+        "Italy",
+        68,
+        68,
+        0.9,
+        55
+      ],
+      [
+        "Petar Stojanović",
+        "RB",
+        31,
+        "Slovenia",
+        68,
+        68,
+        1.8,
+        30
+      ],
+      [
+        "Gian Marco Ferrari",
+        "CB",
+        34,
+        "Italy",
+        68,
+        68,
+        1.1,
+        33
+      ],
+      [
+        "Dylan Bronn",
+        "CB",
+        31,
+        "Tunisia",
+        67,
+        67,
+        1.4,
+        2
+      ],
+      [
+        "Tommaso Corazza",
+        "LB",
+        22,
+        "Italy",
+        65,
+        74,
+        1.5,
+        14
+      ],
+      [
+        "Giulio Maggiore",
+        "CM",
+        28,
+        "Italy",
+        69,
+        71,
+        3,
+        25
+      ],
+      [
+        "Lorenzo Amatucci",
+        "DM",
+        22,
+        "Italy",
+        67,
+        77,
+        2.8,
+        73
+      ],
+      [
+        "Roberto Soriano",
+        "AM",
+        35,
+        "Italy",
+        68,
+        68,
+        0.8,
+        21
+      ],
+      [
+        "Daniele Verde",
+        "RW",
+        30,
+        "Italy",
+        70,
+        70,
+        3.2,
+        31
+      ],
+      [
+        "Ajdin Hrustić",
+        "AM",
+        30,
+        "Australia",
+        68,
+        68,
+        1.8,
+        8
+      ],
+      [
+        "Simy",
+        "ST",
+        34,
+        "Nigeria",
+        67,
+        67,
+        1,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_bar",
+    "clubName": "SSC Bari",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Boris Radunović",
+        "GK",
+        30,
+        "Serbia",
+        67,
+        69,
+        1.8,
+        1
+      ],
+      [
+        "Valerio Mantovani",
+        "CB",
+        30,
+        "Italy",
+        66,
+        67,
+        1.3,
+        44
+      ],
+      [
+        "Francesco Vicari",
+        "CB",
+        32,
+        "Italy",
+        66,
+        66,
+        1.1,
+        23
+      ],
+      [
+        "Nosa Obaretin",
+        "CB",
+        23,
+        "Italy",
+        65,
+        73,
+        1.5,
+        55
+      ],
+      [
+        "Mehdi Dorval",
+        "RB",
+        25,
+        "Algeria",
+        68,
+        75,
+        3,
+        93
+      ],
+      [
+        "Ahmad Benali",
+        "DM",
+        34,
+        "Libya",
+        66,
+        66,
+        0.7,
+        8
+      ],
+      [
+        "Mattia Maita",
+        "CM",
+        32,
+        "Italy",
+        67,
+        67,
+        1.4,
+        4
+      ],
+      [
+        "Nunzio Lella",
+        "CM",
+        26,
+        "Italy",
+        66,
+        71,
+        1.5,
+        27
+      ],
+      [
+        "Cesar Falletti",
+        "AM",
+        34,
+        "Uruguay",
+        67,
+        67,
+        0.9,
+        17
+      ],
+      [
+        "Giuseppe Sibilli",
+        "LW",
+        30,
+        "Italy",
+        67,
+        68,
+        1.8,
+        20
+      ],
+      [
+        "Kevin Lasagna",
+        "ST",
+        34,
+        "Italy",
+        67,
+        67,
+        1.1,
+        15
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_bre",
+    "clubName": "Brescia Calcio",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Luca Lezzerini",
+        "GK",
+        31,
+        "Italy",
+        66,
+        66,
+        1,
+        1
+      ],
+      [
+        "Lorenzo Dickmann",
+        "RB",
+        30,
+        "Italy",
+        66,
+        67,
+        1.3,
+        24
+      ],
+      [
+        "Andrea Papetti",
+        "CB",
+        24,
+        "Italy",
+        66,
+        73,
+        1.8,
+        32
+      ],
+      [
+        "Andrea Cistana",
+        "CB",
+        29,
+        "Italy",
+        68,
+        70,
+        2.5,
+        15
+      ],
+      [
+        "Alexander Jallow",
+        "LB",
+        28,
+        "Sweden",
+        65,
+        68,
+        1.2,
+        18
+      ],
+      [
+        "Dimitri Bisoli",
+        "CM",
+        32,
+        "Italy",
+        68,
+        68,
+        1.8,
+        25
+      ],
+      [
+        "Matthias Verreth",
+        "DM",
+        28,
+        "Belgium",
+        66,
+        69,
+        1.4,
+        6
+      ],
+      [
+        "Nicolas Galazzi",
+        "RW",
+        26,
+        "Italy",
+        66,
+        72,
+        1.6,
+        23
+      ],
+      [
+        "Giacomo Olzer",
+        "AM",
+        25,
+        "Italy",
+        66,
+        72,
+        1.6,
+        27
+      ],
+      [
+        "Flavio Bianchi",
+        "ST",
+        26,
+        "Italy",
+        65,
+        70,
+        1.3,
+        9
+      ],
+      [
+        "Gennaro Borrelli",
+        "ST",
+        26,
+        "Italy",
+        68,
+        73,
+        2.6,
+        29
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_cat",
+    "clubName": "US Catanzaro",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Mirko Pigliacelli",
+        "GK",
+        33,
+        "Italy",
+        66,
+        66,
+        0.8,
+        22
+      ],
+      [
+        "Mario Šitum",
+        "RB",
+        34,
+        "Croatia",
+        64,
+        64,
+        0.5,
+        92
+      ],
+      [
+        "Stefano Scognamillo",
+        "CB",
+        32,
+        "Italy",
+        65,
+        65,
+        0.8,
+        14
+      ],
+      [
+        "Matías Antonini",
+        "CB",
+        28,
+        "Brazil",
+        65,
+        68,
+        1.1,
+        4
+      ],
+      [
+        "Federico Bonini",
+        "LB",
+        25,
+        "Italy",
+        66,
+        72,
+        1.6,
+        6
+      ],
+      [
+        "Jacopo Petriccione",
+        "DM",
+        31,
+        "Italy",
+        66,
+        66,
+        1.1,
+        10
+      ],
+      [
+        "Simone Pontisso",
+        "CM",
+        29,
+        "Italy",
+        65,
+        67,
+        1.1,
+        20
+      ],
+      [
+        "Marco Pompetti",
+        "CM",
+        26,
+        "Italy",
+        66,
+        71,
+        1.5,
+        21
+      ],
+      [
+        "Mattia Compagnon",
+        "RW",
+        25,
+        "Italy",
+        65,
+        71,
+        1.3,
+        7
+      ],
+      [
+        "Filippo Pittarello",
+        "ST",
+        30,
+        "Italy",
+        64,
+        65,
+        0.9,
+        90
+      ],
+      [
+        "Pietro Iemmello",
+        "ST",
+        34,
+        "Italy",
+        68,
+        68,
+        1.2,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_ces",
+    "clubName": "Cesena FC",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Jonathan Klinsmann",
+        "GK",
+        29,
+        "United States",
+        66,
+        69,
+        1.4,
+        33
+      ],
+      [
+        "Matteo Piacentini",
+        "CB",
+        27,
+        "Italy",
+        64,
+        68,
+        0.9,
+        19
+      ],
+      [
+        "Giuseppe Prestia",
+        "CB",
+        33,
+        "Italy",
+        65,
+        65,
+        0.7,
+        4
+      ],
+      [
+        "Andrea Ciofi",
+        "CB",
+        27,
+        "Italy",
+        65,
+        69,
+        1.2,
+        15
+      ],
+      [
+        "Emanuele Adamo",
+        "RB",
+        28,
+        "Italy",
+        66,
+        69,
+        1.5,
+        17
+      ],
+      [
+        "Giacomo Calò",
+        "DM",
+        29,
+        "Italy",
+        66,
+        68,
+        1.4,
+        5
+      ],
+      [
+        "Matteo Francesconi",
+        "CM",
+        22,
+        "Italy",
+        65,
+        74,
+        1.6,
+        70
+      ],
+      [
+        "Tommaso Berti",
+        "AM",
+        22,
+        "Italy",
+        67,
+        77,
+        2.8,
+        14
+      ],
+      [
+        "Mirko Antonucci",
+        "LW",
+        27,
+        "Italy",
+        66,
+        69,
+        1.5,
+        10
+      ],
+      [
+        "Cristian Shpendi",
+        "ST",
+        23,
+        "Albania",
+        69,
+        79,
+        5,
+        9
+      ],
+      [
+        "Augustus Kargbo",
+        "ST",
+        27,
+        "Sierra Leone",
+        66,
+        69,
+        1.4,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_mod",
+    "clubName": "Modena FC",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Riccardo Gagno",
+        "GK",
+        29,
+        "Italy",
+        65,
+        67,
+        1,
+        26
+      ],
+      [
+        "Mattia Caldara",
+        "CB",
+        32,
+        "Italy",
+        66,
+        66,
+        1.1,
+        23
+      ],
+      [
+        "Giovanni Zaro",
+        "CB",
+        32,
+        "Italy",
+        65,
+        65,
+        0.8,
+        19
+      ],
+      [
+        "Matteo Cotali",
+        "LB",
+        29,
+        "Italy",
+        64,
+        66,
+        0.9,
+        29
+      ],
+      [
+        "Gady Beyuku",
+        "RB",
+        21,
+        "France",
+        64,
+        73,
+        1.1,
+        2
+      ],
+      [
+        "Fabio Gerli",
+        "DM",
+        30,
+        "Italy",
+        66,
+        67,
+        1.3,
+        16
+      ],
+      [
+        "Thomas Battistella",
+        "CM",
+        25,
+        "Italy",
+        65,
+        71,
+        1.3,
+        8
+      ],
+      [
+        "Antonio Palumbo",
+        "CM",
+        30,
+        "Italy",
+        68,
+        69,
+        2.2,
+        10
+      ],
+      [
+        "Giuseppe Caso",
+        "LW",
+        28,
+        "Italy",
+        66,
+        69,
+        1.5,
+        20
+      ],
+      [
+        "Grégoire Defrel",
+        "ST",
+        35,
+        "France",
+        67,
+        67,
+        0.8,
+        92
+      ],
+      [
+        "Pedro Mendes",
+        "ST",
+        27,
+        "Portugal",
+        67,
+        71,
+        2,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_reg",
+    "clubName": "AC Reggiana",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Francesco Bardi",
+        "GK",
+        34,
+        "Italy",
+        65,
+        65,
+        0.6,
+        22
+      ],
+      [
+        "Riccardo Fiamozzi",
+        "RB",
+        33,
+        "Italy",
+        64,
+        64,
+        0.5,
+        25
+      ],
+      [
+        "Paolo Rozzio",
+        "CB",
+        34,
+        "Italy",
+        64,
+        64,
+        0.5,
+        4
+      ],
+      [
+        "Andrea Meroni",
+        "CB",
+        29,
+        "Italy",
+        65,
+        67,
+        1.1,
+        13
+      ],
+      [
+        "Lorenzo Libutti",
+        "LB",
+        29,
+        "Italy",
+        64,
+        66,
+        0.9,
+        17
+      ],
+      [
+        "Tobias Reinhart",
+        "DM",
+        26,
+        "Argentina",
+        65,
+        70,
+        1.2,
+        16
+      ],
+      [
+        "Alessandro Sersanti",
+        "CM",
+        24,
+        "Italy",
+        65,
+        72,
+        1.4,
+        5
+      ],
+      [
+        "Manolo Portanova",
+        "AM",
+        26,
+        "Italy",
+        67,
+        72,
+        2,
+        90
+      ],
+      [
+        "Antonio Vergara",
+        "RW",
+        23,
+        "Italy",
+        66,
+        76,
+        2.2,
+        30
+      ],
+      [
+        "Natan Girma",
+        "LW",
+        25,
+        "Switzerland",
+        65,
+        72,
+        1.4,
+        80
+      ],
+      [
+        "Cedric Gondo",
+        "ST",
+        30,
+        "Ivory Coast",
+        65,
+        66,
+        1.1,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_jvs",
+    "clubName": "Juve Stabia",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Demba Thiam",
+        "GK",
+        28,
+        "Senegal",
+        65,
+        68,
+        1.1,
+        20
+      ],
+      [
+        "Romano Floriani Mussolini",
+        "RB",
+        23,
+        "Italy",
+        65,
+        74,
+        1.6,
+        27
+      ],
+      [
+        "Marco Bellich",
+        "CB",
+        27,
+        "Italy",
+        64,
+        68,
+        0.9,
+        6
+      ],
+      [
+        "Marco Varnier",
+        "CB",
+        28,
+        "Italy",
+        65,
+        68,
+        1.1,
+        24
+      ],
+      [
+        "Niccolò Fortini",
+        "LB",
+        20,
+        "Italy",
+        64,
+        76,
+        1.8,
+        29
+      ],
+      [
+        "Giuseppe Leone",
+        "DM",
+        25,
+        "Italy",
+        65,
+        71,
+        1.2,
+        55
+      ],
+      [
+        "Christian Pierobon",
+        "CM",
+        24,
+        "Italy",
+        64,
+        71,
+        1.1,
+        10
+      ],
+      [
+        "Nicola Mosti",
+        "AM",
+        28,
+        "Italy",
+        65,
+        67,
+        1.1,
+        98
+      ],
+      [
+        "Kevin Piscopo",
+        "LW",
+        28,
+        "Italy",
+        65,
+        67,
+        1.1,
+        11
+      ],
+      [
+        "Leonardo Candellone",
+        "RW",
+        29,
+        "Italy",
+        65,
+        66,
+        1,
+        17
+      ],
+      [
+        "Andrea Adorante",
+        "ST",
+        26,
+        "Italy",
+        67,
+        73,
+        2.2,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_man",
+    "clubName": "Mantova 1911",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Marco Festa",
+        "GK",
+        34,
+        "Italy",
+        63,
+        63,
+        0.4,
+        1
+      ],
+      [
+        "Tommaso Maggioni",
+        "RB",
+        25,
+        "Italy",
+        63,
+        69,
+        0.8,
+        17
+      ],
+      [
+        "Fabrizio Brignani",
+        "CB",
+        28,
+        "Italy",
+        63,
+        66,
+        0.7,
+        13
+      ],
+      [
+        "Alex Redolfi",
+        "CB",
+        32,
+        "Italy",
+        63,
+        63,
+        0.5,
+        5
+      ],
+      [
+        "Cristiano Bani",
+        "LB",
+        27,
+        "Italy",
+        63,
+        67,
+        0.8,
+        6
+      ],
+      [
+        "Salvatore Burrai",
+        "DM",
+        39,
+        "Italy",
+        63,
+        63,
+        0.25,
+        8
+      ],
+      [
+        "Simone Trimboli",
+        "CM",
+        24,
+        "Italy",
+        64,
+        72,
+        1.2,
+        21
+      ],
+      [
+        "Mattia Aramu",
+        "AM",
+        31,
+        "Italy",
+        66,
+        66,
+        1.2,
+        10
+      ],
+      [
+        "Davide Bragantini",
+        "RW",
+        23,
+        "Italy",
+        64,
+        72,
+        1.2,
+        30
+      ],
+      [
+        "Francesco Galuppini",
+        "LW",
+        33,
+        "Italy",
+        64,
+        64,
+        0.5,
+        14
+      ],
+      [
+        "Leonardo Mancuso",
+        "ST",
+        34,
+        "Italy",
+        65,
+        65,
+        0.6,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_sud",
+    "clubName": "FC Südtirol",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Giacomo Poluzzi",
+        "GK",
+        38,
+        "Italy",
+        63,
+        63,
+        0.25,
+        1
+      ],
+      [
+        "Simone Davi",
+        "LB",
+        27,
+        "Italy",
+        64,
+        68,
+        1,
+        24
+      ],
+      [
+        "Andrea Masiello",
+        "CB",
+        40,
+        "Italy",
+        63,
+        63,
+        0.25,
+        55
+      ],
+      [
+        "Luca Ceppitelli",
+        "CB",
+        37,
+        "Italy",
+        63,
+        63,
+        0.3,
+        23
+      ],
+      [
+        "Salvatore Molina",
+        "RB",
+        34,
+        "Italy",
+        64,
+        64,
+        0.5,
+        79
+      ],
+      [
+        "Fabian Tait",
+        "CM",
+        33,
+        "Italy",
+        64,
+        64,
+        0.6,
+        21
+      ],
+      [
+        "Mateusz Praszelik",
+        "CM",
+        26,
+        "Poland",
+        65,
+        71,
+        1.2,
+        14
+      ],
+      [
+        "Jacopo Martini",
+        "CM",
+        22,
+        "Italy",
+        62,
+        71,
+        0.8,
+        16
+      ],
+      [
+        "Daniele Casiraghi",
+        "AM",
+        33,
+        "Italy",
+        66,
+        66,
+        0.9,
+        17
+      ],
+      [
+        "Matteo Rover",
+        "RW",
+        27,
+        "Italy",
+        64,
+        67,
+        0.9,
+        18
+      ],
+      [
+        "Raphael Odogwu",
+        "ST",
+        35,
+        "Italy",
+        64,
+        64,
+        0.4,
+        90
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_cos",
+    "clubName": "Cosenza Calcio",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Alessandro Micai",
+        "GK",
+        33,
+        "Italy",
+        64,
+        64,
+        0.5,
+        1
+      ],
+      [
+        "Manuel Ricciardi",
+        "RB",
+        26,
+        "Italy",
+        63,
+        68,
+        0.8,
+        16
+      ],
+      [
+        "Michele Camporese",
+        "CB",
+        34,
+        "Italy",
+        63,
+        63,
+        0.4,
+        5
+      ],
+      [
+        "Andrea Hristov",
+        "CB",
+        27,
+        "Bulgaria",
+        63,
+        67,
+        0.8,
+        15
+      ],
+      [
+        "Tommaso D'Orazio",
+        "LB",
+        36,
+        "Italy",
+        63,
+        63,
+        0.3,
+        11
+      ],
+      [
+        "Aldo Florenzi",
+        "CM",
+        24,
+        "Italy",
+        65,
+        73,
+        1.5,
+        34
+      ],
+      [
+        "Christian Kouan",
+        "CM",
+        27,
+        "Ivory Coast",
+        64,
+        68,
+        1,
+        28
+      ],
+      [
+        "Christos Kourfalidis",
+        "CM",
+        24,
+        "Greece",
+        63,
+        70,
+        0.9,
+        39
+      ],
+      [
+        "Simone Mazzocchi",
+        "ST",
+        28,
+        "Italy",
+        64,
+        67,
+        1,
+        30
+      ],
+      [
+        "Luca Strizzolo",
+        "ST",
+        34,
+        "Italy",
+        63,
+        63,
+        0.4,
+        32
+      ],
+      [
+        "Massimo Zilli",
+        "ST",
+        24,
+        "Italy",
+        62,
+        69,
+        0.8,
+        21
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_cit",
+    "clubName": "AS Cittadella",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Elhan Kastrati",
+        "GK",
+        29,
+        "Albania",
+        64,
+        67,
+        0.9,
+        36
+      ],
+      [
+        "Alessandro Salvi",
+        "RB",
+        38,
+        "Italy",
+        62,
+        62,
+        0.25,
+        2
+      ],
+      [
+        "Domenico Frare",
+        "CB",
+        30,
+        "Italy",
+        63,
+        64,
+        0.7,
+        15
+      ],
+      [
+        "Matteo Angeli",
+        "CB",
+        24,
+        "Italy",
+        63,
+        70,
+        0.9,
+        28
+      ],
+      [
+        "Federico Giraudo",
+        "LB",
+        28,
+        "Italy",
+        63,
+        66,
+        0.7,
+        24
+      ],
+      [
+        "Simone Branca",
+        "DM",
+        34,
+        "Italy",
+        63,
+        63,
+        0.4,
+        23
+      ],
+      [
+        "Alessio Vita",
+        "CM",
+        33,
+        "Italy",
+        63,
+        63,
+        0.4,
+        16
+      ],
+      [
+        "Francesco Amatucci",
+        "CM",
+        25,
+        "Italy",
+        63,
+        68,
+        0.8,
+        19
+      ],
+      [
+        "Andrea Tessiore",
+        "AM",
+        27,
+        "Italy",
+        63,
+        66,
+        0.7,
+        18
+      ],
+      [
+        "Luca Pandolfi",
+        "ST",
+        28,
+        "Italy",
+        64,
+        67,
+        1,
+        7
+      ],
+      [
+        "Davide Diaw",
+        "ST",
+        34,
+        "Italy",
+        63,
+        63,
+        0.4,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "ita_crr",
+    "clubName": "Carrarese Calcio",
+    "leagueId": "ITA_2",
+    "nationId": "ITA",
+    "players": [
+      [
+        "Marco Bleve",
+        "GK",
+        31,
+        "Italy",
+        63,
+        63,
+        0.5,
+        1
+      ],
+      [
+        "Simone Zanon",
+        "RB",
+        25,
+        "Italy",
+        62,
+        68,
+        0.7,
+        72
+      ],
+      [
+        "Marco Imperiale",
+        "CB",
+        27,
+        "Italy",
+        62,
+        66,
+        0.6,
+        3
+      ],
+      [
+        "Julián Illanes",
+        "CB",
+        29,
+        "Argentina",
+        63,
+        65,
+        0.7,
+        4
+      ],
+      [
+        "Manuel Cicconi",
+        "LB",
+        29,
+        "Italy",
+        63,
+        65,
+        0.7,
+        11
+      ],
+      [
+        "Nicolas Schiavi",
+        "DM",
+        31,
+        "Argentina",
+        63,
+        63,
+        0.6,
+        18
+      ],
+      [
+        "Emanuele Zuelli",
+        "CM",
+        25,
+        "Italy",
+        63,
+        70,
+        0.9,
+        17
+      ],
+      [
+        "Leonardo Capezzi",
+        "CM",
+        31,
+        "Italy",
+        63,
+        63,
+        0.6,
+        8
+      ],
+      [
+        "Luigi Cherubini",
+        "LW",
+        22,
+        "Italy",
+        63,
+        74,
+        1.4,
+        15
+      ],
+      [
+        "Mattia Finotto",
+        "ST",
+        34,
+        "Italy",
+        62,
+        62,
+        0.3,
+        32
+      ],
+      [
+        "Stiven Shpendi",
+        "ST",
+        23,
+        "Albania",
+        65,
+        74,
+        1.8,
+        9
+      ]
+    ]
+  }
+]

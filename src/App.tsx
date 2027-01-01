@@ -5,6 +5,7 @@ import {
   ActiveNavTab,
   AgentInquiryReport,
   AutoSubConfig,
+  AwardCompetitionId,
   BoardRequestArgument,
   BoardRequestCategory,
   CareerState,
@@ -183,6 +184,7 @@ import { appendCappedNews, pushMediaStoryToInbox } from './engine/pressNewsEngin
 import {
   ensureSocialMediaState,
   generatePressSocialPosts,
+  generateTeamTalkSocialPosts,
   generateTransferSocialPosts,
 } from './engine/socialMediaEngine';
 import { getActiveCloudSlot, saveCareerToCloud, subscribeAuth } from './services/cloudSave';
@@ -231,6 +233,7 @@ import {
 } from './data/builtInRealPackMeta';
 import type { NewCareerDatabaseMode } from './types/database';
 import { ScoutCompareDock } from './components/ScoutCompareModal';
+import { SeasonGalaModal } from './components/competitions/SeasonGalaModal';
 
 export default function App() {
   const [lang, setLang] = useState<Language>('id');
@@ -253,6 +256,11 @@ export default function App() {
     open: boolean;
     targetDateISO: string | null;
   }>({ open: false, targetDateISO: null });
+  const [galaModalState, setGalaModalState] = useState<{
+    season: number;
+    competitionId?: AwardCompetitionId;
+    showAdvanceSeasonButton: boolean;
+  } | null>(null);
   const [isAdvancing, setIsAdvancing] = useState(false);
   const [negotiatingPlayerId, setNegotiatingPlayerId] = useState<string | null>(null);
   const [negotiatingDealType, setNegotiatingDealType] = useState<'PERMANENT' | 'LOAN'>('PERMANENT');
@@ -870,13 +878,48 @@ export default function App() {
     );
     const { finalizedCareer } = prepareEndOfSeasonGala(sourceCareer);
     if (!forceAdvance && !alreadyFinalized) {
+      const gh = finalizedCareer.awards?.globalSeasonHonors?.find(
+        (g) => g.season === sourceCareer.season,
+      );
+      const galaMsgId = `gala-world-s${sourceCareer.season}`;
+      if (gh && !finalizedCareer.inbox.some((m) => m.id === galaMsgId)) {
+        const bdo = gh.ballonDorTop3?.[0];
+        const ftb = gh.fifaTheBestTop3?.[0];
+        const kopa = gh.goldenBoyTop3?.[0];
+        const yas = gh.yashinTrophyTop3?.[0];
+        const cruyff = gh.johanCruyffTrophyTop3?.[0];
+        const summaryLinesId = [
+          bdo ? `Ballon d'Or: ${bdo.name} (${bdo.clubName})` : '',
+          ftb ? `FIFA The Best: ${ftb.name} (${ftb.clubName})` : '',
+          kopa ? `Kopa Trophy (U-21): ${kopa.name} (${kopa.clubName})` : '',
+          yas ? `Yashin Trophy (GK): ${yas.name} (${yas.clubName})` : '',
+          cruyff ? `Johan Cruyff Trophy: ${cruyff.name} (${cruyff.clubName})` : '',
+        ].filter(Boolean);
+        finalizedCareer.inbox.unshift({
+          id: galaMsgId,
+          date: finalizedCareer.currentDate,
+          read: false,
+          category: 'Press',
+          titleId: `Malam Gala Dunia Musim ${sourceCareer.season}: Peraih Ballon d'Or & Trofi Utama`,
+          titleEn: `Season ${sourceCareer.season} World Gala: Ballon d'Or & Major Winners`,
+          bodyId: `Hasil resmi Malam Gala Musim ${sourceCareer.season} telah diumumkan dan diarsipkan ke profil pemain serta klub.\n\n${summaryLinesId.join('\n')}`,
+          bodyEn: `Official Season ${sourceCareer.season} World Gala winners have been crowned and archived to player and club profiles.\n\n${summaryLinesId.join('\n')}`,
+          senderName: 'Global Gala Committee',
+          senderRoleId: 'Komite Penghargaan Dunia',
+          senderRoleEn: 'World Awards Committee',
+        });
+      }
       setCareer(finalizedCareer);
       setActiveTab('hub');
+      setGalaModalState({
+        season: sourceCareer.season,
+        showAdvanceSeasonButton: true,
+      });
       void persistCareer(finalizedCareer);
       showToast(
         lang === 'id'
-          ? `Penghargaan Akhir Musim ${sourceCareer.season} telah tiba di Inbox. Tinjau pemenang lalu klik Mulai Musim Baru.`
-          : `Season ${sourceCareer.season} End-of-Season Awards are in your Inbox. Review the winners, then click Start Next Season.`,
+          ? `Malam Gala Musim ${sourceCareer.season} dimulai! Tinjau pemenang lalu mulai musim baru.`
+          : `Season ${sourceCareer.season} Gala is live! Review winners and start next season.`,
       );
       return;
     }
@@ -4686,6 +4729,15 @@ export default function App() {
               onMatchFullTimeActionChange={handleMatchFullTimeActionChange}
               onExecuteStaffBriefing={handleExecuteStaffBriefing}
               onDismissStaffBriefing={handleDismissStaffBriefing}
+              onTeamTalkSocialReaction={(payload) => {
+                setCareer((prev) => {
+                  if (!prev) return prev;
+                  return {
+                    ...prev,
+                    socialMedia: generateTeamTalkSocialPosts(prev, payload),
+                  };
+                });
+              }}
             />
           )}
 
@@ -4821,6 +4873,9 @@ export default function App() {
                 setActiveYouthLiveMatch({ compId: 'EPA_U20', match, isGlobalYouth: true })
               }
               onNavigate={handleSelectNavTab}
+              onReplaySeasonGala={(season, competitionId) =>
+                setGalaModalState({ season, competitionId, showAdvanceSeasonButton: false })
+              }
             />
           )}
         </Suspense>
@@ -4887,6 +4942,27 @@ export default function App() {
             onScoutClub={handleScoutClub}
           />
         </Suspense>
+      )}
+
+      {galaModalState && career && (
+        <SeasonGalaModal
+          career={career}
+          season={galaModalState.season}
+          competitionId={galaModalState.competitionId}
+          lang={lang}
+          showAdvanceSeasonButton={galaModalState.showAdvanceSeasonButton}
+          onClose={() => setGalaModalState(null)}
+          onAdvanceSeason={() => handleStartNextSeasonFlow(career, true)}
+          onInspectPlayer={(p) => {
+            setGalaModalState(null);
+            setInspectedPlayerId(p.id);
+          }}
+          onInspectClub={(clubId) => {
+            setGalaModalState(null);
+            setInspectedClubId(clubId);
+          }}
+          onOpenAwardsHub={() => handleSelectNavTab('competitions')}
+        />
       )}
 
       {pressModalOpen && career.activePressConference && !career.activePressConference.completed && (

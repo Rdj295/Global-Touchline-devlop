@@ -1,0 +1,2336 @@
+[
+  {
+    "clubId": "por_boa",
+    "clubName": "Boavista FC",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "César",
+        "GK",
+        34,
+        "Brazil",
+        65,
+        65,
+        0.4,
+        12
+      ],
+      [
+        "Tomé Sousa",
+        "GK",
+        19,
+        "Portugal",
+        61,
+        74,
+        0.3,
+        1
+      ],
+      [
+        "Rodrigo Abascal",
+        "CB",
+        32,
+        "Uruguay",
+        67,
+        67,
+        0.9,
+        26
+      ],
+      [
+        "Filipe Ferreira",
+        "CB",
+        35,
+        "Portugal",
+        65,
+        65,
+        0.3,
+        23
+      ],
+      [
+        "Pedro Gomes",
+        "CB",
+        23,
+        "Portugal",
+        64,
+        72,
+        0.6,
+        5
+      ],
+      [
+        "Salvador Agra",
+        "RW",
+        34,
+        "Portugal",
+        67,
+        67,
+        0.6,
+        7
+      ],
+      [
+        "Bruno Onyemaechi",
+        "LB",
+        27,
+        "Nigeria",
+        70,
+        73,
+        3,
+        70
+      ],
+      [
+        "Ibrahima Camará",
+        "DM",
+        27,
+        "Guinea",
+        66,
+        69,
+        0.8,
+        4
+      ],
+      [
+        "Sebastián Pérez",
+        "CM",
+        33,
+        "Colombia",
+        68,
+        68,
+        0.9,
+        24
+      ],
+      [
+        "Miguel Reisinho",
+        "AM",
+        27,
+        "Portugal",
+        68,
+        71,
+        1.5,
+        10
+      ],
+      [
+        "Ilija Vukotić",
+        "CM",
+        27,
+        "Montenegro",
+        66,
+        69,
+        0.8,
+        18
+      ],
+      [
+        "Joel Silva",
+        "CM",
+        23,
+        "Portugal",
+        66,
+        74,
+        1.2,
+        16
+      ],
+      [
+        "Róbert Boženík",
+        "ST",
+        26,
+        "Slovakia",
+        71,
+        75,
+        4,
+        9
+      ],
+      [
+        "Bruno Lourenço",
+        "AM",
+        28,
+        "Portugal",
+        66,
+        68,
+        0.8,
+        8
+      ],
+      [
+        "Manuel Namora",
+        "ST",
+        28,
+        "Portugal",
+        64,
+        65,
+        0.4,
+        19
+      ],
+      [
+        "Marco van Ginkel",
+        "CM",
+        33,
+        "Netherlands",
+        67,
+        67,
+        0.5,
+        20
+      ],
+      [
+        "Layvin Kurzawa",
+        "LB",
+        33,
+        "France",
+        67,
+        67,
+        0.7,
+        3
+      ],
+      [
+        "Sébastien Salles-Lamonge",
+        "LW",
+        30,
+        "France",
+        66,
+        66,
+        0.6,
+        11
+      ]
+    ]
+  },
+  {
+    "clubId": "por_far",
+    "clubName": "SC Farense",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Ricardo Velho",
+        "GK",
+        27,
+        "Portugal",
+        72,
+        76,
+        4,
+        33
+      ],
+      [
+        "Kaique",
+        "GK",
+        23,
+        "Brazil",
+        65,
+        73,
+        0.6,
+        1
+      ],
+      [
+        "Lucas Áfrico",
+        "CB",
+        31,
+        "Brazil",
+        66,
+        66,
+        0.6,
+        3
+      ],
+      [
+        "Artur Jorge",
+        "CB",
+        31,
+        "Portugal",
+        66,
+        66,
+        0.6,
+        4
+      ],
+      [
+        "Marco Moreno",
+        "CB",
+        25,
+        "Spain",
+        67,
+        73,
+        1.2,
+        2
+      ],
+      [
+        "Pastor",
+        "RB",
+        26,
+        "Brazil",
+        67,
+        71,
+        1.2,
+        28
+      ],
+      [
+        "Derick Poloni",
+        "LB",
+        32,
+        "Brazil",
+        65,
+        65,
+        0.5,
+        31
+      ],
+      [
+        "Cláudio Falcão",
+        "DM",
+        32,
+        "Brazil",
+        67,
+        67,
+        0.8,
+        29
+      ],
+      [
+        "Ângelo Neto",
+        "CM",
+        34,
+        "Brazil",
+        66,
+        66,
+        0.4,
+        6
+      ],
+      [
+        "Filipe Soares",
+        "CM",
+        27,
+        "Portugal",
+        68,
+        72,
+        1.8,
+        21
+      ],
+      [
+        "Miguel Menino",
+        "AM",
+        23,
+        "Portugal",
+        66,
+        74,
+        1,
+        10
+      ],
+      [
+        "Elves Baldé",
+        "LW",
+        26,
+        "Guinea-Bissau",
+        68,
+        72,
+        1.5,
+        14
+      ],
+      [
+        "Marco Matias",
+        "LW",
+        37,
+        "Portugal",
+        66,
+        66,
+        0.3,
+        77
+      ],
+      [
+        "Álex Bermejo",
+        "RW",
+        27,
+        "Spain",
+        67,
+        69,
+        1,
+        11
+      ],
+      [
+        "Tomané",
+        "ST",
+        33,
+        "Portugal",
+        67,
+        67,
+        0.7,
+        9
+      ],
+      [
+        "Dário Poveda",
+        "ST",
+        29,
+        "Spain",
+        67,
+        69,
+        1,
+        19
+      ],
+      [
+        "Rafael Barbosa",
+        "AM",
+        30,
+        "Portugal",
+        66,
+        66,
+        0.6,
+        17
+      ],
+      [
+        "Yusupha Njie",
+        "ST",
+        32,
+        "Gambia",
+        66,
+        66,
+        0.7,
+        27
+      ]
+    ]
+  },
+  {
+    "clubId": "por_avs",
+    "clubName": "AVS Futebol SAD",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Guillermo Ochoa",
+        "GK",
+        41,
+        "Mexico",
+        70,
+        70,
+        0.4,
+        13
+      ],
+      [
+        "Simão Bertelli",
+        "GK",
+        33,
+        "Brazil",
+        64,
+        64,
+        0.3,
+        1
+      ],
+      [
+        "Baptiste Roux",
+        "CB",
+        26,
+        "France",
+        66,
+        71,
+        0.9,
+        2
+      ],
+      [
+        "Cristian Devenish",
+        "CB",
+        25,
+        "Colombia",
+        66,
+        72,
+        1,
+        4
+      ],
+      [
+        "Aderllan",
+        "CB",
+        36,
+        "Brazil",
+        64,
+        64,
+        0.3,
+        33
+      ],
+      [
+        "Fernando Fonseca",
+        "RB",
+        29,
+        "Portugal",
+        65,
+        66,
+        0.6,
+        23
+      ],
+      [
+        "Kiki",
+        "LB",
+        31,
+        "Portugal",
+        65,
+        65,
+        0.5,
+        24
+      ],
+      [
+        "Jaume Grau",
+        "DM",
+        29,
+        "Spain",
+        67,
+        69,
+        1.2,
+        8
+      ],
+      [
+        "Gustavo Assunção",
+        "DM",
+        26,
+        "Brazil",
+        68,
+        73,
+        1.8,
+        22
+      ],
+      [
+        "Lucas Piazon",
+        "AM",
+        32,
+        "Brazil",
+        68,
+        68,
+        0.9,
+        10
+      ],
+      [
+        "Giorgi Aburjania",
+        "CM",
+        31,
+        "Georgia",
+        66,
+        66,
+        0.6,
+        15
+      ],
+      [
+        "John Mercado",
+        "LW",
+        24,
+        "Ecuador",
+        67,
+        75,
+        1.5,
+        7
+      ],
+      [
+        "Babatunde Akinsola",
+        "RW",
+        23,
+        "Nigeria",
+        66,
+        74,
+        1.2,
+        11
+      ],
+      [
+        "Vasco Lopes",
+        "RW",
+        26,
+        "Cape Verde",
+        66,
+        70,
+        0.9,
+        20
+      ],
+      [
+        "Zé Luís",
+        "ST",
+        35,
+        "Cape Verde",
+        67,
+        67,
+        0.5,
+        9
+      ],
+      [
+        "Nenê",
+        "ST",
+        42,
+        "Brazil",
+        65,
+        65,
+        0.2,
+        18
+      ],
+      [
+        "Rodrigo Ribeiro",
+        "ST",
+        21,
+        "Portugal",
+        67,
+        79,
+        2.5,
+        28
+      ],
+      [
+        "Rafael Rodrigues",
+        "LB",
+        24,
+        "Portugal",
+        65,
+        72,
+        0.8,
+        3
+      ]
+    ]
+  },
+  {
+    "clubId": "por_ton",
+    "clubName": "CD Tondela",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Bernardo Fontes",
+        "GK",
+        24,
+        "Brazil",
+        63,
+        72,
+        0.85,
+        31
+      ],
+      [
+        "Tiago Manso",
+        "RB",
+        23,
+        "Portugal",
+        62,
+        71,
+        0.7,
+        2
+      ],
+      [
+        "Ricardo Alves",
+        "CB",
+        35,
+        "Portugal",
+        62,
+        62,
+        0.3,
+        4
+      ],
+      [
+        "João Afonso",
+        "CB",
+        36,
+        "Portugal",
+        61,
+        61,
+        0.25,
+        5
+      ],
+      [
+        "Nuno Campos",
+        "LB",
+        33,
+        "Portugal",
+        61,
+        61,
+        0.3,
+        3
+      ],
+      [
+        "Hélder Tavares",
+        "DM",
+        37,
+        "Cape Verde",
+        61,
+        61,
+        0.2,
+        6
+      ],
+      [
+        "Cícero",
+        "CM",
+        26,
+        "Portugal",
+        63,
+        69,
+        0.9,
+        8
+      ],
+      [
+        "Pedro Maranhão",
+        "RW",
+        25,
+        "Portugal",
+        64,
+        71,
+        1.2,
+        11
+      ],
+      [
+        "Roberto",
+        "ST",
+        38,
+        "Portugal",
+        62,
+        62,
+        0.25,
+        9
+      ],
+      [
+        "Costinha",
+        "AM",
+        34,
+        "Portugal",
+        63,
+        63,
+        0.45,
+        10
+      ],
+      [
+        "Miro",
+        "ST",
+        23,
+        "Angola",
+        63,
+        73,
+        1.1,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "por_viz",
+    "clubName": "FC Vizela",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Fabijan Buntić",
+        "GK",
+        29,
+        "Croatia",
+        64,
+        66,
+        0.9,
+        97
+      ],
+      [
+        "Jota Gonçalves",
+        "CB",
+        26,
+        "Portugal",
+        62,
+        68,
+        0.7,
+        4
+      ],
+      [
+        "Rhyner",
+        "CB",
+        30,
+        "Switzerland",
+        63,
+        64,
+        0.7,
+        5
+      ],
+      [
+        "Ítalo",
+        "RB",
+        24,
+        "Brazil",
+        62,
+        70,
+        0.75,
+        2
+      ],
+      [
+        "Lebedenko",
+        "LB",
+        28,
+        "Ukraine",
+        62,
+        65,
+        0.65,
+        3
+      ],
+      [
+        "Diogo Nascimento",
+        "CM",
+        24,
+        "Portugal",
+        64,
+        74,
+        1.4,
+        8
+      ],
+      [
+        "Yannick Semedo",
+        "DM",
+        31,
+        "Cape Verde",
+        62,
+        62,
+        0.5,
+        6
+      ],
+      [
+        "Angel Bastón",
+        "AM",
+        26,
+        "Spain",
+        62,
+        68,
+        0.7,
+        10
+      ],
+      [
+        "Uroš Milovanović",
+        "ST",
+        26,
+        "Serbia",
+        63,
+        69,
+        0.9,
+        9
+      ],
+      [
+        "Heinz Mörschel",
+        "LW",
+        29,
+        "Dominican Republic",
+        63,
+        64,
+        0.75,
+        11
+      ],
+      [
+        "Damien Loppy",
+        "RW",
+        24,
+        "Senegal",
+        62,
+        70,
+        0.75,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "por_cha",
+    "clubName": "GD Chaves",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Vozinha",
+        "GK",
+        40,
+        "Cape Verde",
+        61,
+        61,
+        0.2,
+        1
+      ],
+      [
+        "Carraça",
+        "RB",
+        33,
+        "Portugal",
+        61,
+        61,
+        0.3,
+        2
+      ],
+      [
+        "Bruno Rodrigues",
+        "CB",
+        25,
+        "Portugal",
+        62,
+        69,
+        0.7,
+        4
+      ],
+      [
+        "Vasco Fernandes",
+        "CB",
+        40,
+        "Portugal",
+        60,
+        60,
+        0.15,
+        5
+      ],
+      [
+        "Kiko",
+        "LB",
+        33,
+        "Portugal",
+        61,
+        61,
+        0.3,
+        3
+      ],
+      [
+        "Pedro Pinho",
+        "DM",
+        26,
+        "Portugal",
+        62,
+        68,
+        0.65,
+        6
+      ],
+      [
+        "Ktatau",
+        "CM",
+        26,
+        "Brazil",
+        62,
+        68,
+        0.7,
+        8
+      ],
+      [
+        "Rúben Pina",
+        "LW",
+        26,
+        "Cape Verde",
+        62,
+        68,
+        0.7,
+        11
+      ],
+      [
+        "Wellington",
+        "RW",
+        31,
+        "Brazil",
+        62,
+        62,
+        0.45,
+        7
+      ],
+      [
+        "Jô",
+        "ST",
+        31,
+        "Brazil",
+        62,
+        62,
+        0.5,
+        9
+      ],
+      [
+        "Sanca",
+        "ST",
+        26,
+        "Guinea-Bissau",
+        62,
+        68,
+        0.7,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "por_ptm",
+    "clubName": "Portimonense SC",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Vinícius Silvestre",
+        "GK",
+        32,
+        "Brazil",
+        62,
+        62,
+        0.45,
+        1
+      ],
+      [
+        "Heitor",
+        "RB",
+        26,
+        "Brazil",
+        61,
+        67,
+        0.55,
+        2
+      ],
+      [
+        "Relvas Costa",
+        "CB",
+        24,
+        "Brazil",
+        61,
+        69,
+        0.6,
+        4
+      ],
+      [
+        "Filipe Relvas",
+        "CB",
+        27,
+        "Portugal",
+        64,
+        69,
+        1.3,
+        5
+      ],
+      [
+        "Seck",
+        "LB",
+        24,
+        "Senegal",
+        61,
+        69,
+        0.6,
+        3
+      ],
+      [
+        "Diaby",
+        "DM",
+        25,
+        "Mali",
+        61,
+        68,
+        0.55,
+        6
+      ],
+      [
+        "Lucas Ventura",
+        "CM",
+        28,
+        "Brazil",
+        62,
+        65,
+        0.65,
+        8
+      ],
+      [
+        "Camilo Durán",
+        "RW",
+        24,
+        "Colombia",
+        62,
+        70,
+        0.75,
+        7
+      ],
+      [
+        "Tamblé Monteiro",
+        "ST",
+        26,
+        "Guinea-Bissau",
+        62,
+        68,
+        0.75,
+        9
+      ],
+      [
+        "Chico Banza",
+        "LW",
+        28,
+        "Angola",
+        63,
+        66,
+        0.85,
+        11
+      ],
+      [
+        "Ruan",
+        "AM",
+        23,
+        "Brazil",
+        61,
+        70,
+        0.65,
+        10
+      ]
+    ]
+  },
+  {
+    "clubId": "por_pac",
+    "clubName": "FC Paços de Ferreira",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Marafona",
+        "GK",
+        39,
+        "Portugal",
+        61,
+        61,
+        0.2,
+        1
+      ],
+      [
+        "Anilson",
+        "RB",
+        25,
+        "Brazil",
+        60,
+        67,
+        0.45,
+        2
+      ],
+      [
+        "Erick Ferigra",
+        "CB",
+        27,
+        "Ecuador",
+        62,
+        66,
+        0.65,
+        4
+      ],
+      [
+        "Ícaro Silva",
+        "CB",
+        37,
+        "Brazil",
+        60,
+        60,
+        0.2,
+        5
+      ],
+      [
+        "Simão Rocha",
+        "LB",
+        26,
+        "Portugal",
+        61,
+        66,
+        0.55,
+        3
+      ],
+      [
+        "Welton Júnior",
+        "DM",
+        25,
+        "Brazil",
+        61,
+        68,
+        0.55,
+        6
+      ],
+      [
+        "Marcos Paulo",
+        "CM",
+        26,
+        "Brazil",
+        61,
+        67,
+        0.55,
+        8
+      ],
+      [
+        "Lumeka",
+        "LW",
+        28,
+        "England",
+        61,
+        64,
+        0.5,
+        11
+      ],
+      [
+        "Pavlic",
+        "AM",
+        25,
+        "Croatia",
+        61,
+        67,
+        0.55,
+        10
+      ],
+      [
+        "Rui Fonte",
+        "ST",
+        36,
+        "Portugal",
+        62,
+        62,
+        0.3,
+        9
+      ],
+      [
+        "Uilton",
+        "RW",
+        34,
+        "Brazil",
+        61,
+        61,
+        0.3,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "por_tor",
+    "clubName": "SCU Torreense",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Lucas Paes",
+        "GK",
+        29,
+        "Brazil",
+        61,
+        63,
+        0.5,
+        1
+      ],
+      [
+        "Stopira",
+        "LB",
+        38,
+        "Cape Verde",
+        59,
+        59,
+        0.15,
+        3
+      ],
+      [
+        "Elie Ahoueke",
+        "CB",
+        25,
+        "Ivory Coast",
+        60,
+        67,
+        0.45,
+        4
+      ],
+      [
+        "Javi Vázquez",
+        "LB",
+        26,
+        "Spain",
+        60,
+        66,
+        0.45,
+        15
+      ],
+      [
+        "Dani Bolt",
+        "RB",
+        27,
+        "Brazil",
+        61,
+        64,
+        0.55,
+        2
+      ],
+      [
+        "Léo Silva",
+        "DM",
+        26,
+        "Brazil",
+        61,
+        66,
+        0.55,
+        6
+      ],
+      [
+        "Pité",
+        "CM",
+        32,
+        "Portugal",
+        61,
+        61,
+        0.35,
+        8
+      ],
+      [
+        "Néo",
+        "AM",
+        25,
+        "Portugal",
+        61,
+        67,
+        0.55,
+        10
+      ],
+      [
+        "Vando Félix",
+        "LW",
+        24,
+        "Guinea-Bissau",
+        61,
+        70,
+        0.65,
+        11
+      ],
+      [
+        "Mathys Jean-Marie",
+        "RW",
+        24,
+        "France",
+        60,
+        68,
+        0.5,
+        7
+      ],
+      [
+        "Manuel Pozo",
+        "ST",
+        25,
+        "Spain",
+        61,
+        68,
+        0.6,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "por_lei",
+    "clubName": "UD Leiria",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Pawel Kieszek",
+        "GK",
+        42,
+        "Poland",
+        60,
+        60,
+        0.15,
+        1
+      ],
+      [
+        "Kaká",
+        "CB",
+        27,
+        "Brazil",
+        60,
+        64,
+        0.45,
+        4
+      ],
+      [
+        "Bura",
+        "CB",
+        31,
+        "Guinea-Bissau",
+        60,
+        60,
+        0.35,
+        5
+      ],
+      [
+        "Victor Rofino",
+        "CB",
+        23,
+        "Portugal",
+        60,
+        69,
+        0.55,
+        15
+      ],
+      [
+        "Habib Sylla",
+        "RB",
+        27,
+        "Ivory Coast",
+        61,
+        65,
+        0.55,
+        2
+      ],
+      [
+        "Diogo Amado",
+        "DM",
+        36,
+        "Portugal",
+        60,
+        60,
+        0.2,
+        6
+      ],
+      [
+        "Daniel dos Anjos",
+        "ST",
+        30,
+        "Brazil",
+        61,
+        62,
+        0.5,
+        9
+      ],
+      [
+        "Jordan van der Gaag",
+        "CM",
+        27,
+        "Netherlands",
+        61,
+        65,
+        0.55,
+        8
+      ],
+      [
+        "Bicho",
+        "LW",
+        23,
+        "Portugal",
+        60,
+        69,
+        0.55,
+        11
+      ],
+      [
+        "Juan Muñoz",
+        "ST",
+        31,
+        "Spain",
+        62,
+        62,
+        0.55,
+        10
+      ],
+      [
+        "Jair",
+        "RW",
+        28,
+        "Portugal",
+        61,
+        63,
+        0.5,
+        7
+      ]
+    ]
+  },
+  {
+    "clubId": "por_pen",
+    "clubName": "FC Penafiel",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Manuel Baldé",
+        "GK",
+        24,
+        "Guinea-Bissau",
+        60,
+        69,
+        0.5,
+        1
+      ],
+      [
+        "Miguel Maga",
+        "RB",
+        27,
+        "Portugal",
+        60,
+        64,
+        0.45,
+        2
+      ],
+      [
+        "João Miguel",
+        "CB",
+        33,
+        "Portugal",
+        59,
+        59,
+        0.25,
+        4
+      ],
+      [
+        "Ruben Freitas",
+        "CB",
+        28,
+        "Portugal",
+        60,
+        62,
+        0.4,
+        5
+      ],
+      [
+        "João Silva",
+        "LB",
+        28,
+        "Portugal",
+        59,
+        62,
+        0.4,
+        3
+      ],
+      [
+        "Reko",
+        "DM",
+        27,
+        "Portugal",
+        60,
+        64,
+        0.45,
+        6
+      ],
+      [
+        "Diogo Batista",
+        "CM",
+        26,
+        "Portugal",
+        60,
+        65,
+        0.45,
+        8
+      ],
+      [
+        "Robinho",
+        "AM",
+        29,
+        "Portugal",
+        61,
+        62,
+        0.5,
+        10
+      ],
+      [
+        "Zé Leite",
+        "RW",
+        27,
+        "Portugal",
+        60,
+        64,
+        0.45,
+        7
+      ],
+      [
+        "Reinaldo Ferreira",
+        "LW",
+        26,
+        "Portugal",
+        60,
+        65,
+        0.45,
+        11
+      ],
+      [
+        "Luís Dias",
+        "ST",
+        26,
+        "Portugal",
+        60,
+        66,
+        0.5,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "por_fei",
+    "clubName": "CD Feirense",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Diego Callai",
+        "GK",
+        22,
+        "Brazil",
+        60,
+        70,
+        0.55,
+        1
+      ],
+      [
+        "Bruno Silva",
+        "RB",
+        27,
+        "Portugal",
+        59,
+        63,
+        0.4,
+        2
+      ],
+      [
+        "Filipe Almeida",
+        "CB",
+        27,
+        "Portugal",
+        60,
+        64,
+        0.45,
+        4
+      ],
+      [
+        "Cláudio Silva",
+        "CB",
+        26,
+        "Portugal",
+        59,
+        65,
+        0.4,
+        5
+      ],
+      [
+        "Cristian Tassano",
+        "LB",
+        30,
+        "Uruguay",
+        59,
+        60,
+        0.35,
+        3
+      ],
+      [
+        "Washington",
+        "DM",
+        37,
+        "Brazil",
+        59,
+        59,
+        0.15,
+        6
+      ],
+      [
+        "Nile John",
+        "CM",
+        23,
+        "England",
+        60,
+        70,
+        0.6,
+        8
+      ],
+      [
+        "Rúben Alves",
+        "AM",
+        26,
+        "Portugal",
+        60,
+        66,
+        0.45,
+        10
+      ],
+      [
+        "Leandro Antunes",
+        "RW",
+        29,
+        "Portugal",
+        60,
+        62,
+        0.45,
+        7
+      ],
+      [
+        "Zé Ricardo",
+        "LW",
+        27,
+        "Brazil",
+        60,
+        63,
+        0.45,
+        11
+      ],
+      [
+        "Steven Petkov",
+        "ST",
+        31,
+        "Bulgaria",
+        60,
+        60,
+        0.4,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "por_lei2",
+    "clubName": "Leixões SC",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Dani Figueira",
+        "GK",
+        28,
+        "Portugal",
+        60,
+        63,
+        0.45,
+        1
+      ],
+      [
+        "João Amorim",
+        "RB",
+        34,
+        "Portugal",
+        59,
+        59,
+        0.25,
+        2
+      ],
+      [
+        "Rafael Vieira",
+        "CB",
+        34,
+        "Portugal",
+        59,
+        59,
+        0.25,
+        4
+      ],
+      [
+        "Hugo Basto",
+        "CB",
+        33,
+        "Portugal",
+        59,
+        59,
+        0.25,
+        5
+      ],
+      [
+        "Simãozinho",
+        "LB",
+        31,
+        "Portugal",
+        59,
+        59,
+        0.3,
+        3
+      ],
+      [
+        "Evrard Zag",
+        "DM",
+        36,
+        "Ivory Coast",
+        59,
+        59,
+        0.15,
+        6
+      ],
+      [
+        "André André",
+        "CM",
+        37,
+        "Portugal",
+        60,
+        60,
+        0.2,
+        8
+      ],
+      [
+        "Régis Ndo",
+        "AM",
+        25,
+        "Burkina Faso",
+        60,
+        67,
+        0.5,
+        10
+      ],
+      [
+        "Werton",
+        "RW",
+        23,
+        "Brazil",
+        61,
+        71,
+        0.75,
+        7
+      ],
+      [
+        "Paulité",
+        "LW",
+        25,
+        "Portugal",
+        59,
+        65,
+        0.4,
+        11
+      ],
+      [
+        "Rafael Martins",
+        "ST",
+        37,
+        "Brazil",
+        60,
+        60,
+        0.2,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "por_fel",
+    "clubName": "FC Felgueiras",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Bruno Pinto",
+        "GK",
+        26,
+        "Portugal",
+        59,
+        65,
+        0.35,
+        1
+      ],
+      [
+        "Guilherme Ferreira",
+        "CB",
+        27,
+        "Portugal",
+        59,
+        63,
+        0.35,
+        4
+      ],
+      [
+        "Afonso Silva",
+        "CB",
+        26,
+        "Portugal",
+        59,
+        64,
+        0.35,
+        5
+      ],
+      [
+        "Edwin Banguera",
+        "LB",
+        30,
+        "Colombia",
+        59,
+        60,
+        0.3,
+        3
+      ],
+      [
+        "Miko",
+        "RB",
+        25,
+        "Portugal",
+        58,
+        65,
+        0.3,
+        2
+      ],
+      [
+        "Landinho",
+        "DM",
+        34,
+        "Portugal",
+        59,
+        59,
+        0.2,
+        6
+      ],
+      [
+        "Gabi Pereira",
+        "CM",
+        25,
+        "Portugal",
+        59,
+        65,
+        0.35,
+        8
+      ],
+      [
+        "Vasco Moreira",
+        "AM",
+        26,
+        "Portugal",
+        60,
+        65,
+        0.4,
+        10
+      ],
+      [
+        "Léo Teixeira",
+        "RW",
+        25,
+        "Brazil",
+        59,
+        65,
+        0.35,
+        7
+      ],
+      [
+        "João Santos",
+        "LW",
+        26,
+        "Portugal",
+        59,
+        64,
+        0.35,
+        11
+      ],
+      [
+        "Mário Mendonça",
+        "ST",
+        27,
+        "Portugal",
+        60,
+        64,
+        0.45,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "por_maf",
+    "clubName": "CD Mafra",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Martin Fraisl",
+        "GK",
+        33,
+        "Austria",
+        61,
+        61,
+        0.35,
+        1
+      ],
+      [
+        "Pontus Texel",
+        "RB",
+        22,
+        "Denmark",
+        59,
+        69,
+        0.45,
+        2
+      ],
+      [
+        "Kauan",
+        "CB",
+        24,
+        "Brazil",
+        59,
+        67,
+        0.4,
+        4
+      ],
+      [
+        "Chriso",
+        "CB",
+        23,
+        "Portugal",
+        58,
+        66,
+        0.35,
+        5
+      ],
+      [
+        "Djé Beni",
+        "LB",
+        24,
+        "Ivory Coast",
+        59,
+        67,
+        0.4,
+        3
+      ],
+      [
+        "Lucas Gabriel",
+        "DM",
+        25,
+        "Brazil",
+        59,
+        66,
+        0.4,
+        6
+      ],
+      [
+        "Andreas Nibe",
+        "CM",
+        23,
+        "Denmark",
+        59,
+        68,
+        0.45,
+        8
+      ],
+      [
+        "Valdemar Byskov",
+        "AM",
+        21,
+        "Denmark",
+        59,
+        71,
+        0.55,
+        10
+      ],
+      [
+        "Stanley Iheanacho",
+        "RW",
+        23,
+        "Nigeria",
+        59,
+        68,
+        0.45,
+        7
+      ],
+      [
+        "Diogo Almeida",
+        "ST",
+        26,
+        "Portugal",
+        60,
+        65,
+        0.45,
+        9
+      ],
+      [
+        "Friday Etim",
+        "ST",
+        24,
+        "Nigeria",
+        59,
+        68,
+        0.45,
+        19
+      ]
+    ]
+  },
+  {
+    "clubId": "por_oli",
+    "clubName": "UD Oliveirense",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Ricardo Ribeiro",
+        "GK",
+        36,
+        "Portugal",
+        59,
+        59,
+        0.2,
+        1
+      ],
+      [
+        "Nuno Namora",
+        "RB",
+        28,
+        "Portugal",
+        58,
+        61,
+        0.3,
+        2
+      ],
+      [
+        "Raniel",
+        "CB",
+        29,
+        "Brazil",
+        58,
+        60,
+        0.3,
+        4
+      ],
+      [
+        "Simão Martins",
+        "CB",
+        29,
+        "Portugal",
+        58,
+        60,
+        0.3,
+        5
+      ],
+      [
+        "Kelechi John",
+        "LB",
+        28,
+        "Nigeria",
+        58,
+        61,
+        0.3,
+        3
+      ],
+      [
+        "Filipe Alves",
+        "DM",
+        27,
+        "Portugal",
+        58,
+        62,
+        0.3,
+        6
+      ],
+      [
+        "Kotaro Nagata",
+        "CM",
+        21,
+        "Japan",
+        58,
+        70,
+        0.45,
+        8
+      ],
+      [
+        "Sabino",
+        "AM",
+        27,
+        "Portugal",
+        59,
+        63,
+        0.35,
+        10
+      ],
+      [
+        "João Adriano",
+        "RW",
+        26,
+        "Portugal",
+        58,
+        63,
+        0.3,
+        7
+      ],
+      [
+        "Zé Pedro",
+        "LW",
+        28,
+        "Brazil",
+        58,
+        61,
+        0.3,
+        11
+      ],
+      [
+        "Zé Manuel",
+        "ST",
+        36,
+        "Portugal",
+        59,
+        59,
+        0.2,
+        9
+      ]
+    ]
+  },
+  {
+    "clubId": "por_slb2",
+    "clubName": "SL Benfica B",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Arnas Voitinovičius",
+        "GK",
+        20,
+        "Lithuania",
+        60,
+        75,
+        0.9,
+        75
+      ],
+      [
+        "Diogo Spencer",
+        "RB",
+        22,
+        "Portugal",
+        61,
+        74,
+        0.9,
+        71
+      ],
+      [
+        "Gonçalo Oliveira",
+        "CB",
+        20,
+        "Portugal",
+        60,
+        75,
+        0.9,
+        65
+      ],
+      [
+        "Joshua Wynder",
+        "CB",
+        21,
+        "United States",
+        61,
+        76,
+        1.2,
+        68
+      ],
+      [
+        "Francisco Domingues",
+        "LB",
+        24,
+        "Portugal",
+        60,
+        71,
+        0.7,
+        58
+      ],
+      [
+        "Rafael Luís",
+        "DM",
+        21,
+        "Portugal",
+        61,
+        76,
+        1.2,
+        83
+      ],
+      [
+        "Nuno Félix",
+        "CM",
+        22,
+        "Portugal",
+        61,
+        74,
+        0.95,
+        62
+      ],
+      [
+        "Hugo Félix",
+        "AM",
+        22,
+        "Portugal",
+        62,
+        77,
+        1.6,
+        79
+      ],
+      [
+        "João Rêgo",
+        "RW",
+        21,
+        "Portugal",
+        62,
+        78,
+        1.8,
+        84
+      ],
+      [
+        "Luan Farias",
+        "LW",
+        22,
+        "Brazil",
+        60,
+        72,
+        0.75,
+        67
+      ],
+      [
+        "Gustavo Varela",
+        "ST",
+        21,
+        "Portugal",
+        62,
+        77,
+        1.5,
+        90
+      ]
+    ]
+  },
+  {
+    "clubId": "por_fcp2",
+    "clubName": "FC Porto B",
+    "leagueId": "POR_2",
+    "nationId": "POR",
+    "players": [
+      [
+        "Diogo Fernandes",
+        "GK",
+        21,
+        "Portugal",
+        60,
+        74,
+        0.85,
+        51
+      ],
+      [
+        "Dinís Rodrigues",
+        "RB",
+        21,
+        "Portugal",
+        59,
+        72,
+        0.65,
+        52
+      ],
+      [
+        "Gabriel Brás",
+        "CB",
+        22,
+        "Portugal",
+        61,
+        75,
+        1.1,
+        73
+      ],
+      [
+        "António Ribeiro",
+        "CB",
+        22,
+        "Portugal",
+        60,
+        73,
+        0.8,
+        63
+      ],
+      [
+        "Kaio Henrique",
+        "LB",
+        20,
+        "Brazil",
+        59,
+        73,
+        0.75,
+        54
+      ],
+      [
+        "Domingos Andrade",
+        "DM",
+        23,
+        "Angola",
+        60,
+        72,
+        0.75,
+        66
+      ],
+      [
+        "André Oliveira",
+        "CM",
+        21,
+        "Portugal",
+        60,
+        73,
+        0.8,
+        88
+      ],
+      [
+        "Tiago Andrade",
+        "AM",
+        21,
+        "Portugal",
+        60,
+        74,
+        0.9,
+        77
+      ],
+      [
+        "Ángel Alarcón",
+        "LW",
+        22,
+        "Spain",
+        62,
+        76,
+        1.4,
+        70
+      ],
+      [
+        "Marcus Abraham",
+        "RW",
+        26,
+        "Nigeria",
+        61,
+        68,
+        0.65,
+        79
+      ],
+      [
+        "Anhá Candé",
+        "ST",
+        19,
+        "Guinea-Bissau",
+        60,
+        77,
+        1.3,
+        95
+      ]
+    ]
+  }
+]

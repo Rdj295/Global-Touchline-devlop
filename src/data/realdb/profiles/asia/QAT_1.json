@@ -1,0 +1,782 @@
+{
+  "qat_sad:Akram Afif": {
+    "h": 177,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "ST",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Al-Sadd SC",
+        "Qatar Stars League",
+        22,
+        26,
+        11,
+        8.08
+      ],
+      [
+        -2,
+        "2024/25",
+        "Al-Sadd SC",
+        "Qatar Stars League",
+        22,
+        18,
+        12,
+        7.82
+      ],
+      [
+        -1,
+        "2025/26",
+        "Al-Sadd SC",
+        "Qatar Stars League",
+        23,
+        20,
+        10,
+        7.88
+      ]
+    ]
+  },
+  "qat_sad:Claudinho": {
+    "h": 170,
+    "w": 64,
+    "f": "R",
+    "sec": [
+      "LW",
+      "CM"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Zenit St. Petersburg",
+        "Russian Premier League",
+        30,
+        4,
+        8,
+        7.26
+      ],
+      [
+        -2,
+        "2024/25",
+        "Al-Sadd SC",
+        "Qatar Stars League",
+        21,
+        7,
+        10,
+        7.42
+      ],
+      [
+        -1,
+        "2025/26",
+        "Al-Sadd SC",
+        "Qatar Stars League",
+        24,
+        9,
+        11,
+        7.52
+      ]
+    ]
+  },
+  "qat_sad:Mohamed Camara": {
+    "h": 173,
+    "w": 69,
+    "f": "R",
+    "sec": [
+      "CM"
+    ],
+    "r": "Ball-Winning Midfielder",
+    "sr": [
+      "Anchor Man"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "AS Monaco",
+        "Ligue 1",
+        20,
+        1,
+        2,
+        6.96
+      ],
+      [
+        -2,
+        "2024/25",
+        "Al-Sadd SC",
+        "Qatar Stars League",
+        21,
+        1,
+        4,
+        7.12
+      ],
+      [
+        -1,
+        "2025/26",
+        "Al-Sadd SC",
+        "Qatar Stars League",
+        23,
+        2,
+        3,
+        7.14
+      ]
+    ]
+  },
+  "qat_sad:Rafa Mújica": {
+    "h": 184,
+    "w": 78,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "FC Arouca",
+        "Primeira Liga",
+        30,
+        20,
+        3,
+        7.36
+      ],
+      [
+        -2,
+        "2024/25",
+        "Al-Sadd SC",
+        "Qatar Stars League",
+        20,
+        15,
+        2,
+        7.34
+      ],
+      [
+        -1,
+        "2025/26",
+        "Al-Sadd SC",
+        "Qatar Stars League",
+        22,
+        16,
+        4,
+        7.38
+      ]
+    ]
+  },
+  "qat_sad:Meshaal Barsham": {
+    "h": 186,
+    "w": 76,
+    "f": "R",
+    "r": "Sweeper Keeper",
+    "sr": [
+      "Goalkeeper"
+    ]
+  },
+  "qat_duh:Michael Olunga": {
+    "h": 193,
+    "w": 85,
+    "f": "L",
+    "r": "Target Forward",
+    "sr": [
+      "Poacher"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Al-Duhail SC",
+        "Qatar Stars League",
+        19,
+        15,
+        2,
+        7.38
+      ],
+      [
+        -2,
+        "2024/25",
+        "Al-Duhail SC",
+        "Qatar Stars League",
+        21,
+        18,
+        3,
+        7.46
+      ],
+      [
+        -1,
+        "2025/26",
+        "Al-Duhail SC",
+        "Qatar Stars League",
+        20,
+        16,
+        2,
+        7.36
+      ]
+    ]
+  },
+  "qat_duh:Luis Alberto": {
+    "h": 183,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Lazio",
+        "Serie A",
+        33,
+        5,
+        7,
+        7.18
+      ],
+      [
+        -2,
+        "2024/25",
+        "Al-Duhail SC",
+        "Qatar Stars League",
+        21,
+        6,
+        11,
+        7.46
+      ],
+      [
+        -1,
+        "2025/26",
+        "Al-Duhail SC",
+        "Qatar Stars League",
+        22,
+        7,
+        10,
+        7.42
+      ]
+    ]
+  },
+  "qat_duh:Benjamin Bourigeaud": {
+    "h": 178,
+    "w": 72,
+    "f": "R",
+    "sec": [
+      "RW",
+      "AM"
+    ],
+    "r": "Box-to-Box Midfielder",
+    "sr": [
+      "Mezzala"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Stade Rennais",
+        "Ligue 1",
+        32,
+        9,
+        6,
+        7.16
+      ],
+      [
+        -2,
+        "2024/25",
+        "Al-Duhail SC",
+        "Qatar Stars League",
+        22,
+        6,
+        8,
+        7.28
+      ],
+      [
+        -1,
+        "2025/26",
+        "Al-Duhail SC",
+        "Qatar Stars League",
+        23,
+        7,
+        7,
+        7.26
+      ]
+    ]
+  },
+  "qat_duh:Almoez Ali": {
+    "h": 180,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Advanced Forward",
+    "sr": [
+      "Pressing Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Al-Duhail SC",
+        "Qatar Stars League",
+        20,
+        9,
+        6,
+        7.12
+      ],
+      [
+        -2,
+        "2024/25",
+        "Al-Duhail SC",
+        "Qatar Stars League",
+        22,
+        11,
+        5,
+        7.18
+      ],
+      [
+        -1,
+        "2025/26",
+        "Al-Duhail SC",
+        "Qatar Stars League",
+        21,
+        10,
+        4,
+        7.12
+      ]
+    ]
+  },
+  "qat_duh:Lucas Veríssimo": {
+    "h": 188,
+    "w": 80,
+    "f": "R",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ]
+  },
+  "qat_ray:Róger Guedes": {
+    "h": 182,
+    "w": 74,
+    "f": "R",
+    "sec": [
+      "ST",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Advanced Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Al-Rayyan SC",
+        "Qatar Stars League",
+        22,
+        19,
+        5,
+        7.56
+      ],
+      [
+        -2,
+        "2024/25",
+        "Al-Rayyan SC",
+        "Qatar Stars League",
+        22,
+        21,
+        4,
+        7.62
+      ],
+      [
+        -1,
+        "2025/26",
+        "Al-Rayyan SC",
+        "Qatar Stars League",
+        23,
+        18,
+        6,
+        7.52
+      ]
+    ]
+  },
+  "qat_ray:Trézéguet": {
+    "h": 179,
+    "w": 76,
+    "f": "R",
+    "sec": [
+      "RW",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Winger"
+    ]
+  },
+  "qat_ray:David García": {
+    "h": 185,
+    "w": 77,
+    "f": "R",
+    "r": "Central Defender",
+    "sr": [
+      "Ball-Playing Defender"
+    ]
+  },
+  "qat_ray:Julien De Sart": {
+    "h": 183,
+    "w": 73,
+    "f": "R",
+    "r": "Deep-Lying Playmaker",
+    "sr": [
+      "Box-to-Box Midfielder"
+    ]
+  },
+  "qat_gha:Rodrigo": {
+    "h": 182,
+    "w": 73,
+    "f": "L",
+    "sec": [
+      "ST",
+      "RW"
+    ],
+    "r": "Shadow Striker",
+    "sr": [
+      "Inside Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Al-Rayyan SC",
+        "Qatar Stars League",
+        21,
+        10,
+        7,
+        7.36
+      ],
+      [
+        -2,
+        "2024/25",
+        "Al-Gharafa SC",
+        "Qatar Stars League",
+        20,
+        9,
+        6,
+        7.28
+      ],
+      [
+        -1,
+        "2025/26",
+        "Al-Gharafa SC",
+        "Qatar Stars League",
+        22,
+        11,
+        8,
+        7.34
+      ]
+    ]
+  },
+  "qat_gha:Yacine Brahimi": {
+    "h": 175,
+    "w": 66,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inverted Winger",
+    "sr": [
+      "Trequartista"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Al-Gharafa SC",
+        "Qatar Stars League",
+        21,
+        21,
+        9,
+        7.76
+      ],
+      [
+        -2,
+        "2024/25",
+        "Al-Gharafa SC",
+        "Qatar Stars League",
+        20,
+        12,
+        8,
+        7.36
+      ],
+      [
+        -1,
+        "2025/26",
+        "Al-Gharafa SC",
+        "Qatar Stars League",
+        19,
+        9,
+        7,
+        7.18
+      ]
+    ]
+  },
+  "qat_gha:Florinel Coman": {
+    "h": 182,
+    "w": 73,
+    "f": "R",
+    "sec": [
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "qat_ara:Marco Verratti": {
+    "h": 165,
+    "w": 60,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Regista",
+    "sr": [
+      "Deep-Lying Playmaker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Al-Arabi SC",
+        "Qatar Stars League",
+        17,
+        0,
+        7,
+        7.36
+      ],
+      [
+        -2,
+        "2024/25",
+        "Al-Arabi SC",
+        "Qatar Stars League",
+        20,
+        1,
+        8,
+        7.38
+      ],
+      [
+        -1,
+        "2025/26",
+        "Al-Arabi SC",
+        "Qatar Stars League",
+        19,
+        1,
+        6,
+        7.24
+      ]
+    ]
+  },
+  "qat_ara:Rodri Sánchez": {
+    "h": 170,
+    "w": 63,
+    "f": "L",
+    "sec": [
+      "RW",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "qat_ahl:Julian Draxler": {
+    "h": 185,
+    "w": 72,
+    "f": "E",
+    "sec": [
+      "LW",
+      "RW"
+    ],
+    "r": "Trequartista",
+    "sr": [
+      "Advanced Playmaker"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Al-Ahli SC Doha",
+        "Qatar Stars League",
+        11,
+        6,
+        5,
+        7.26
+      ],
+      [
+        -2,
+        "2024/25",
+        "Al-Ahli SC Doha",
+        "Qatar Stars League",
+        21,
+        12,
+        7,
+        7.38
+      ],
+      [
+        -1,
+        "2025/26",
+        "Al-Ahli SC Doha",
+        "Qatar Stars League",
+        20,
+        10,
+        6,
+        7.24
+      ]
+    ]
+  },
+  "qat_sha:Baghdad Bounedjah": {
+    "h": 184,
+    "w": 76,
+    "f": "R",
+    "r": "Poacher",
+    "sr": [
+      "Complete Forward"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Al-Sadd SC",
+        "Qatar Stars League",
+        20,
+        8,
+        4,
+        7.06
+      ],
+      [
+        -2,
+        "2024/25",
+        "Al-Shamal SC",
+        "Qatar Stars League",
+        22,
+        18,
+        6,
+        7.48
+      ],
+      [
+        -1,
+        "2025/26",
+        "Al-Shamal SC",
+        "Qatar Stars League",
+        21,
+        14,
+        5,
+        7.28
+      ]
+    ]
+  },
+  "qat_sha:Younès Belhanda": {
+    "h": 177,
+    "w": 75,
+    "f": "R",
+    "sec": [
+      "CM",
+      "LW"
+    ],
+    "r": "Advanced Playmaker",
+    "sr": [
+      "Shadow Striker"
+    ]
+  },
+  "qat_qsc:Presnel Kimpembe": {
+    "h": 183,
+    "w": 77,
+    "f": "L",
+    "r": "Ball-Playing Defender",
+    "sr": [
+      "Central Defender"
+    ],
+    "hist": [
+      [
+        -3,
+        "2023/24",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        0,
+        0,
+        0,
+        6.8
+      ],
+      [
+        -2,
+        "2024/25",
+        "Paris Saint-Germain",
+        "Ligue 1",
+        9,
+        0,
+        0,
+        6.86
+      ],
+      [
+        -1,
+        "2025/26",
+        "Qatar SC",
+        "Qatar Stars League",
+        20,
+        1,
+        1,
+        7.12
+      ]
+    ]
+  },
+  "qat_qsc:Javi Martínez": {
+    "h": 192,
+    "w": 86,
+    "f": "R",
+    "sec": [
+      "DM"
+    ],
+    "r": "Central Defender",
+    "sr": [
+      "Anchor Man"
+    ]
+  },
+  "qat_qsc:Percy Tau": {
+    "h": 175,
+    "w": 67,
+    "f": "L",
+    "sec": [
+      "LW",
+      "AM"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  },
+  "qat_wak:Gelson Dala": {
+    "h": 176,
+    "w": 71,
+    "f": "R",
+    "sec": [
+      "ST"
+    ],
+    "r": "Inside Forward",
+    "sr": [
+      "Inverted Winger"
+    ]
+  }
+}

@@ -64,7 +64,9 @@ import {
   computeClubDynamics,
   computeInitialScoutingKnowledge,
   generatePressConference,
+  findNextNonFifaWeekdayISO,
   getFifaBreakForDate,
+  snapToNextWeekdayISO,
   isTransferWindowDate,
 } from './fmEngine';
 import {
@@ -602,11 +604,13 @@ export function generateLeagueFixturesForClubSet(
   const roundsPerHalf = n - 1;
   const fixtures: Fixture[] = [];
 
+  let cursorDate = findNextNonFifaWeekdayISO(startDateStr, 6); // Saturday anchor, FIFA-free
   for (let leg = 0; leg < 2; leg++) {
     const arr = [...ids];
     for (let r = 0; r < roundsPerHalf; r++) {
       const week = leg * roundsPerHalf + r + 1;
-      const matchDate = addDaysISO(startDateStr, (week - 1) * 7);
+      const matchDate = findNextNonFifaWeekdayISO(cursorDate, 6);
+      cursorDate = addDaysISO(matchDate, 7);
       for (let i = 0; i < half; i++) {
         const a = arr[i];
         const b = arr[n - 1 - i];
@@ -1523,7 +1527,7 @@ export function createNewCareer(
 
   // 4. Calendar, Fixtures, Standings, Staff, Cups, Pre-Season & Living Academy
   const seasonStartISO = '2026-07-01';
-  const leagueKickoffISO = '2026-08-08';
+  const leagueKickoffISO = snapToNextWeekdayISO('2026-08-08', 6);
   const userClub = clubs[targetSeed.id];
 
   // Apply chosen manager tactical philosophy to user club
@@ -1886,14 +1890,14 @@ const MANAGER_STYLES_ALL: WorldManagerTacticalStyle[] = [
 ];
 
 const MANAGER_FORMATIONS_BY_STYLE: Record<WorldManagerTacticalStyle, FormationId[]> = {
-  Gegenpress: ['4-2-3-1', '4-3-3', '3-4-2-1', '4-2-2-2'],
-  'Tiki-Taka': ['4-3-3', '3-2-4-1', '4-2-3-1'],
-  'Vertical Possession': ['4-2-3-1', '4-3-3', '3-4-2-1', '4-1-4-1'],
-  'Wing Play': ['4-3-3', '4-4-2', '4-2-3-1', '3-5-2'],
-  'Low-Block Counter': ['3-5-2', '5-3-2', '4-4-2', '4-1-4-1'],
-  Catenaccio: ['5-3-2', '3-5-2', '4-1-4-1', '4-4-2'],
-  'Direct Counter': ['3-5-2', '4-4-2', '4-2-3-1', '4-3-3'],
-  Balanced: ['4-2-3-1', '4-3-3', '4-4-2', '4-1-4-1'],
+  Gegenpress: ['4-2-3-1', '4-3-3', '3-4-2-1', '4-2-2-2', '4-1-3-2', '3-3-3-1'],
+  'Tiki-Taka': ['4-3-3', '3-2-4-1', '4-2-3-1', '4-3-1-2', '3-1-4-2'],
+  'Vertical Possession': ['4-2-3-1', '4-3-3', '3-4-2-1', '4-1-4-1', '3-4-1-2', '4-2-4'],
+  'Wing Play': ['4-3-3', '4-4-2', '4-2-3-1', '3-5-2', '3-4-3', '4-4-1-1'],
+  'Low-Block Counter': ['3-5-2', '5-3-2', '4-4-2', '4-1-4-1', '5-4-1', '5-2-3'],
+  Catenaccio: ['5-3-2', '3-5-2', '4-1-4-1', '4-4-2', '5-4-1', '4-5-1'],
+  'Direct Counter': ['3-5-2', '4-4-2', '4-2-3-1', '4-3-3', '4-1-2-1-2 Narrow', '5-2-3'],
+  Balanced: ['4-2-3-1', '4-3-3', '4-4-2', '4-1-4-1', '4-4-1-1', '4-3-1-2'],
 };
 
 function hashStringSeed(str: string): number {
